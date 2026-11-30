@@ -1,7 +1,7 @@
 {
  "_설명": "잠재지배자 명단 관성 상태 — generate_candidates.py 가 full 마다 쓴다. base 는 같은 날 재실행의 출발점, transitions 는 확정 전이(주간 이력이 읽는다).",
  "version": 1,
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "members": {
   "DELL": {
    "name": "Dell",
@@ -9,7 +9,7 @@
    "streak_in": 3,
    "streak_out": 0,
    "carried_days": 0,
-   "rank": 84
+   "rank": 83
   },
   "2454.TW": {
    "name": "MediaTek",
@@ -25,7 +25,7 @@
    "streak_in": 3,
    "streak_out": 0,
    "carried_days": 0,
-   "rank": 186
+   "rank": 166
   },
   "000660.KS": {
    "name": "SK Hynix",
@@ -35,24 +35,23 @@
    "carried_days": 0,
    "rank": 22
   },
-  "TXN": {
-   "name": "Texas Instruments",
-   "joined": "2026-11-03",
-   "streak_in": 3,
-   "streak_out": 4,
-   "carried_days": 0,
-   "rank": 59
-  },
   "PANW": {
    "name": "Palo Alto Networks",
    "joined": "2026-11-24",
    "streak_in": 3,
    "streak_out": 0,
    "carried_days": 0,
-   "rank": 47
+   "rank": 45
   }
  },
- "candidates": {},
+ "candidates": {
+  "CRWD": {
+   "streak_in": 1,
+   "swap_streak": 0,
+   "name": "CrowdStrike",
+   "rank": 69
+  }
+ },
  "transitions": [
   {
    "date": "2026-10-05",
@@ -293,6 +292,17 @@
    "mc": 223.84,
    "streak_out": 5,
    "limit": 5
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "TXN",
+   "name": "Texas Instruments",
+   "dir": "out",
+   "rank": 60,
+   "momentum_1y": 69,
+   "mc": 259.91,
+   "streak_out": 5,
+   "limit": 5
   }
  ],
  "base": {
@@ -303,7 +313,7 @@
     "streak_in": 3,
     "streak_out": 0,
     "carried_days": 0,
-    "rank": 91
+    "rank": 84
    },
    "2454.TW": {
     "name": "MediaTek",
@@ -311,15 +321,15 @@
     "streak_in": 3,
     "streak_out": 0,
     "carried_days": 0,
-    "rank": 103
+    "rank": 90
    },
    "STX": {
     "name": "Seagate Technology",
     "joined": null,
     "streak_in": 3,
-    "streak_out": 2,
+    "streak_out": 0,
     "carried_days": 0,
-    "rank": 202
+    "rank": 186
    },
    "000660.KS": {
     "name": "SK Hynix",
@@ -327,23 +337,15 @@
     "streak_in": 3,
     "streak_out": 0,
     "carried_days": 0,
-    "rank": 23
+    "rank": 22
    },
    "TXN": {
     "name": "Texas Instruments",
     "joined": "2026-11-03",
     "streak_in": 3,
-    "streak_out": 3,
-    "carried_days": 0,
-    "rank": 64
-   },
-   "CRWD": {
-    "name": "CrowdStrike",
-    "joined": "2026-11-23",
-    "streak_in": 3,
     "streak_out": 4,
     "carried_days": 0,
-    "rank": 75
+    "rank": 59
    },
    "PANW": {
     "name": "Palo Alto Networks",
@@ -356,7 +358,7 @@
   },
   "candidates": {}
  },
- "generated_at": "2026-11-30T18:16:56.038975+09:00",
+ "generated_at": "2026-12-01T08:16:52.106606+09:00",
  "limits": {
   "in": 3,
   "out": 5,

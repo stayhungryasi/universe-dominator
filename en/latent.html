@@ -3,7 +3,7 @@
 <head>
 <script id="uvx-i18n-v1">
 (function(){
-var L = "en", M = {"common.presence": {"one": "{n} person observing the universe now", "other": "{n} people observing the universe now"}, "latent.mc": "Market cap", "latent.rank": "Rank {n}", "latent.ret1y": "1-year return", "latent.st.miss": "Missing data {a}/{b}", "latent.st.new": {"one": "Day {n} in the list", "other": "Day {n} in the list"}, "latent.st.out": "Exit count {a}/{b}", "latent.star": "Next Sovereign"}, R = {"EUR": 0.91266, "JPY": 159.54, "KRW": 1334.9, "MXN": 19.5117, "USD": 1}, P = "Translation in progress — Korean original", U = {};
+var L = "en", M = {"common.presence": {"one": "{n} person observing the universe now", "other": "{n} people observing the universe now"}, "latent.mc": "Market cap", "latent.rank": "Rank {n}", "latent.ret1y": "1-year return", "latent.st.miss": "Missing data {a}/{b}", "latent.st.new": {"one": "Day {n} in the list", "other": "Day {n} in the list"}, "latent.st.out": "Exit count {a}/{b}", "latent.star": "Next Sovereign"}, R = {"EUR": 0.91794, "JPY": 159.64, "KRW": 1330.89, "MXN": 19.6989, "USD": 1}, P = "Translation in progress — Korean original", U = {};
 function pick(v, n){ if (v && typeof v === 'object') return (n === 1 && v.one != null) ? v.one : (v.other != null ? v.other : ''); return v; }
 function T(k, p){ var s = M.hasOwnProperty(k) ? M[k] : null; if (s == null) return '';
   s = pick(s, p ? p.n : undefined);
@@ -547,10 +547,10 @@ html[lang="ja"] body{font-family:'Pretendard Variable','Pretendard','Noto Sans J
     <div class="header-right">
       <span class="update-badge" id="updateDate">—</span>
       <span class="ud-macro" data-band="ud-macro-v1"><a href="https://finance.naver.com/marketindex/exchangeDetail.naver?marketindexCd=FX_USDKRW"
-         target="_blank" rel="noopener" class="rate-badge" data-mk="usd_krw" title="USD/KRW exchange rate · Measured 18:16 · Source frankfurter · Live USD/KRW on Naver">
+         target="_blank" rel="noopener" class="rate-badge" data-mk="usd_krw" title="USD/KRW exchange rate · Measured 08:16 · Source frankfurter · Live USD/KRW on Naver">
         KRW <span id="usdKrwDisplay">—</span>
         <span class="rate-badge-arrow" aria-hidden="true">↗</span>
-      </a><a href="https://fred.stlouisfed.org/series/DCOILWTICO" target="_blank" rel="noopener" class="rate-badge ud-mb" data-mk="wti" title="WTI crude spot · previous close · Measured 18:16 · Source FRED API">WTI <span class="ud-mv">$82</span><span class="rate-badge-arrow" aria-hidden="true">↗</span></a><a href="https://fred.stlouisfed.org/series/DGS10" target="_blank" rel="noopener" class="rate-badge ud-mb" data-mk="ust10" title="US 10-year Treasury yield · Measured 18:16 · Source FRED API">10Y <span class="ud-mv">4.85%</span><span class="rate-badge-arrow" aria-hidden="true">↗</span></a><a href="https://fred.stlouisfed.org/series/DGS30" target="_blank" rel="noopener" class="rate-badge ud-mb" data-mk="ust30" title="US 30-year Treasury yield · Measured 18:16 · Source FRED API">30Y <span class="ud-mv">5.24%</span><span class="rate-badge-arrow" aria-hidden="true">↗</span></a><a href="https://finance.naver.com/marketindex/worldExchangeDetail.naver?marketindexCd=FX_USDJPY" target="_blank" rel="noopener" class="rate-badge ud-mb" data-mk="usd_jpy" title="USD/JPY exchange rate · Measured 18:16 · Source frankfurter">JPY <span class="ud-mv">159.5</span><span class="rate-badge-arrow" aria-hidden="true">↗</span></a></span>
+      </a><a href="https://fred.stlouisfed.org/series/DCOILWTICO" target="_blank" rel="noopener" class="rate-badge ud-mb" data-mk="wti" title="WTI crude spot · previous close · Measured 08:16 · Source FRED API">WTI <span class="ud-mv">$82</span><span class="rate-badge-arrow" aria-hidden="true">↗</span></a><a href="https://fred.stlouisfed.org/series/DGS10" target="_blank" rel="noopener" class="rate-badge ud-mb" data-mk="ust10" title="US 10-year Treasury yield · Measured 08:16 · Source FRED API">10Y <span class="ud-mv">4.94%</span><span class="rate-badge-arrow" aria-hidden="true">↗</span></a><a href="https://fred.stlouisfed.org/series/DGS30" target="_blank" rel="noopener" class="rate-badge ud-mb" data-mk="ust30" title="US 30-year Treasury yield · Measured 08:16 · Source FRED API">30Y <span class="ud-mv">5.33%</span><span class="rate-badge-arrow" aria-hidden="true">↗</span></a><a href="https://finance.naver.com/marketindex/worldExchangeDetail.naver?marketindexCd=FX_USDJPY" target="_blank" rel="noopener" class="rate-badge ud-mb" data-mk="usd_jpy" title="USD/JPY exchange rate · Measured 08:16 · Source frankfurter">JPY <span class="ud-mv">159.6</span><span class="rate-badge-arrow" aria-hidden="true">↗</span></a></span>
       <details class="uvx-lang"><summary aria-label="Language">EN</summary><div class="uvx-lang-menu"><a href="../latent.html" hreflang="ko" lang="ko">한국어<small>KO</small></a><a href="../en/latent.html" hreflang="en" lang="en" aria-current="true">English<small>EN</small></a><a href="../es/latent.html" hreflang="es" lang="es">Español<small>ES</small></a><a href="../ja/latent.html" hreflang="ja" lang="ja">日本語<small>JA</small></a></div></details><button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme">
         <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
@@ -586,7 +586,7 @@ html[lang="ja"] body{font-family:'Pretendard Variable','Pretendard','Noto Sans J
   </div>
   <p class="footer-source">Source: <a href="https://companiesmarketcap.com" target="_blank" rel="noopener" class="footer-link">companiesmarketcap.com</a></p>
 <div class="uv-policy-links" style="margin-top:10px;font-size:12px;"><a href="about.html" style="color:inherit;margin:0 7px">About</a>·<a href="policies.html#terms" style="color:inherit;margin:0 7px">Terms</a>·<a href="policies.html#privacy" style="color:inherit;margin:0 7px">Privacy</a>·<a href="policies.html#community" style="color:inherit;margin:0 7px">Community Policy</a>·<a href="policies.html#disclaimer" style="color:inherit;margin:0 7px">Investment Disclaimer</a>·<a href="policies.html#contact" style="color:inherit;margin:0 7px">Contact</a></div>
-<div class="uvx-verify">Numbers verified: identical to the source · data as of 2026-11-30 18:16 KST</div>
+<div class="uvx-verify">Numbers verified: identical to the source · data as of 2026-12-01 08:16 KST</div>
 </footer>
 
 <script>
@@ -610,49 +610,49 @@ const DATA = {
           "name": "Apple",
           "ticker": "AAPL",
           "flag": "🇺🇸",
-          "mc": 5210.0,
+          "mc": 5144.0,
           "desc": "Premium devices and services"
-        },
-        {
-          "name": "Microsoft",
-          "ticker": "MSFT",
-          "flag": "🇺🇸",
-          "mc": 3660.0,
-          "desc": "Enterprise + Azure cloud"
         },
         {
           "name": "NVIDIA",
           "ticker": "NVDA",
           "flag": "🇺🇸",
-          "mc": 3633.0,
+          "mc": 3683.0,
           "desc": "AI accelerator hegemon"
+        },
+        {
+          "name": "Microsoft",
+          "ticker": "MSFT",
+          "flag": "🇺🇸",
+          "mc": 3618.0,
+          "desc": "Enterprise + Azure cloud"
         },
         {
           "name": "Alphabet (Google)",
           "ticker": "GOOG",
           "flag": "🇺🇸",
-          "mc": 3349.0,
+          "mc": 3587.0,
           "desc": "Search·advertising + Gemini AI"
         },
         {
           "name": "Amazon",
           "ticker": "AMZN",
           "flag": "🇺🇸",
-          "mc": 2747.0,
+          "mc": 2797.0,
           "desc": "E-commerce + AWS cloud"
         },
         {
           "name": "TSMC",
           "ticker": "TSM",
           "flag": "🇹🇼",
-          "mc": 1832.0,
+          "mc": 1894.0,
           "desc": "World #1 foundry"
         },
         {
           "name": "SpaceX",
           "ticker": "SPCX",
           "flag": "🇺🇸",
-          "mc": 1814.0,
+          "mc": 1873.0,
           "desc": "Reusable rockets + Starlink — space infrastructure Sovereign"
         },
         {
@@ -663,87 +663,87 @@ const DATA = {
           "desc": "World's largest oil company"
         },
         {
-          "name": "Meta Platforms (Facebook)",
-          "ticker": "META",
-          "flag": "🇺🇸",
-          "mc": 1607.0,
-          "desc": "Global #1 SNS·advertising"
-        },
-        {
           "name": "Tesla",
           "ticker": "TSLA",
           "flag": "🇺🇸",
-          "mc": 1581.0,
+          "mc": 1635.0,
           "desc": "EV·autonomous driving·robotics"
+        },
+        {
+          "name": "Meta Platforms (Facebook)",
+          "ticker": "META",
+          "flag": "🇺🇸",
+          "mc": 1619.0,
+          "desc": "Global #1 SNS·advertising"
         },
         {
           "name": "Broadcom",
           "ticker": "AVGO",
           "flag": "🇺🇸",
-          "mc": 1490.0,
+          "mc": 1548.0,
           "desc": "Telecom and AI semiconductor giant"
+        },
+        {
+          "name": "Anthropic",
+          "ticker": "ANT",
+          "flag": "🇺🇸",
+          "mc": 1422.0,
+          "desc": ""
         },
         {
           "name": "Eli Lilly",
           "ticker": "LLY",
           "flag": "🇺🇸",
-          "mc": 1240.0,
+          "mc": 1241.0,
           "desc": "GLP-1 obesity drug US leader"
         },
         {
           "name": "Berkshire Hathaway",
           "ticker": "BRK-B",
           "flag": "🇺🇸",
-          "mc": 1233.0,
+          "mc": 1219.0,
           "desc": "Warren Buffett's investment empire"
-        },
-        {
-          "name": "Anthropic",
-          "ticker": "ANT",
-          "flag": "🇺🇸",
-          "mc": 1228.0,
-          "desc": ""
         },
         {
           "name": "Walmart",
           "ticker": "WMT",
           "flag": "🇺🇸",
-          "mc": 1056.0,
+          "mc": 1031.0,
           "desc": "US #1 retail distribution"
         },
         {
           "name": "Samsung Electronics",
           "ticker": "005930.KS",
           "flag": "🇰🇷",
-          "mc": 939.4,
+          "mc": 942.06,
           "desc": "Memory and smartphone global No. 1"
         },
         {
           "name": "JPMorgan Chase",
           "ticker": "JPM",
           "flag": "🇺🇸",
-          "mc": 857.65,
+          "mc": 855.92,
           "desc": "US largest bank"
         },
         {
           "name": "Visa",
           "ticker": "V",
           "flag": "🇺🇸",
-          "mc": 801.47,
+          "mc": 799.96,
           "desc": "Global payment network #1"
         },
         {
           "name": "Micron Technology",
           "ticker": "MU",
           "flag": "🇺🇸",
-          "mc": 734.24,
+          "mc": 783.62,
           "desc": "US largest memory semiconductor"
         },
         {
           "name": "AMD",
           "ticker": "AMD",
           "flag": "🇺🇸",
-          "mc": 702.64,
+          "mc": 708.0,
           "desc": "CPU and GPU challenger"
         }
       ]
@@ -756,140 +756,140 @@ const DATA = {
           "name": "Apple",
           "ticker": "AAPL",
           "flag": "🇺🇸",
-          "mc": 5210.0,
+          "mc": 5144.0,
           "desc": "Premium devices and services"
-        },
-        {
-          "name": "Microsoft",
-          "ticker": "MSFT",
-          "flag": "🇺🇸",
-          "mc": 3660.0,
-          "desc": "Enterprise + Azure cloud"
         },
         {
           "name": "NVIDIA",
           "ticker": "NVDA",
           "flag": "🇺🇸",
-          "mc": 3633.0,
+          "mc": 3683.0,
           "desc": "AI accelerator hegemon"
+        },
+        {
+          "name": "Microsoft",
+          "ticker": "MSFT",
+          "flag": "🇺🇸",
+          "mc": 3618.0,
+          "desc": "Enterprise + Azure cloud"
         },
         {
           "name": "Alphabet (Google)",
           "ticker": "GOOG",
           "flag": "🇺🇸",
-          "mc": 3349.0,
+          "mc": 3587.0,
           "desc": "Search·advertising + Gemini AI"
         },
         {
           "name": "Amazon",
           "ticker": "AMZN",
           "flag": "🇺🇸",
-          "mc": 2747.0,
+          "mc": 2797.0,
           "desc": "E-commerce + AWS cloud"
         },
         {
           "name": "SpaceX",
           "ticker": "SPCX",
           "flag": "🇺🇸",
-          "mc": 1814.0,
+          "mc": 1873.0,
           "desc": "Reusable rockets + Starlink — space infrastructure Sovereign"
-        },
-        {
-          "name": "Meta Platforms (Facebook)",
-          "ticker": "META",
-          "flag": "🇺🇸",
-          "mc": 1607.0,
-          "desc": "Global #1 SNS·advertising"
         },
         {
           "name": "Tesla",
           "ticker": "TSLA",
           "flag": "🇺🇸",
-          "mc": 1581.0,
+          "mc": 1635.0,
           "desc": "EV·autonomous driving·robotics"
+        },
+        {
+          "name": "Meta Platforms (Facebook)",
+          "ticker": "META",
+          "flag": "🇺🇸",
+          "mc": 1619.0,
+          "desc": "Global #1 SNS·advertising"
         },
         {
           "name": "Broadcom",
           "ticker": "AVGO",
           "flag": "🇺🇸",
-          "mc": 1490.0,
+          "mc": 1548.0,
           "desc": "Telecom and AI semiconductor giant"
+        },
+        {
+          "name": "Anthropic",
+          "ticker": "ANT",
+          "flag": "🇺🇸",
+          "mc": 1422.0,
+          "desc": ""
         },
         {
           "name": "Eli Lilly",
           "ticker": "LLY",
           "flag": "🇺🇸",
-          "mc": 1240.0,
+          "mc": 1241.0,
           "desc": "GLP-1 obesity drug US leader"
         },
         {
           "name": "Berkshire Hathaway",
           "ticker": "BRK-B",
           "flag": "🇺🇸",
-          "mc": 1233.0,
+          "mc": 1219.0,
           "desc": "Warren Buffett's investment empire"
-        },
-        {
-          "name": "Anthropic",
-          "ticker": "ANT",
-          "flag": "🇺🇸",
-          "mc": 1228.0,
-          "desc": ""
         },
         {
           "name": "Walmart",
           "ticker": "WMT",
           "flag": "🇺🇸",
-          "mc": 1056.0,
+          "mc": 1031.0,
           "desc": "US #1 retail distribution"
         },
         {
           "name": "JPMorgan Chase",
           "ticker": "JPM",
           "flag": "🇺🇸",
-          "mc": 857.65,
+          "mc": 855.92,
           "desc": "US largest bank"
         },
         {
           "name": "Visa",
           "ticker": "V",
           "flag": "🇺🇸",
-          "mc": 801.47,
+          "mc": 799.96,
           "desc": "Global payment network #1"
         },
         {
           "name": "Micron Technology",
           "ticker": "MU",
           "flag": "🇺🇸",
-          "mc": 734.24,
+          "mc": 783.62,
           "desc": "US largest memory semiconductor"
         },
         {
           "name": "AMD",
           "ticker": "AMD",
           "flag": "🇺🇸",
-          "mc": 702.64,
+          "mc": 708.0,
           "desc": "CPU and GPU challenger"
-        },
-        {
-          "name": "Johnson & Johnson",
-          "ticker": "JNJ",
-          "flag": "🇺🇸",
-          "mc": 663.23,
-          "desc": "Global healthcare giant"
         },
         {
           "name": "Exxon Mobil",
           "ticker": "XOM",
           "flag": "🇺🇸",
-          "mc": 653.4,
+          "mc": 658.79,
           "desc": "US largest oil major"
+        },
+        {
+          "name": "Johnson & Johnson",
+          "ticker": "JNJ",
+          "flag": "🇺🇸",
+          "mc": 652.28,
+          "desc": "Global healthcare giant"
         },
         {
           "name": "Mastercard",
           "ticker": "MA",
           "flag": "🇺🇸",
-          "mc": 581.03,
+          "mc": 578.26,
           "desc": "Global payment network #2"
         }
       ]
@@ -902,140 +902,140 @@ const DATA = {
           "name": "Samsung Electronics",
           "ticker": "005930.KS",
           "flag": "🇰🇷",
-          "mc": 939.4,
+          "mc": 942.06,
           "desc": "Memory and smartphone global No. 1"
         },
         {
           "name": "SK hynix",
           "ticker": "000660.KS",
           "flag": "🇰🇷",
-          "mc": 656.42,
+          "mc": 658.28,
           "desc": "HBM and DRAM leader"
         },
         {
           "name": "SK Square",
           "ticker": "402340.KS",
           "flag": "🇰🇷",
-          "mc": 76.35,
+          "mc": 76.59,
           "desc": "SK ICT holding company"
         },
         {
           "name": "LG Energy Solution",
           "ticker": "373220.KS",
           "flag": "🇰🇷",
-          "mc": 56.52,
+          "mc": 56.7,
           "desc": "K-battery No. 1"
         },
         {
           "name": "Hyundai Motor",
           "ticker": "005380.KS",
           "flag": "🇰🇷",
-          "mc": 55.75,
+          "mc": 55.93,
           "desc": "Global automaker big five"
         },
         {
           "name": "Samsung Biologics",
           "ticker": "207940.KS",
           "flag": "🇰🇷",
-          "mc": 48.91,
+          "mc": 49.07,
           "desc": "Global CDMO #1"
         },
         {
           "name": "KB Financial Group",
           "ticker": "KB",
           "flag": "🇰🇷",
-          "mc": 38.34,
+          "mc": 38.43,
           "desc": "Domestic #1 financial holding"
         },
         {
           "name": "Celltrion",
           "ticker": "068270.KS",
           "flag": "🇰🇷",
-          "mc": 37.92,
+          "mc": 38.04,
           "desc": "K-biosimilar leader"
         },
         {
           "name": "Samsung Life Insurance",
           "ticker": "032830.KS",
           "flag": "🇰🇷",
-          "mc": 35.33,
+          "mc": 35.44,
           "desc": "Domestic No. 1 life insurer"
         },
         {
           "name": "Samsung C&T",
           "ticker": "028260.KS",
           "flag": "🇰🇷",
-          "mc": 33.98,
+          "mc": 34.09,
           "desc": "Samsung Group holding company"
         },
         {
           "name": "Shinhan Financial Group",
           "ticker": "SHG",
           "flag": "🇰🇷",
-          "mc": 29.54,
+          "mc": 29.73,
           "desc": "Domestic #2 financial holding"
         },
         {
           "name": "Kia",
           "ticker": "000270.KS",
           "flag": "🇰🇷",
-          "mc": 28.95,
+          "mc": 29.04,
           "desc": "Global automaker big five"
         },
         {
           "name": "Hanwha Aerospace",
           "ticker": "012450.KS",
           "flag": "🇰🇷",
-          "mc": 26.17,
+          "mc": 26.25,
           "desc": "K-defense representative stock"
         },
         {
           "name": "Hyundai Mobis",
           "ticker": "012330.KS",
           "flag": "🇰🇷",
-          "mc": 23.95,
+          "mc": 24.03,
           "desc": "Hyundai Motor key component supplier"
         },
         {
           "name": "Hana Financial Group",
           "ticker": "086790.KS",
           "flag": "🇰🇷",
-          "mc": 23.83,
+          "mc": 23.91,
           "desc": "Domestic No. 3 financial holding company"
         },
         {
           "name": "Doosan Enerbility",
           "ticker": "034020.KS",
           "flag": "🇰🇷",
-          "mc": 22.5,
+          "mc": 22.58,
           "desc": "Nuclear and wind power generation"
         },
         {
           "name": "SK",
           "ticker": "034730.KS",
           "flag": "🇰🇷",
-          "mc": 21.63,
+          "mc": 21.69,
           "desc": "SK Group holding company"
         },
         {
           "name": "LG Electronics",
           "ticker": "066570.KS",
           "flag": "🇰🇷",
-          "mc": 20.85,
+          "mc": 20.91,
           "desc": "Home appliances and automotive electronics global"
         },
         {
           "name": "HD Hyundai Heavy Industries",
           "ticker": "329180.KS",
           "flag": "🇰🇷",
-          "mc": 20.25,
+          "mc": 20.31,
           "desc": "World's No. 1 shipbuilder"
         },
         {
           "name": "NAVER",
           "ticker": "035420.KS",
           "flag": "🇰🇷",
-          "mc": 19.33,
+          "mc": 19.39,
           "desc": "Domestic No. 1 search portal"
         }
       ]
@@ -1048,140 +1048,140 @@ const DATA = {
           "name": "Toyota",
           "ticker": "TM",
           "flag": "🇯🇵",
-          "mc": 252.33,
+          "mc": 249.4,
           "desc": "World sales #1 automaker"
         },
         {
           "name": "Mitsubishi UFJ Financial",
           "ticker": "MUFG",
           "flag": "🇯🇵",
-          "mc": 225.39,
+          "mc": 226.18,
           "desc": "Japan's largest financial group"
         },
         {
           "name": "Fast Retailing",
           "ticker": "9983.T",
           "flag": "🇯🇵",
-          "mc": 163.12,
+          "mc": 163.26,
           "desc": "Uniqlo parent company"
         },
         {
           "name": "Sony",
           "ticker": "SONY",
           "flag": "🇯🇵",
-          "mc": 163.01,
+          "mc": 162.08,
           "desc": "Gaming·image sensor·entertainment"
         },
         {
           "name": "Hitachi",
           "ticker": "6501.T",
           "flag": "🇯🇵",
-          "mc": 152.98,
+          "mc": 153.11,
           "desc": "DX & industrial equipment (Hitachi)"
         },
         {
           "name": "Recruit",
           "ticker": "6098.T",
           "flag": "🇯🇵",
-          "mc": 149.29,
+          "mc": 149.42,
           "desc": "Talent & HR tech (Indeed owner)"
         },
         {
           "name": "Sumitomo Mitsui Financial Group",
           "ticker": "SMFG",
           "flag": "🇯🇵",
-          "mc": 145.63,
+          "mc": 146.33,
           "desc": "Japan's 3 megabanks"
         },
         {
           "name": "Advantest",
           "ticker": "6857.T",
           "flag": "🇯🇵",
-          "mc": 127.4,
+          "mc": 127.52,
           "desc": "Semiconductor tester No. 1"
         },
         {
           "name": "Tokyo Electron",
           "ticker": "8035.T",
           "flag": "🇯🇵",
-          "mc": 123.62,
+          "mc": 123.73,
           "desc": "Semiconductor equipment Big 3"
         },
         {
           "name": "Mitsubishi Corporation",
           "ticker": "8058.T",
           "flag": "🇯🇵",
-          "mc": 121.37,
+          "mc": 121.48,
           "desc": "Japan's largest general trading company"
         },
         {
           "name": "Mizuho Financial Group",
           "ticker": "MFG",
           "flag": "🇯🇵",
-          "mc": 116.38,
+          "mc": 119.03,
           "desc": "Japan's Big 3 megabank"
         },
         {
           "name": "Keyence",
           "ticker": "6861.T",
           "flag": "🇯🇵",
-          "mc": 115.19,
+          "mc": 115.29,
           "desc": "Industrial sensor global"
         },
         {
           "name": "SoftBank Group Corp.",
           "ticker": "9984.T",
           "flag": "🇯🇵",
-          "mc": 110.22,
+          "mc": 110.32,
           "desc": "Global major AI investor"
         },
         {
           "name": "Tokio Marine",
           "ticker": "8766.T",
           "flag": "🇯🇵",
-          "mc": 104.57,
+          "mc": 104.66,
           "desc": "Japan's No. 1 casualty insurance"
         },
         {
           "name": "Itōchū Shōji",
           "ticker": "8001.T",
           "flag": "🇯🇵",
-          "mc": 99.98,
+          "mc": 100.07,
           "desc": "Top 5 general trading company (Itochu)"
         },
         {
           "name": "KIOXIA Holdings Corporation",
           "ticker": "285A.T",
           "flag": "🇯🇵",
-          "mc": 95.01,
+          "mc": 95.1,
           "desc": "NAND flash big three (formerly Toshiba Memory)"
         },
         {
           "name": "NTT (Nippon Telegraph & Telephone)",
           "ticker": "9432.T",
           "flag": "🇯🇵",
-          "mc": 85.42,
+          "mc": 85.5,
           "desc": "Japan's largest telecom (NTT)"
         },
         {
           "name": "Mitsui Bussan",
           "ticker": "8031.T",
           "flag": "🇯🇵",
-          "mc": 83.92,
+          "mc": 84.0,
           "desc": "Japan's No. 2 trading company (Mitsui)"
         },
         {
           "name": "Chugai Pharmaceutical",
           "ticker": "4519.T",
           "flag": "🇯🇵",
-          "mc": 75.15,
+          "mc": 75.21,
           "desc": "Japan's new drug powerhouse (Chugai)"
         },
         {
           "name": "Takeda Pharmaceutical",
           "ticker": "TAK",
           "flag": "🇯🇵",
-          "mc": 73.54,
+          "mc": 72.39,
           "desc": ""
         }
       ]
@@ -1194,141 +1194,141 @@ const DATA = {
           "name": "ASML",
           "ticker": "ASML",
           "flag": "🇳🇱",
-          "mc": 510.99,
+          "mc": 507.25,
           "desc": "Global monopoly in lithography equipment"
         },
         {
           "name": "Roche",
           "ticker": "RO.SW",
           "flag": "🇨🇭",
-          "mc": 392.51,
+          "mc": 390.52,
           "desc": "Global pharma & diagnostics giant"
         },
         {
           "name": "Novartis",
           "ticker": "NVS",
           "flag": "🇨🇭",
-          "mc": 290.99,
+          "mc": 284.42,
           "desc": "Swiss pharma Big 3"
         },
         {
           "name": "AstraZeneca",
           "ticker": "AZN",
           "flag": "🇬🇧",
-          "mc": 284.88,
+          "mc": 282.46,
           "desc": "UK pharma big 3"
         },
         {
           "name": "HSBC",
           "ticker": "HSBC",
           "flag": "🇬🇧",
-          "mc": 284.81,
+          "mc": 281.06,
           "desc": "Global big bank"
         },
         {
           "name": "Shell",
           "ticker": "SHEL",
           "flag": "🇬🇧",
-          "mc": 268.87,
+          "mc": 269.8,
           "desc": "European oil major (Shell)"
         },
         {
           "name": "Nestlé",
           "ticker": "NESN.SW",
           "flag": "🇨🇭",
-          "mc": 266.95,
+          "mc": 265.54,
           "desc": "World's largest food (Nestlé)"
         },
         {
           "name": "L'Oréal",
           "ticker": "OR.PA",
           "flag": "🇫🇷",
-          "mc": 259.46,
+          "mc": 259.02,
           "desc": "World's largest cosmetics (L'Oréal)"
-        },
-        {
-          "name": "SAP",
-          "ticker": "SAP",
-          "flag": "🇩🇪",
-          "mc": 246.59,
-          "desc": ""
         },
         {
           "name": "Linde",
           "ticker": "LIN",
           "flag": "🇺🇸",
-          "mc": 244.51,
+          "mc": 243.47,
           "desc": "Global #1 industrial gas"
         },
         {
-          "name": "Siemens",
-          "ticker": "SIE.DE",
+          "name": "SAP",
+          "ticker": "SAP",
           "flag": "🇩🇪",
-          "mc": 212.82,
-          "desc": "Industrial automation giant (Siemens)"
+          "mc": 239.08,
+          "desc": ""
         },
         {
           "name": "LVMH",
           "ticker": "MC.PA",
           "flag": "🇫🇷",
-          "mc": 212.37,
+          "mc": 211.39,
           "desc": "Luxury conglomerate #1 (LVMH)"
+        },
+        {
+          "name": "Siemens",
+          "ticker": "SIE.DE",
+          "flag": "🇩🇪",
+          "mc": 210.41,
+          "desc": "Industrial automation giant (Siemens)"
         },
         {
           "name": "Inditex",
           "ticker": "ITX.MC",
           "flag": "🇪🇸",
-          "mc": 199.21,
+          "mc": 196.15,
           "desc": "Zara parent company (Inditex)"
         },
         {
           "name": "Allianz SE",
           "ticker": "ALV.DE",
           "flag": "🇩🇪",
-          "mc": 189.81,
+          "mc": 190.07,
           "desc": "Europe's largest insurance group"
         },
         {
           "name": "TotalEnergies",
           "ticker": "TTE",
           "flag": "🇺🇸",
-          "mc": 188.01,
+          "mc": 188.71,
           "desc": "French energy major"
         },
         {
           "name": "Arm Holdings",
           "ticker": "ARM",
           "flag": "🇬🇧",
-          "mc": 183.57,
+          "mc": 183.31,
           "desc": "AI chip CPU IP"
         },
         {
           "name": "Novo Nordisk",
           "ticker": "NVO",
           "flag": "🇩🇰",
-          "mc": 180.96,
+          "mc": 181.27,
           "desc": "Global #1 GLP-1 obesity drug"
         },
         {
           "name": "Santander",
           "ticker": "SAN",
           "flag": "🇺🇸",
-          "mc": 171.57,
+          "mc": 170.13,
           "desc": "Spain's #1 bank (Santander)"
-        },
-        {
-          "name": "Airbus",
-          "ticker": "AIR.PA",
-          "flag": "🇫🇷",
-          "mc": 169.25,
-          "desc": "Global No. 1 commercial aircraft manufacturer"
         },
         {
           "name": "Iberdrola",
           "ticker": "IBE.MC",
           "flag": "🇪🇸",
-          "mc": 168.12,
+          "mc": 169.98,
           "desc": ""
+        },
+        {
+          "name": "Airbus",
+          "ticker": "AIR.PA",
+          "flag": "🇫🇷",
+          "mc": 166.35,
+          "desc": "Global No. 1 commercial aircraft manufacturer"
         }
       ]
     },
@@ -1340,49 +1340,49 @@ const DATA = {
           "name": "TSMC",
           "ticker": "TSM",
           "flag": "🇹🇼",
-          "mc": 1832.0,
+          "mc": 1894.0,
           "desc": "World #1 foundry"
         },
         {
           "name": "MediaTek",
           "ticker": "2454.TW",
           "flag": "🇹🇼",
-          "mc": 193.67,
+          "mc": 194.09,
           "desc": "Mobile AP shipment #1 — expanding into edge AI"
         },
         {
           "name": "Foxconn (Hon Hai Precision Industry)",
           "ticker": "2317.TW",
           "flag": "🇹🇼",
-          "mc": 97.19,
+          "mc": 97.47,
           "desc": "Foxconn — world's assembly factory, transforming into AI servers"
         },
         {
           "name": "Delta Electronics",
           "ticker": "2308.TW",
           "flag": "🇹🇼",
-          "mc": 91.85,
+          "mc": 92.12,
           "desc": "Hidden ruler of AI server power and cooling"
         },
         {
           "name": "ASE Group",
           "ticker": "ASX",
           "flag": "🇹🇼",
-          "mc": 69.18,
+          "mc": 73.44,
           "desc": "Global No. 1 in semiconductor backend (OSAT)"
         },
         {
           "name": "Nan Ya Plastics",
           "ticker": "1303.TW",
           "flag": "🇹🇼",
-          "mc": 62.35,
+          "mc": 62.53,
           "desc": "Formosa Group chemicals and electronic materials core"
         },
         {
           "name": "Fubon Financial",
           "ticker": "2881.TW",
           "flag": "🇹🇼",
-          "mc": 58.48,
+          "mc": 58.65,
           "desc": "Taiwan financial holding twin pillar Fubon"
         },
         {
@@ -1396,84 +1396,84 @@ const DATA = {
           "name": "CTBC Financial Holding",
           "ticker": "2891.TW",
           "flag": "🇹🇼",
-          "mc": 41.09,
+          "mc": 41.2,
           "desc": "Taiwan financial holding CTBC"
         },
         {
           "name": "Chunghwa Telecom",
           "ticker": "CHT",
           "flag": "🇹🇼",
-          "mc": 39.01,
+          "mc": 39.1,
           "desc": "Taiwan telecom #1 China Telecom"
         },
         {
           "name": "Nanya Technology",
           "ticker": "2408.TW",
           "flag": "🇹🇼",
-          "mc": 35.45,
+          "mc": 35.55,
           "desc": "Taiwan's leading DRAM maker"
         },
         {
           "name": "Unimicron",
           "ticker": "3037.TW",
           "flag": "🇹🇼",
-          "mc": 35.4,
+          "mc": 35.51,
           "desc": "Global #1 AI chip substrate (ABF)"
         },
         {
           "name": "Quanta Computer",
           "ticker": "2382.TW",
           "flag": "🇹🇼",
-          "mc": 34.53,
+          "mc": 34.63,
           "desc": "AI server assembly powerhouse Quanta"
         },
         {
           "name": "United Microelectronics",
           "ticker": "UMC",
           "flag": "🇹🇼",
-          "mc": 33.7,
+          "mc": 34.6,
           "desc": "Mature-process foundry leader"
         },
         {
           "name": "Wiwynn",
           "ticker": "6669.TW",
           "flag": "🇹🇼",
-          "mc": 30.75,
+          "mc": 30.84,
           "desc": "Hyperscaler-dedicated AI server manufacturer"
         },
         {
           "name": "Accton Technology",
           "ticker": "2345.TW",
           "flag": "🇹🇼",
-          "mc": 27.48,
+          "mc": 27.56,
           "desc": "AI data center network switch leader"
         },
         {
           "name": "Yuanta Financial Holding",
           "ticker": "2885.TW",
           "flag": "🇹🇼",
-          "mc": 27.01,
+          "mc": 27.09,
           "desc": "Taiwan's #1 securities house Yuanta"
         },
         {
           "name": "Taishin Financial Holdings",
           "ticker": "2887.TW",
           "flag": "🇹🇼",
-          "mc": 26.52,
+          "mc": 26.6,
           "desc": "Taiwan mid-tier financial holding Taishin"
         },
         {
           "name": "Formosa Petrochemical",
           "ticker": "6505.TW",
           "flag": "🇹🇼",
-          "mc": 26.05,
+          "mc": 26.12,
           "desc": ""
         },
         {
           "name": "Yageo",
           "ticker": "2327.TW",
           "flag": "🇹🇼",
-          "mc": 23.31,
+          "mc": 23.38,
           "desc": "MLCC passive components global leader"
         }
       ]
@@ -1486,140 +1486,140 @@ const DATA = {
           "name": "China Construction Bank",
           "ticker": "601939.SS",
           "flag": "🇨🇳",
-          "mc": 484.84,
+          "mc": 485.64,
           "desc": "China's Big 4 state-owned bank (CCB)"
         },
         {
           "name": "CXMT",
           "ticker": "688825.SS",
           "flag": "🇨🇳",
-          "mc": 423.86,
+          "mc": 424.56,
           "desc": ""
         },
         {
           "name": "Tencent",
           "ticker": "TCEHY",
           "flag": "🇨🇳",
-          "mc": 409.1,
+          "mc": 406.57,
           "desc": "WeChat + gaming empire"
         },
         {
           "name": "Agricultural Bank of China",
           "ticker": "601288.SS",
           "flag": "🇨🇳",
-          "mc": 404.55,
+          "mc": 405.21,
           "desc": "China's Big 4 state-owned bank (ABC)"
         },
         {
           "name": "Bank of China",
           "ticker": "601988.SS",
           "flag": "🇨🇳",
-          "mc": 353.07,
+          "mc": 353.65,
           "desc": "China's Big 4 state-owned bank (BOC)"
         },
         {
           "name": "ICBC",
           "ticker": "1398.HK",
           "flag": "🇨🇳",
-          "mc": 350.06,
+          "mc": 349.97,
           "desc": "World's #1 bank (ICBC)"
         },
         {
           "name": "Kweichow Moutai",
           "ticker": "600519.SS",
           "flag": "🇨🇳",
-          "mc": 275.37,
+          "mc": 275.82,
           "desc": "China's luxury baijiu (Moutai)"
         },
         {
           "name": "PetroChina",
           "ticker": "0857.HK",
           "flag": "🇨🇳",
-          "mc": 224.99,
+          "mc": 224.94,
           "desc": "China's largest oil company (PetroChina)"
         },
         {
           "name": "Alibaba",
           "ticker": "BABA",
           "flag": "🇨🇳",
-          "mc": 223.1,
+          "mc": 218.99,
           "desc": "E-commerce + cloud"
         },
         {
           "name": "China Mobile",
           "ticker": "0941.HK",
           "flag": "🇨🇳",
-          "mc": 214.5,
+          "mc": 214.44,
           "desc": "World's No. 1 telecom operator"
         },
         {
           "name": "CM Bank",
           "ticker": "3968.HK",
           "flag": "🇨🇳",
-          "mc": 167.34,
+          "mc": 167.29,
           "desc": "China's Big 5 bank (CMB)"
         },
         {
           "name": "China Shenhua Energy",
           "ticker": "601088.SS",
           "flag": "🇨🇳",
-          "mc": 164.15,
+          "mc": 164.42,
           "desc": "China's largest coal"
         },
         {
           "name": "China Life Insurance",
           "ticker": "601628.SS",
           "flag": "🇨🇳",
-          "mc": 162.72,
+          "mc": 162.98,
           "desc": "China's No. 1 life insurance"
         },
         {
           "name": "CATL",
           "ticker": "300750.SZ",
           "flag": "🇨🇳",
-          "mc": 152.18,
+          "mc": 152.43,
           "desc": "Global #1 battery (CATL)"
         },
         {
           "name": "Ping An Insurance",
           "ticker": "601318.SS",
           "flag": "🇨🇳",
-          "mc": 151.87,
+          "mc": 152.12,
           "desc": "China's No. 1 comprehensive financial (Ping An)"
         },
         {
           "name": "Foxconn Industrial Internet",
           "ticker": "601138.SS",
           "flag": "🇨🇳",
-          "mc": 136.58,
+          "mc": 136.8,
           "desc": "Foxconn China subsidiary"
         },
         {
           "name": "CNOOC",
           "ticker": "0883.HK",
           "flag": "🇨🇳",
-          "mc": 129.55,
+          "mc": 129.51,
           "desc": "China's top 3 offshore oil (CNOOC)"
         },
         {
           "name": "PDD Holdings (Pinduoduo)",
           "ticker": "PDD",
           "flag": "🇨🇳",
-          "mc": 125.87,
+          "mc": 125.48,
           "desc": "Ultra-low-cost commerce (Pinduoduo·Temu)"
         },
         {
           "name": "Bank of Communications",
           "ticker": "601328.SS",
           "flag": "🇨🇳",
-          "mc": 116.48,
+          "mc": 116.67,
           "desc": "China's Big Five Banks"
         },
         {
           "name": "China Yangtze Power",
           "ticker": "600900.SS",
           "flag": "🇨🇳",
-          "mc": 114.12,
+          "mc": 114.31,
           "desc": "China's largest hydropower"
         }
       ]
@@ -1632,28 +1632,28 @@ const DATA = {
           "name": "AIA",
           "ticker": "1299.HK",
           "flag": "🇭🇰",
-          "mc": 97.84,
+          "mc": 97.81,
           "desc": "Asia's No. 1 life insurer (AIA)"
         },
         {
           "name": "Bank of China (Hong Kong)",
           "ticker": "2388.HK",
           "flag": "🇭🇰",
-          "mc": 62.06,
+          "mc": 62.04,
           "desc": "Bank of China Hong Kong (BOCHK)"
         },
         {
           "name": "Hong Kong Exchanges & Clearing",
           "ticker": "0388.HK",
           "flag": "🇭🇰",
-          "mc": 59.89,
+          "mc": 59.88,
           "desc": "Hong Kong Stock Exchange"
         },
         {
           "name": "Swire Pacific",
           "ticker": "0019.HK",
           "flag": "🇭🇰",
-          "mc": 49.44,
+          "mc": 49.42,
           "desc": "Cathay Pacific holding conglomerate"
         },
         {
@@ -1667,42 +1667,42 @@ const DATA = {
           "name": "Sun Hung Kai Properties",
           "ticker": "0016.HK",
           "flag": "🇭🇰",
-          "mc": 40.38,
+          "mc": 40.36,
           "desc": "Hong Kong largest real estate"
         },
         {
           "name": "Zijin Gold International Company Limited",
           "ticker": "2259.HK",
           "flag": "🇭🇰",
-          "mc": 40.3,
+          "mc": 40.29,
           "desc": "Tsingshan-affiliated global gold mining"
         },
         {
           "name": "Techtronic Industries",
           "ticker": "0669.HK",
           "flag": "🇭🇰",
-          "mc": 33.17,
+          "mc": 33.16,
           "desc": "Global power tool leader (Milwaukee)"
         },
         {
           "name": "CK Hutchison Holdings",
           "ticker": "0001.HK",
           "flag": "🇭🇰",
-          "mc": 32.04,
+          "mc": 32.03,
           "desc": "Li Ka-shing global conglomerate"
         },
         {
           "name": "Lenovo",
           "ticker": "0992.HK",
           "flag": "🇭🇰",
-          "mc": 31.19,
+          "mc": 31.18,
           "desc": "World's No. 1 PC manufacturer"
         },
         {
           "name": "China Resources Land",
           "ticker": "1109.HK",
           "flag": "🇭🇰",
-          "mc": 25.81,
+          "mc": 25.8,
           "desc": "China's major real estate developer"
         },
         {
@@ -1716,14 +1716,14 @@ const DATA = {
           "name": "MTR Corporation",
           "ticker": "0066.HK",
           "flag": "🇭🇰",
-          "mc": 25.3,
+          "mc": 25.29,
           "desc": "Hong Kong MTR + real estate"
         },
         {
           "name": "CK Infrastructure",
           "ticker": "1038.HK",
           "flag": "🇭🇰",
-          "mc": 22.33,
+          "mc": 22.32,
           "desc": "Global infrastructure investment (Li Ka-shing affiliated)"
         },
         {
@@ -1744,7 +1744,7 @@ const DATA = {
           "name": "Galaxy Entertainment",
           "ticker": "0027.HK",
           "flag": "🇭🇰",
-          "mc": 18.79,
+          "mc": 18.78,
           "desc": "Macau casino and resort"
         },
         {
@@ -1758,7 +1758,7 @@ const DATA = {
           "name": "Swire Properties",
           "ticker": "1972.HK",
           "flag": "🇭🇰",
-          "mc": 18.38,
+          "mc": 18.37,
           "desc": ""
         },
         {
@@ -1779,13 +1779,13 @@ const DATA = {
     },
     {
       "rank": 2,
-      "ticker": "MSFT",
-      "name": "Microsoft"
+      "ticker": "NVDA",
+      "name": "NVIDIA"
     },
     {
       "rank": 3,
-      "ticker": "NVDA",
-      "name": "NVIDIA"
+      "ticker": "MSFT",
+      "name": "Microsoft"
     },
     {
       "rank": 4,
@@ -1814,13 +1814,13 @@ const DATA = {
     },
     {
       "rank": 9,
-      "ticker": "META",
-      "name": "Meta Platforms (Facebook)"
+      "ticker": "TSLA",
+      "name": "Tesla"
     },
     {
       "rank": 10,
-      "ticker": "TSLA",
-      "name": "Tesla"
+      "ticker": "META",
+      "name": "Meta Platforms (Facebook)"
     },
     {
       "rank": 11,
@@ -1829,18 +1829,18 @@ const DATA = {
     },
     {
       "rank": 12,
+      "ticker": "ANT",
+      "name": "Anthropic"
+    },
+    {
+      "rank": 13,
       "ticker": "LLY",
       "name": "Eli Lilly"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "ticker": "BRK-B",
       "name": "Berkshire Hathaway"
-    },
-    {
-      "rank": 14,
-      "ticker": "ANT",
-      "name": "Anthropic"
     },
     {
       "rank": 15,
@@ -1874,8 +1874,8 @@ const DATA = {
     },
     {
       "rank": 21,
-      "ticker": "JNJ",
-      "name": "Johnson & Johnson"
+      "ticker": "XOM",
+      "name": "Exxon Mobil"
     },
     {
       "rank": 22,
@@ -1884,8 +1884,8 @@ const DATA = {
     },
     {
       "rank": 23,
-      "ticker": "XOM",
-      "name": "Exxon Mobil"
+      "ticker": "JNJ",
+      "name": "Johnson & Johnson"
     },
     {
       "rank": 24,
@@ -1904,13 +1904,13 @@ const DATA = {
     },
     {
       "rank": 27,
-      "ticker": "COST",
-      "name": "Costco"
+      "ticker": "601939.SS",
+      "name": "China Construction Bank"
     },
     {
       "rank": 28,
-      "ticker": "601939.SS",
-      "name": "China Construction Bank"
+      "ticker": "COST",
+      "name": "Costco"
     },
     {
       "rank": 29,
@@ -1919,23 +1919,23 @@ const DATA = {
     },
     {
       "rank": 30,
-      "ticker": "KO",
-      "name": "Coca-Cola"
-    },
-    {
-      "rank": 31,
-      "ticker": "PLTR",
-      "name": "Palantir"
-    },
-    {
-      "rank": 32,
       "ticker": "CVX",
       "name": "Chevron"
     },
     {
-      "rank": 33,
+      "rank": 31,
+      "ticker": "KO",
+      "name": "Coca-Cola"
+    },
+    {
+      "rank": 32,
       "ticker": "TCEHY",
       "name": "Tencent"
+    },
+    {
+      "rank": 33,
+      "ticker": "PLTR",
+      "name": "Palantir"
     },
     {
       "rank": 34,
@@ -1969,18 +1969,18 @@ const DATA = {
     },
     {
       "rank": 40,
-      "ticker": "1398.HK",
-      "name": "ICBC"
-    },
-    {
-      "rank": 41,
       "ticker": "MRK",
       "name": "Merck"
     },
     {
+      "rank": 41,
+      "ticker": "1398.HK",
+      "name": "ICBC"
+    },
+    {
       "rank": 42,
-      "ticker": "BAC",
-      "name": "Bank of America"
+      "ticker": "ORCL",
+      "name": "Oracle"
     },
     {
       "rank": 43,
@@ -1989,23 +1989,23 @@ const DATA = {
     },
     {
       "rank": 44,
-      "ticker": "ORCL",
-      "name": "Oracle"
+      "ticker": "BAC",
+      "name": "Bank of America"
     },
     {
       "rank": 45,
+      "ticker": "PANW",
+      "name": "Palo Alto Networks"
+    },
+    {
+      "rank": 46,
       "ticker": "UNH",
       "name": "UnitedHealth"
     },
     {
-      "rank": 46,
+      "rank": 47,
       "ticker": "INTC",
       "name": "Intel"
-    },
-    {
-      "rank": 47,
-      "ticker": "PANW",
-      "name": "Palo Alto Networks"
     },
     {
       "rank": 48,
@@ -2039,13 +2039,13 @@ const DATA = {
     },
     {
       "rank": 54,
-      "ticker": "RTX",
-      "name": "RTX"
+      "ticker": "MS",
+      "name": "Morgan Stanley"
     },
     {
       "rank": 55,
-      "ticker": "MS",
-      "name": "Morgan Stanley"
+      "ticker": "RTX",
+      "name": "RTX"
     },
     {
       "rank": 56,
@@ -2054,58 +2054,58 @@ const DATA = {
     },
     {
       "rank": 57,
-      "ticker": "RY",
-      "name": "Royal Bank Of Canada"
-    },
-    {
-      "rank": 58,
-      "ticker": "OR.PA",
-      "name": "L'Oréal"
-    },
-    {
-      "rank": 59,
-      "ticker": "TXN",
-      "name": "Texas Instruments"
-    },
-    {
-      "rank": 60,
-      "ticker": "CAT",
-      "name": "Caterpillar"
-    },
-    {
-      "rank": 61,
-      "ticker": "AMGN",
-      "name": "Amgen"
-    },
-    {
-      "rank": 62,
       "ticker": "AMAT",
       "name": "Applied Materials"
     },
     {
-      "rank": 63,
+      "rank": 58,
+      "ticker": "CAT",
+      "name": "Caterpillar"
+    },
+    {
+      "rank": 59,
+      "ticker": "RY",
+      "name": "Royal Bank Of Canada"
+    },
+    {
+      "rank": 60,
+      "ticker": "TXN",
+      "name": "Texas Instruments"
+    },
+    {
+      "rank": 61,
+      "ticker": "OR.PA",
+      "name": "L'Oréal"
+    },
+    {
+      "rank": 62,
       "ticker": "TMO",
       "name": "Thermo Fisher Scientific"
     },
     {
-      "rank": 64,
-      "ticker": "TM",
-      "name": "Toyota"
-    },
-    {
-      "rank": 65,
+      "rank": 63,
       "ticker": "NFLX",
       "name": "Netflix"
     },
     {
+      "rank": 64,
+      "ticker": "AMGN",
+      "name": "Amgen"
+    },
+    {
+      "rank": 65,
+      "ticker": "TM",
+      "name": "Toyota"
+    },
+    {
       "rank": 66,
-      "ticker": "WFC",
-      "name": "Wells Fargo"
+      "ticker": "LRCX",
+      "name": "Lam Research"
     },
     {
       "rank": 67,
-      "ticker": "SAP",
-      "name": "SAP"
+      "ticker": "WFC",
+      "name": "Wells Fargo"
     },
     {
       "rank": 68,
@@ -2114,53 +2114,53 @@ const DATA = {
     },
     {
       "rank": 69,
-      "ticker": "LRCX",
-      "name": "Lam Research"
-    },
-    {
-      "rank": 70,
-      "ticker": "IBM",
-      "name": "IBM"
-    },
-    {
-      "rank": 71,
-      "ticker": "GS",
-      "name": "Goldman Sachs"
-    },
-    {
-      "rank": 72,
-      "ticker": "MUFG",
-      "name": "Mitsubishi UFJ Financial"
-    },
-    {
-      "rank": 73,
-      "ticker": "0857.HK",
-      "name": "PetroChina"
-    },
-    {
-      "rank": 74,
       "ticker": "CRWD",
       "name": "CrowdStrike"
     },
     {
-      "rank": 75,
-      "ticker": "BABA",
-      "name": "Alibaba"
+      "rank": 70,
+      "ticker": "GS",
+      "name": "Goldman Sachs"
     },
     {
-      "rank": 76,
+      "rank": 71,
+      "ticker": "SAP",
+      "name": "SAP"
+    },
+    {
+      "rank": 72,
+      "ticker": "IBM",
+      "name": "IBM"
+    },
+    {
+      "rank": 73,
       "ticker": "ANET",
       "name": "Arista Networks"
     },
     {
+      "rank": 74,
+      "ticker": "MUFG",
+      "name": "Mitsubishi UFJ Financial"
+    },
+    {
+      "rank": 75,
+      "ticker": "0857.HK",
+      "name": "PetroChina"
+    },
+    {
+      "rank": 76,
+      "ticker": "DIS",
+      "name": "Walt Disney"
+    },
+    {
       "rank": 77,
-      "ticker": "GILD",
-      "name": "Gilead Sciences"
+      "ticker": "BABA",
+      "name": "Alibaba"
     },
     {
       "rank": 78,
-      "ticker": "DIS",
-      "name": "Walt Disney"
+      "ticker": "GILD",
+      "name": "Gilead Sciences"
     },
     {
       "rank": 79,
@@ -2169,8 +2169,8 @@ const DATA = {
     },
     {
       "rank": 80,
-      "ticker": "SIE.DE",
-      "name": "Siemens"
+      "ticker": "AXP",
+      "name": "American Express"
     },
     {
       "rank": 81,
@@ -2179,33 +2179,33 @@ const DATA = {
     },
     {
       "rank": 82,
-      "ticker": "AXP",
-      "name": "American Express"
+      "ticker": "SIE.DE",
+      "name": "Siemens"
     },
     {
       "rank": 83,
-      "ticker": "RELIANCE.NS",
-      "name": "Reliance Industries"
-    },
-    {
-      "rank": 84,
       "ticker": "DELL",
       "name": "Dell"
     },
     {
+      "rank": 84,
+      "ticker": "GEV",
+      "name": "GE Vernova"
+    },
+    {
       "rank": 85,
+      "ticker": "RELIANCE.NS",
+      "name": "Reliance Industries"
+    },
+    {
+      "rank": 86,
       "ticker": "MCD",
       "name": "McDonald"
     },
     {
-      "rank": 86,
+      "rank": 87,
       "ticker": "ITX.MC",
       "name": "Inditex"
-    },
-    {
-      "rank": 87,
-      "ticker": "PEP",
-      "name": "Pepsico"
     },
     {
       "rank": 88,
@@ -2214,8 +2214,8 @@ const DATA = {
     },
     {
       "rank": 89,
-      "ticker": "GEV",
-      "name": "GE Vernova"
+      "ticker": "APH",
+      "name": "Amphenol"
     },
     {
       "rank": 90,
@@ -2224,18 +2224,18 @@ const DATA = {
     },
     {
       "rank": 91,
-      "ticker": "QCOM",
-      "name": "QUALCOMM"
-    },
-    {
-      "rank": 92,
       "ticker": "C",
       "name": "Citigroup"
     },
     {
+      "rank": 92,
+      "ticker": "PEP",
+      "name": "Pepsico"
+    },
+    {
       "rank": 93,
-      "ticker": "TD",
-      "name": "Toronto Dominion Bank"
+      "ticker": "KLAC",
+      "name": "KLA"
     },
     {
       "rank": 94,
@@ -2244,13 +2244,13 @@ const DATA = {
     },
     {
       "rank": 95,
-      "ticker": "CBA.AX",
-      "name": "Commonwealth Bank"
+      "ticker": "IHC.AE",
+      "name": "International Holding Company"
     },
     {
       "rank": 96,
-      "ticker": "IHC.AE",
-      "name": "International Holding Company"
+      "ticker": "TD",
+      "name": "Toronto Dominion Bank"
     },
     {
       "rank": 97,
@@ -2259,59 +2259,59 @@ const DATA = {
     },
     {
       "rank": 98,
+      "ticker": "CBA.AX",
+      "name": "Commonwealth Bank"
+    },
+    {
+      "rank": 99,
       "ticker": "BHP",
       "name": "BHP Group"
     },
     {
-      "rank": 99,
+      "rank": 100,
       "ticker": "ABT",
       "name": "Abbott Laboratories"
-    },
-    {
-      "rank": 100,
-      "ticker": "APH",
-      "name": "Amphenol"
     }
   ],
   "meta": {
-    "fetched_at": "2026-11-30T18:16:30.062281+09:00",
-    "fetched_date": "2026-11-30",
-    "usd_krw": 1334.9,
+    "fetched_at": "2026-12-01T08:16:25.319079+09:00",
+    "fetched_date": "2026-12-01",
+    "usd_krw": 1330.89,
     "errors": [],
     "warnings": [],
     "macro": {
       "usd_krw": {
-        "value": 1334.9,
-        "as_of": "2026-11-27",
+        "value": 1330.89,
+        "as_of": "2026-11-30",
         "source": "frankfurter",
-        "measured_at": "2026-11-30T18:16+09:00",
+        "measured_at": "2026-12-01T08:16+09:00",
         "outcome": "ok",
         "carried": false,
         "note": null
       },
       "usd_jpy": {
-        "value": 159.54,
-        "as_of": "2026-11-27",
+        "value": 159.64,
+        "as_of": "2026-11-30",
         "source": "frankfurter",
-        "measured_at": "2026-11-30T18:16+09:00",
+        "measured_at": "2026-12-01T08:16+09:00",
         "outcome": "ok",
         "carried": false,
         "note": null
       },
       "ust10": {
-        "value": 4.85,
-        "as_of": "2026-11-25",
+        "value": 4.94,
+        "as_of": "2026-11-27",
         "source": "FRED API",
-        "measured_at": "2026-11-30T18:16+09:00",
+        "measured_at": "2026-12-01T08:16+09:00",
         "outcome": "ok",
         "carried": false,
         "note": null
       },
       "ust30": {
-        "value": 5.24,
-        "as_of": "2026-11-25",
+        "value": 5.33,
+        "as_of": "2026-11-27",
         "source": "FRED API",
-        "measured_at": "2026-11-30T18:16+09:00",
+        "measured_at": "2026-12-01T08:16+09:00",
         "outcome": "ok",
         "carried": false,
         "note": null
@@ -2320,7 +2320,7 @@ const DATA = {
         "value": 82.24,
         "as_of": "2026-11-24",
         "source": "FRED API",
-        "measured_at": "2026-11-30T18:16+09:00",
+        "measured_at": "2026-12-01T08:16+09:00",
         "outcome": "ok",
         "carried": false,
         "note": null
@@ -2333,7 +2333,7 @@ const DATA = {
       "ticker": "000660.KS",
       "name": "SK hynix",
       "country": "🇰🇷",
-      "mc": 656.42,
+      "mc": 658.28,
       "momentum_1y": 154,
       "momentum_1m": -13,
       "momentum_3m": -28,
@@ -2351,60 +2351,37 @@ const DATA = {
       "joined": "2026-10-19"
     },
     {
-      "rank": 47,
+      "rank": 45,
       "ticker": "PANW",
       "name": "Palo Alto Networks",
       "country": "🇺🇸",
-      "mc": 301.1,
-      "momentum_1y": 95,
-      "momentum_1m": -7,
-      "momentum_3m": -1,
-      "momentum_6m": 30,
+      "mc": 331.65,
+      "momentum_1y": 115,
+      "momentum_1m": 6,
+      "momentum_3m": 6,
+      "momentum_6m": 34,
       "theme": "AI software",
-      "story": "AI software · #47 globally · 1Y +95% — an AI value-chain candidate with explosive growth momentum.",
+      "story": "AI software · #45 globally · 1Y +115% — an AI value-chain candidate with explosive growth momentum.",
       "theme_id": "software",
       "story_auto": true,
       "auto": true,
-      "status": "new",
+      "status": "member",
       "streak_out": 0,
       "out_limit": 5,
       "carried_days": 0,
       "miss_limit": 3,
-      "joined": "2026-11-24",
-      "new_day": 7
+      "joined": "2026-11-24"
     },
     {
-      "rank": 59,
-      "ticker": "TXN",
-      "name": "Texas Instruments",
-      "country": "🇺🇸",
-      "mc": 257.54,
-      "momentum_1y": 68,
-      "momentum_1m": -9,
-      "momentum_3m": 9,
-      "momentum_6m": -8,
-      "theme": "AI semiconductors",
-      "story": "AI semiconductors · #59 globally · 1Y +68% — an AI value-chain candidate with explosive growth momentum.",
-      "theme_id": "semis",
-      "story_auto": true,
-      "auto": true,
-      "status": "watch",
-      "streak_out": 4,
-      "out_limit": 5,
-      "carried_days": 0,
-      "miss_limit": 3,
-      "joined": "2026-11-03"
-    },
-    {
-      "rank": 84,
+      "rank": 83,
       "ticker": "DELL",
       "name": "Dell",
       "country": "🇺🇸",
-      "mc": 201.52,
-      "momentum_1y": 140,
-      "momentum_1m": -36,
-      "momentum_3m": -31,
-      "momentum_6m": -25,
+      "mc": 208.8,
+      "momentum_1y": 149,
+      "momentum_1m": -31,
+      "momentum_3m": -28,
+      "momentum_6m": -30,
       "theme": "AI 서버 OEM",
       "story": "★ New — NVIDIA Blackwell server supply chain critical node. +33% surge on day 1.",
       "theme_id": "",
@@ -2422,13 +2399,13 @@ const DATA = {
       "ticker": "2454.TW",
       "name": "MediaTek",
       "country": "🇹🇼",
-      "mc": 193.67,
-      "momentum_1y": 163,
+      "mc": 194.09,
+      "momentum_1y": 164,
       "momentum_1m": 2,
       "momentum_3m": 3,
       "momentum_6m": -9,
       "theme": "AI semiconductors",
-      "story": "AI semiconductors · #90 globally · 1Y +163% — an AI value-chain candidate with explosive growth momentum.",
+      "story": "AI semiconductors · #90 globally · 1Y +164% — an AI value-chain candidate with explosive growth momentum.",
       "theme_id": "semis",
       "story_auto": true,
       "auto": true,
@@ -2440,17 +2417,17 @@ const DATA = {
       "joined": null
     },
     {
-      "rank": 186,
+      "rank": 166,
       "ticker": "STX",
       "name": "Seagate Technology",
       "country": "🇺🇸",
-      "mc": 116.99,
-      "momentum_1y": 89,
-      "momentum_1m": -27,
-      "momentum_3m": -39,
-      "momentum_6m": -42,
+      "mc": 129.37,
+      "momentum_1y": 109,
+      "momentum_1m": -20,
+      "momentum_3m": -32,
+      "momentum_6m": -39,
       "theme": "AI tech",
-      "story": "AI tech · #186 globally · 1Y +89% — an AI value-chain candidate with explosive growth momentum.",
+      "story": "AI tech · #166 globally · 1Y +109% — an AI value-chain candidate with explosive growth momentum.",
       "theme_id": "tech",
       "story_auto": true,
       "auto": true,
