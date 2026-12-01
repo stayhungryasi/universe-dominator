@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-01-event-r2-s2",
+ "lang": "en",
+ "src_hash": "08fc4109df11",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-01 18:41",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. T6 — Report that Tesla merger agreement is 'possible by year-end'",
+  "md": "\n| Item | Original text | Source |\n|---|---|---|\n| Timing | 'before the end of the year or shortly afterwards'. Year-end is 'a possible date for reaching an agreement rather than a confirmed deadline' | [Yahoo Finance 11/30 05:19 CST (Fiona Craig) — citing WSJ 11/29](https://finance.yahoo.com/markets/stocks/articles/spacex-tesla-could-reach-stock-111910910.html) |\n| Structure | 'potential all-stock merger' | Same as above |\n| Whether finalized | 'the report did not establish that a definitive merger agreement had been reached' | Same as above |\n| Committees | 'the committees comprise independent directors without conflicting financial interests in the proposed transaction' | Same as above |\n| Original | The WSJ original is behind a paywall and could not be opened. The secondary report's exchange ratio, 20% premium and valuations of the two companies could not be verified against the original and are not used | Search 2026-12-01 KST |\n\n- **Reading**: The direction matches the 11/12 Bloomberg report ('as early as December, otherwise early 2027'). There is no new official fact. The condition of the proposed new rule (a definitive merger agreement · new shares of 50% or more of the current share count) is a definitive agreement, so it is not subject to deliberation. The share count assumption's 'merger dilution not reflected' is also left as is (source: `state.rule_proposals_not_applied` · `state.valuation.share_count_basis`).\n- **Next checkpoint**: The Tesla 12/3 shareholder meeting. The merger is not among the 3 proxy agenda items (confirmed in the 11/24 original). A definitive agreement is judged only from 8-K·S-4 (source: `state.triggers_next_12m[T6]`).\n\n---\n"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-01-event-r2-s2",
+ "lang": "es",
+ "src_hash": "08fc4109df11",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-01 18:41",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. T6 — Noticia de que Tesla podría alcanzar un acuerdo de fusión a fin de año",
+  "md": "\n| Elemento | Texto original | Fuente |\n|---|---|---|\n| Momento | 'before the end of the year or shortly afterwards'. El fin de año es 'a possible date for reaching an agreement rather than a confirmed deadline' | [Yahoo Finance 11/30 05:19 CST (Fiona Craig) — cita al WSJ 11/29](https://finance.yahoo.com/markets/stocks/articles/spacex-tesla-could-reach-stock-111910910.html) |\n| Estructura | 'potential all-stock merger' | ídem |\n| Si está confirmado | 'the report did not establish that a definitive merger agreement had been reached' | ídem |\n| Comités | 'the committees comprise independent directors without conflicting financial interests in the proposed transaction' | ídem |\n| Texto original | El texto original del WSJ está tras un muro de pago y no se pudo abrir. La relación de canje, la prima del 20% y el valor de ambas compañías de la cobertura secundaria no se pudieron confirmar con el original, por lo que no se usan | Búsqueda 2026-12-01 KST |\n\n- **Lectura**: la dirección coincide con la noticia de Bloomberg del 11/12 ('en diciembre como pronto, o a principios de 2027'). No hay hechos oficiales nuevos. La condición de la propuesta de nueva regla (contrato de fusión definitivo · nuevas acciones iguales o superiores al 50% del número actual de acciones) es un contrato definitivo, por lo que no es objeto de deliberación. Tampoco se modifica la 'dilución por fusión no reflejada' en el supuesto del número de acciones (fuente: `state.rule_proposals_not_applied` · `state.valuation.share_count_basis`).\n- **Próximo punto de control**: la junta de accionistas de Tesla del 3/12. Entre los 3 puntos del orden del día del poder de representación no figura la fusión (confirmado en el original del 11/24). Un contrato definitivo solo se dictamina con 8-K y S-4 (fuente: `state.triggers_next_12m[T6]`).\n\n---\n"
+ }
+}

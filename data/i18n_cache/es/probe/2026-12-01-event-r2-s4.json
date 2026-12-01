@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-01-event-r2-s4",
+ "lang": "es",
+ "src_hash": "85c0ec62249e",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-01 18:41",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "3. Dónde toca la capa de juicio",
+  "md": "\n| Objeto | Relación | Tratamiento | Fuente |\n|---|---|---|---|\n| Reglas de probabilidad R1~R6 · propuestas ①~⑤ | Ninguna de las dos noticias cumple ninguna condición | Sin activación · se mantienen | `state.probability_adjustment_rules` |\n| 29 hitos | Sin entrada de dictamen | En curso 24 · sin dictaminar 4 · incumplido 1, sin cambios | `state.milestones` |\n| T6 | Solo hay prensa | Se mantiene en espera · se registra la noticia | `state.triggers_next_12m[T6]` |\n| T7 | Se añade un asunto ⓗ | Se mantiene confirmación parcial | `state.triggers_next_12m[T7]` |\n\n---\n"
+ }
+}

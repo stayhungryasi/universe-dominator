@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-01-event-r2-s2",
+ "lang": "ja",
+ "src_hash": "08fc4109df11",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-01 18:41",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. T6 — Tesla合併「年末合意の可能性」報道",
+  "md": "\n| 項目 | 原文 | 出典 |\n|---|---|---|\n| 時期 | 'before the end of the year or shortly afterwards'。年末は 'a possible date for reaching an agreement rather than a confirmed deadline' である | [Yahoo Finance 11/30 05:19 CST(Fiona Craig) — WSJ 11/29引用](https://finance.yahoo.com/markets/stocks/articles/spacex-tesla-could-reach-stock-111910910.html) |\n| 構造 | 'potential all-stock merger' | 同上 |\n| 確定の有無 | 'the report did not establish that a definitive merger agreement had been reached' | 同上 |\n| 委員会 | 'the committees comprise independent directors without conflicting financial interests in the proposed transaction' | 同上 |\n| 原文 | WSJ原文は有料壁のため開けなかった。二次報道の交換比率・20%プレミアム・両社の価値は原文で確認できず、使用しない | 検索 2026-12-01 KST |\n\n- **読み方**: 方向性は11/12のBloomberg報道(「早ければ12月、さもなくば2027年初」)と同じである。新たに生じた公式の事実はない。ルール新設提案(合併確定契約 · 新株が現発行済株式数の50%以上)の条件は確定契約であるため、審議対象ではない。株式数仮定の「合併希薄化は未反映」もそのままとする (出典: `state.rule_proposals_not_applied` · `state.valuation.share_count_basis`)。\n- **次の確認点**: Tesla 12/3株主総会である。委任状の議案3件に合併はない(11/24原文確認)。確定契約は8-K・S-4のみで判定する (出典: `state.triggers_next_12m[T6]`)。\n\n---\n"
+ }
+}
