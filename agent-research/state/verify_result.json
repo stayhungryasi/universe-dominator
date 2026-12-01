@@ -1,22 +1,18 @@
 {
-  "run_id": "2026-12-01-event",
-  "checked": 20,
-  "match": 20,
+  "run_id": "2026-12-01-event-r2",
+  "checked": 17,
+  "match": 17,
   "rounding": 0,
   "mismatch": [],
   "unverifiable": [],
   "notes": [
-    "SPCX 11/24·11/25·11/27 종가·등락률·거래량: stockanalysis 일별 이력과 정확히 일치. 보고서 5절 표·머리말·state.market.price_usd(133.59)·volume_recent(51364369·148279916)도 같다. 11/26 행은 원문에 없다(휴장).",
-    "SpaceX EDGAR 최신 공시: submissions 1번째 행이 2026-11-16 SCHEDULE 13G/A 0001213900-26-120715 로 일치. 그 뒤 8-K 없음(최신 8-K 2026-11-06).",
-    "LE-04: LL2 net 2026-11-24T11:14:52Z · Launch Successful · 갱신 2026-11-25T02:45:37Z 일치. 위성 36기는 LL2 임무 설명(본문은 '35-40')이 아니라 같은 기록에 연결된 영상 설명에 있는 숫자로 확인했다.",
-    "Trump Account: IR 11/25 원문 — 활성 계좌마다 신주 Class A 1주, 사장(President·COO) 개인 증여 'over 2 million' 주식으로 일치.",
-    "ECFS GN 26-134: 17건 · PETITION FOR RECONSIDERATION 유형 없음 · 최신 2026-11-27 Globalstar·Amazon RESPONSE(파일명 'Response to Scioli') 일치.",
-    "DA 26-1160 ¶32: §1.106 · 채택일로부터 30일 · 채택·공개 2026-10-27 일치. §1.4(j): 휴일이면 다음 영업일 일치.",
-    "Globalstar 10-Q: 종결 기한 2027-04-13 → 2027-10-13 → 2028-04-13 일치(state T8 expected_date 2027-04-14 KST = 기한 + 1일).",
-    "SINGULUS 임시 공시(2026-11-10): 첫 라인 'over €60 million' · 인도 2027 상반기 일치. state 에 €6,000만 반영 확인.",
-    "Flight 15 LL2: 마지막 갱신 2026-11-22T05:34:51Z · Booster 22 착륙 실패 · Ship 42 착륙(캐치) 성공 일치.",
-    "Public Citizen: 원고 측 신청일 2026-11-17 일치.",
-    "FRED DGS10: 2026-11-25 4.85 일치. 보고서 5절·state.valuation.event_run_note 의 4.85%(2026-11-25)와 같다."
+    "stockanalysis 11/30 행: 시가 131.44 · 고가 138.50 · 저가 130.06 · 종가 137.92 · +3.24% · 거래량 93,719,967 — 보고서 4절 표·머리말·state.market.price_usd(137.92)·volume_recent(93719967) 일치. 11/27 종가 133.59 · +4.83% · 51,364,369 일치",
+    "SpaceX submissions 최신 = 2026-11-16 SCHEDULE 13G/A 0001213900-26-120715 · Tesla 최신 = 2026-11-23 DEFA14A 0001104659-26-131169 — 0절 일치",
+    "Yahoo Finance 기사에 두 문구 원문 그대로 존재. Military.com 기사에 Parnell·SpaceX·대통령 문구 원문 그대로 존재(11/29 일요일). Fortune(Yahoo 게재본) 'aircraft flying more than 100 mph' — 시속 100마일 초과 일치",
+    "FRED DGS10 최신 관측 4.94%(2026-11-27) — 보고서 4절·data/latest.json meta.macro.ust10(4.94, 2026-11-27) 일치",
+    "10-Q 표지 주식수 2026-10-15 기준 A 8,246,541,218 + B 5,334,522,491 = 13,581,063,709(135.81억주). 137.92 × 135.81 = 1,873.1 → $1,873십억, state.market.market_cap_usd_bn 1873 일치",
+    "AI 내재가치 1,873 − 350 − 141 − 51 = 1,331 — state.valuation.implied_ai_segment_value_usd_bn 1331 일치(51 = state cash_usd_m 51,294)",
+    "중심 대비 괴리 68 ÷ 137.92 − 1 = −0.507 → −51%, state.valuation.upside_vs_price −0.51 일치"
   ],
-  "verified_at": "2026-12-01T00:30+09:00"
+  "verified_at": "2026-12-01T12:55+09:00"
 }
