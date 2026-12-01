@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-01-event-s4",
+ "lang": "en",
+ "src_hash": "b2ee088dec93",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-01 12:44",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "3. T15 correction — SINGULUS first-line order value",
+  "md": "\n| Item | Content | Source |\n|---|---|---|\n| Original text | MAR Article 17 ad hoc disclosure (2026-11-10 19:25 CET) — 'The first line under the broader supply agreement has an order volume of over €60 million.' | [Ad hoc disclosure posted on Deutsche Börse](https://live.deutsche-boerse.com/news/Singulus-Technologies-Aktiengesellschaft-Major-Supply-Contract-with-SpaceX-for-Advanced-HJT-Solar-Cell-Manufacturing-Equipment-1dbd1edd-331f-4834-bae0-1f7af9ef754e) |\n| Same disclosure | The first line is to be delivered in H1 2027. SpaceX made subordinated secured loans in 2026-03 and 2026-10, and the amount is not stated | Same |\n| Previous record | At the 11/14 creation, it was recorded as \"all amounts undisclosed.\" The \"over €60 million\" in the unpublished 11/12 copy was also dropped as \"not in the original\" | `state.run.unpublished_runs[2026-11-12-event]` |\n\n- **Why it was wrong**: The 11/14 run cross-checked only the company press release (singulus.com). The press release had no amount. The ad hoc disclosure, a statutory disclosure, did. Going forward, listed-company events will be checked against statutory disclosures such as ad hoc disclosures and 8-Ks (T15 prev). This figure is the price of satellite solar cell equipment. It is therefore not an input to be used in C-2030-1 (orbital data center revenue) or in the scenarios (source: the original above · `state.triggers_next_12m[T15]`).\n\n---\n"
+ }
+}

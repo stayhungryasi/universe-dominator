@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-01-event-s7",
+ "lang": "en",
+ "src_hash": "8fa2f80f6a83",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-01 12:44",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "6. Review of trigger forecasting methods",
+  "md": "\n| Item | Expected | Actual | Fix | Source |\n|---|---|---|---|---|\n| 13 items including T3 | 12/01 \"monthly checkpoint\" | The measurement layer woke a separate event run in the 00:00 hour KST on 12/01, 9 hours before the scheduled monthly run (09:13) | Vague rechecks are left to the monthly protocol. The expected-date cell lists only dates on which an event can occur, such as disclosure deadlines, statutory deadlines, and scheduled launches | `state.triggers_next_12m[T3].prev_2026_12_01` |\n| T8 | 11/27 (KST) = adoption + 30 days + 1 day | Due to a holiday rollover, the deadline was 11/27 (US). The unpublished 11/27 run found it | Reflect US holiday·weekend rollover and add 2 days for KST | `state.triggers_next_12m[T8].detail_prev` |\n| T15 | Amount undisclosed | The ad hoc disclosure contained \"over €60 million\" | For listed-company events, cross-check against statutory disclosures | Section 3 |\n\n---\n"
+ }
+}

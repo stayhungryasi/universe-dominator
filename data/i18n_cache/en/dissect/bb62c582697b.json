@@ -1,0 +1,33 @@
+{
+ "kind": "dissect",
+ "id": "bb62c582697b",
+ "lang": "en",
+ "src_hash": "7d09b7a36fa0",
+ "model": "claude-haiku-4-5",
+ "at": "2026-12-01 12:44",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "sections.0.h": "Core Value of Open-Source Alternative Driver",
+  "sections.1.h": "Artificial Constraint Removal and Technical Achievement",
+  "sections.2.h": "Technical Details of V100 Memory Performance Optimization",
+  "sections.3.h": "Hardware Monitoring and Real-Time Control Capabilities",
+  "sections.4.h": "Multi-Architecture Support and Broad GPU Compatibility",
+  "sections.5.h": "Performance Comparison and Compatibility Validation",
+  "sections.6.h": "Kernel Safety and Security Design",
+  "sections.7.h": "Build, Installation, and Detailed Tuning Options",
+  "sections.8.h": "Kernel Module Architecture and Compatibility Scope",
+  "sections.9.h": "Significance and Limitations of Open-Source Project",
+  "sections.0.ko": "nvdriver is an open-source Linux driver that can completely replace NVIDIA's closed kernel driver, returning users full control over their owned GPU hardware. It is compatible with existing user-space software such as CUDA, PyTorch, and NVIDIA utilities, and removes artificial constraints (software locks) embedded in NVIDIA's closed driver. This goes beyond simple compatibility improvement to secure openness and transparency in AI infrastructure.",
+  "sections.1.ko": "nvdriver enables unrestricted use of features that NVIDIA has differentially limited by product tier. This includes PCIe Direct Memory Access-based direct GPU-to-GPU communication (P2P), memory address reallocation capability (Resizable BAR), NVENC encoding session limit removal, full computational performance restoration for mining cards, and Ada Lovelace tensor core speed control unlock. Notably, by increasing the memory clock of Tesla V100 from the official 877.5MHz to 1107MHz, it achieves 26.2% memory performance improvement and additionally implements dynamic boost clock.",
+  "sections.2.ko": "nvdriver safely overclocks the Tesla V100's HBM2 memory to achieve 1,041.7GB/s bandwidth and provides 8.33TB/s aggregated bandwidth in an 8-GPU configuration. This is implemented through stability mechanisms including per-memory-block lock validation, automatic recovery on error, and clean state restoration on unload. It also provides 1290MHz stable operating clock and 1425MHz overclocking option through dynamic P0 boost.",
+  "sections.3.ko": "nvdriver exposes per-GPU sensor information through the standard Linux hwmon interface, directly interoperating with existing monitoring tools such as lm-sensors, btop, and Prometheus. Temperature, power consumption, memory bandwidth utilization, and GPU clock speed can be read directly, and in the case of GV100 GPU, clock can be adjusted in real-time without module reloading. This enables transparent hardware management at the operating system level.",
+  "sections.4.ko": "nvdriver builds on both x86_64 and ARM64 (SBC, Apple Silicon included) platforms and supports a broad range of GPU generations from Maxwell through the latest Rubin architecture. Older GPUs (Maxwell, Pascal, Volta) are supported by a Rust-implemented native HAL, while newer GPUs (Turing and later) are supported via GSP-RM firmware interface. Currently Volta has completed real hardware validation, while other generations have undergone offline validation.",
+  "sections.5.ko": "When directly compared to NVIDIA's official driver 580.178.04, nvdriver shows 23–27% improvement in memory bandwidth workloads and approximately 10% improvement in tensor operations. PyTorch/NCCL multi-GPU operation maintains perfect parity with maximum error of 0.0, and in an 8-GPU configuration, NVLink bidirectional bandwidth increased from 94.0GB/s to 96.98GB/s. All 77/77 CUDA compatibility test items passed, and validity was confirmed in an actual bare-metal environment with 8 V100-SXM2 cards.",
+  "sections.6.ko": "nvdriver is a pure Rust kernel module composed only of minimal C code wrappers, leveraging Rust's memory safety properties and no_std constraints. It achieved a score of 10/10 in kernel ABI audit and maintains strict hygiene with zero GOT relocations, SIMD instruction use, memory functions, and unwind sections. This is a design that guarantees memory safety at the kernel layer without the security monitoring mechanisms of closed drivers.",
+  "sections.7.ko": "nvdriver is compiled with standard kernel build tools and Rust toolchain and supports Secure Boot MOK signing. Through module parameters, it enables fine-grained control over memory clock divisor (v100_hbm_ndiv), dynamic boost clock (v100_p0_gpc_ndiv), voltage adjustment, ECC toggle, profiling privilege, and Resizable BAR activation. All parameters are readable/writable at runtime for immediate application without module reloading.",
+  "sections.8.ko": "nvdriver consists of 4 independent modules (nvidia_rs.ko, nvidia_rs_modeset.ko, nvidia_rs_drm.ko, nvidia_rs_peermem.ko) and fully implements 73 Linux UVM ioctls and dispatches 2,096 RM control commands. It passed 899 Rust unit/oracle tests, with major subsystems for computation, scheduling, memory, and P2P fully synchronized with Linux kernel standards. Notably, it supports modern standards including Linux HMM/SVA-ATS, NVIDIA MPS, and explicit synchronization.",
+  "sections.9.ko": "This project presents an important alternative that moves GPU infrastructure away from NVIDIA's closed ecosystem dependency. It has competitive advantages in openness, transparency, and performance, and hardware audit and overclocking capabilities significantly enhance flexibility in high-performance computing environments. However, since complete hardware validation is currently finished only for the Volta generation, with other generations at the offline validation stage, stepwise validation is needed before widespread production adoption.",
+  "caveat": "Currently only the Volta (V100) architecture has been fully validated on actual hardware, while other GPU generations are in offline validation stage, so additional field testing is required before full-scale production deployment."
+ }
+}

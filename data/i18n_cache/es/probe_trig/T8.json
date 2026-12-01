@@ -2,16 +2,17 @@
  "kind": "probe_trig",
  "id": "T8",
  "lang": "es",
- "src_hash": "52c35fbdac2a",
+ "src_hash": "df3aeb5a5074",
  "model": "claude-haiku-4-5",
- "at": "2026-11-24 18:40",
+ "at": "2026-12-01 12:44",
  "attempts": 1,
  "status": "ok",
  "fields": {
-  "name": "Amazon Leo·SpaceX D2D(satélite-móvil) punto de verificación regulatorio·transacción — ① ausencia petición reconsideración DA 26-1160 ② aceptación condicional DA 26-1078·depósito ③ licencia 5.105 satélites Amazon D2D ④ 8-K cierre Globalstar·participación Apple 20% ⑤ cierre fase 2 EchoStar → inicio operación SpaceX MSS 2GHz ⑥ cierre comentarios NPRM D2D 482MHz FCC·normas subasta 1675–1695/2020–2025MHz",
-  "expected": "2026-11-27(estimado: plazo petición reconsideración DA 26-1160 = adopción 10/27 + 30 días = 11/26 + 1 día KST) ~ 2027-1H(8-K cierre Globalstar Item 2.01 — 8-K 'cierre previsto 2027')",
-  "check": "① FCC — petición reconsideración DA 26-1160 ② aceptación DA 26-1078·depósito ③ licencia 5.105 satélites Amazon D2D ④ 8-K cierre Globalstar·participación Apple ⑤ notificación operación SpaceX 2GHz tras cierre fase 2 EchoStar ⑥ comentarios NPRM D2D FCC·normas subasta. Sentencia solo por orden FCC·divulgación SEC original(detalle en log_check)",
-  "note": "2026-10-28 creado — FCC DA 26-1160(aprobación transferencia Globalstar→Amazon) · DA 26-1078(licencia VLEO 15.000 satélites SpaceX D2D). Antecedente A-2028-1. Detalle en log_note",
-  "statusText": "parcialmente confirmado(2026-11-01: ⑥ FCC 10/29 NPRM D2D 482MHz adicional por unanimidad — normas no definitivas). Detalle en detail_status"
+  "name": "Amazon Leo·SpaceX D2D (satélite-móvil) puntos de verificación regulación·transacción — ① ausencia solicitud revisión DA 26-1160 ② aceptación condicional DA 26-1078·depósito ③ licencia 5.105 satélites Amazon D2D ④ 8-K cierre Globalstar·participación 20% Apple ⑤ cierre fase 2 EchoStar → inicio operaciones SpaceX 2GHz MSS ⑥ NPRM 482MHz D2D FCC cierre comentarios·reglas subasta 1675–1695/2020–2025MHz",
+  "expected": "2027-04-14 (KST — plazo cierre fusión Globalstar 2027-04-13 + 1 día · ④ 8-K cierre)",
+  "check": "① petición revisión (ECFS) ② depósito (ICFS) ③ licencia Amazon D2D ④ 8-K cierre ⑤ 2GHz ⑥ NPRM. detalles en log_check",
+  "note": "2026-12-01: sin petición revisión (ECFS) — respuesta peticionario 11/27 en envío particular",
+  "prev": "T8 — límite legal contado sin transferencia días feriados → trasferencia días feriados·fines de semana estadounidenses + KST 2 días. detalles en detail_prev",
+  "statusText": "parcialmente verificado"
  }
 }

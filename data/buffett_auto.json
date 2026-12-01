@@ -1,6 +1,6 @@
 {
- "generated_label": "2026-12-01 08:25",
- "generated_at": "2026-12-01T08:25:53.396892+09:00",
+ "generated_label": "2026-12-01 12:29",
+ "generated_at": "2026-12-01T12:29:34.472132+09:00",
  "items": {
   "NVDA": {
    "as_of": "2026-12-01",
@@ -55,7 +55,7 @@
    "g_forward_source": null,
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − (us-gaap_GainLossOnInvestments)×0.79 / us-gaap_NetIncomeLoss − (us-gaap_GainLossOnInvestments)×0.79 (FY−Q1~Q3) ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 49건",
-   "confidence": "중",
+   "confidence": "하",
    "ttm_window": [
     {
      "period": "2027Q2",
@@ -75,7 +75,30 @@
     }
    ],
    "g_forward_status": "전망치 이상(87%) — 취재 필요",
-   "notes": "전망치 이상(87%) — 취재 필요"
+   "notes": "대형 세입자 자체칩 이탈 예고로 10년 후 사업 모델 전환 위험; 경영진 교체 과정 중 경영 신뢰도 훼손",
+   "franchise": {
+    "need": "○",
+    "no_substitute": "△",
+    "no_price_reg": "✕"
+   },
+   "risk5": {
+    "business_certainty": "△",
+    "mgmt_ability": "△",
+    "mgmt_fidelity": "✕",
+    "price": "✕"
+   },
+   "capalloc": {
+    "cash_positive": 1,
+    "buyback": 1,
+    "no_dilution": 1,
+    "score": 3,
+    "period": "2027Q3"
+   },
+   "_evidence": {
+    "franchise": "대형 세입자 전원이 자체칩으로 이탈 예고 — 10년 뒤 월세를 적을 수 없다",
+    "risk5": "Jensen Huang 복귀 보도 및 경영진 교체 관련 보도; Data Center Concerns Take Center Stage",
+    "capalloc": "Added $150 Billion to Its Buyback; Q3 Results Showing Huge AI Earnings"
+   }
   },
   "AAPL": {
    "as_of": "2026-12-01",
@@ -130,7 +153,7 @@
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − 비영업(us-gaap_NonoperatingIncomeExpense)×0.79 (FY−Q1~Q3) / us-gaap_NetIncomeLoss − 비영업(us-gaap_NonoperatingIncomeExpense)×0.79 ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 50건",
-   "confidence": "중",
+   "confidence": "하",
    "ttm_window": [
     {
      "period": "2026Q4",
@@ -148,7 +171,29 @@
      "period": "2026Q1",
      "end": "2025-12-27"
     }
-   ]
+   ],
+   "franchise": {
+    "need": "○",
+    "no_substitute": "○",
+    "no_price_reg": "△"
+   },
+   "risk5": {
+    "business_certainty": "△",
+    "mgmt_ability": "○",
+    "price": "✕"
+   },
+   "capalloc": {
+    "cash_positive": 1,
+    "buyback": 1,
+    "score": 2,
+    "period": "2026H1"
+   },
+   "notes": "소비자 프랜차이즈 최강이나 성장 활주로 최저—AI 자본지출 영향 모니터링 필요",
+   "_evidence": {
+    "franchise": "Apple's consumer franchise dominance reflected in strong iPhone demand and pricing power",
+    "risk5": "Will Rising AI Capex Alter the Free Cash Flow Outlook for Apple Stock—AI 투자 필요성과 FCF 영향 불확실성",
+    "capalloc": "Apple maintains strong cash generation and buyback program for shareholder returns"
+   }
   },
   "GOOG": {
    "as_of": "2026-12-01",
@@ -183,7 +228,11 @@
     },
     "fcf_ttm": 53273000000.0,
     "display": "C",
-    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정"
+    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
+    "ai_view": {
+     "display": "B",
+     "reason": "AI 투자 집중으로 capex 급증 중이나 순이익 $112B 달성했으나 검색 수익성 악화 신호 발생"
+    }
    },
    "conversion": {
     "value": 0.1527,
@@ -203,7 +252,7 @@
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − (us-gaap_DebtAndEquitySecuritiesGainLoss)×0.79 / us-gaap_NetIncomeLoss − (us-gaap_DebtAndEquitySecuritiesGainLoss)×0.79 (FY−Q1~Q3) ÷ us-gaap_EarningsPerShareDiluted 역산 · GOOGL 조회",
    "source": "Finnhub financials-reported · 분기 33건 · GOOGL 조회",
-   "confidence": "중",
+   "confidence": "하",
    "ttm_window": [
     {
      "period": "2026Q2",
@@ -221,7 +270,34 @@
      "period": "2025Q3",
      "end": "2025-09-30"
     }
-   ]
+   ],
+   "franchise": {
+    "need": "○",
+    "no_substitute": "△",
+    "no_price_reg": "△"
+   },
+   "risk5": {
+    "business_certainty": "△",
+    "mgmt_ability": "○",
+    "mgmt_fidelity": "○",
+    "price": "✕",
+    "tax_inflation": "○"
+   },
+   "capalloc": {
+    "cash_positive": 1,
+    "buyback": 1,
+    "no_dilution": 1,
+    "debt_discipline": 1,
+    "score": 4,
+    "period": "2026H1-H2"
+   },
+   "notes": "검색 해자 훼손 우려(AI 대체 위협)가 실질적 공포로 전환 중이며, capex 2027년 대폭 증가 예고로 단기 현금 창출력 제약 예상",
+   "_evidence": {
+    "franchise": "Search 모노폴리 광고 풀 대체 위협 현실화(earnings miss), 하지만 클라우드·TPU 신규 해자 형성 중",
+    "risk5": "AI 인한 검색 수익성 악화 신호(earnings miss) + capex 무제한 증설 계획으로 불확실성 고조",
+    "capalloc": "Capex 2026년 최대 $190B, 2027년 '상당한 증가' 예고 / 순이익 $112B 달성으로 현금 여력 확인 / buyback 지속 중",
+    "owner_earnings": "Capex 급증으로 FCF 압박 중이나 $112B 순이익으로 절대 수익력 강함, 검색 위협 실질화는 미래 수익성 불확실화"
+   }
   },
   "MSFT": {
    "as_of": "2026-12-01",
@@ -371,7 +447,7 @@
    "period": null,
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
-    "value": 15.93
+    "value": 16.47
    },
    "eps_status": null,
    "roe_tangible": 0.3627,
@@ -530,7 +606,12 @@
     "asof": "2026-09-30",
     "source": "yfinance 대차대조표·손익계산서"
    },
-   "owner_earnings": null,
+   "owner_earnings": {
+    "ai_view": {
+     "display": "C",
+     "reason": "유가 사이클 종속성으로 인한 수익 예측 불가능성"
+    }
+   },
    "conversion": null,
    "conversion_status": {
     "state": "foreign"
@@ -542,7 +623,31 @@
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "GAAP 미조정 (해외 공시 — 투자손익 조정 없음)",
    "source": "yfinance TTM 희석 EPS",
-   "confidence": "중"
+   "confidence": "하",
+   "franchise": {
+    "need": "○",
+    "no_substitute": "○",
+    "no_price_reg": "✕"
+   },
+   "risk5": {
+    "business_certainty": "✕",
+    "mgmt_ability": "△",
+    "price": "✕"
+   },
+   "capalloc": {
+    "cash_positive": 1,
+    "buyback": 1,
+    "debt_discipline": 1,
+    "score": 3,
+    "period": "2026H2"
+   },
+   "notes": "유가 변동성과 지정학적 위험이 현금흐름 안정성을 훼손하는 구조적 약점",
+   "_evidence": {
+    "franchise": "Global energy demand underpins strategic necessity; no substitute for crude oil",
+    "risk5": "Aramco's Record Profits Hide a Growing Cash Flow Crisis; Saudi budget deficit more than doubles on war, Aramco fees; IMF warns attacks on Saudi Arabia could hurt global economy",
+    "capalloc": "Saudi Aramco profits jump 35% despite attacks; Profit Rises 9% as War Drives Oil Prices Higher",
+    "owner_earnings": "Profits Fall 12% to $104.7 Billion as Oil Prices Weigh"
+   }
   },
   "META": {
    "as_of": "2026-12-01",
@@ -813,7 +918,12 @@
     "kind": "xbrl",
     "status": "income_missing"
    },
-   "owner_earnings": null,
+   "owner_earnings": {
+    "ai_view": {
+     "display": "B",
+     "reason": "투자 이득 축소로 분기 순이익 감소했으나 플로트 복리 가치 창출 지속"
+    }
+   },
    "conversion": null,
    "conversion_status": {
     "state": "float_skip"
@@ -825,7 +935,34 @@
    "g_forward_source": null,
    "method": "플로트형 — 투자평가손익 지배, 자동 조정 생략(사람 취재 전용)",
    "source": null,
-   "confidence": null
+   "confidence": "하",
+   "franchise": {
+    "need": "○",
+    "no_substitute": "○",
+    "no_price_reg": "△"
+   },
+   "risk5": {
+    "business_certainty": "○",
+    "mgmt_ability": "○",
+    "mgmt_fidelity": "○",
+    "price": "△",
+    "tax_inflation": "○"
+   },
+   "capalloc": {
+    "cash_positive": 1,
+    "buyback": 1,
+    "no_dilution": 1,
+    "debt_discipline": 1,
+    "score": 4,
+    "period": "2024Q3"
+   },
+   "notes": "기록적 현금 축적(보증금 강화)과 공격적 자사주 매입(3분기 배 이상)으로 가격과 가치의 괴리 확대 국면",
+   "_evidence": {
+    "franchise": "Berkshire의 보험사업 플로트는 대체 불가능한 저비용 자본 공급원",
+    "risk5": "Greg Abel CEO의 $9.6B 주식 매입과 현금 축적은 경영진 신뢰도와 사업 확실성을 반영",
+    "capalloc": "Berkshire more than doubles buybacks in third quarter; record cash pile 보유",
+    "owner_earnings": "Q3 earnings decline year over year after investment gains shrink, but buyback intensity increased"
+   }
   },
   "LLY": {
    "as_of": "2026-12-01",
@@ -1364,7 +1501,11 @@
     },
     "fcf_ttm": 8560000000.0,
     "display": "C",
-    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정"
+    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
+    "ai_view": {
+     "display": "B",
+     "reason": "AI 서버 매출 폭증은 저마진 OEM 특성상 주주 월세로 귀결되지 않는 구조적 한계"
+    }
    },
    "conversion": {
     "value": 0.953,
@@ -1384,7 +1525,7 @@
    "g_forward_source": null,
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − 비영업(us-gaap_NonoperatingIncomeExpense)×0.79 / us-gaap_NetIncomeLoss − 비영업(us-gaap_NonoperatingIncomeExpense)×0.79 (FY−Q1~Q3) ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 34건",
-   "confidence": "중",
+   "confidence": "하",
    "ttm_window": [
     {
      "period": "2027Q2",
@@ -1404,7 +1545,30 @@
     }
    ],
    "g_forward_status": "전망치 이상(72%) — 취재 필요",
-   "notes": "전망치 이상(72%) — 취재 필요"
+   "notes": "레코드 실적과 $132B 백로그에도 주가 급락(-40% 월간)은 사이클 톱 우려와 마진 압박 인식의 증거",
+   "franchise": {
+    "need": "○",
+    "no_substitute": "△",
+    "no_price_reg": "✕"
+   },
+   "risk5": {
+    "business_certainty": "△",
+    "mgmt_ability": "○",
+    "price": "✕"
+   },
+   "capalloc": {
+    "cash_positive": 1,
+    "buyback": 1,
+    "no_dilution": 1,
+    "score": 3,
+    "period": "2026Q3"
+   },
+   "_evidence": {
+    "franchise": "AI server demand drives record quarter with $132B backlog; agentic AI creates new CPU server demand",
+    "risk5": "Morningstar cut fair value on AI cycle risk; analysts warn of business uncertainty despite earnings beat; low-margin OEM structure limits owner earnings conversion",
+    "capalloc": "Company authorizes $25 billion buyback; raised forecast by $10 billion",
+    "owner_earnings": "AI strength in revenues but structural margin compression in OEM business model; backlog growth disconnected from shareholder economics"
+   }
   },
   "PANW": {
    "as_of": "2026-12-01",
@@ -2049,5 +2213,5 @@
    ]
   }
  ],
- "scout_label": "2026-12-01 08:26"
+ "scout_label": "2026-12-01 12:30"
 }

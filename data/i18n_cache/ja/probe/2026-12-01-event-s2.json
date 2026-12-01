@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-01-event-s2",
+ "lang": "ja",
+ "src_hash": "4dc397ecdadf",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-01 12:44",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. 確認点13件 — 点検結果",
+  "md": "\n| トリガー | 確認した内容 | 結果 | 次の確認点 | 出典 |\n|---|---|---|---|---|\n| T3 Flight 15 | LL2記録 · FAA調査指定 · Flight 16 | 記録は11/22更新のままである(Booster 22着陸失敗、Ship 42帰還成功)。FAA調査指定は検索で見つからなかった。LL2の今後のStarship一覧にFlight 16はない | 2027-02 10-K · 測定層 LL2 | [LL2 Flight 15](https://ll.thespacedevs.com/2.4.0/launches/0f867f0c-5422-4d44-93b8-d7faaae7019b/) · [LL2 今後のStarship](https://ll.thespacedevs.com/2.3.0/launches/upcoming/?search=Starship&limit=3&mode=list) |\n| T4 Amazon Leo | 消費者向け料金・地域 | 公式の掲載は見つからなかった。leo.amazon.comはツールで403だった | 2027-01-04(公言の期限 + 1日) | 検索 2026-12-01 KST · LL2 LE-04 |\n| T5 GPUリース | 締結8-K | なし | 2027-01-07 | EDGAR submissions |\n| T7 ウクライナ | ⓕ 回答 · 直近7日の政府発表 | ⓕ は公開の回答なく過ぎた。ウクライナ政府の新たな発表・解除の発表も見つからなかった | 2027-01-04(新議会、推定) | 検索 2026-12-01 KST |\n| T8 D2D規制 | ① 再審査請願 · ② 保証金 | ① 再審査請願の種別での受理なし(2節)。② はICFSを開けず保留 | 2027-04-14(合併完了期限 + 1日) | FCC ECFS |\n| T9 Boost・地上網 | 取引8-K | なし。協議は依然として報道のみである | 2027-02 10-K | EDGAR submissions |\n| T10 NAACP | 予備的差止命令の判断 | 判断の報道は見つからなかった。最新は10/30の却下申立ての棄却である | 2027-02 10-K | 検索 2026-12-01 KST |\n| T11 Meridian | 裁判所記録 | 原告3団体が11/17に諮問委員会の活動停止・記録保存を申し立てた。判断はない | 2027-01-29(報告期限 + 1日) | [Public Citizen 11/17](https://www.citizen.org/?p=128818) |\n| T13 競合打ち上げ | OSC終結 · Neutron | 終結の発表は見つからなかった。Neutronの初飛行は2027のままである | 2027-02 10-K | [Rocket Lab 8-K 10/14](https://www.sec.gov/Archives/edgar/data/0001819994/000181999426000067/rklb-10142026ex991.htm) |\n| T14 Anthropic | 解約通知 · 424B4条項 | 通知の8-Kはない。424B4の原文は容量の都合で開けなかった | 2027-02 10-K | EDGAR submissions |\n| T15 SINGULUS | 金額開示 | **訂正** — 最初のライン受注は€6,000万超(3節) | 2027-02 10-K · 2027-07-01 | 3節 |\n| T16 フロンティアAI訴訟 | 差止命令 · 被告の対応 | 報道は見つからなかった。事件番号も未確認である | 2027-02 10-K | 検索 2026-12-01 KST |\n| T17 衛星チップ | 公式確認 | なし。後続の報道は同じソウル経済の記事を再引用したものである | 2027-02 10-K | 検索 2026-12-01 KST |\n| T18 州司法長官訴訟 | 事件番号 · 移送 · 仮処分 | 報道・検索ともに出てこなかった | 2027-02 10-K | 検索 2026-12-01 KST |\n\n- **読み方**: 今回は「見つからなかった」がほとんどである。無応答と未発見は事象ではないため、判定の入力には入れない。各トリガーの次の確認点は、事象が出うる日付に移した(6節)(出典: `state.triggers_next_12m`)。\n- **CEOの発言**: CEOは11/18のDealBookで、ウクライナの主張を「That's false」と述べた。また「Starshield is controlled by the US Government」とも述べた。当事者の発言であるため、候補表にのみ載せる。T7 ③ の判定は、政府の公式文書と一級報道2件のみで行う (出典: [IBTimes 11/19 — Yahoo掲載版](https://www.yahoo.com/news/us/articles/musk-accuses-zelenskyy-lying-over-134946006.html) · `state.musk_statements_as_milestone_candidates_only`)。\n\n---\n"
+ }
+}

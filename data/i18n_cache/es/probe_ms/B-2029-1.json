@@ -4,12 +4,18 @@
  "lang": "es",
  "src_hash": "06ace80624fa",
  "model": "claude-haiku-4-5",
- "at": "2026-11-19 08:42",
+ "at": "2026-12-01 12:44",
  "attempts": 2,
- "status": "failed",
- "fields": {},
- "reasons": [
-  "[5§cur] 숫자: 원문에 없는 숫자 1080 billion, 3.231M",
-  "[5§cur] 숫자: 원문의 숫자가 빠짐 10.8억, 3,231M"
- ]
+ "status": "ok",
+ "fields": {
+  "text": "I+D de Space ÷ número de vuelos 100 millones de dólares/vuelo o inferior",
+  "cur": "1.080 millones de dólares/vuelo (9M26 I+D de Space $3.231.000M ÷ 3 vuelos)",
+  "tgt": "100 millones de dólares/vuelo",
+  "unit": "$/vuelo",
+  "hit": "Confirmación de curva de costes descendente",
+  "miss": "Incumplimiento colapsa narrativa de \"reducción del 99%\"",
+  "method": "Tabla Space de resultados",
+  "parts.0.label": "I+D de Space ÷ vuelos",
+  "parts.0.unit": "mil millones de dólares/vuelo"
+ }
 }

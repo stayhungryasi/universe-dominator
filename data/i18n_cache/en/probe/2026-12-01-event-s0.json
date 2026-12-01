@@ -1,0 +1,13 @@
+{
+ "kind": "probe",
+ "id": "2026-12-01-event-s0",
+ "lang": "en",
+ "src_hash": "b38f359995cd",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-01 12:44",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "md": "\n- **Reference date**: 2026-12-01 (KST). Run id `2026-12-01-event` · mode **event** (incremental). The previous published run was `2026-11-24-event` (run 26), and the previous monthly run was `2026-11` (source: run information injected by the workflow)\n- **Reason**: 13 triggers with an expected date of 12/01 (T3·T4·T5·T7·T9·T10·T11·T13·T14·T15·T16·T17·T18) and the date for T8 arrived. The 7 Grok lawsuit headlines that appeared at the same time were handled by the 11/24 run, and the 2 events of the Starship upper-stage catch and booster loss were handled by the 11/15 r3 run (source: workflow-injected reason · `state.triggers_next_12m`)\n- **Reference share price**: $133.59 — close on 2026-11-27 (Fri), +4.83%. That day was a half-day session after Thanksgiving (source: [stockanalysis daily history](https://stockanalysis.com/stocks/spcx/history/), accessed 2026-12-01 KST)\n- **Scope**: For each trigger, the official source is rechecked, and only the parts touching the judgment layer are revised. Scenario figures and discount rates are not recalculated. A monthly run is scheduled for 09:13 KST the same day (source: `prompts/monthly_run.md` · `agent-research/CLAUDE.md`)\n\n> **Conclusion first**: All 13 triggers were checked, but **no fact changed a judgment.** No FAA designation of a Flight 15 mishap investigation was found, and there is no Flight 16 schedule either. Amazon Leo consumer pricing has not yet been published. There is no 8-K on a lease signing. The 11/30 deadline for the Senate Foreign Relations Committee letter (ⓕ) also passed without a public response. There is no court ruling in the three lawsuits. Two things were newly confirmed. First, the T8 ① reconsideration deadline (11/27) has passed, and there is no reconsideration petition in the FCC comment docket. Second, T15 is corrected. The order value of SINGULUS's first line had been provisionally disclosed as **more than €60 million**, not 'undisclosed'. **The probabilities 30/50/20 · probability-weighted value $36 · band $36~$121 · center $68 all remain unchanged**, and the judgments on the 29 milestones also do not change (source: Sections 1–4 below · `state.probability_adjustment_rules`).\n\n---\n"
+ }
+}

@@ -4,12 +4,20 @@
  "lang": "es",
  "src_hash": "aff2d924d586",
  "model": "claude-haiku-4-5",
- "at": "2026-11-19 08:42",
+ "at": "2026-12-01 12:44",
  "attempts": 2,
- "status": "failed",
- "fields": {},
- "reasons": [
-  "[1§cur] 숫자: 원문에 없는 숫자 2.013M",
-  "[1§cur] 숫자: 원문의 숫자가 빠짐 2,013M"
- ]
+ "status": "ok",
+ "fields": {
+  "text": "Deuda neta EBITDA 2x o inferior Y inicio de recompra de acciones propias",
+  "cur": "Efectivo neto / 3Q26 recompra de acciones propias $0 (9M $2.013.000M es recompra previa a IPO)",
+  "tgt": "2x o inferior / inicio de recompra",
+  "unit": "x·$",
+  "hit": "Entrada en fase de madurez",
+  "method": "Resultados anuales",
+  "parts.0.label": "Deuda neta/EBITDA",
+  "parts.1.label": "Recompra de acciones propias (3Q26)",
+  "parts.0.reason": "Efectivo neto — ratio sin registrar",
+  "parts.0.unit": "x",
+  "parts.1.unit": "millones de dólares"
+ }
 }

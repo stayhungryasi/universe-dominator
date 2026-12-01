@@ -2,16 +2,16 @@
  "kind": "probe_trig",
  "id": "T4",
  "lang": "es",
- "src_hash": "2cfe1e97e498",
+ "src_hash": "04c84f50beca",
  "model": "claude-haiku-4-5",
- "at": "2026-11-24 18:40",
+ "at": "2026-12-01 12:44",
  "attempts": 1,
  "status": "ok",
  "fields": {
-  "name": "Amazon Leo inicio comercial consumidor EE.UU. región·tarifa",
-  "expected": "2026-12-01(punto de verificación mantenido: Ariane 64 LE-04 11/23 · Vulcan LV-01 noviembre(LL2 unidad mensual) resultado + publicación tarifa — 2.º punto de verificación 2027-01-04 = declaración Amazon 'servicio inicial antes fin 2026' vencimiento 12/31 + día hábil EE.UU. + 1 día KST) ~ 2027-1H",
-  "check": "página oficial tarifa·región leo.amazon.com publicada · resultado Ariane 64 LE-04(11/23)·Vulcan LV-01(noviembre) · tarifa oficial residencial Starlink EE.UU.(denominador comparación) · evento D2D(satélite-móvil) → T8 — T4 solo banda ancha consumidor",
-  "note": "2026-11-20: tarifa·región no verificadas(punto de verificación 12/01) · Vulcan LV-01 11/15 fallo. Detalle en detail_note·log_note",
-  "prev": "T4 — estimación intervalo se lee por fecha inicio · premisa 'Vulcan LV-01 10/29' errada → punto de verificación es 'resultado LE-04·LV-01 + publicación tarifa'. Detalle en detail_prev"
+  "name": "región·tarifa inicio servicio comercial consumidor estadounidense Amazon Leo",
+  "expected": "2027-01-04 (KST — plazo 'dentro 2026' Amazon vencimiento 12/31 + día hábil estadounidense + KST 1 día)",
+  "check": "divulgación oficial Amazon tarifa·región · tarifa residencial estadounidense Starlink (denominador). D2D es T8",
+  "note": "2026-12-01: sin divulgación oficial tarifa·región consumidor · éxito LE-04 11/24 (36 satélites)",
+  "prev": "T4 — estimaciones intervalo se leen por día inicio · premisa 'Vulcan LV-01 10/29' erronea → puntos verificación son 'resultado LE-04·LV-01 + divulgación tarifa'. detalles en detail_prev"
  }
 }

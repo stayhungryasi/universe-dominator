@@ -2,17 +2,17 @@
  "kind": "probe_trig",
  "id": "T5",
  "lang": "en",
- "src_hash": "e6f097b4d681",
+ "src_hash": "e9e02fcbc1de",
  "model": "claude-haiku-4-5",
- "at": "2026-11-24 18:40",
+ "at": "2026-12-01 12:44",
  "attempts": 1,
  "status": "ok",
  "fields": {
-  "name": "$40 billion GPU master financial lease — closing 8-K·fixed rate confirmed (remaining: rate·call terms·termination)",
-  "expected": "2026-12-01(KST, monthly checkpoint — after 11/4 syndication discussion reports, pricing·closing 8-K presence) → 2027-01-07(estimated: 8-K 10/26 'expected closure before year-end' → closing 8-K Item 1.01 4 business days → 1 day KST. if no closing 8-K by 12/31, record as 'closure delayed' and defer to 4Q26 10-K lease footnote (estimated 2027-02))",
-  "check": "① closing 8-K (Item 1.01/2.03 · Ex.10) — fixed rate·tranches·call·principal ② if absent, 4Q26 10-K lease footnote ③ measurement layer 'financing' detection as primary. Details in detail_check·log_check",
-  "note": "2026-11-21: lessor financing pricing finalized (Apollo IR 11/20 — approximately $44 billion increase, lease commencement 2027-1H). No closing 8-K. Details in detail_note·log_note",
-  "prev": "T5 — checkpoint reads as 'estimated date + 1 day (KST)', primary detection by measurement layer. 11/20·21 progress does not invalidate expectation. Details in detail_prev·log_prev",
-  "statusText": "Partially confirmed (2026-11-21: lessor financing pricing finalized — approximately $44 billion increase, partial 3 bonds approximately $32.1 billion · lease fixed rate·closing 8-K pending. 2026-10-27: structure·size·maturity·equity component disclosed)"
+  "name": "$40 billion GPU master finance lease — execution 8-K·fixed rate confirmed (remaining: rate·call terms·closing)",
+  "expected": "2027-01-07 (est.: 'close before year-end' → execution 8-K 4 business days + KST 1 day)",
+  "check": "① execution 8-K (1.01/2.03) — fixed rate·principal ② if not, 10-K lease footnote. Details: detail_check",
+  "note": "2026-12-01: no execution 8-K (EDGAR latest 11/16). Price set 11/20",
+  "prev": "T5 — checkpoint reads 'expected date + 1 day (KST)', primary detection is measurement layer. 11/20·21 progress does not mean prediction wrong. Details: detail_prev·log_prev",
+  "statusText": "partially confirmed"
  }
 }

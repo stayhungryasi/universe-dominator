@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-01-event-s4",
+ "lang": "ja",
+ "src_hash": "b2ee088dec93",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-01 12:44",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "3. T15 訂正 — SINGULUS 第1ラインの受注額",
+  "md": "\n| 項目 | 内容 | 出典 |\n|---|---|---|\n| 原文 | MAR 第17条臨時開示(2026-11-10 19:25 CET) — 'The first line under the broader supply agreement has an order volume of over €60 million.' | [Deutsche Börse 掲載の臨時開示](https://live.deutsche-boerse.com/news/Singulus-Technologies-Aktiengesellschaft-Major-Supply-Contract-with-SpaceX-for-Advanced-HJT-Solar-Cell-Manufacturing-Equipment-1dbd1edd-331f-4834-bae0-1f7af9ef754e) |\n| 同じ開示 | 第1ラインの引き渡しは2027年上半期である。SpaceX が 2026-03·10 に劣後担保付き貸付を行い、金額は記載されていない | 同上 |\n| 直前の記録 | 11/14 の新設時に「金額はすべて非公開」と記した。未掲載 11/12 の写しにあった「€6,000万超」も「原文になし」として除いた | `state.run.unpublished_runs[2026-11-12-event]` |\n\n- **誤っていた理由**: 11/14 の回は会社のプレスリリース(singulus.com)だけを照合した。プレスリリースには金額がなかった。法定開示である臨時開示にはあった。今後、上場企業のイベントは臨時開示・8-K など法定開示まで見る(T15 prev)。この数字は衛星用太陽電池装置の価格である。そのため C-2030-1(軌道データセンター売上)やシナリオに入れる入力ではない (出典: 上記原文 · `state.triggers_next_12m[T15]`)。\n\n---\n"
+ }
+}

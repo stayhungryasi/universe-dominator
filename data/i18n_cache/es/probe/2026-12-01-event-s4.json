@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-01-event-s4",
+ "lang": "es",
+ "src_hash": "b2ee088dec93",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-01 12:44",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "3. Corrección de T15 — Importe del pedido de la primera línea de SINGULUS",
+  "md": "\n| Elemento | Contenido | Fuente |\n|---|---|---|\n| Texto original | Divulgación ad hoc según el art. 17 del MAR (2026-11-10 19:25 CET) — 'The first line under the broader supply agreement has an order volume of over €60 million.' | [Divulgación ad hoc publicada en Deutsche Börse](https://live.deutsche-boerse.com/news/Singulus-Technologies-Aktiengesellschaft-Major-Supply-Contract-with-SpaceX-for-Advanced-HJT-Solar-Cell-Manufacturing-Equipment-1dbd1edd-331f-4834-bae0-1f7af9ef754e) |\n| Misma divulgación | La entrega de la primera línea es en el primer semestre de 2027. SpaceX concedió en 2026-03·10 un préstamo con garantía subordinada y no se indica el importe | ídem |\n| Registro anterior | Al crearse el 11/14 se anotó «importe totalmente no divulgado». También se excluyó como «no figura en el original» el «más de €60 millones» de la copia no publicada del 11/12 | `state.run.unpublished_runs[2026-11-12-event]` |\n\n- **Motivo del error**: la edición del 11/14 solo contrastó el comunicado de prensa de la empresa (singulus.com). El comunicado no tenía el importe. La divulgación ad hoc, que es la legal, sí lo tenía. En adelante, en los eventos de empresas cotizadas se revisarán también las divulgaciones legales, como la divulgación ad hoc o el 8-K (T15 prev). Esta cifra es el valor de equipos para células solares de satélites. Por eso no es un dato que deba incorporarse a C-2030-1 (ingresos de centros de datos orbitales) ni a los escenarios (fuente: texto original anterior · `state.triggers_next_12m[T15]`).\n\n---\n"
+ }
+}

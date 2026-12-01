@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-01-event-s7",
+ "lang": "es",
+ "src_hash": "8fa2f80f6a83",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-01 12:44",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "6. Revisión del método de previsión de disparadores",
+  "md": "\n| Objeto | Previsto | Real | Corrección | Fuente |\n|---|---|---|---|---|\n| 13 elementos como T3 | 12/01 «punto de control mensual» | La capa de medición despertó por separado una edición de evento en la franja de las 00 h KST del 12/01. Es 9 horas antes de la edición mensual programada (09:13) | Las reconfirmaciones vagas se dejan al protocolo mensual. En la casilla de fecha prevista solo se anotan fechas en las que puede producirse un evento, como plazos de divulgación, plazos legales o lanzamientos programados | `state.triggers_next_12m[T3].prev_2026_12_01` |\n| T8 | 11/27 (KST) = adopción + 30 días + 1 día | Por el aplazamiento por festivo, el plazo era el 11/27 (EE. UU.). La edición no publicada del 11/27 lo encontró | Se aplica el aplazamiento por festivos y fines de semana de EE. UU. y se suman 2 días de KST | `state.triggers_next_12m[T8].detail_prev` |\n| T15 | Importe no divulgado | La divulgación ad hoc incluía más de €60 millones | Los eventos de empresas cotizadas se contrastan hasta con la divulgación legal | Sección 3 |\n\n---\n"
+ }
+}
