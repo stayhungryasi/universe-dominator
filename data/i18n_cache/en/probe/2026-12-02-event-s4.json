@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-02-event-s4",
+ "lang": "en",
+ "src_hash": "89ee91a85608",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-02 18:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "3. T12 — Starbase fuel cell permit application",
+  "md": "\n| Item | Content | Source |\n|---|---|---|\n| Application | 2026-11-13 TCEQ air permit application (obtained by Bloomberg through a 11/30 public records request) | [Yahoo Finance 12/1 09:47 CST (Oamek·Molla)](https://finance.yahoo.com/markets/stocks/article/bloom-energy-stock-jumps-on-report-that-spacex-plans-fuel-cells-for-texas-ai-data-center-154726987.html) |\n| Scale | About 4.3GW of Bloom natural gas fuel cells at Starbase. An AI training facility for the Starmind orbital data center | Same as above |\n| Company description | SpaceX wrote in the application that it is 'below the federal major source construction permit threshold' | Same as above |\n| Contract | 'The companies have yet to announce a signed deal.' There is also no Bloom contract 8-K | Same as above · Bloom EDGAR 2026-12-02 KST |\n| Counterpart share price | Bloom closed at $192.42 on 11/30, up 18.03%. It is not an input to the SPCX judgment layer | [financefeeds 12/1](https://financefeeds.com/bloom-energy-stock-spacex-starbase-fuel-cells/) |\n\n- **Limits of source cross-checking**: The application text, permit number, and number of fuel cells could not be verified (TCEQ search returned 0 results). The 'order' in the headline is a term used for the application. There is no purchase order disclosure (source: table above).\n- **Reading**: The same site was recorded on 11/11 as a city notice (initial phase about $24 billion · about 444 acres · 12/9 deliberation). T12 ② (TCEQ application) has been confirmed through reports as far as the fact of the application, and awaits the original text. 4.3GW is generation nameplate capacity, not compute GW, so it is not an input to C-2027-1. The monitor also linked this report to T1, but T1 is an earnings trigger, so that link is wrong (source: `state.triggers_next_12m[T12]` · `state.triggers_next_12m[T1]`).\n\n---\n"
+ }
+}

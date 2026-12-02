@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-02-event-s7",
+ "lang": "es",
+ "src_hash": "4ff2ca496f3d",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-02 18:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "6. Revisión del método de previsión de disparadores",
+  "md": "\n| Objeto | Previsto | Real | Corrección | Fuente |\n|---|---|---|---|---|\n| T18 | principios de 2027-02 · registros judiciales de Virginia y Oregón | un tercer estado presentó demanda | Nada que corregir. Una nueva parte de la misma categoría no crea un disparador nuevo, se suma a T18 | `state.triggers_next_12m[T18]` |\n| T12 ② | texto de la solicitud ante la TCEQ | la existencia de la solicitud salió primero en una noticia sobre una solicitud de acceso a información pública | Nada que corregir. Quedó a la vista el asunto pendiente de que la TCEQ no es fuente de la capa de medición (solicitud 13/11 → motor 2/12, 19 días) | `state.triggers_next_12m[T12]` |\n| T5 | 8-K de cierre del 2027-01-07 | solo salieron noticias sobre la calificación | Nada que corregir | `state.triggers_next_12m[T5]` |\n\n---\n"
+ }
+}

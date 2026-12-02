@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-02-event-s3",
+ "lang": "es",
+ "src_hash": "5cc8b06d4ec7",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-02 18:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "2. T5 — Calificación de los bonos del arrendador de GPU",
+  "md": "\n| Punto | Descripción del original de CNBC | Fuente |\n|---|---|---|\n| Valores | Saturn Funding Trust emite «$40.2 billion in securities» para el arrendamiento de GPU de cómputo terrestre. El paquete total es de unos $44.000 millones | [CNBC 1/12 11:48 EST (Michelle Fox)](https://www.cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html) |\n| Clases | Clase A con garantía preferente $27.2B · Clase B $2.4B. Son las mismas cifras del informe preliminar de KBRA | ídem |\n| Calificación | KBRA preliminar A- · **Moody's provisional Clase A A3 · Clase B Baa1** | ídem |\n| Estructura | Saturn entrega el producto de los bonos a otra entidad. Esa entidad compra las GPU y las arrienda a SpaceX. El artículo no da el nombre de la entidad | ídem |\n| Contabilidad | KBRA Judah Gross — se espera que la deuda quede fuera del balance de SpaceX, pero cuando comience el arrendamiento SpaceX reconocerá la obligación | ídem |\n| Rendimiento | El artículo no da el rendimiento de los valores del lado de SpaceX | ídem |\n\n- **Lectura**: lo nuevo confirmado son dos cosas: la calificación provisional de Moody's y la opinión contable de la evaluadora. Ambas tratan de los bonos del lado del arrendador, no de la tasa fija del arrendamiento. Por eso la propuesta de nueva regla ② (tasa del arrendamiento) mantiene su suspensión de deliberación. Para la propuesta ③ (forma de reconocer el pasivo por arrendamiento) solo existe la opinión de la evaluadora, y el juicio se hará con la nota de arrendamientos del 10-K (fuente: `state.rule_proposals_not_applied` · EDGAR 2026-12-02 KST).\n- **Aclaración de rangos numéricos**: $40.2B (valores del SPV) · $27.2B + $2.4B (dos clases de bonos) · unos $44.000 millones (paquete) · unos $32.100 millones de tres tramos de bonos según Reuters (edición del 21/11) tienen rangos distintos. El avance de financiación adicional de D-2027-1 se mantiene en $44.000 millones (fuente: `state.triggers_next_12m[T5]` · `state.milestones[D-2027-1]`).\n\n---\n"
+ }
+}

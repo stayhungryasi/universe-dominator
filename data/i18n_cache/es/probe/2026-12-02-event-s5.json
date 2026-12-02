@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-02-event-s5",
+ "lang": "es",
+ "src_hash": "4515d4bfa063",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-02 18:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "4. Dónde toca la capa de juicio",
+  "md": "\n| Objeto | Relación | Tratamiento | Fuente |\n|---|---|---|---|\n| Reglas de probabilidad R1~R6 · propuestas ①~⑤ | ninguna de las tres noticias cumple condición alguna | sin activación · se mantienen | `state.probability_adjustment_rules` |\n| 29 hitos | sin datos para juzgar | en curso 24 · sin juzgar 4 · incumplido 1, sin cambios | `state.milestones` |\n| T18 | Nuevo México se suma | se mantiene en espera | `state.triggers_next_12m[T18]` |\n| T5 | opinión de calificación y evaluadora | se mantiene confirmación parcial | `state.triggers_next_12m[T5]` |\n| T12 | ② noticia de la solicitud | se mantiene en espera · concejo municipal 9/12 | `state.triggers_next_12m[T12]` |\n\n---\n"
+ }
+}

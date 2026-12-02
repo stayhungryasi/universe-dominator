@@ -2,17 +2,17 @@
  "kind": "probe_trig",
  "id": "T5",
  "lang": "en",
- "src_hash": "e9e02fcbc1de",
+ "src_hash": "2cb830e655e2",
  "model": "claude-haiku-4-5",
- "at": "2026-12-01 12:44",
+ "at": "2026-12-02 18:43",
  "attempts": 1,
  "status": "ok",
  "fields": {
-  "name": "$40 billion GPU master finance lease — execution 8-K·fixed rate confirmed (remaining: rate·call terms·closing)",
-  "expected": "2027-01-07 (est.: 'close before year-end' → execution 8-K 4 business days + KST 1 day)",
-  "check": "① execution 8-K (1.01/2.03) — fixed rate·principal ② if not, 10-K lease footnote. Details: detail_check",
-  "note": "2026-12-01: no execution 8-K (EDGAR latest 11/16). Price set 11/20",
-  "prev": "T5 — checkpoint reads 'expected date + 1 day (KST)', primary detection is measurement layer. 11/20·21 progress does not mean prediction wrong. Details: detail_prev·log_prev",
+  "name": "$40 billion GPU Master Finance Lease — Execution 8-K & Fixed Rate Confirmed (Remaining: Rate, Call Terms, Termination)",
+  "expected": "2027-01-07 (estimated: 'before year-end close' → execution 8-K + 4 business days + 1 day KST)",
+  "check": "① Execution 8-K (1.01/2.03) — fixed rate, principal ② if absent, 10-K lease footnote. Details in detail_check",
+  "note": "2026-12-02: execution 8-K not filed · Moody's provisional rating A3/Baa1 (CNBC)",
+  "prev": "T5 — checkpoint is 'expected date + 1 day (KST)', first detection is measurement layer. 11/20, 11/21 progress does not invalidate forecast. Details in detail_prev, log_prev",
   "statusText": "partially confirmed"
  }
 }

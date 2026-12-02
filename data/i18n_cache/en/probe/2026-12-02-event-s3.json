@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-02-event-s3",
+ "lang": "en",
+ "src_hash": "5cc8b06d4ec7",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-02 18:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "2. T5 — Rating of the GPU financing lessor's bonds",
+  "md": "\n| Item | CNBC original text description | Source |\n|---|---|---|\n| Securities | Saturn Funding Trust is issuing '$40.2 billion in securities' for GPU leases for terrestrial compute. The entire package is about $44 billion | [CNBC 12/1 11:48 EST (Michelle Fox)](https://www.cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html) |\n| Classes | Class A senior secured $27.2B · Class B $2.4B. The same figures as the KBRA preliminary report | Same as above |\n| Rating | KBRA preliminary A- · **Moody's provisional rating Class A A3 · Class B Baa1** | Same as above |\n| Structure | Saturn gives the bond proceeds to another entity. That entity buys the GPUs and leases them to SpaceX. The entity's name is not in the article | Same as above |\n| Accounting | KBRA's Judah Gross — the debt is expected to be off SpaceX's balance sheet, but SpaceX will recognize the obligation once the lease begins | Same as above |\n| Yield | The article gives no yield for the SpaceX-side securities | Same as above |\n\n- **Reading**: Two things were newly confirmed: Moody's provisional rating and the rating agency's accounting view. Both concern the lessor-side bonds and are not the lease fixed rate. So rule proposal ② (lease rate) remains on hold pending deliberation. For proposal ③ (method of recognizing lease liabilities), only the rating agency's view has emerged, and the determination will be made from the 10-K lease footnote (source: `state.rule_proposals_not_applied` · EDGAR 2026-12-02 KST).\n- **Clarifying number scopes**: $40.2B (SPV securities) · $27.2B + $2.4B (two bond classes) · about $44 billion (package) · Reuters's three bond portions of about $32.1 billion (11/21 run) each have different scopes. D-2027-1 additional financing progress remains at $44 billion (source: `state.triggers_next_12m[T5]` · `state.milestones[D-2027-1]`).\n\n---\n"
+ }
+}

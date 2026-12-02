@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-02-event-s3",
+ "lang": "ja",
+ "src_hash": "5cc8b06d4ec7",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-02 18:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "2. T5 — GPU金融リース貸手債の格付",
+  "md": "\n| 項目 | CNBC原文の記述 | 出典 |\n|---|---|---|\n| 証券 | Saturn Funding Trustが地上コンピュート用GPUリースのために'$40.2 billion in securities'を発行する。パッケージ全体は約$440億である | [CNBC 12/1 11:48 EST(Michelle Fox)](https://www.cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html) |\n| クラス | Class A 優先担保 $27.2B · Class B $2.4B。KBRA予備報告書と同じ数字である | 同上 |\n| 格付 | KBRA予備A- · **Moody's仮格付 Class A A3 · Class B Baa1** | 同上 |\n| 構造 | Saturnが債券代金を別の法人に渡す。その法人がGPUを購入しSpaceXにリースする。法人名は記事にない | 同上 |\n| 会計 | KBRA Judah Gross — 負債はSpaceXの貸借対照表の外になる見込みだが、リース開始後はSpaceXが義務を認識する見通し | 同上 |\n| 利回り | 記事にSpaceX側の証券利回りはない | 同上 |\n\n- **読み**: 新たに確認したのはMoody's仮格付と評価会社の会計見解の2点である。いずれも貸手側の債券の話であり、リース固定金利ではない。そのため規則新設提案 ②(リース金利)は審議保留を維持する。提案 ③(リース負債の認識方式)は評価会社の見解のみ生じており、判定は10-Kのリース注記で行う (出典: `state.rule_proposals_not_applied` · EDGAR 2026-12-02 KST)。\n- **数字の範囲整理**: $40.2B(SPV証券) · $27.2B + $2.4B(債券2クラス) · 約$440億(パッケージ) · Reuters債券3部分約$321億(11/21回)は範囲がそれぞれ異なる。D-2027-1の追加調達進捗は$440億のままである (出典: `state.triggers_next_12m[T5]` · `state.milestones[D-2027-1]`)。\n\n---\n"
+ }
+}
