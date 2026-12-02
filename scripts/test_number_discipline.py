@@ -265,7 +265,7 @@ class NumberListTest(unittest.TestCase):
 
     def test_model_routing(self):
         launch = [{"title": "Starship Flight 15 slips to November", "article": "x"}]
-        self.assertEqual(ce.pick_model(launch), "claude-haiku-4-5")
+        self.assertEqual(ce.pick_model(launch), "claude-haiku-5-5")
         self.assertEqual(ce.pick_model([{"title": "SpaceX prices $40 billion notes offering"}]), "claude-sonnet-5-5")
         self.assertEqual(ce.pick_model([{"title": "보도", "primary": True, "event_kind": "contract"}]), "claude-sonnet-5-5")
         with mock.patch.dict(ce.os.environ, {"COMPANION_MODEL": "m-base", "COMPANION_MODEL_FACT": "m-fact"}):
