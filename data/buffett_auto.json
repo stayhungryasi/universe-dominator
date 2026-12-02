@@ -1,6 +1,6 @@
 {
- "generated_label": "2026-12-02 08:54",
- "generated_at": "2026-12-02T08:54:07.993345+09:00",
+ "generated_label": "2026-12-02 12:27",
+ "generated_at": "2026-12-02T12:27:48.604190+09:00",
  "items": {
   "NVDA": {
    "as_of": "2026-12-02",
@@ -183,7 +183,11 @@
     },
     "fcf_ttm": 53273000000.0,
     "display": "C",
-    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정"
+    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
+    "ai_view": {
+     "display": "B",
+     "reason": "검색 해자는 견고하나 2027년 자본 대폭 증가 예고로 단기 수익성 압박 시작"
+    }
    },
    "conversion": {
     "value": 0.1527,
@@ -203,7 +207,7 @@
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − (us-gaap_DebtAndEquitySecuritiesGainLoss)×0.79 / us-gaap_NetIncomeLoss − (us-gaap_DebtAndEquitySecuritiesGainLoss)×0.79 (FY−Q1~Q3) ÷ us-gaap_EarningsPerShareDiluted 역산 · GOOGL 조회",
    "source": "Finnhub financials-reported · 분기 33건 · GOOGL 조회",
-   "confidence": "중",
+   "confidence": "하",
    "ttm_window": [
     {
      "period": "2026Q2",
@@ -221,7 +225,31 @@
      "period": "2025Q3",
      "end": "2025-09-30"
     }
-   ]
+   ],
+   "franchise": {
+    "need": "○",
+    "no_substitute": "○",
+    "no_price_reg": "△"
+   },
+   "risk5": {
+    "business_certainty": "△",
+    "mgmt_ability": "○",
+    "price": "✕"
+   },
+   "capalloc": {
+    "cash_positive": 1,
+    "buyback": 1,
+    "debt_discipline": 1,
+    "score": 3,
+    "period": "2026Q3"
+   },
+   "notes": "AI 클라우드 성장 가시화도 자본 지출 선제 증가로 주가 13% 급락, 반독점 리스크와 자본 효율성 간 긴장 상태",
+   "_evidence": {
+    "franchise": "검색·YouTube·클라우드 3개 사업부 간 대체 불가능성, Google Services 여전히 주요 수익원",
+    "risk5": "반독점 규제 압박 지속되나 검색 해자의 경제적 현실성은 입증됨; 자본 증가 선언 후 주가 10-13% 하락은 시장의 수익성 의문 반영",
+    "capalloc": "2026년 자본 지출 유지 선언 후 2027년 대폭 증가 예고; $4.19B 캐나다 채권 발행으로 차입 규율 유지",
+    "owner_earnings": "분기 매출 $127.6B 보고했으나 월스트릿 추정치 미달, 클라우드 사상 최고 성장에도 자본 지출 계획으로 순이익 가시성 감소"
+   }
   },
   "MSFT": {
    "as_of": "2026-12-02",
@@ -326,7 +354,11 @@
     },
     "fcf_ttm": -46892000000.0,
     "display": "C",
-    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정"
+    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
+    "ai_view": {
+     "display": "B",
+     "reason": "AWS 고마진 통행료 성장 대비 리테일 저마진 고자본 투자가 순이익 가시성을 훼손"
+    }
    },
    "conversion": {
     "value": -0.7013,
@@ -346,7 +378,7 @@
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 / us-gaap_NetIncomeLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 (FY−Q1~Q3) ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 44건",
-   "confidence": "중",
+   "confidence": "하",
    "ttm_window": [
     {
      "period": "2026Q3",
@@ -364,14 +396,39 @@
      "period": "2025Q4",
      "end": "2025-12-31"
     }
-   ]
+   ],
+   "franchise": {
+    "need": "○",
+    "no_substitute": "○",
+    "no_price_reg": "△"
+   },
+   "risk5": {
+    "business_certainty": "△",
+    "mgmt_ability": "○",
+    "price": "✕"
+   },
+   "capalloc": {
+    "cash_positive": 0,
+    "buyback": 0,
+    "no_dilution": 0,
+    "debt_discipline": 0,
+    "score": 0,
+    "period": "2026"
+   },
+   "notes": "2026년 220억 달러 자본지출 고정, 42.4억 달러 음의 여유현금흐름, 130억 달러 전환사채 발행으로 자본배분 규율 미흡",
+   "_evidence": {
+    "franchise": "AWS는 클라우드 통행료 모델, 리테일은 저마진 고자본 구조로 혼합체 모에",
+    "risk5": "2026년 자본지출 220억 달러로 상향 고정, 메모리 비용 급증으로 불확실성 증가; AWS 성장으로 경영능력 입증",
+    "capalloc": "Amazon posts negative free cash flow of $42.4 billion, holds 2026 capex unchanged / Amazon hikes 2026 capex to $220 billion / Amazon Plans To Raise $13B Through Convertible Notes",
+    "owner_earnings": "AWS growth strong against retail capital intensity masking true owner earnings; Amazon earnings beat expectations with strong cloud growth but stock falls 8% on $200 billion spending forecast"
+   }
   },
   "TSM": {
    "as_of": "2026-12-02",
    "period": null,
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
-    "value": 15.43
+    "value": 15.98
    },
    "eps_status": null,
    "roe_tangible": 0.3627,
@@ -434,7 +491,11 @@
     },
     "fcf_ttm": 39403000000.0,
     "display": "C",
-    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정"
+    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
+    "ai_view": {
+     "display": "B",
+     "reason": "AI 매출 급증 중이나 마진 압박과 소프트웨어 판매 부진이 수익성 불확실성 가중"
+    }
    },
    "conversion": {
     "value": 0.9836,
@@ -454,7 +515,7 @@
    "g_forward_source": null,
    "method": "SEC XBRL 조정 · us-gaap_ProfitLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 / us-gaap_ProfitLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 (FY−Q1~Q3) ÷ us-gaap_EarningsPerShareDiluted 역산",
    "source": "Finnhub financials-reported · 분기 36건",
-   "confidence": "중",
+   "confidence": "하",
    "ttm_window": [
     {
      "period": "2026Q3",
@@ -474,14 +535,35 @@
     }
    ],
    "g_forward_status": "전망치 이상(68%) — 취재 필요",
-   "notes": "전망치 이상(68%) — 취재 필요"
+   "notes": "커스텀 AI 칩 플랫폼 성장성은 높으나 10년 추정의 ±30% 범위 초과로 평가 불가 영역, 근 기간 주가 약세와 가이던스 보수화는 시장 신뢰도 훼손",
+   "franchise": {
+    "need": "○",
+    "no_substitute": "○",
+    "no_price_reg": "△"
+   },
+   "risk5": {
+    "business_certainty": "△",
+    "mgmt_ability": "○",
+    "price": "✕"
+   },
+   "capalloc": {
+    "cash_positive": 1,
+    "score": 1,
+    "period": "2026H1"
+   },
+   "_evidence": {
+    "franchise": "Google와의 커스텀 칩 파트너십, AI 매출 2배 성장, 10년 AI 성장 촉매 존재",
+    "risk5": "마진 압박(Margins Thin), 소프트웨어 판매 부진, 연간 AI 칩 포캐스트 미변화, 어닝 이후 반복적 주가 하락(3.8%, 14% 낙폭)",
+    "capalloc": "AI 분기 $21.7B 수준 현금 창출 능력",
+    "owner_earnings": "AI 매출 급증 vs 마진 압박 및 보수적 가이던스의 모순 신호"
+   }
   },
   "SPCX": {
    "as_of": "2026-12-02",
    "period": null,
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
-    "value": 0.23
+    "value": 0.24
    },
    "eps_status": null,
    "roe_tangible": -0.0238,
@@ -530,7 +612,12 @@
     "asof": "2026-09-30",
     "source": "yfinance 대차대조표·손익계산서"
    },
-   "owner_earnings": null,
+   "owner_earnings": {
+    "ai_view": {
+     "display": "C",
+     "reason": "유가 사이클 종속성과 현금흐름 위기가 실질 수익 예측가능성을 훼손"
+    }
+   },
    "conversion": null,
    "conversion_status": {
     "state": "foreign"
@@ -542,7 +629,31 @@
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "GAAP 미조정 (해외 공시 — 투자손익 조정 없음)",
    "source": "yfinance TTM 희석 EPS",
-   "confidence": "중"
+   "confidence": "하",
+   "franchise": {
+    "need": "○",
+    "no_substitute": "○",
+    "no_price_reg": "✕"
+   },
+   "risk5": {
+    "business_certainty": "✕",
+    "mgmt_ability": "△",
+    "price": "✕"
+   },
+   "capalloc": {
+    "cash_positive": 1,
+    "buyback": 1,
+    "debt_discipline": 1,
+    "score": 3,
+    "period": "2025Q4-2026Q3"
+   },
+   "notes": "유가 변동성과 공급망 교란(후티 공격)이 구조적 불확실성 증대; 높은 유가에도 현금흐름 위기 신호",
+   "_evidence": {
+    "franchise": "Saudi Aramco's chairman calls for 'energy realism' — 수요 확실성 제한",
+    "risk5": "Aramco's Record Profits Hide a Growing Cash Flow Crisis; Why Higher Oil Prices Aren't Solving Saudi Aramco's Biggest Problems — 유가 비례하지 않는 기본 문제",
+    "capalloc": "higher oil prices boost Saudi Aramco profits despite disruption from attacks — 현금 창출 중; Evercore 가스사업 매각 검토 중",
+    "owner_earnings": "유가 사이클이 쿠폰을 결정하는 구조적 한계로 정상화이익 도출 불가"
+   }
   },
   "META": {
    "as_of": "2026-12-02",
@@ -998,7 +1109,11 @@
     },
     "fcf_ttm": 12913000000.0,
     "display": "C",
-    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정"
+    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
+    "ai_view": {
+     "display": "B",
+     "reason": "예측 가능성 최상급이나 저마진 구조로 인한 제한적 가치창출"
+    }
    },
    "conversion": {
     "value": 0.3579,
@@ -1040,19 +1155,24 @@
    "franchise": {
     "need": "○",
     "no_substitute": "○",
-    "no_price_reg": "○"
+    "no_price_reg": "△"
    },
    "risk5": {
     "business_certainty": "○",
     "mgmt_ability": "○",
-    "mgmt_fidelity": "○",
-    "price": "△",
-    "tax_inflation": "△"
+    "price": "✕"
    },
-   "notes": "예측 가능한 통행료형 비즈니스이나 저마진 구조로 인한 수익성 제약.",
+   "capalloc": {
+    "cash_positive": 1,
+    "buyback": 1,
+    "score": 2
+   },
+   "notes": "51배 PER로 평가되며 현재 가격 대비 적정성 의문 제기 중; 휘발유 가격 상승 시 소비자 압박 리스크",
    "_evidence": {
-    "franchise": "생필품 소매의 필수성과 규모의 경제로 인한 고도의 진입장벽.",
-    "risk5": "소비 수요의 안정성은 높으나 저마진으로 인한 가격 압박과 인플레이션 민감도 존재."
+    "franchise": "Walmart hikes outlook as CEO tells CNBC retailer aims to keep prices low; 예측 가능성은 최상급이나 저마진 리테일",
+    "risk5": "Walmart Post-Earnings: Stock Helped By Market Turmoil; Walmart issues worse-than-expected outlook as high gas prices hit shoppers",
+    "capalloc": "Walmart hikes outlook and beats earnings estimates indicate strong cash generation capability",
+    "owner_earnings": "Walmart Is Now a $1 Trillion Stock at 51 Times Earnings. Time to Take Profits?"
    }
   },
   "AMD": {
@@ -1170,7 +1290,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 40.64
+    "value": 41.35
    },
    "eps_status": null,
    "roe_tangible": 0.7976,
@@ -1503,7 +1623,7 @@
    "period": null,
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
-    "value": 0.92
+    "value": 0.87
    },
    "eps_status": null,
    "roe_tangible": 0.1339,
@@ -1942,7 +2062,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 787.93
+    "value": 787.92
    },
    "eps_status": null,
    "roe_tangible": 0.5398,
@@ -2066,5 +2186,5 @@
    ]
   }
  ],
- "scout_label": "2026-12-02 08:55"
+ "scout_label": "2026-12-02 12:28"
 }
