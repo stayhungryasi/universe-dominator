@@ -23,6 +23,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 from xml.etree import ElementTree
 import api_meter  # noqa: F401 — API 비용 계량(관찰만 · ㉗)
+import claude_models
 
 import requests
 
@@ -262,11 +263,11 @@ def _claude_chunk(api_key, chunk):
 JSON 배열로만 응답. 마크다운 코드펜스·설명 금지: [{{"i":0,"ko":"...","why":"...","tag":"...","grade":"..."}}]"""
     for attempt in range(2):
         try:
-            r = requests.post(
+            r = claude_models.post(
                 "https://api.anthropic.com/v1/messages",
                 headers={"x-api-key": api_key, "anthropic-version": "2023-06-01",
                          "content-type": "application/json"},
-                json={"model": "claude-haiku-4-5", "max_tokens": 2500,
+                json={"model": claude_models.HAIKU, "max_tokens": 2500,
                       "messages": [{"role": "user", "content": prompt}]},
                 timeout=120)
             r.raise_for_status()
@@ -322,11 +323,11 @@ def arbitrate_pins(api_key, signals):
 가장 중요한 1개의 i만 선택하세요. 모두 기준 미달이면 -1.
 JSON만 응답: {{"keep": 숫자}}"""
         try:
-            r = requests.post(
+            r = claude_models.post(
                 "https://api.anthropic.com/v1/messages",
                 headers={"x-api-key": api_key, "anthropic-version": "2023-06-01",
                          "content-type": "application/json"},
-                json={"model": "claude-haiku-4-5", "max_tokens": 200,
+                json={"model": claude_models.HAIKU, "max_tokens": 200,
                       "messages": [{"role": "user", "content": prompt}]},
                 timeout=60)
             r.raise_for_status()

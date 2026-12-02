@@ -18,6 +18,7 @@ import sys
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 import api_meter  # noqa: F401 — API 비용 계량(관찰만 · ㉗)
+import claude_models
 
 import requests
 
@@ -317,11 +318,11 @@ def ask_claude(api_key, sig, article):
 반드시 아래 JSON만 응답 (코드펜스·설명 금지):
 {{"title": "칼럼 제목 (신호를 담되 60자 이내)", "summary": "한 줄 요약 100자 이내", "body": "<h3>·<p>만 쓴 HTML",
 "charts": [{{"title": "차트 제목", "subtitle": "부제·단위 설명", "unit": "단위(%·건·B 등, 없으면 빈 문자열)", "series": [{{"label": "항목", "value": 숫자}}]}}]}}"""
-    r = requests.post(
+    r = claude_models.post(
         "https://api.anthropic.com/v1/messages",
         headers={"x-api-key": api_key, "anthropic-version": "2023-06-01",
                  "content-type": "application/json"},
-        json={"model": "claude-haiku-4-5", "max_tokens": 4500,
+        json={"model": claude_models.HAIKU, "max_tokens": 4500,
               "messages": [{"role": "user", "content": prompt}]},
         timeout=180)
     r.raise_for_status()

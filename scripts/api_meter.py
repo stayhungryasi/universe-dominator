@@ -26,7 +26,7 @@ KEEP_DAYS = 40
 MESSAGES_URL = "api.anthropic.com/v1/messages"
 
 # USD / 100만 토큰 — (입력, 출력, 캐시 쓰기 5분, 캐시 읽기). 출처: platform.claude.com/docs/en/about-claude/pricing
-# (2026-11-14 확인). 모델 id 는 앞머리로 맞춘다(날짜 꼬리 허용). 긴 이름이 먼저 맞도록 정렬해 쓴다.
+# (2026-11-14 확인 · 2026-12-02 모델 문서로 재확인 — Haiku 5.5 는 프롬프트 10만 토큰 이하 단가, 초과분 5배는 싣지 않았다). 모델 id 는 앞머리로 맞춘다(날짜 꼬리 허용). 긴 이름이 먼저 맞도록 정렬해 쓴다.
 PRICES = {
     "claude-haiku-4-5": (1.0, 5.0, 1.25, 0.10),
     "claude-haiku-5-5": (0.10, 0.50, 0.125, 0.01),
@@ -34,6 +34,7 @@ PRICES = {
     "claude-sonnet-5": (2.0, 10.0, 2.50, 0.20),
     "claude-sonnet-4-6": (3.0, 15.0, 3.75, 0.30),
     "claude-opus-5-5": (4.0, 20.0, 5.0, 0.20),
+    "claude-fable-5-2": (8.0, 40.0, 10.0, 0.20),
 }
 WEB_SEARCH_USD = 10.0 / 1000        # 서버 웹 검색 1회
 

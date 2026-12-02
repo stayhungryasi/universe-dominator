@@ -34,6 +34,7 @@ import sys
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 import api_meter  # noqa: F401 — API 비용 계량(관찰만 · ㉗)
+import claude_models
 
 import requests
 
@@ -150,11 +151,11 @@ def ask_claude(api_key, sig, article, attempts=2):
     for i in range(attempts):
         text = ""
         try:
-            r = requests.post(
+            r = claude_models.post(
                 "https://api.anthropic.com/v1/messages",
                 headers={"x-api-key": api_key, "anthropic-version": "2023-06-01",
                          "content-type": "application/json"},
-                json={"model": "claude-haiku-4-5", "max_tokens": 6000,
+                json={"model": claude_models.HAIKU, "max_tokens": 6000,
                       "messages": [{"role": "user", "content": prompt}]},
                 timeout=180)
             r.raise_for_status()
