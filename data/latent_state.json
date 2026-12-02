@@ -1,7 +1,7 @@
 {
  "_설명": "잠재지배자 명단 관성 상태 — generate_candidates.py 가 full 마다 쓴다. base 는 같은 날 재실행의 출발점, transitions 는 확정 전이(주간 이력이 읽는다).",
  "version": 1,
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "members": {
   "DELL": {
    "name": "Dell",
@@ -17,7 +17,7 @@
    "streak_in": 3,
    "streak_out": 0,
    "carried_days": 0,
-   "rank": 96
+   "rank": 97
   },
   "STX": {
    "name": "Seagate Technology",
@@ -25,7 +25,7 @@
    "streak_in": 3,
    "streak_out": 0,
    "carried_days": 0,
-   "rank": 154
+   "rank": 162
   },
   "000660.KS": {
    "name": "SK Hynix",
@@ -41,17 +41,18 @@
    "streak_in": 3,
    "streak_out": 0,
    "carried_days": 0,
-   "rank": 46
-  }
- },
- "candidates": {
+   "rank": 45
+  },
   "CRWD": {
-   "streak_in": 2,
-   "swap_streak": 0,
    "name": "CrowdStrike",
-   "rank": 71
+   "joined": "2026-12-03",
+   "streak_in": 3,
+   "streak_out": 0,
+   "carried_days": 0,
+   "rank": 68
   }
  },
+ "candidates": {},
  "transitions": [
   {
    "date": "2026-10-05",
@@ -303,6 +304,17 @@
    "mc": 259.91,
    "streak_out": 5,
    "limit": 5
+  },
+  {
+   "date": "2026-12-03",
+   "ticker": "CRWD",
+   "name": "CrowdStrike",
+   "dir": "in",
+   "rank": 68,
+   "momentum_1y": 85,
+   "mc": 246.57,
+   "streak_in": 3,
+   "limit": 3
   }
  ],
  "base": {
@@ -313,7 +325,7 @@
     "streak_in": 3,
     "streak_out": 0,
     "carried_days": 0,
-    "rank": 83
+    "rank": 75
    },
    "2454.TW": {
     "name": "MediaTek",
@@ -321,7 +333,7 @@
     "streak_in": 3,
     "streak_out": 0,
     "carried_days": 0,
-    "rank": 85
+    "rank": 96
    },
    "STX": {
     "name": "Seagate Technology",
@@ -329,7 +341,7 @@
     "streak_in": 3,
     "streak_out": 0,
     "carried_days": 0,
-    "rank": 166
+    "rank": 154
    },
    "000660.KS": {
     "name": "SK Hynix",
@@ -345,19 +357,19 @@
     "streak_in": 3,
     "streak_out": 0,
     "carried_days": 0,
-    "rank": 45
+    "rank": 46
    }
   },
   "candidates": {
    "CRWD": {
-    "streak_in": 1,
+    "streak_in": 2,
     "swap_streak": 0,
     "name": "CrowdStrike",
-    "rank": 69
+    "rank": 71
    }
   }
  },
- "generated_at": "2026-12-02T18:16:57.705296+09:00",
+ "generated_at": "2026-12-03T08:17:02.683148+09:00",
  "limits": {
   "in": 3,
   "out": 5,
