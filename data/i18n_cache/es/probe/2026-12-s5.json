@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-s5",
+ "lang": "es",
+ "src_hash": "88a1f8181b19",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-02 09:53",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "FASE 5 — Reglas de reejecución (mensual) — Registro de aplicación en esta edición",
+  "md": "\n1. Se leyó primero el archivo de estado y se empezó a escribir por el delta (sección 0). El cambio de probabilidad de la edición de 28 eventos de noviembre es 1 caso de R2. El único recálculo de esta edición es la tasa de descuento (12,74% → 12,69%), y los $36 se mantienen (fuente: secciones 0-3 y 4-1).\n2. Se añadió la línea de veredicto de 2026-12 a los 29 hitos (en curso 24 · sin veredicto 4 · incumplido 1). También se corrigieron dos incoherencias. La casilla de vuelos de B-2030-1 pasó de 3 a 4, y la casilla de valor por acción del escenario alcista pasó de 75 (resto de la edición de octubre) a 77 (fuente: `state.milestones` · `state.scenarios.bull`).\n3. **Registro de datos financieros publicados que faltaban (cláusula 7 de las normas)**: se leyó en el FWP de la oferta pública el texto original del FY2025 que la edición de noviembre no pudo abrir. Solo se rellenaron las casillas cuyo valor de máquina era null. En 4T25 son 4 casillas: ingresos, resultado operativo, resultado neto y flujo de caja operativo; en 1T25, 2T25, 1T26 y 2T26, 1 casilla de flujo de caja operativo cada uno. CAPEX se dejó en blanco por no haberse podido confirmar su definición. Los 8 valores anotados se incluyeron todos en verify_list (fuente: sección 1-1 · `state.kpi_history`).\n4. **Retoma de ediciones no publicadas**: las cifras del 10-Q de Tesla en la copia del 23/11 son una parte que la edición anterior dejó con la nota «la edición mensual lo trata como fuente primaria». Esta vez se volvió a abrir el texto del 10-Q de Tesla y R21 y se adoptaron. Las ediciones del 18/11, 19/11 y 27/11 ya fueron absorbidas por las ediciones anteriores, y en esta nueva consulta (EDGAR · precios · Starshield) no hubo hechos nuevos que adoptar (fuente: `state.run.unpublished_runs`).\n5. Las declaraciones de directivos y clientes (CEO en DealBook 18/11, Amodei 20/11, «principios de 2028» del presidente para la red terrestre) se incluyeron solo en la tabla de candidatos. No se usaron en los veredictos (fuente: `state.musk_statements_as_milestone_candidates_only`).\n\n---\n"
+ }
+}

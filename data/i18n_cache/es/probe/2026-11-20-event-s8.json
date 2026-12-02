@@ -4,11 +4,11 @@
  "lang": "es",
  "src_hash": "6f19f6f68100",
  "model": "claude-sonnet-5-5",
- "at": "2026-11-20 18:40",
- "attempts": 2,
- "status": "failed",
- "fields": {},
- "reasons": [
-  "[1§md] 숫자: 원문에 없는 숫자 20 m"
- ]
+ "at": "2026-12-02 09:53",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "7. Retoma de ediciones no publicadas",
+  "md": "\n| Edición | Parte de la copia | Reconfirmación en esta edición |\n|---|---|---|\n| 08/11 (fecha prevista de T3) | Flight 15 en espera | Sin adopciones adicionales — Flight 15 terminó el 15/11 en r3 |\n| 12/11 (suspensión por límite de API) | SINGULUS · mensaje de Anthropic | Sin adopciones adicionales — no hay 8-K relacionado en [EDGAR](https://data.sec.gov/submissions/CIK0001181412.json) (2026-11-20 KST) |\n| 18/11 (noticias de ABS·NSSL) | Registros de T5·T13 | Se volvió a abrir la versión publicada por Bloomberg y la reproducción del anuncio del contrato y se adoptaron (secciones 3-1·3-4). No se usa el contexto narrativo cuyo texto original no se reabrió |\n| 19/11 (contratación · plazo de T7) | T5·T7 ⓒ·ⓕ·Starshield | Se volvieron a abrir Semafor, el texto original de la carta, la lista del comité de asignaciones y CNBC y se adoptaron (secciones 3-1~3-3). El precio de referencia de la copia se sustituye por el cierre del 19/11 |\n\n- **Por qué se bloquearon dos ediciones**: el registro de la puerta es en ambos casos «nuevo fallo del selftest del repositorio (test_cockpit)». En el contraste del verificador coincidieron 18 de 19 casos + 1 de redondeo, y 19 de 20 casos + 1 de redondeo, respectivamente. En el entorno de redacción no se pueden ejecutar las pruebas directamente, por lo que la causa se infirió a partir del código. Lo más probable es que el bloque de datos del centro de control superara el presupuesto y se omitieran algunos tipos del índice de búsqueda (sección 8) (fuente: mensajes de commit de las ramas remotas `probe/2026-11-18-event`·`probe/2026-11-19-event`).\n\n---\n"
+ }
 }

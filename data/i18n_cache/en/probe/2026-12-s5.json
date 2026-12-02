@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-s5",
+ "lang": "en",
+ "src_hash": "88a1f8181b19",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-02 09:53",
+ "attempts": 2,
+ "status": "ok",
+ "fields": {
+  "title": "PHASE 5 — Re-run Rules (Monthly) — Record of Application in This Run",
+  "md": "\n1. We read the state file first and wrote the delta (Section 0) first. In the November run covering 28 events, the probability change is one R2 case. This run's only recalculation is the discount rate (12.74% → 12.69%); $36 is unchanged (Source: Sections 0-3 and 4-1).\n2. We added a 2026-12 verdict line to all 29 milestones (In progress 24 · Unjudged 4 · Missed 1). We also fixed two consistency items: the B-2030-1 flights cell from 3 to 4, and the bull-case per-share value cell from 75 (left over from the October issue) to 77 (Source: `state.milestones` · `state.scenarios.bull`).\n3. **Filling missing disclosed financials (Rule 7)**: We read the FY2025 source text, which the November issue could not open, in the offering FWP. We filled only cells where the machine value is null. For 4Q25 these are four cells: revenue, operating income, net income and operating cash flow; for 1Q25, 2Q25, 1Q26 and 2Q26 it is one operating cash flow cell each. CAPEX was left blank because we could not confirm its definition. All 8 values entered were added to verify_list (Source: Section 1-1 · `state.kpi_history`).\n4. **Taking over unpublished runs**: The Tesla 10-Q figures in the 11/23 copy are a share that earlier runs passed on as 'the monthly run treats it as the primary source'. This time we reopened the Tesla 10-Q text and R21 and adopted them. Earlier runs finished absorbing 11/18, 11/19 and 11/27, and this re-query (EDGAR · prices · Starshield) found no new facts to adopt (Source: `state.run.unpublished_runs`).\n5. Statements by executives and customers (the CEO's DealBook remarks on 11/18, Amodei on 11/20, a president's 'early 2028' for the ground network) were entered only in the candidate table. They were not used in verdicts (Source: `state.musk_statements_as_milestone_candidates_only`).\n\n---\n"
+ }
+}
