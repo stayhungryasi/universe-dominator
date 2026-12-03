@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-03-event-s3",
+ "lang": "ja",
+ "src_hash": "e7a9a0660ad1",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-03 12:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "2. Starbase「8~10GW」— 発電容量の発言",
+  "md": "\n| 項目 | 内容 | 出典 |\n|---|---|---|\n| 発言 | 'Total power generation for Starbase compute probably reaches 8 to 10GW' — X投稿、2026-12-01 06:21 UTC | [Chip Dispatch 12/1](https://chipdispatch.com/articles/musk-targets-810-gw-of-compute-power-at-spacex-starbase) · [wccftech 12/1 09:04 EST](https://wccftech.com/elon-musk-says-spacexs-24-billion-starbase-compute-site-could-generate-up-to-10-gigawatts-in-total-power-generation/) |\n| スケジュール | ない。内訳もない | 同上 |\n| 書類 ① | TCEQ燃料電池申請 約4.3GW(11/13申請、Bloomberg報道) | 2026-12-02の回 · Chip Dispatch |\n| 書類 ② | ガスタービン大気許可(11/16発給の報道)。「35基で約750MW」と「43基」で報道が分かれる | Chip Dispatch · [Port Isabel-South Padre Press 11/26](https://www.portisabelsouthpadre.com/2026/11/26/cameron-county-rejects-spacex-tax-break-request/) |\n| 書類合計 | 約5.05GW(Chip Dispatch合計) | Chip Dispatch |\n\n- **原文照合の限界**: X投稿の原文は開けなかった。文章と時刻は転載二か所で一致する。ガスタービン許可の原文も開けなかった。そのため基数と容量は確定しない (出典: 上の表)。\n- **読み**: 8~10GWは書類合計約5.05GWの約1.6~2.0倍である。この数字はCEOの発言なので判定の根拠には使わない。C-2027-1の「銘板8GW」は実績AI表のコンピュートGWのみで判定する。発電MWはコンピュートGWではない。この発言は`musk_statements`に記録し、T12 ④(「コンピュート規模の公式数値」)はそのまま待機とする (出典: `state.milestones[C-2027-1]` · `state.musk_statements_as_milestone_candidates_only`)。\n\n---\n"
+ }
+}

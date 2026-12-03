@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-03-event-s3",
+ "lang": "en",
+ "src_hash": "e7a9a0660ad1",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-03 12:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "2. Starbase '8~10GW' — power generation capacity remark",
+  "md": "\n| Item | Detail | Source |\n|---|---|---|\n| Remark | 'Total power generation for Starbase compute probably reaches 8 to 10GW' — X post, 2026-12-01 06:21 UTC | [Chip Dispatch 12/1](https://chipdispatch.com/articles/musk-targets-810-gw-of-compute-power-at-spacex-starbase) · [wccftech 12/1 09:04 EST](https://wccftech.com/elon-musk-says-spacexs-24-billion-starbase-compute-site-could-generate-up-to-10-gigawatts-in-total-power-generation/) |\n| Timeline | None. No breakdown either | Same |\n| Filing ① | TCEQ fuel cell application of about 4.3GW (filed 11/13, reported by Bloomberg) | 2026-12-02 run · Chip Dispatch |\n| Filing ② | Gas turbine air permit (reported issued 11/16). Reports differ between '35 units, about 750MW' and '43 units' | Chip Dispatch · [Port Isabel-South Padre Press 11/26](https://www.portisabelsouthpadre.com/2026/11/26/cameron-county-rejects-spacex-tax-break-request/) |\n| Filing total | About 5.05GW (Chip Dispatch total) | Chip Dispatch |\n\n- **Limit of source check**: The original X post could not be opened. The sentence and time are the same in both republishing sources. The original gas turbine permit could not be opened either. So the number of units and capacity are not confirmed (Source: table above).\n- **Reading**: 8~10GW is about 1.6~2.0 times the filing total of about 5.05GW. This figure is a CEO remark, so it is not used as a basis for judgment. The 'nameplate 8GW' of C-2027-1 is judged only by compute GW in the actual AI table. Power generation MW is not compute GW. This remark is recorded in `musk_statements`, and T12 ④ ('official compute scale figure') remains pending as is (Source: `state.milestones[C-2027-1]` · `state.musk_statements_as_milestone_candidates_only`).\n\n---\n"
+ }
+}

@@ -1,6 +1,6 @@
 {
- "generated_label": "2026-12-03 08:29",
- "generated_at": "2026-12-03T08:29:03.812408+09:00",
+ "generated_label": "2026-12-03 12:28",
+ "generated_at": "2026-12-03T12:28:28.901880+09:00",
  "items": {
   "NVDA": {
    "as_of": "2026-12-03",
@@ -530,12 +530,7 @@
     "asof": "2026-09-30",
     "source": "yfinance 대차대조표·손익계산서"
    },
-   "owner_earnings": {
-    "ai_view": {
-     "display": "B",
-     "reason": "유가 사이클 종속성으로 인한 수익 예측 불가능성"
-    }
-   },
+   "owner_earnings": null,
    "conversion": null,
    "conversion_status": {
     "state": "foreign"
@@ -547,31 +542,7 @@
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "GAAP 미조정 (해외 공시 — 투자손익 조정 없음)",
    "source": "yfinance TTM 희석 EPS",
-   "confidence": "하",
-   "franchise": {
-    "need": "○",
-    "no_substitute": "○",
-    "no_price_reg": "✕"
-   },
-   "risk5": {
-    "business_certainty": "✕",
-    "mgmt_ability": "○",
-    "price": "✕"
-   },
-   "capalloc": {
-    "cash_positive": 1,
-    "buyback": 1,
-    "no_dilution": 1,
-    "score": 3,
-    "period": "2026H1"
-   },
-   "notes": "유가 변동과 지정학적 리스크(후티 공격)가 현금흐름을 지배하는 구조적 약점",
-   "_evidence": {
-    "franchise": "에너지는 필수재이나 Aramco의 가격 결정력은 OPEC+ 정책에 종속",
-    "risk5": "Crude Oil Extends Gains as Houthi Attacks on Saudi Refineries Tighten Supply Chain; profits jump despite attacks but cash flow crisis 보도",
-    "capalloc": "announces first buyback; strong cash flow 보도",
-    "owner_earnings": "Aramco posts drop in annual profit despite higher oil prices; profits hide growing cash flow crisis"
-   }
+   "confidence": "중"
   },
   "META": {
    "as_of": "2026-12-03",
@@ -956,7 +927,11 @@
      }
     },
     "display": null,
-    "display_reason": "자동 — 캐펙스 전액 기준 산출 불가"
+    "display_reason": "자동 — 캐펙스 전액 기준 산출 불가",
+    "ai_view": {
+     "display": "B",
+     "reason": "Q3 수익이 애널리스트 추정을 하회했으나 사이클적 특성상 정상 범위 내 변동"
+    }
    },
    "conversion": null,
    "conversion_status": {
@@ -974,7 +949,7 @@
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss (투자손익·비영업 태그 없음 — 무조정) / us-gaap_NetIncomeLoss (투자손익·비영업 태그 없음 — 무조정) (FY−Q1~Q3) ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 44건",
-   "confidence": "중",
+   "confidence": "하",
    "ttm_window": [
     {
      "period": "2026Q2",
@@ -992,7 +967,33 @@
      "period": "2025Q3",
      "end": "2025-09-30"
     }
-   ]
+   ],
+   "franchise": {
+    "need": "○",
+    "no_substitute": "○",
+    "no_price_reg": "△"
+   },
+   "risk5": {
+    "business_certainty": "△",
+    "mgmt_ability": "○",
+    "mgmt_fidelity": "○",
+    "price": "△",
+    "tax_inflation": "△"
+   },
+   "capalloc": {
+    "cash_positive": 1,
+    "buyback": 1,
+    "debt_discipline": 1,
+    "score": 3,
+    "period": "2026H1"
+   },
+   "notes": "Jamie Dimon의 '수면 아래서 경제력이 변화' 경고는 사이클 기업의 가시성 제약을 반영; 멀티플 할인 적절함",
+   "_evidence": {
+    "franchise": "금융 시스템의 필수 중개기관으로 대체 불가능한 지위 유지",
+    "risk5": "Q3 실적 미스 및 Dimon의 경제 불확실성 경고로 단기 비즈니스 확실성 훼손; 경영진 역량·신뢰도는 업계 최고 수준",
+    "capalloc": "현금 창출 능력 증명, 자사주 매입 지속, 부채 관리 규율 있음",
+    "owner_earnings": "Q3 earnings lag estimates는 사이클적 압력을 시사하나, 멀티플 할인 적용 시 공정 가치 근처로 평가됨"
+   }
   },
   "WMT": {
    "as_of": "2026-12-03",
@@ -1877,19 +1878,26 @@
     }
    ],
    "g_forward_status": "전망치 이상(76%) — 취재 필요",
-   "notes": "커스텀 실리콘 수주 모델의 고객 집중도 심화로 현금흐름 변동성 높음.",
+   "notes": "커스텀 실리콘 수주 모델의 고객 집중 리스크(Google 등)와 $115B 규모 대형 M&A 추진으로 경영 복잡성 급증",
    "franchise": {
-    "need": "△",
+    "need": "○",
     "no_substitute": "△",
-    "no_price_reg": "△"
+    "no_price_reg": "✕"
    },
    "risk5": {
     "business_certainty": "△",
+    "mgmt_ability": "○",
     "price": "✕"
    },
+   "capalloc": {
+    "cash_positive": 1,
+    "score": 1,
+    "period": "2026H1"
+   },
    "_evidence": {
-    "franchise": "커스텀 실리콘 수주는 통행료 성향이나 고객 집중 리스크로 쿠폰 변동 큼",
-    "risk5": "시클리컬 산업 특성상 경기 민감도 높고 고객 종속성 존재"
+    "franchise": "Strong Data-Center Demand, 고객군 의존 현황",
+    "risk5": "Lumentum deal clouds over upbeat earnings / Q3 results as Lumentum deal concerns worry investors",
+    "capalloc": "Revenue $3.16B beats estimate, margins climb / 대규모 인수 계획 중"
    }
   },
   "285A.T": {
@@ -2091,5 +2099,5 @@
    ]
   }
  ],
- "scout_label": "2026-12-03 08:30"
+ "scout_label": "2026-12-03 12:29"
 }

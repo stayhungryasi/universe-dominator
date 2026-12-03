@@ -2,14 +2,16 @@
  "kind": "research",
  "id": "81a582ca98ce",
  "lang": "en",
- "src_hash": "e6b3d787cef3",
+ "src_hash": "9d294f7e0998",
  "model": "claude-haiku-4-5",
- "at": "2026-12-03 08:44",
- "attempts": 1,
- "status": "ok",
- "fields": {
-  "summary_ko.0": "Micron Technology (MU) fell 23.6% over the past three months but Q4 revenue surged 379% to $54.23 billion and adjusted EPS reached $33.42, with business momentum remaining strong.",
-  "summary_ko.1": "Non-GAAP operating margin surged to 87% from 45.7%, operating cash flow reached approximately $44 billion in Q4, and full fiscal year cumulative operating cash flow totaled $89.68 billion.",
-  "summary_ko.2": "FY2027 Q1 guidance projects revenue of $61.5 billion (±$1.5 billion) and adjusted EPS of $38.15 (±$1), implying annual growth rates of 351% and 698%, respectively."
- }
+ "at": "2026-12-03 12:42",
+ "attempts": 2,
+ "status": "failed",
+ "fields": {},
+ "reasons": [
+  "[11§summary_ko.0] 숫자: 원문에 없는 숫자 54.23 billion",
+  "[11§summary_ko.0] 숫자: 원문의 숫자가 빠짐 54.23억",
+  "[11§summary_ko.1] 숫자: 원문에 없는 숫자 615.5 billion",
+  "[11§summary_ko.1] 숫자: 원문의 숫자가 빠짐 615.5억"
+ ]
 }

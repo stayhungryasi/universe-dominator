@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-03-event-s2",
+ "lang": "ja",
+ "src_hash": "243351baa161",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-03 12:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. 「年$190億のチップ」— 記者の計算",
+  "md": "\n| 項目 | TechCrunchの記述 | 出典 |\n|---|---|---|\n| 掲載 | 2026-12-01 13:31 PST、Tim Fernholz | [TechCrunch 12/1](https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/) |\n| 前提 | マスク氏の期待どおり「2027年末までに年1GWのペースで軌道コンピュートを配備」すると、年約4,500基を打ち上げる必要がある | 同上 |\n| 結果 | 'the annual cost of chips alone would be something like $19 billion' | 同上 |\n| 単価 | 衛星1基に搭載されるチップは約$400万である(地上のNVL72は約$780万)。Epoch AIの市場調査を引用している | 同上 |\n| ハードウェア | Nvidia 'Kyber Galaxy' — Vera Rubin GPU 72個 · Vera CPU 36個 · 約220kW · 2027年発売 | 同上(Nvidiaの発表原文は未確認) |\n| 拡大 | 100万基をすべて打ち上げるとチップだけで約$4兆、2038年までに半分なら約$2兆 | 同上 |\n| 会社 | SpaceXは質問に回答しなかった | 同上 |\n\n- **算式の再現**: 4,500 × $400万 = $180億である。記事の「約$190億」と桁が同じである。記事は算式を示していない(出典: 算式)。\n- **一次情報との照合**: SpaceXの開示資料とIRにはこの数字がない。NvidiaのニュースルームでKyber Galaxyの発表原文は見つからなかった。確認できたNvidiaの原文は2026-08-24付のプレスリリース1件である。そこには「第1世代のStarmind衛星は最適化されたVera Rubin NVL72システムを基盤とする」という文だけがある(出典: [Nvidia 2026-08-24](https://nvidianews.nvidia.com/news/spacexai-adopts-nvidia-vera-cpu-to-accelerate-agentic-ai-at-massive-scale))。\n- **読み方**: 見出しは「計画」と書いているが、本文は条件付きの計算である。支出の確約ではなく、売上ではなおさらない。C-2030-1(軌道データセンター売上の個別開示)とC-2027-1には入力するものがないため、背景としてのみ記録する。記事はFCCによる軌道データセンターの免許承認(TechCrunch 11/25)にも言及している。ただしFCCの原文は見つからなかったため、次回の確認リストに載せる(出典: `state.milestones[C-2030-1].event_note_2026_12_03` · `state.open_questions_for_next_run`)。\n\n---\n"
+ }
+}

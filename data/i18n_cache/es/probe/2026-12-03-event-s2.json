@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-03-event-s2",
+ "lang": "es",
+ "src_hash": "243351baa161",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-03 12:42",
+ "attempts": 2,
+ "status": "ok",
+ "fields": {
+  "title": "1. «Chips por 19.000 millones de dólares al año» — el cálculo del periodista",
+  "md": "\n| Elemento | Lo que dice TechCrunch | Fuente |\n|---|---|---|\n| Publicación | 2026-12-01 13:31 PST, Tim Fernholz | [TechCrunch 12/1](https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/) |\n| Premisa | Si, como espera Musk, se despliega «computación orbital a un ritmo de 1 GW anual hasta finales de 2027», habría que lanzar unos 4.500 satélites al año | Ídem |\n| Resultado | 'the annual cost of chips alone would be something like $19 billion' | Ídem |\n| Coste unitario | Los chips de cada satélite cuestan unos 4 millones de dólares (un NVL72 en tierra, unos 7,8 millones). Cita un estudio de mercado de Epoch AI | Ídem |\n| Hardware | Nvidia 'Kyber Galaxy' — 72 GPU Vera Rubin · 36 CPU Vera · unos 220 kW · lanzamiento en 2027 | Ídem (el texto original del anuncio de Nvidia no está verificado) |\n| Ampliación | Si se lanzaran 1.000.000 de unidades, solo los chips costarían unos 4 billones de dólares; con la mitad hacia 2038, unos 2 billones | Ídem |\n| Empresa | SpaceX no respondió a las preguntas | Ídem |\n\n- **Reproducción de la fórmula**: 4.500 × 4 millones de dólares = 18.000 millones de dólares. Coincide en orden de magnitud con los «unos 19.000 millones de dólares» del artículo. El artículo no muestra la fórmula (fuente: fórmula).\n- **Contraste con la fuente primaria**: Esta cifra no aparece en los documentos ni en el IR de SpaceX. No se encontró en la sala de prensa de Nvidia el anuncio original de 'Kyber Galaxy'. El único texto original de Nvidia verificado es un comunicado del 2026-08-24, que solo contiene la frase «los satélites Starmind de primera generación se basan en sistemas Vera Rubin NVL72 optimizados» (fuente: [Nvidia 2026-08-24](https://nvidianews.nvidia.com/news/spacexai-adopts-nvidia-vera-cpu-to-accelerate-agentic-ai-at-massive-scale)).\n- **Lectura**: El titular habla de «plan», pero el cuerpo es un cálculo condicional. No es un compromiso de gasto y mucho menos un ingreso. C-2030-1 (divulgación separada de ingresos de centros de datos orbitales) y C-2027-1 no tienen nada que registrar, así que se anota solo como contexto. El artículo también menciona la aprobación de la licencia de centros de datos orbitales por la FCC (TechCrunch 11/25). Sin embargo, no se encontró el texto original de la FCC, por lo que pasa a la lista de verificación de la próxima edición (fuente: `state.milestones[C-2030-1].event_note_2026_12_03` · `state.open_questions_for_next_run`).\n\n---\n"
+ }
+}

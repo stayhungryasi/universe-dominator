@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-03-event-s2",
+ "lang": "en",
+ "src_hash": "243351baa161",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-03 12:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. 'Chips worth $19 billion a year' — the reporter's calculation",
+  "md": "\n| Item | TechCrunch's account | Source |\n|---|---|---|\n| Published | 2026-12-01 13:31 PST, Tim Fernholz | [TechCrunch 12/1](https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/) |\n| Premise | If, as Musk expects, orbital compute is deployed 'at a pace of 1GW per year through the end of 2027', about 4,500 satellites would have to be launched per year | Same |\n| Result | 'the annual cost of chips alone would be something like $19 billion' | Same |\n| Unit cost | The chips in one satellite cost about $4 million (a ground-based NVL72 costs about $7.8 million). It cites Epoch AI's market research | Same |\n| Hardware | Nvidia 'Kyber Galaxy' — 72 Vera Rubin GPUs · 36 Vera CPUs · about 220kW · 2027 release | Same (Nvidia's original announcement not confirmed) |\n| Scale-up | Launching all 1 million satellites would cost about $4 trillion in chips alone; half of them by 2038 would be about $2 trillion | Same |\n| Company | SpaceX did not respond to questions | Same |\n\n- **Reproducing the formula**: 4,500 × $4 million = $18 billion. This is the same order of magnitude as the article's 'about $19 billion'. The article did not show its formula (source: formula).\n- **Primary source cross-check**: This figure does not appear in SpaceX filings or IR. The original 'Kyber Galaxy' announcement could not be found in the Nvidia newsroom. The only Nvidia original we confirmed is one press release dated 2026-08-24. It contains only the sentence 'the first-generation Starmind satellites are based on optimized Vera Rubin NVL72 systems' (source: [Nvidia 2026-08-24](https://nvidianews.nvidia.com/news/spacexai-adopts-nvidia-vera-cpu-to-accelerate-agentic-ai-at-massive-scale)).\n- **Reading**: The headline says 'plans', but the body is a conditional calculation. It is not a spending commitment, and even less so revenue. C-2030-1 (separate disclosure of orbital data center revenue) and C-2027-1 have nothing to enter, so we record it as background only. The article also mentioned the FCC's approval of an orbital data center license (TechCrunch 11/25). However, we could not find the FCC original, so it goes on the next run's checklist (source: `state.milestones[C-2030-1].event_note_2026_12_03` · `state.open_questions_for_next_run`).\n\n---\n"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-03-event-s4",
+ "lang": "en",
+ "src_hash": "c52389e5be75",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-03 12:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "3. Missed fact — Cameron County rejects tax abatement (11/17)",
+  "md": "\n| Item | Detail | Source |\n|---|---|---|\n| Vote | 3-2 at the 2026-11-17 meeting. The abatement request was not postponed to the next meeting | [Port Isabel-South Padre Press 11/26](https://www.portisabelsouthpadre.com/2026/11/26/cameron-county-rejects-spacex-tax-break-request/) |\n| In favor | County Judge Eddie Treviño Jr. · Precinct 2 Commissioner Joey Lopez | Same |\n| Request | 10-year property tax incentive. The first-year taxable value in the application is about $13.8 billion | Same |\n| Jobs | About 500 permanent · about 5,550 construction (as described in the application) | Same |\n| Company | Issued a statement on 11/19. Did not announce cancellation or relocation of the complex | Same |\n| City process | The 12/9 Starbase city hearing is separate. The county decision does not determine its outcome | Same |\n\n- **Limit of source check**: The county minutes could not be opened. Some reports say the matter voted on was a '12/29 hearing notice', so the original agenda is added to the check list (Source: `state.open_questions_for_next_run`).\n- **Reading**: A local tax abatement has no scenario field, so it is not a judgment input. The county result is added to T12's name and check field. The 11/17 event was only learned on 12/3 (a 16-day delay). This again exposes the existing open issue (registered 11/11) that there is no source monitoring local government records (Source: `state.triggers_next_12m[T12]`).\n\n---\n"
+ }
+}
