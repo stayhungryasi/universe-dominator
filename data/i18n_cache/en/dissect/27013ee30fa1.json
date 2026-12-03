@@ -1,0 +1,27 @@
+{
+ "kind": "dissect",
+ "id": "27013ee30fa1",
+ "lang": "en",
+ "src_hash": "3e1788a812aa",
+ "model": "claude-haiku-4-5",
+ "at": "2026-12-04 08:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "sections.0.h": "European AI Consortium's First Official Model Launch",
+  "sections.1.h": "Architecture and Learning Infrastructure Specifications",
+  "sections.2.h": "Europe-Centric Composition of Multilingual Training Data",
+  "sections.3.h": "Competitive Position in Multilingual Benchmarks",
+  "sections.4.h": "Current Model Limitations and Specified Use Scope",
+  "sections.5.h": "Open-Source Ecosystem Compatibility and Accessibility",
+  "sections.6.h": "Strategic Support from the European Union and Its Significance",
+  "sections.0.ko": "The OpenEuroLLM consortium has unveiled Prelude 9B, its first official model. This is a text-only base model that marks the opening note of a new model family. Alongside the base model, it has achieved fully open-source access by releasing complete development assets—training checkpoints, training data, configuration code, and evaluation results—under the Apache 2.0 license.",
+  "sections.1.ko": "Prelude 9B is based on Qwen 3's architecture and adopts a 36-layer dense decoder structure. It was trained on the European supercomputer Leonardo (CINECA) using 1,024 GPUs on approximately 10 trillion tokens, using a custom-developed tokenizer optimized for European languages. It also includes technical improvements that extend the initial 4K context length to 256K tokens.",
+  "sections.2.ko": "The training data encompasses 35 languages with emphasis on European languages, collected from multiple public sources (DCLM, Nemotron-CC, FinePDFs, etc.). The composition allocates 80 percent of the entire data to English, mathematics, and code, with the remaining 20 percent distributed across other languages, a design that deliberately accounts for high-resource language bias.",
+  "sections.3.ko": "On multilingual evaluation metrics (Belebele, Global MMLU, INCLUDE, etc.), Prelude has consistently ranked in the upper tier among comparable open models. It maintains comparable performance to fully open models of the same scale on English uncontaminated benchmarks, and detailed evaluation results for German, Norwegian, Finnish, and other languages are also presented.",
+  "sections.4.ko": "Prelude has not undergone instruction tuning or safety filtering; it is a base model that performs only simple next-token prediction and lacks refusal behavior or conversational ability. Therefore, it should not be deployed as a chatbot without additional fine-tuning, nor should it be used for high-risk decision-making. The model's knowledge is valid only through end of 2025 and lacks real-time access or tool-use capabilities. Its intended use is as a research foundation for subsequent customization, with an instruction-tuned version scheduled to be released separately within days.",
+  "sections.5.ko": "Prelude is designed for immediate compatibility with widely-used open-source frameworks such as Transformers, vLLM, and SGLang, allowing developers to utilize it without additional dependencies. Base, preprocessing, and postprocessing checkpoints, training logs, evaluation dashboards, and data visualizations are all released to maximize transparency and reproducibility.",
+  "sections.6.ko": "The OpenEuroLLM consortium has advanced this project with funding from the EU's Digital Europe Programme (grant number: 101195233). This reflects a strategic commitment to shift AI development away from US-company dominance and to establish Europe as a leader in independent and autonomous open-weight models.",
+  "caveat": "Since the model's performance evaluation is based solely on benchmarks and dashboards from the development team itself, there is a need to verify actual competitiveness through third-party independent validation."
+ }
+}

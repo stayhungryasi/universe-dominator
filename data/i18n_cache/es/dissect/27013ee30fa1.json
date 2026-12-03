@@ -1,0 +1,28 @@
+{
+ "kind": "dissect",
+ "id": "27013ee30fa1",
+ "lang": "es",
+ "src_hash": "5804896c36c3",
+ "model": "claude-haiku-4-5",
+ "at": "2026-12-04 08:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "sections.0.h": "Lanzamiento del primer modelo oficial del consorcio de IA europeo",
+  "sections.1.h": "Especificaciones de arquitectura e infraestructura de aprendizaje",
+  "sections.2.h": "Composición de datos de aprendizaje multilingües con enfoque europeo",
+  "sections.3.h": "Posición competitiva en puntos de referencia multilingües",
+  "sections.4.h": "Limitaciones del modelo actual y especificación del alcance de uso",
+  "sections.5.h": "Compatibilidad del ecosistema de código abierto y accesibilidad",
+  "sections.6.h": "Apoyo estratégico de la Unión Europea y su significado",
+  "sections.0.ko": "El consorcio OpenEuroLLM ha presentado Prelude 9B, su primer modelo oficial. Se trata de un modelo base solo de texto que marca el inicio de una nueva familia de modelos. Junto con el modelo base, ha implementado un acceso completamente de código abierto al publicar bajo licencia Apache 2.0 todos los activos de desarrollo: puntos de control de entrenamiento, datos de entrenamiento, código de configuración y resultados de evaluación.",
+  "sections.1.ko": "Prelude 9B se basa en la arquitectura de Qwen 3 y adopta una estructura densa de decodificador de 36 capas. Fue entrenado en la supercomputadora europea Leonardo (CINECA) con 1.024 GPU utilizando aproximadamente 10 billones de tokens, empleando un tokenizador desarrollado internamente optimizado para idiomas europeos. También incluye mejoras técnicas que expanden la longitud de contexto inicial de 4K a 256k tokens.",
+  "sections.2.ko": "Los datos de entrenamiento incluyen 35 idiomas con énfasis en lenguas europeas, recopilados de múltiples fuentes públicas (DCLM, Nemotron-CC, FinePDFs, entre otras). La composición asigna el 80 por ciento de todos los datos a inglés, matemáticas y código, mientras que el 20 por ciento restante se distribuye entre otros idiomas, reflejando un sesgo conscientemente diseñado centrado en idiomas de alto recurso.",
+  "sections.3.ko": "En métricas de evaluación multilingüe (Belebele, Global MMLU, INCLUDE, entre otras), Prelude se clasificó consistentemente en el rango superior entre modelos abiertos de igual envergadura. También mantiene un nivel comparable con modelos completamente abiertos del mismo tamaño en puntos de referencia de inglés sin contaminación, e incluye resultados de evaluación detallada en alemán, noruego, finlandés y otros idiomas.",
+  "sections.4.ko": "Prelude es un modelo base que no ha pasado por ajuste de instrucciones ni filtrado de seguridad, realiza solo predicción simple del siguiente token y carece de comportamiento de rechazo o capacidades conversacionales. Por lo tanto, no debe implementarse como chatbot sin ajuste fino adicional ni utilizarse en toma de decisiones de alto riesgo. El conocimiento del modelo es válido solo hasta finales de 2025 y carece de acceso en tiempo real o capacidades de utilización de herramientas. Su propósito original es servir como base de investigación para personalización posterior, con una versión de ajuste de instrucciones programada para ser publicada por separado en los próximos días.",
+  "sections.5.ko": "Prelude ha sido diseñado para ser inmediatamente compatible con marcos populares de código abierto como Transformers, vLLM y SGLang, permitiendo a los desarrolladores utilizarlo sin dependencias adicionales. Todos los puntos de control base, preprocesamiento y posprocesamiento, registros de entrenamiento, panel de evaluación y visualizaciones de datos se han publicado para maximizar la transparencia y reproducibilidad.",
+  "sections.6.ko": "El consorcio OpenEuroLLM realizó este proyecto con financiación del Programa Europa Digital de la UE (número de concesión: 101195233). Esto refleja la determinación estratégica de que Europa lidere modelos abiertos independientes y autónomos, alejándose del desarrollo de IA centrado en empresas estadounidenses.",
+  "caveat": "Dado que la evaluación del rendimiento del modelo se basa únicamente en puntos de referencia y paneles del propio equipo de desarrollo, es necesario confirmar la competitividad real a través de verificación independiente de terceros.",
+  "title": "Prelude 9B, modelo europeo abierto"
+ }
+}

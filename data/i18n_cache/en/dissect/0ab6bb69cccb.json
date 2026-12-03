@@ -1,0 +1,29 @@
+{
+ "kind": "dissect",
+ "id": "0ab6bb69cccb",
+ "lang": "en",
+ "src_hash": "973aa73e3e60",
+ "model": "claude-haiku-4-5",
+ "at": "2026-12-04 08:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "sections.0.h": "10 Years of Post-Quantum Cryptography Leadership",
+  "sections.1.h": "Background of Accelerating Target by 2 Years",
+  "sections.2.h": "Phased Migration Strategy for Encryption and Authentication",
+  "sections.3.h": "Current Progress and Completion Checklist",
+  "sections.4.h": "2027 Merkle Tree Certificate Issuance Roadmap",
+  "sections.5.h": "Post-Quantum Migration Options Available to Customers",
+  "sections.6.h": "Organizational Implementation of Large-Scale System Migration",
+  "sections.7.h": "Continuing Commitment to Costless Protection",
+  "sections.0.ko": "Cloudflare has led the industry for 10 years in post-quantum cryptography, beginning development in 2016 to prepare for quantum computing threats, publishing open-source code in 2017, conducting TLS experiments with Google in 2017, offering optional features to customers in 2021, and providing free access to all customers in 2022. Currently, 73% of browser connections to Cloudflare are already protected with post-quantum cryptography. The company is also taking a leading role in industry migration through standardization of Merkle tree certificates and establishment of a post-quantum certification authority.",
+  "sections.1.ko": "Cloudflare originally planned full post-quantum migration by 2029 but has accelerated the target to 2027—two years earlier—in response to recent accelerated AI research developments and a joint statement from the U.S. National Security Agency, Department of Homeland Security, and Cybersecurity and Infrastructure Security Agency. The U.S. government statement pointed out that the security of current encryption is at risk and urged emergency replacement of classical cryptographic systems such as RSA and elliptic curve cryptography.",
+  "sections.2.ko": "Cloudflare prioritized upgrading encryption (protecting sent content) because there is a risk that encrypted traffic recorded today could be decrypted in the future. Authentication (verifying conversation partners) could proceed later since future compromise does not expose past conversations. However, considering accelerated AI research and the time required for large-scale migration, the company determined that authentication work must also be accelerated simultaneously.",
+  "sections.3.ko": "TLS post-quantum migration began in 2019, and Web PKI redesign commenced in 2022. Currently, 73% of human connections use post-quantum encryption but still pass through classical certificates. All critical systems at Cloudflare—its internal certification authority, JWT tokens, SSH, and others—already support post-quantum cryptography, and major vendors are also planning to mandate post-quantum use.",
+  "sections.4.ko": "Cloudflare plans to begin issuing its first Merkle tree certificates (MTC) in early 2027, enabling large-scale post-quantum migration based on Web PKI. The company completed a successful pilot with Chrome this year and accelerated internal timelines to complete technical and compliance preparations early. Traffic for hostnames proxied through Cloudflare will be protected with post-quantum certificates.",
+  "sections.5.ko": "Cloudflare acts as a protection layer regardless of whether users have completed their own migration. Connections between visitors and Cloudflare have been post-quantum encrypted by default since 2022, and connections between Cloudflare and origin servers also support post-quantum cryptography. Origin servers not yet prepared can be protected with post-quantum encryption through Cloudflare tunnels. Post-quantum options are also being added for SSH access used in enterprise networking and infrastructure management.",
+  "sections.6.ko": "Company-wide upgrade to post-quantum encryption is of such scale and complexity that it will be carried out both systematically and urgently. As in past major incident responses, all teams across the company will participate in this project to ensure thorough upgrade of all systems.",
+  "sections.7.ko": "Cloudflare has provided post-quantum encryption at no additional cost since 2016 and will maintain this commitment. Post-quantum encryption is already widely deployed across the network, quantum-resistant application of certificates and tokens is actively underway, and with the launch of a post-quantum certification authority in early next year, all users will benefit from the latest security standards.",
+  "caveat": "This roadmap represents Cloudflare's own plans and may be affected by external variables including industry-wide standards adoption, regulatory changes, and actual timing of quantum computing threats."
+ }
+}

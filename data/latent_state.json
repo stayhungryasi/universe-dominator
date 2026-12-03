@@ -1,7 +1,7 @@
 {
  "_설명": "잠재지배자 명단 관성 상태 — generate_candidates.py 가 full 마다 쓴다. base 는 같은 날 재실행의 출발점, transitions 는 확정 전이(주간 이력이 읽는다).",
  "version": 1,
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "members": {
   "DELL": {
    "name": "Dell",
@@ -9,7 +9,7 @@
    "streak_in": 3,
    "streak_out": 0,
    "carried_days": 0,
-   "rank": 75
+   "rank": 73
   },
   "2454.TW": {
    "name": "MediaTek",
@@ -17,7 +17,7 @@
    "streak_in": 3,
    "streak_out": 0,
    "carried_days": 0,
-   "rank": 93
+   "rank": 92
   },
   "STX": {
    "name": "Seagate Technology",
@@ -25,7 +25,7 @@
    "streak_in": 3,
    "streak_out": 0,
    "carried_days": 0,
-   "rank": 162
+   "rank": 159
   },
   "000660.KS": {
    "name": "SK Hynix",
@@ -41,7 +41,7 @@
    "streak_in": 3,
    "streak_out": 0,
    "carried_days": 0,
-   "rank": 45
+   "rank": 38
   },
   "CRWD": {
    "name": "CrowdStrike",
@@ -49,10 +49,23 @@
    "streak_in": 3,
    "streak_out": 0,
    "carried_days": 0,
-   "rank": 68
+   "rank": 52
   }
  },
- "candidates": {},
+ "candidates": {
+  "NET": {
+   "streak_in": 1,
+   "swap_streak": 0,
+   "name": "Cloudflare",
+   "rank": 156
+  },
+  "FTNT": {
+   "streak_in": 1,
+   "swap_streak": 0,
+   "name": "Fortinet",
+   "rank": 190
+  }
+ },
  "transitions": [
   {
    "date": "2026-10-05",
@@ -333,7 +346,7 @@
     "streak_in": 3,
     "streak_out": 0,
     "carried_days": 0,
-    "rank": 96
+    "rank": 93
    },
    "STX": {
     "name": "Seagate Technology",
@@ -341,7 +354,7 @@
     "streak_in": 3,
     "streak_out": 0,
     "carried_days": 0,
-    "rank": 154
+    "rank": 162
    },
    "000660.KS": {
     "name": "SK Hynix",
@@ -357,19 +370,20 @@
     "streak_in": 3,
     "streak_out": 0,
     "carried_days": 0,
-    "rank": 46
+    "rank": 45
+   },
+   "CRWD": {
+    "name": "CrowdStrike",
+    "joined": "2026-12-03",
+    "streak_in": 3,
+    "streak_out": 0,
+    "carried_days": 0,
+    "rank": 68
    }
   },
-  "candidates": {
-   "CRWD": {
-    "streak_in": 2,
-    "swap_streak": 0,
-    "name": "CrowdStrike",
-    "rank": 71
-   }
-  }
+  "candidates": {}
  },
- "generated_at": "2026-12-03T18:16:55.127133+09:00",
+ "generated_at": "2026-12-04T08:16:57.473322+09:00",
  "limits": {
   "in": 3,
   "out": 5,
