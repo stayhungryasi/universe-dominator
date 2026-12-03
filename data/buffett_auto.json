@@ -1,6 +1,6 @@
 {
- "generated_label": "2026-12-03 12:28",
- "generated_at": "2026-12-03T12:28:28.901880+09:00",
+ "generated_label": "2026-12-03 18:27",
+ "generated_at": "2026-12-03T18:27:19.677410+09:00",
  "items": {
   "NVDA": {
    "as_of": "2026-12-03",
@@ -371,7 +371,7 @@
    "period": null,
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
-    "value": 15.98
+    "value": 15.43
    },
    "eps_status": null,
    "roe_tangible": 0.3627,
@@ -481,7 +481,7 @@
    "period": null,
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
-    "value": 0.24
+    "value": 0.23
    },
    "eps_status": null,
    "roe_tangible": -0.0238,
@@ -516,7 +516,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 1.88
+    "value": 1.86
    },
    "eps_status": null,
    "roe_tangible": 0.3005,
@@ -530,7 +530,12 @@
     "asof": "2026-09-30",
     "source": "yfinance 대차대조표·손익계산서"
    },
-   "owner_earnings": null,
+   "owner_earnings": {
+    "ai_view": {
+     "display": "C",
+     "reason": "유가 사이클 종속성으로 인한 현금흐름 예측 불가능성"
+    }
+   },
    "conversion": null,
    "conversion_status": {
     "state": "foreign"
@@ -542,7 +547,31 @@
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "GAAP 미조정 (해외 공시 — 투자손익 조정 없음)",
    "source": "yfinance TTM 희석 EPS",
-   "confidence": "중"
+   "confidence": "하",
+   "franchise": {
+    "need": "○",
+    "no_substitute": "○",
+    "no_price_reg": "△"
+   },
+   "risk5": {
+    "business_certainty": "✕",
+    "mgmt_ability": "○",
+    "price": "✕"
+   },
+   "capalloc": {
+    "cash_positive": 1,
+    "buyback": 1,
+    "debt_discipline": 1,
+    "score": 3,
+    "period": "2026H2"
+   },
+   "notes": "기록적 수익 대비 현금흐름 위기 신호; 후티 공격 등 지정학적 위험 상존",
+   "_evidence": {
+    "franchise": "Higher oil prices boost Saudi Aramco profits; 에너지 필수재 지위",
+    "risk5": "Aramco's Record Profits Hide a Growing Cash Flow Crisis; Houthi attacks threat to supply",
+    "capalloc": "Aramco profits jump 35%; 배당금 지급 및 자사주 매입 지속",
+    "owner_earnings": "유가 사이클이 쿠폰을 결정하는 구조적 한계로 현금흐름 가시성 부족"
+   }
   },
   "META": {
    "as_of": "2026-12-03",
@@ -927,11 +956,7 @@
      }
     },
     "display": null,
-    "display_reason": "자동 — 캐펙스 전액 기준 산출 불가",
-    "ai_view": {
-     "display": "B",
-     "reason": "Q3 수익이 애널리스트 추정을 하회했으나 사이클적 특성상 정상 범위 내 변동"
-    }
+    "display_reason": "자동 — 캐펙스 전액 기준 산출 불가"
    },
    "conversion": null,
    "conversion_status": {
@@ -949,7 +974,7 @@
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss (투자손익·비영업 태그 없음 — 무조정) / us-gaap_NetIncomeLoss (투자손익·비영업 태그 없음 — 무조정) (FY−Q1~Q3) ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 44건",
-   "confidence": "하",
+   "confidence": "중",
    "ttm_window": [
     {
      "period": "2026Q2",
@@ -967,33 +992,7 @@
      "period": "2025Q3",
      "end": "2025-09-30"
     }
-   ],
-   "franchise": {
-    "need": "○",
-    "no_substitute": "○",
-    "no_price_reg": "△"
-   },
-   "risk5": {
-    "business_certainty": "△",
-    "mgmt_ability": "○",
-    "mgmt_fidelity": "○",
-    "price": "△",
-    "tax_inflation": "△"
-   },
-   "capalloc": {
-    "cash_positive": 1,
-    "buyback": 1,
-    "debt_discipline": 1,
-    "score": 3,
-    "period": "2026H1"
-   },
-   "notes": "Jamie Dimon의 '수면 아래서 경제력이 변화' 경고는 사이클 기업의 가시성 제약을 반영; 멀티플 할인 적절함",
-   "_evidence": {
-    "franchise": "금융 시스템의 필수 중개기관으로 대체 불가능한 지위 유지",
-    "risk5": "Q3 실적 미스 및 Dimon의 경제 불확실성 경고로 단기 비즈니스 확실성 훼손; 경영진 역량·신뢰도는 업계 최고 수준",
-    "capalloc": "현금 창출 능력 증명, 자사주 매입 지속, 부채 관리 규율 있음",
-    "owner_earnings": "Q3 earnings lag estimates는 사이클적 압력을 시사하나, 멀티플 할인 적용 시 공정 가치 근처로 평가됨"
-   }
+   ]
   },
   "WMT": {
    "as_of": "2026-12-03",
@@ -1183,7 +1182,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 41.35
+    "value": 40.64
    },
    "eps_status": null,
    "roe_tangible": 0.7976,
@@ -1516,7 +1515,7 @@
    "period": null,
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
-    "value": 0.87
+    "value": 0.92
    },
    "eps_status": null,
    "roe_tangible": 0.1339,
@@ -1775,7 +1774,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 64.77
+    "value": 62.2
    },
    "eps_status": null,
    "roe_tangible": 0.2731,
@@ -1858,7 +1857,7 @@
    "g_forward_source": null,
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − (us-gaap_UnrealizedGainLossOnInvestments)×0.79 / us-gaap_NetIncomeLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 / us-gaap_NetIncomeLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 (FY−Q1~Q3) ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 23건",
-   "confidence": "하",
+   "confidence": "중",
    "ttm_window": [
     {
      "period": "2027Q3",
@@ -1878,27 +1877,7 @@
     }
    ],
    "g_forward_status": "전망치 이상(76%) — 취재 필요",
-   "notes": "커스텀 실리콘 수주 모델의 고객 집중 리스크(Google 등)와 $115B 규모 대형 M&A 추진으로 경영 복잡성 급증",
-   "franchise": {
-    "need": "○",
-    "no_substitute": "△",
-    "no_price_reg": "✕"
-   },
-   "risk5": {
-    "business_certainty": "△",
-    "mgmt_ability": "○",
-    "price": "✕"
-   },
-   "capalloc": {
-    "cash_positive": 1,
-    "score": 1,
-    "period": "2026H1"
-   },
-   "_evidence": {
-    "franchise": "Strong Data-Center Demand, 고객군 의존 현황",
-    "risk5": "Lumentum deal clouds over upbeat earnings / Q3 results as Lumentum deal concerns worry investors",
-    "capalloc": "Revenue $3.16B beats estimate, margins climb / 대규모 인수 계획 중"
-   }
+   "notes": "전망치 이상(76%) — 취재 필요"
   },
   "285A.T": {
    "as_of": "2026-12-03",
@@ -1940,7 +1919,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 179.27
+    "value": 178.17
    },
    "eps_status": null,
    "roe_tangible": 0.3295,
@@ -1975,7 +1954,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 787.92
+    "value": 787.93
    },
    "eps_status": null,
    "roe_tangible": 0.5398,
@@ -2099,5 +2078,5 @@
    ]
   }
  ],
- "scout_label": "2026-12-03 12:29"
+ "scout_label": "2026-12-03 18:28"
 }
