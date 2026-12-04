@@ -3,6 +3,7 @@
   "0001213900-26-120715",
   "0001426012-26-000007",
   "0001628280-26-071689",
+  "0001628280-26-077444",
   "0f867f0c-5422-4d44-93b8-d7faaae7019b",
   "ir:https://ir.spacex.com/updates/releases-details/2026/SpaceX-Thanks-Don-Harrison-for-His-Service-on-the-Board--2026-Si4CNaX_y_/default.aspx",
   "ir:https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx",
@@ -21,11 +22,6 @@
  },
  "heartbeat_date": "2026-12-04",
  "dm_log": [
-  {
-   "at": "2026-11-19T08:00+09:00",
-   "ok": true,
-   "head": "🫀 SpaceX 관제 일일 점검 — 11/19(목)"
-  },
   {
    "at": "2026-11-20T08:00+09:00",
    "ok": true,
@@ -120,6 +116,11 @@
    "at": "2026-12-04T08:01+09:00",
    "ok": true,
    "head": "🫀 SpaceX 관제 일일 점검 — 12/4(금)"
+  },
+  {
+   "at": "2026-12-05T06:15+09:00",
+   "ok": true,
+   "head": "🛰 SpaceX 감시 — 엔진 깨움 1건(긴급 0 · 중요 1) · 기록 0건"
   }
  ],
  "due": [
@@ -304,6 +305,17 @@
    "reason": "예상일 도래",
    "expected": "2026-12-01(KST — 월간 확인점: 두 순회법원 접수·사건번호·이송·가처분) → 2027-02(추정: 4Q26 10-K 주석)",
    "detected_at": "2026-12-01"
+  },
+  {
+   "key": "major:0001628280-26-077444",
+   "trigger_id": null,
+   "name": "수시공시 — 직접 금융채무 발생",
+   "reason": "중요 사건",
+   "event": "수시공시 — 직접 금융채무 발생",
+   "event_date": "2026-12-04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm",
+   "detected_at": "2026-12-05",
+   "grade": "major"
   }
  ],
  "dispatches": [
@@ -420,9 +432,33 @@
    "reason": "트리거·중요 사건 13건",
    "urls": [],
    "http": 204
+  },
+  {
+   "key": "q:2026-12-05:0615:1",
+   "run_id": "47426770837",
+   "queued_at": "2026-12-05T06:15+09:00",
+   "state": "sent",
+   "trigger_id": "",
+   "name": "수시공시 — 직접 금융채무 발생",
+   "reason": "트리거·중요 사건 1건",
+   "urls": [
+    "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm"
+   ],
+   "http": 204
   }
  ],
  "events": [
+  {
+   "date": "2026-12-04",
+   "form": "8-K",
+   "items": "2.03",
+   "title": "수시공시 — 직접 금융채무 발생",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm",
+   "accn": "0001628280-26-077444",
+   "source": "SEC EDGAR",
+   "kind": "financing",
+   "grade": "major"
+  },
   {
    "id": "ir:https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Participate-in-the-Wells-Fargo-10th-Annual-TMT-Summit-2026-JNMqCcn2KT/default.aspx",
    "date": "2026-12-03",
