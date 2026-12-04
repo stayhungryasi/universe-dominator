@@ -4,11 +4,11 @@
  "lang": "en",
  "src_hash": "0ae340c73f09",
  "model": "claude-sonnet-5-5",
- "at": "2026-11-23 12:41",
+ "at": "2026-12-04 12:40",
  "attempts": 2,
- "status": "failed",
- "fields": {},
- "reasons": [
-  "[md] 숫자: 원문에 없는 숫자 1,845B, 1,794B, 1,303B, 1,377B"
- ]
+ "status": "ok",
+ "fields": {
+  "title": "3. Probability, Milestones, Value — No Change, Only Prices Updated",
+  "md": "\n- **Probability**: Bull 25 / Base 50 / Bear 25 — **no change**. R1 exhausted · R2–R6 conditions not met. No adjustments outside the rules (source: `state.probability_adjustment_rules` · `prompts/monthly_run.md` item 2).\n- **Milestones**: no change in the 29 judgments (in progress 23 · undecided 5 · missed 1). A-2028-1 and D-2027-1 are recorded as background only. A line for this round was added to `status_history` for all of them (source: `state.scorecard` · `state.milestones`).\n- **Fair value**: $32 · band $32–$121 · center $66 — **not recalculated** (event mode). Only price-dependent arithmetic values were updated: market cap **$1,845 (in billions)** (formula: 135.84 × 13.581 billion shares = 1,844.8 — matches the SPCX market cap of 1,845.0 in `data/latest.json`), EV $1,794 (in billions) (formula: 1,845 − net cash 51), versus band center **−51%** (formula: 66 ÷ 135.84 − 1 = −0.514), AI intrinsic value **$1,303 (in billions)** (formula: 1,845 − Connectivity 350 − Space 141 − net cash 51; −5.4% versus the previous $1,377 (in billions)), annualized AI revenue multiple 43 (formula: 1,303 ÷ 30.24) · contracted ARR multiple 50 (formula: 1,303 ÷ 26) · annualized adjusted EBITDA multiple 66 (formula: 1,303 ÷ 19.81) (source: `state.valuation` · [stockanalysis](https://stockanalysis.com/stocks/spcx/history/), accessed 2026-11-05 · [10-Q cover share count](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm) · `data/latest.json`).\n- **Risk-free rate memo**: US 10-year yield **4.95%** (2026-11-03, FRED, `data/latest.json meta.macro.ust10`) — up 4bp from the previous round's memo of 4.91% (11/2), and down 4bp from the November issue input of 4.99% (10/27). Recalculating the discount rate is left to the monthly round (source: `data/latest.json` · [FRED DGS10](https://fred.stlouisfed.org/series/DGS10)).\n- **Price reaction**: 11/4 −3.87% (intraday two-month-plus low, StockTwits) — the Qualcomm announcement (08:30 ET), the syndication report (afternoon), the day after the US midterm elections, and Qualcomm's earnings date all coincided, so they cannot be separated. No cause is attributed. **Data correction record**: the same site's 11/3 volume had changed from the 73,291,157 shares seen in the previous round to 73,241,993 shares (−0.07%, a retroactive revision on the source's side — the same happened for 11/2). The previous round's figures are kept as the values at the time of retrieval (source: [stockanalysis](https://stockanalysis.com/stocks/spcx/history/), accessed 2026-11-05 · `reports/2026-11-04-event.md` section 2).\n\n---\n"
+ }
 }

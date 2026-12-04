@@ -1,6 +1,6 @@
 {
- "generated_label": "2026-12-04 08:29",
- "generated_at": "2026-12-04T08:29:16.508432+09:00",
+ "generated_label": "2026-12-04 12:27",
+ "generated_at": "2026-12-04T12:27:32.119503+09:00",
  "items": {
   "NVDA": {
    "as_of": "2026-12-04",
@@ -183,7 +183,11 @@
     },
     "fcf_ttm": 53273000000.0,
     "display": "C",
-    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정"
+    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
+    "ai_view": {
+     "display": "B",
+     "reason": ""
+    }
    },
    "conversion": {
     "value": 0.1527,
@@ -203,7 +207,7 @@
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − (us-gaap_DebtAndEquitySecuritiesGainLoss)×0.79 / us-gaap_NetIncomeLoss − (us-gaap_DebtAndEquitySecuritiesGainLoss)×0.79 (FY−Q1~Q3) ÷ us-gaap_EarningsPerShareDiluted 역산 · GOOGL 조회",
    "source": "Finnhub financials-reported · 분기 33건 · GOOGL 조회",
-   "confidence": "중",
+   "confidence": "하",
    "ttm_window": [
     {
      "period": "2026Q2",
@@ -221,7 +225,31 @@
      "period": "2025Q3",
      "end": "2025-09-30"
     }
-   ]
+   ],
+   "franchise": {
+    "need": "○",
+    "no_substitute": "○",
+    "no_price_reg": "△"
+   },
+   "risk5": {
+    "business_certainty": "△",
+    "mgmt_ability": "○",
+    "price": "✕"
+   },
+   "capalloc": {
+    "cash_positive": 1,
+    "buyback": 1,
+    "debt_discipline": 1,
+    "score": 3,
+    "period": "2026H2"
+   },
+   "notes": "검색 해자는 견고하나 2027년 대폭 자본지출 증가 공시로 수익성 불확실성 증대; 반독점 리스크는 검증 가능한 범주로 상승.",
+   "_evidence": {
+    "franchise": "Search moat remains substitute-free; Cloud record growth validates TPU stack durability.",
+    "risk5": "Alphabet holds 2026 capex unchanged, expects significant increase in 2027; antitrust concerns remain material regulatory overhang.",
+    "capalloc": "Stock buyback demonstrated; Canadian bond offering indicates debt discipline; cash generation positive despite capex guidance.",
+    "owner_earnings": "Record Cloud Growth but earnings miss Wall Street estimates signals margin pressure from capex cycle ahead."
+   }
   },
   "MSFT": {
    "as_of": "2026-12-04",
@@ -371,7 +399,7 @@
    "period": null,
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
-    "value": 15.43
+    "value": 15.66
    },
    "eps_status": null,
    "roe_tangible": 0.3627,
@@ -532,8 +560,8 @@
    },
    "owner_earnings": {
     "ai_view": {
-     "display": "B",
-     "reason": "유가 사이클 종속성으로 인한 이익 예측 불확실성"
+     "display": "C",
+     "reason": "유가 사이클 종속성으로 인한 순이익 예측 불가능성"
     }
    },
    "conversion": null,
@@ -554,7 +582,7 @@
     "no_price_reg": "✕"
    },
    "risk5": {
-    "business_certainty": "△",
+    "business_certainty": "✕",
     "mgmt_ability": "○",
     "price": "✕",
     "tax_inflation": "△"
@@ -564,14 +592,14 @@
     "buyback": 1,
     "debt_discipline": 1,
     "score": 3,
-    "period": "2026H1"
+    "period": "2026H2"
    },
-   "notes": "Houthi 공격으로 공급 차질에도 불구하고 현금창출 강건함, 그러나 지정학적 리스크와 에너지 전환 구조적 헤드윈드 상존",
+   "notes": "지정학적 리스크(후티 공격)와 유가 변동성이 핵심 위협; 에너지 안보 가치는 존재하나 투자자 수익률 확정성 부족",
    "_evidence": {
-    "franchise": "Oil industry with no substitutes in energy infrastructure; price regulation via global commodity markets",
-    "risk5": "Supply disruption from Houthi attacks on refineries; profit volatility tied to Brent oil prices; geopolitical uncertainty in Red Sea operations; energy transition secular headwinds",
-    "capalloc": "Aramco posts first buyback; strong cash flow generation across quarters despite disruptions",
-    "owner_earnings": "Profit swings from 9% rise to 35% jump tied to oil price movements and geopolitical events rather than operational efficiency"
+    "franchise": "Higher oil prices boost Saudi Aramco profits despite disruption from attacks",
+    "risk5": "IMF warns attacks on Saudi Arabia could hurt global economy after strike on Aramco headquarters; 유가 사이클이 쿠폰을 결정",
+    "capalloc": "Saudi Aramco Profit Rises 9% as War Drives Oil Prices Higher; Saudi Aramco profits jump 35% despite attacks on oil facilities",
+    "owner_earnings": "유가 사이클 종속 구조로 인한 현금흐름 예측 불가능"
    }
   },
   "META": {
@@ -791,7 +819,7 @@
     "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
     "ai_view": {
      "display": "C",
-     "reason": "사이클 정점에서의 높은 현금흐름 수익률은 지속성 보장 없음"
+     "reason": "사이클 정점에서의 수익성이 지속 불가능하며 순환적 과잉공급 위험 내재"
     }
    },
    "conversion": {
@@ -832,7 +860,7 @@
     }
    ],
    "g_forward_status": "전망치 이상(64%) — 취재 필요",
-   "notes": "메모리 반도체의 순수 사이클 사업 특성상 현재의 저밸류에이션과 강한 가이던스는 과잉 공급 리스크와 상충",
+   "notes": "메모리 반도체의 본질적 과잉공급 사이클 속에서 AI 슈퍼사이클 대사에 의존한 평가 확대 국면",
    "franchise": {
     "need": "○",
     "no_substitute": "△",
@@ -848,13 +876,13 @@
     "buyback": 1,
     "debt_discipline": 0,
     "score": 2,
-    "period": "2025H2"
+    "period": "2026H1"
    },
    "_evidence": {
-    "franchise": "Data center revenue jumps 11-fold, AI opportunity positioned as one of biggest in revolution",
-    "risk5": "Micron Just Had Its Worst November Since 2008 / Sell Micron's Rebound Near $780—Oversupply Fears Return",
-    "capalloc": "$35 Billion Buyback / 17% Cash Flow Yield, Earnings Up Next",
-    "owner_earnings": "Micron Looks Cheap at 5 Times Forward Earnings. Can Its Profit Boom Last? / Peak Cycle or Permanent Shift?"
+    "franchise": "메모리는 필수이나 기술 진입장벽 약화; 삼성·SK하이닉스·인텔 경합",
+    "risk5": "데이터센터 수익 11배 증가로 사이클 정점 의심; 과잉공급 우려 재등장 헤드라인 존재; 24% 낙폭 후 고평가 반복",
+    "capalloc": "17% 현금흐름 수익률과 $35B 대규모 증설 계획; 매년 '월세 올리려면 증축' 필수 구조",
+    "owner_earnings": "Forward P/E 4~5배 저평가로 보이나 사이클성으로 인해 정상화 수익 추정 불확실; 엑시트 경고('$780 근처서 반등 판매') 병행"
    }
   },
   "BRK-B": {
@@ -870,12 +898,7 @@
     "kind": "xbrl",
     "status": "income_missing"
    },
-   "owner_earnings": {
-    "ai_view": {
-     "display": "A",
-     "reason": ""
-    }
-   },
+   "owner_earnings": null,
    "conversion": null,
    "conversion_status": {
     "state": "float_skip"
@@ -887,34 +910,7 @@
    "g_forward_source": null,
    "method": "플로트형 — 투자평가손익 지배, 자동 조정 생략(사람 취재 전용)",
    "source": null,
-   "confidence": "하",
-   "franchise": {
-    "need": "○",
-    "no_substitute": "○",
-    "no_price_reg": "○"
-   },
-   "risk5": {
-    "business_certainty": "○",
-    "mgmt_ability": "○",
-    "mgmt_fidelity": "△",
-    "price": "△",
-    "tax_inflation": "○"
-   },
-   "capalloc": {
-    "cash_positive": 1,
-    "buyback": 1,
-    "no_dilution": 1,
-    "debt_discipline": 1,
-    "score": 4,
-    "period": "2024H2"
-   },
-   "notes": "플로트 복리 엔진 가동 중, 경영 공백 이후 주가 반등 추세이나 현금 활용 방향성이 주목 대상.",
-   "_evidence": {
-    "franchise": "Berkshire Hathaway remains a high-quality, cash-generating business; 보험 플로트를 통한 대체 불가능한 자본 조달 구조",
-    "risk5": "UBS의 고품질 평가 지속; 다만 경영진 세대교체 완료 후 의사결정 패턴 모니터링 필요",
-    "capalloc": "Berkshire Hathaway Keeps Cash Deployment in Focus; Cash Pile Could Be Its Biggest Advantage in a Downturn",
-    "owner_earnings": "Operating Earnings Strength 보도; 플로트 기반 미실현 이득 미포함 순수 영업이익 증대 추이"
-   }
+   "confidence": null
   },
   "LLY": {
    "as_of": "2026-12-04",
@@ -1016,11 +1012,7 @@
      }
     },
     "display": null,
-    "display_reason": "자동 — 캐펙스 전액 기준 산출 불가",
-    "ai_view": {
-     "display": "B",
-     "reason": ""
-    }
+    "display_reason": "자동 — 캐펙스 전액 기준 산출 불가"
    },
    "conversion": null,
    "conversion_status": {
@@ -1038,7 +1030,7 @@
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss (투자손익·비영업 태그 없음 — 무조정) / us-gaap_NetIncomeLoss (투자손익·비영업 태그 없음 — 무조정) (FY−Q1~Q3) ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 44건",
-   "confidence": "하",
+   "confidence": "중",
    "ttm_window": [
     {
      "period": "2026Q2",
@@ -1056,34 +1048,7 @@
      "period": "2025Q3",
      "end": "2025-09-30"
     }
-   ],
-   "franchise": {
-    "need": "○",
-    "no_substitute": "○",
-    "no_price_reg": "△"
-   },
-   "risk5": {
-    "business_certainty": "△",
-    "mgmt_ability": "○",
-    "mgmt_fidelity": "○",
-    "price": "△",
-    "tax_inflation": "△"
-   },
-   "capalloc": {
-    "cash_positive": 1,
-    "buyback": 1,
-    "no_dilution": 1,
-    "debt_discipline": 1,
-    "score": 4,
-    "period": "2026H1"
-   },
-   "notes": "시클리컬 금융업 특성상 사이클 위치와 규제 환경의 영향을 정확히 파악해야 하며, 현재 멀티플 프리미엄은 완전히 정당화되지 않음.",
-   "_evidence": {
-    "franchise": "Wall Street 거래는 대체 불가능하며 규제 진입장벽이 높음; 다만 금리 사이클과 거래량 변동성에 노출.",
-    "risk5": "Dimon이 '점점 복잡해지는 경제 위험'을 언급했고 Q3에서 추정치 미달 보고; 멀티플 프리미엄이 존재하면서도 earnings 성장 확실성 약화.",
-    "capalloc": "$50 billion 자사주 매입과 배당 인상 선언으로 주주 환원 적극적; 현금 흐름 긍정적 유지.",
-    "owner_earnings": "상단 추정치 초과 분기도 있으나 Q3 미달과 사이클 불확실성으로 인해 중간 신뢰도 평가."
-   }
+   ]
   },
   "WMT": {
    "as_of": "2026-12-04",
@@ -1670,7 +1635,7 @@
     "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
     "ai_view": {
      "display": "C",
-     "reason": ""
+     "reason": "낸드 플래시 메모리 순수 사이클의 예측 불가능성으로 인한 수익 변동성 극대"
     }
    },
    "conversion": {
@@ -1711,14 +1676,15 @@
     }
    ],
    "g_forward_status": "전망치 이상(100%) — 취재 필요",
-   "notes": "낸드플래시 순수사이클 특성상 예측 불가능성 극대; 주가 변동성(40% 하락→179% 상승→급락) 과다; 대규모 자사주매입($15.5B)은 현금 활용이나 사이클 리스크 상쇄 불가.",
+   "notes": "강력한 자본배분(연 15.5B 규모 자사주 매입)에도 불구하고 사이클 하강국면의 불확실성이 본질적 가치 평가를 가로막음",
    "franchise": {
-    "need": "△",
+    "need": "○",
     "no_substitute": "△",
     "no_price_reg": "✕"
    },
    "risk5": {
     "business_certainty": "✕",
+    "mgmt_ability": "○",
     "price": "△"
    },
    "capalloc": {
@@ -1729,10 +1695,10 @@
     "period": "2026H1"
    },
    "_evidence": {
-    "franchise": "NAND 순수 사이클로 메모리 중 예측 가능성 최하단; 'NAND Apocalypse' 언급으로 수요 변동성 극심",
-    "risk5": "Earnings 후 40% 급락, 그 후 23.6% 상승 등 주가 변동성 극심; 사이클 사업 특성상 사업 확실성 낮음",
-    "capalloc": "SanDisk's 2027 Setup: Why a $15.5B Buyback; Jim Cramer Highlights Sandisk's Massive Buybacks; 8 For 1 Stock Split 시행",
-    "owner_earnings": "Earnings Call 존재하나 사이클 사업 특성상 지속성 평가 불가능"
+    "franchise": "NAND 메모리는 필수 기술이나 가격 규제 가능성 높음(CEO의 현물가격 하락 언급, 'NAND apocalypse' 표현)",
+    "risk5": "Sandisk's CEO Says Investors Are Reading Too Much Into Falling Flash Memory Spot Prices; Sandisk: Prepare For Another Jaw-Dropping Blowout",
+    "capalloc": "SanDisk's 2027 Setup: Why a $15.5B Buyback Could Send This $90 Stock Past $200; Jim Cramer Highlights Sandisk's (SNDK) Massive Buybacks After Stock Surge",
+    "owner_earnings": "NAND 순수 사이클 — 메모리 중 예측 가능성 최하단; 40% 하락 후 179% 상승의 극단적 변동성"
    }
   },
   "STX": {
@@ -2195,5 +2161,5 @@
    ]
   }
  ],
- "scout_label": "2026-12-04 08:30"
+ "scout_label": "2026-12-04 12:28"
 }
