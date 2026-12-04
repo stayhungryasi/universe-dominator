@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-05-event-s3",
+ "lang": "es",
+ "src_hash": "7e852ee78e70",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-05 08:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "2. El tamaño de los números — comparación con las finanzas actuales",
+  "md": "\n| Comparación | Valor | Fuente |\n|---|---|---|\n| Coste financiero vs anuncio de precio de Apollo (20/11) | unos 43.600 millones de $ vs unos 44.000 millones de $ | 8-K 4/12 · [Apollo IR 20/11](https://ir.apollo.com/news-events/press-releases/detail/662/apollo-and-goldman-sachs-announce-pricing-of-44-billion) |\n| Tipo del arrendamiento vs ponderación de bonos del arrendador (fórmula de la ronda del 21/11) | 8,28 % vs unos 8,19 % → diferencia de unos 0,09 pp | Fórmula 8,28 − 8,19 |\n| Tipo del arrendamiento vs tasa de descuento mensual | 8,28 % vs 12,69 % → brecha de 4,41 pp | Fórmula 12,69 − 8,28 |\n| Pago anticipado máximo vs liquidez (30/9) | unos 7.700 millones de $ vs 89.860 millones de $ → aprox. 8,6 % | Fórmula 7,7 ÷ 89,855 · 8-K del 3T26 |\n| Alquiler del primer año con inicio total (límite superior estimado) | principal 43,6 ÷ 19 × 4 = 9,18 + intereses 43,6 × 8,28 % = 3,61 → unos 12.800 millones de $ | Estimación: supone que todos los tramos comienzan el mismo día |\n| Límite del alquiler del primer año vs ingresos anualizados del 3T26 (58.300 millones de $) | 12,8 ÷ 58,3 = aprox. 22 % | Fórmula · `state.scenarios.baseline` |\n| Límite de intereses vs gasto por intereses anualizado del 3T26 | 3,61 vs 0,675 × 4 = 2,70 | Fórmula · 8-K del 3T26 |\n\n- **Lectura**: el pago anticipado y los intereses son la parte que exige efectivo real. Los tramos se entregan por separado, así que el alquiler real del primer año es menor que el límite anterior. El 8-K no indica el momento de entrega, y la carta de compromiso decía primer semestre de 2027. Por eso no entra en las finanzas del ejercicio 2026 (fuente: tabla anterior · 8-K 2026-10-26).\n- **Límite de la comparación de tasas**: el 12,69 % es una tasa de descuento del capital propio, y el 8,28 % es un tipo de arrendamiento con los equipos como garantía. No son la misma magnitud, por lo que la brecha no se traslada directamente a la tasa de descuento. El nuevo cálculo corresponde a la ronda mensual (fuente: `state.valuation.discount_rate_basis`).\n\n---\n"
+ }
+}

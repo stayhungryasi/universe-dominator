@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-05-event-s6",
+ "lang": "es",
+ "src_hash": "389985f843b7",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-05 08:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "5. Revisión del método de previsión de disparadores",
+  "md": "\n| Objeto | Previsto | Real | Corrección | Fuente |\n|---|---|---|---|---|\n| Fecha de T5 | 2027-01-07 («cierre antes de fin de año» + 4 días hábiles del 8-K + 1 día KST) | Firmado el 1/12 · presentado el 4/12 | Se leyó «antes de fin de año» como fin de año. Si se confirma la fijación de precio de la financiación del arrendador, el punto de verificación del cierre se adelanta a «fijación de precio + 2 semanas» (esta vez, 11 días) | `state.triggers_next_12m[T5].prev_2026_12_05` |\n| Apartado de T5 | Item 1.01 (contrato relevante) | Solo Item 2.03 | Como en la casilla de verificación se anotaron ambos apartados, el dictamen no fue erróneo | Ídem |\n| Siguiente de T5 | — | Lo restante es la nota de arrendamiento del 10-K y el inicio de los tramos | La fecha prevista se fija a principios de 2027-02 (estimación) | Ídem |\n| Capa de medición | La detección de financiación es de nivel «importante» | Detectó el 2.03 y activó el motor antes que la fecha | Nada que corregir | Motivo de inyección del flujo de trabajo |\n\n- **Cálculo del plazo**: el 1/12 es martes. El plazo de 4 días hábiles vence el 7/12, y la presentación del 4/12 fue el tercer día hábil (fuente: fórmula — 2/12·3/12·4/12·7/12).\n\n---\n"
+ }
+}

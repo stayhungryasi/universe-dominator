@@ -2,17 +2,17 @@
  "kind": "probe_trig",
  "id": "T5",
  "lang": "es",
- "src_hash": "2cb830e655e2",
+ "src_hash": "99530513dc07",
  "model": "claude-haiku-4-5",
- "at": "2026-12-02 18:43",
+ "at": "2026-12-05 08:42",
  "attempts": 1,
  "status": "ok",
  "fields": {
-  "name": "Arrendamiento financiero GPU Master de 40.000 millones de dólares — Formalización 8-K y tasa fija confirmada (pendiente: tasa, condiciones de amortización anticipada, vencimiento)",
-  "expected": "2027-01-07 (estimado: 'antes de fin de año' → formalización 8-K + 4 días hábiles + 1 día KST)",
-  "check": "① 8-K de formalización (1.01/2.03) — tasa fija y principal ② si no, nota de arrendamiento en 10-K. Detalles en detail_check",
-  "note": "2026-12-02: sin 8-K de formalización · Moody's calificación A3/Baa1 (CNBC)",
-  "prev": "T5 — punto de verificación es 'fecha estimada + 1 día (KST)', primera detección es en capa de medición. Progreso 11/20, 11/21 no invalida estimación. Detalles en detail_prev·log_prev",
-  "statusText": "Parcialmente verificado"
+  "name": "Lista Maestra de GPU (compra máxima aproximadamente $51.300 millones) — 8-K ejecutado·tipo de interés fijado(confirmado 2026-12-05) · Pendiente: inicio de tramo·notas de arrendamiento 10-K",
+  "expected": "inicio de 2027-02 (estimado: notas de arrendamiento 10-K 4T26·notas de compromiso — método de reconocimiento de pasivo por arrendamiento·si inicia primer tramo. fecha de presentación 10-K no comunicada RI)",
+  "check": "① 8-K ejecutado(1.01/2.03) — tipo fijo·principal ② si no, notas de arrendamiento 10-K. detalles en detail_check",
+  "note": "2026-12-05: 8-K ejecutado(2.03) — máximo $51.300 millones · 8,28% · coste financiero $43.600 millones",
+  "prev": "T5 — esperado 2027-01-07 → ejecución real 12/1 · 8-K 12/4 (aproximadamente 1 mes antes). primer aviso(detección capa de medición 2.03) funcionó. detalles en detail_prev·log_prev",
+  "statusText": "confirmado"
  }
 }

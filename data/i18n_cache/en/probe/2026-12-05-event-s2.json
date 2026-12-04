@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-05-event-s2",
+ "lang": "en",
+ "src_hash": "69b5b3283424",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-05 08:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. 8-K Text — What Was Promised",
+  "md": "\n| Item | 8-K description | Source |\n|---|---|---|\n| Item | Only Item 2.03 (creation of a direct financial obligation). There is no 1.01, 8.01 or 9.01 | [8-K 12/4](https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm) |\n| Report date · signature | 2026-12-01 · 2026-12-04, CFO Bret Johnsen | Same |\n| Counterparty | 'an entity managed by an affiliate of Apollo Global Management, Inc.' (lessor) | Same |\n| Subject | GPU pods and related equipment for use in data centers chosen by the company. The lessor buys them and leases them out | Same |\n| Size | Total purchase price 'up to approximately $51.3 billion' | Same |\n| Delivery · term | Delivered by tranche, about 5 years from the commencement date of each schedule | Same |\n| Rent | Each quarter, 1/19 of the tranche's financing cost + interest at a lease-term weighted average of about 8.28% | Same |\n| Principal share | Total expected rent attributable to financing cost of about $43.6B | Same |\n| Prepayment | Before a tranche is purchased, 15% of that tranche is paid as initial rent. About $7.7B if all tranches | Same |\n| Maturity · termination | Once fully repaid, it can be purchased at a nominal price. On early termination, the balance, unpaid amounts and make-whole are paid | Same |\n| Not present | Collateral · guarantees · restrictions on place of use · delivery timing · accounting treatment · increase from the commitment letter amount | Same |\n\n- **Formula check**: 0.15 × 51.3 = 7.7, and 0.85 × 51.3 = 43.6. So 'financing cost' is 85%, the purchase price minus the company's prepayment (Source: formula).\n- **Comparison with the commitment letter (10/26)**: The principal split changed from 1/20 to 1/19, and the term from 5–5.25 years to about 5 years. The previously undecided rate was set at a weighted average of about 8.28%. The figure comparable with the commitment letter's 'principal of about $40 billion' is the financing cost of $43.6 billion, not the purchase price of $51.3 billion. Dividing the two differently defined numbers gives 51.3 ÷ 40 = 1.28, and reading this as a '28% increase' is wrong (Source: [8-K 2026-10-26](https://www.sec.gov/Archives/edgar/data/1181412/000110465926118614/tm2628247d1_8k.htm) · formula).\n- **Unexplained**: At 1/19 each, principal ends in 19 quarters, or 4.75 years. This differs by one quarter from the 8-K's stated term of 'about 5 years'. The 8-K does not explain this difference (Source: formula).\n- **Nature of the rate**: The 8-K says only 'weighted average' and does not say 'fixed'. However, the commitment letter said 'a fixed rate is set at pricing before the master lease is signed' (Source: the two 8-Ks above).\n\n---\n"
+ }
+}

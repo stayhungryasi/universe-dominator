@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-05-event-s3",
+ "lang": "en",
+ "src_hash": "7e852ee78e70",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-05 08:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "2. Size of the Numbers — Compared with Current Financials",
+  "md": "\n| Comparison | Value | Source |\n|---|---|---|\n| Financing cost vs Apollo pricing announcement (11/20) | about $43.6 billion vs about $44.0 billion | 8-K 12/4 · [Apollo IR 11/20](https://ir.apollo.com/news-events/press-releases/detail/662/apollo-and-goldman-sachs-announce-pricing-of-44-billion) |\n| Lease rate vs lessor bond weighting (11/21 issue formula) | 8.28% vs about 8.19% → difference of about 0.09%p | Formula 8.28 − 8.19 |\n| Lease rate vs monthly discount rate | 8.28% vs 12.69% → gap of 4.41%p | Formula 12.69 − 8.28 |\n| Maximum prepayment vs liquidity (9/30) | about $7.7 billion vs $89.86 billion → about 8.6% | Formula 7.7 ÷ 89.855 · 3Q26 8-K |\n| First-year rent with full commencement (estimated cap) | Principal 43.6 ÷ 19 × 4 = 9.18 + interest 43.6 × 8.28% = 3.61 → about $12.8 billion | Estimate — assumes all tranches commence on the same day |\n| First-year rent cap vs 3Q26 annualized revenue of $58.3 billion | 12.8 ÷ 58.3 = about 22% | Formula · `state.scenarios.baseline` |\n| Interest cap vs 3Q26 annualized interest expense | 3.61 vs 0.675 × 4 = 2.70 | Formula · 3Q26 8-K |\n\n- **Reading**: The prepayment and the interest are the shares that require actual cash. Tranches are delivered in portions, so actual first-year rent is smaller than the cap above. The 8-K does not state the delivery timing, and the commitment letter said the first half of 2027. So it does not enter fiscal 2026 financials (Source: table above · 8-K 2026-10-26).\n- **Limits of the discount-rate comparison**: 12.69% is a cost-of-equity discount rate, and 8.28% is a lease rate secured by equipment. They are not the same quantity, so the gap is not fed directly into the discount rate. Recalculation is the job of the monthly issue (Source: `state.valuation.discount_rate_basis`).\n\n---\n"
+ }
+}

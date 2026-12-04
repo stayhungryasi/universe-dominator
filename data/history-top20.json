@@ -3,6 +3,78 @@
   "page_desc": "글로벌 시가총액 TOP 20의 시점별 변동 기록 — 신규 진입·이탈, 권역별 흐름, 환율, 데이터 보정 사항",
   "entries": [
     {
+      "date": "2026.12.05",
+      "period": "11.28 → 12.5 (주간)",
+      "prev": "2026-11-28",
+      "curr": "2026-12-05",
+      "auto": true,
+      "blocks": [
+        {
+          "type": "items",
+          "label_id": "weekly",
+          "label_p": {},
+          "label": "주간 변동 사항 (자동 감지)",
+          "events": [
+            {
+              "k": "rank_up",
+              "name": "Anthropic",
+              "tk": "ANT",
+              "a": 14,
+              "b": 9,
+              "mc": 1684.0
+            },
+            {
+              "k": "mc_move",
+              "name": "Anthropic",
+              "tk": "ANT",
+              "pct": 37.13355048859935,
+              "old": 1228.0,
+              "new": 1684.0
+            },
+            {
+              "k": "enter",
+              "region": "korea",
+              "name": "삼성전기",
+              "tk": "009155.KS",
+              "rank": 20,
+              "mc": 19.95
+            },
+            {
+              "k": "exit",
+              "region": "korea",
+              "name": "NAVER",
+              "tk": "035420.KS"
+            }
+          ],
+          "items": [
+            "<strong>Anthropic</strong> <span class='em-up'>14위 → 9위 상승</span> ($1.68T)",
+            "<strong>Anthropic</strong> 시총 <span class='em-up'>+37%</span> ($1.23T → $1.68T)",
+            "[한국] <strong>삼성전기</strong> TOP 20 신규 진입 (<span class='em-up'>20위, $20B</span>)",
+            "[한국] <strong>NAVER</strong> TOP 20 이탈"
+          ]
+        },
+        {
+          "type": "stats",
+          "label": "환율 · 환산",
+          "fx": {
+            "rate": "1,320",
+            "date": "12/05",
+            "mult": "1.32"
+          },
+          "items": [
+            {
+              "k": "USD/KRW",
+              "v": "1,320 (12/05 기준)"
+            },
+            {
+              "k": "환산식",
+              "v": "시총(조원) = 시총(USD bn) × 1.32"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026.11.28",
       "period": "11.21 → 11.28 (주간)",
       "prev": "2026-11-21",

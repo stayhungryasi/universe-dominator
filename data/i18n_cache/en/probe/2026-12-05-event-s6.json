@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-05-event-s6",
+ "lang": "en",
+ "src_hash": "389985f843b7",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-05 08:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "5. Checking how triggers were forecast",
+  "md": "\n| Item | Expected | Actual | What was fixed | Source |\n|---|---|---|---|---|\n| T5 date | 2027-01-07 ('close before year-end' + 8-K 4 business days + KST 1 day) | Signed 12/1 · filed 12/4 | 'Before year-end' had been read as year-end. Once pricing of the lessor financing is confirmed, the signing checkpoint moves up to 'pricing + 2 weeks' (11 days this time) | `state.triggers_next_12m[T5].prev_2026_12_05` |\n| T5 item | Item 1.01 (material agreement) | Item 2.03 only | Both items were listed in the check cell, so the judgment was not wrong | Same as above |\n| T5 next | — | Remaining: 10-K lease note and tranche commencement | Expected date set to early 2027-02 (estimate) | Same as above |\n| Measurement layer | Financing detection at 'important' level | Detected 2.03 and woke the engine before the date | Nothing to fix | Workflow injection reason |\n\n- **Deadline calculation**: 12/1 is a Tuesday. The 4-business-day deadline is 12/7, and the 12/4 filing falls on business day 3 (source: formula — 12/2·3·4·7).\n\n---\n"
+ }
+}

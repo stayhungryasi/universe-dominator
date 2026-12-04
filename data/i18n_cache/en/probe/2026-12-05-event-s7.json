@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-05-event-s7",
+ "lang": "en",
+ "src_hash": "9f0211d4f01c",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-05 08:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "6. Picking up unpublished runs",
+  "md": "\n| Run | Why it was blocked | Handling in this run | Source |\n|---|---|---|---|\n| 12/04 | The verify_list was missing 8 reported-financials cells, so it was judged \"verifier cross-check omitted\" (0 number mismatches) | Reopened the Amazon New Glenn 120-launch contract from the original text and adopted it. This verify_list includes all 8 cells | [Amazon Newsroom 12/3](https://www.aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal) · `state.run.unpublished_runs` |\n| 11/18 · 11/19 | Earlier runs carried them over | Recorded the conclusion of the financing narrative both runs covered (the signing 8-K) as the primary source | 8-K 12/4 |\n| 11/23 · 11/27 | Earlier runs carried them over | No additional adoption. The Tesla 12/3 shareholder meeting results return 0 search hits | Web search, 2026-12-05 KST |\n\n- **Amazon contract (original text checked)**: A 120-launch New Glenn contract. 50 launches use the 7x2 configuration and 70 use the 9x4. It will carry more than 5,000 Gen 2 and D2D satellites, with the first launch in 2029. Existing New Glenn bookings are 24 launches, and existing bookings across ULA, Arianespace and SpaceX total more than 100 launches. More than 1,000 satellites have been built and more than 400 are in orbit. Initial service is said to start 'in the coming weeks', and the amount was not disclosed (source: [Amazon Newsroom 12/3](https://www.aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal)).\n- **Reading**: This contract secures launch capacity; it does not publish pricing or regions. So T4 stays on hold and there is no input to R5. There is also no statement that it replaces SpaceX's existing Amazon launch contract (source: `state.triggers_next_12m[T4]`).\n\n---\n"
+ }
+}

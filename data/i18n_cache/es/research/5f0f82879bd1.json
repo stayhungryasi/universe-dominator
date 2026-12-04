@@ -2,13 +2,14 @@
  "kind": "research",
  "id": "5f0f82879bd1",
  "lang": "es",
- "src_hash": "24ee577c17d9",
+ "src_hash": "b5cadf025d32",
  "model": "claude-haiku-4-5",
- "at": "2026-12-04 18:44",
+ "at": "2026-12-05 08:42",
  "attempts": 2,
- "status": "ok",
- "fields": {
-  "summary_ko.0": "Samsung Electronics registró en el tercer trimestre de 2026 una facturación de 195,2532 billones de wones (+126,9% interanual) y un beneficio operativo de 107,4405 billones de wones (+783,1%), marcando cuatro trimestres consecutivos de máximos históricos, con el segmento de semiconductores representando el 99% de los beneficios.",
-  "summary_ko.1": "El precio de las acciones se ajustó desde el máximo de junio (370.000 y 4.500 wones) hasta 170.700 wones el 25 de noviembre, recuperándose posteriormente a los 200.000 wones, aunque los objetivos de precio de las casas de bolsa muestran grandes divergencias entre 270.000 y 670.000 wones, con variables como las perspectivas de suministro de HBM4, preocupaciones sobre sobreoferta de memoria y tipos de cambio."
- }
+ "status": "failed",
+ "fields": {},
+ "reasons": [
+  "[17§summary_ko.2] 숫자: 원문에 없는 숫자 195 trillion, 2532 billion, 107 trillion, 4405 billion",
+  "[17§summary_ko.2] 숫자: 원문의 숫자가 빠짐 195조 2,532억, 107조 4,405억"
+ ]
 }

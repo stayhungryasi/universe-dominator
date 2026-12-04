@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-05-event-s5",
+ "lang": "en",
+ "src_hash": "a9eb75c519d8",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-05 08:42",
+ "attempts": 2,
+ "status": "ok",
+ "fields": {
+  "title": "4. Price, Probability, Value",
+  "md": "\n| Date | Open | High | Low | Close | Change | Volume | Source |\n|---|---|---|---|---|---|---|---|\n| 12/2 | 135.25 | 140.28 | 135.25 | 139.87 | +1.72% | 58,239,806 | [stockanalysis](https://stockanalysis.com/stocks/spcx/history/), 2026-12-05 KST |\n| 12/3 | 138.41 | 140.76 | 137.71 | 138.74 | −0.81% | 68,760,778 | Same as above |\n| 12/4 | 136.11 | 137.68 | 130.69 | **132.01** | −4.85% | 70,047,172 | Same as above |\n\n- **Data record**: The 12/2 volume was recorded in the previous run as 58,050,484, but the same site has corrected it to 58,239,806. The 12/3 volume also changed from 68,581,046 in an unpublished copy to 68,760,778. The closing prices are the same in both (source: table above).\n- **Not attributed**: The 12/4 decline (−4.85%) occurred in the session before the 8-K filing (16:13 US Eastern). It was also not compared against the broader market, so it is not attributed to any event (source: `state.market.event_run_note`).\n- **Price-dependent arithmetic**: Market cap is 132.01 × 13.581 billion shares = $1,793 (in billions), and EV is 1,793 − 51 = $1,742 (in billions). AI intrinsic value is 1,793 − 350 − 141 − 51 = $1,251 (in billions) (previously $1,358 (in billions)). The multiples are 1,251 ÷ 30.24 = 41.4 (annualized AI revenue), 1,251 ÷ 26 = 48.1 (contracted ARR), and 1,251 ÷ 19.81 = 63.2 (annualized AI adjusted EBITDA) (source: formula · `state.valuation`).\n- **Probability-weighted value**: 0.30 × 76.6 + 0.50 × 24.2 + 0.20 × 3.3 = 35.75 → **$36** (monthly computed value, unchanged). The band is **$36–$121**, with a center of **$68**. Comparing the center with the reference price gives 68 ÷ 132.01 − 1 = **−48%** (source: formula · `state.valuation`).\n- **Net cash note**: Net cash of $51 (in billions) is the 9/30 value. Lease liabilities arise when a tranche commences and prepayments also go out then, so the current net cash input is not changed (source: `state.market.net_cash_usd_bn` · 8-K 12/4).\n- **Risk-free rate note**: The US 10-year yield is 5.07% (2026-12-02), 13bp higher than the monthly input of 4.94%. Recalculating the discount rate is left to the next monthly run (source: `data/latest.json meta.macro.ust10` — FRED, measured 2026-12-04 18:16 KST).\n\n---\n"
+ }
+}

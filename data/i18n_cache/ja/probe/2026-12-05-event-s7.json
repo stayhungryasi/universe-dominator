@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-05-event-s7",
+ "lang": "ja",
+ "src_hash": "9f0211d4f01c",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-05 08:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "6. 未掲載回の引き継ぎ",
+  "md": "\n| 回次 | 止まった理由 | 今回の処理 | 出典 |\n|---|---|---|---|\n| 12/04 | verify_list に開示財務8項目が欠けており「検証官照合漏れ」と判定された(数値の不一致は0件) | Amazon New Glenn 120回契約を原文で開き直して採用した。今回の verify_list には8項目をすべて載せた | [Amazon ニュースルーム 12/3](https://www.aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal) · `state.run.unpublished_runs` |\n| 11/18 · 11/19 | 先行する回が引き継いだ | 両回が扱った調達ストーリーの結末(締結8-K)を一次ソースとして記録した | 8-K 12/4 |\n| 11/23 · 11/27 | 先行する回が引き継いだ | 追加採用なし。Tesla 12/3 株主総会の結果は検索0件である | ウェブ検索、2026-12-05 KST |\n\n- **Amazon契約(原文確認)**: New Glenn 120回の契約である。7x2型が50回、9x4型が70回である。Gen 2・D2D衛星5,000基以上を搭載し、初打ち上げは2029年である。既存のNew Glenn予約は24回で、ULA・Arianespace・SpaceXにわたる既存予約は100回以上である。衛星は1,000基以上を製造し、400基以上が軌道上にある。初期サービスは「in the coming weeks」としており、金額は明らかにしていない (出典: [Amazon ニュースルーム 12/3](https://www.aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal))。\n- **読み方**: この契約は打ち上げ容量を確保したものであり、料金や地域を掲示したものではない。そのためT4は待機を維持し、R5にも入力はない。SpaceXの既存のAmazon打ち上げ契約に代わるという記述もない (出典: `state.triggers_next_12m[T4]`)。\n\n---\n"
+ }
+}

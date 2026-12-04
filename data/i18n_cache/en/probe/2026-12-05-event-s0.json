@@ -1,0 +1,13 @@
+{
+ "kind": "probe",
+ "id": "2026-12-05-event-s0",
+ "lang": "en",
+ "src_hash": "9e1150f4e908",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-05 08:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "md": "\n- **Reference date**: 2026-12-05 (KST). Issue id `2026-12-05-event` · mode **event** (incremental). The previous published issue is `2026-12-03-event` (issue 31). The 12/04 issue in between was blocked at the gate and not published (Source: workflow-injected issue information)\n- **Reason**: The measurement layer detected an ad hoc disclosure. It is an 8-K Item 2.03 (creation of a direct financial obligation) and a checkpoint for T5. The remaining items in the due table are events already handled by the 12/01–12/03 issues and the unpublished 12/04 issue, sounding again (Source: workflow-injected reason · `state.triggers_next_12m`)\n- **Reference share price**: $132.01 — close on 2026-12-04 (Fri), −4.85% (Source: [stockanalysis daily history](https://stockanalysis.com/stocks/spcx/history/), checked 2026-12-05 KST — consistent with the 'At close: Dec 4, 2026, 4:00 PM EST' display)\n- **Scope**: Confirm the signing terms from the 8-K text and revise only what touches the judgment layer. Scenario numbers and the discount rate are not recalculated; the values from the monthly issue `2026-12` are used as they are (Source: `prompts/monthly_run.md`)\n\n> **Conclusion first**: The GPU financing lease that was only committed to in October was **signed on 12/1**. The equipment purchase price is up to about $51.3 billion, and the company prepays 15% of it. The remaining 85% (about $43.6 billion) is repaid at 1/19 each quarter, and the interest is a weighted average of about **8.28%**. T5 is changed to **confirmed**. It came about 1 month earlier than expected (2027-01-07). D-2027-1 progress is revised from $44.0 billion to **$43.6 billion** (the primary source replaces the Apollo announcement). Proposal ② (lease rate confirmed above 8%) has **had its condition met**. However, it is an unadopted proposal, so it is not included in this issue's numbers, and the next monthly issue will deliberate on whether to adopt it. **The probabilities 30/50/20 · probability-weighted value $36 · band $36–$121 · center $68 all remain unchanged**. The rulings on the 29 milestones also did not change. The center is 48% below the reference price (68 ÷ 132.01 − 1 = **−48%**) (Source: sections 1–6 below · `state.probability_adjustment_rules`).\n\n---\n"
+ }
+}
