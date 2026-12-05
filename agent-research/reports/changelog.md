@@ -1,5 +1,13 @@
 # Changelog — 지난달 대비 변화만 누적
 
+## 2026-12-06-event (35회차, 사건·증분 · '국방부 $10억' 보도 원천 확인 · CI 실행)
+
+**사건**: '국방부가 머스크 네트워크 접속에 약 $10억' 헤드라인의 출처는 Paradigm Press Group 의 GlobeNewswire 홍보 보도자료(12/5)다. 숫자에는 출처가 적혀 있지 않다. 뿌리는 Breaking Defense 11/6 기사의 익명 추정이다. SpaceX 레이저 단말(Plaser)이 SDA·SSC 미사일 경보·추적 위성과 맞지 않아, 번역 위성 12~13기(1기 $1,200만~$1,400만)를 포함한 개편에 최대 약 $10억이 들 수 있다는 내용이다. SSC 는 논평을 거부했다. 번역 위성 시제는 경쟁사 5곳이 만든다. EDGAR 최신 공시는 여전히 12/4 8-K 다 (출처: [Manila Times 게재본](https://www.manilatimes.net/2026/12/06/tmt-newswire/globenewswire/the-pentagon-may-spend-1-billion-just-to-plug-into-elon-musks-network/2484359) · [Breaking Defense 11/6](https://breakingdefense.com/2026/11/key-space-force-satellites-cant-talk-to-each-other-likely-requiring-1b-solution-sources/)).
+
+**확률·가치·이정표**: 30/50/20 · $36 · 밴드 $36~$121 · 중심 $68 **변화 없음**. 이정표 29개 판정 변화 없음. 기준가 $132.01(12/4)은 새 거래일이 없어 그대로다.
+
+**기록**: 판단층이 놓쳤던 배경 2건을 A-2032-1 에 메모했다. SDN 백본 $22.9억 OTA(2026-05-26, 기준선 이전 — [DefenseScoop](https://defensescoop.com/2026/05/27/space-force-awards-spacex-contract-backbone-satcom-network/))와 SDA 레이저 단말 연구 계약 $990만(11/12 — [Breaking Defense](https://breakingdefense.com/2026/11/sda-explores-integration-of-spacex-laser-communication-terminals-with-missile-tracking-sats/))이다. 홍보 보도자료가 엔진을 깨운 일과 원 기사 뒤 30일 지연은 측정층 미결로 기록만 했다. 미게시 5회차는 추가 채택이 없다.
+
 ## 2026-12-05-event-r3 (34회차, 사건·증분 · $513억 리스 보도 재울림 확인 · CI 실행)
 
 **사건**: 'SpaceX–Apollo 계열 $513억 장비 리스' 보도(crypto briefing·marketscreener·streetinsider)는 32회차가 처리한 8-K(Item 2.03, 12/4 제출)를 옮긴 2차 보도다. 8-K 를 다시 열어 대조했다. 매입가 최대 약 $513억 · 약 5년 · 가중평균 약 8.28% · 금융원가 귀속 임대료 약 $436억 · 15% 선납(약 $77억)이 기록과 같다. EDGAR 에는 그 뒤 새 공시가 없다 (출처: [8-K 2026-12-04](https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm) · EDGAR 2026-12-05 KST).
