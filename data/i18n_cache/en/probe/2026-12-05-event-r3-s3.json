@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-05-event-r3-s3",
+ "lang": "en",
+ "src_hash": "1d1e245cb147",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-06 08:44",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "2. Where it touches the judgment layer",
+  "md": "\n| Target | Relationship | Handling | Source |\n|---|---|---|---|\n| T5 (GPU master lease) | The 12/05 run 32 changed it to \"confirmed\" | No change. What remains is tranche commencement and the 10-K lease note | `state.triggers_next_12m[T5]` |\n| T1 (4Q26 earnings) | The watcher linked this headline | Not related. Correcting the linkage belongs to the measurement layer, so it is only recorded | `state.triggers_next_12m[T1]` |\n| D-2027-1 (financing) | Progress $43.6 billion (8-K financing cost) | No change · no equity issuance element | [8-K](https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm) |\n| Proposal ② (lease rate confirmed above 8%) | Condition met (8.28%) · unadopted proposal | Numbers remain unreflected. Adoption review at the next monthly run | `state.probability_adjustment_rules` |\n| R1–R6 | Outside conditions | Not triggered | Same as above |\n| 29 milestones | No change in judgment | In progress 24 · undecided 4 · missed 1 | `state.milestones` |\n\n- **Proposal for new rule**: None. The same fact was merely reconfirmed, so no cell of the scenarios moves.\n\n---\n"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "kind": "probe",
+ "id": "2026-12-05-event-r3-s0",
+ "lang": "en",
+ "src_hash": "96ffc920cb3a",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-06 08:44",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "md": "\n- **Reference date**: 2026-12-05 (KST). Run id `2026-12-05-event-r3` · mode **event** (incremental). The previous run was `2026-12-05-event-r2` from the same day (run 33, OpenAI model supply agreement) (source: workflow-injected run info)\n- **Reason**: The news monitor detected one headline, 'SpaceX signs $51.3 billion equipment lease agreement with Apollo affiliate' (crypto briefing, marketscreener.com, streetinsider). The reports are items to verify, not grounds for judgment. The remaining entries in the due table are events already handled by the 12/02 to 12/05-r2 runs that fired again (source: workflow-injected reason · `state.triggers_next_12m`)\n- **Reference price**: $132.01, the 2026-12-04 (Fri) close. 12/5 (KST) is a Saturday, so there is no new trading day (source: [stockanalysis daily history](https://stockanalysis.com/stocks/spcx/history/), retrieved 2026-12-05 KST)\n- **Scope**: Only checks against the primary source whether the headline contains new facts. Scenario figures and discount rates use the values calculated in the monthly run `2026-12` as they are (source: `prompts/monthly_run.md`)\n\n> **Conclusion first**: This headline is **not a new event**. It is a secondary report relaying the 8-K (Item 2.03, filed after the market close on 12/4) already handled by run 32 (`2026-12-05-event`). We reopened the 8-K and cross-checked the numbers. Purchase price of up to about $51.3 billion, about 5 years, weighted average of about 8.28%, rent attributable to financing cost of about $43.6 billion, and a 15% prepayment (about $7.7 billion if in full) all match the record. There have been no new filings on EDGAR since. There is no judgment-layer input. Probabilities 30/50/20 · probability-weighted value $36 · band $36 to $121 · center $68 are **all unchanged**, and the verdicts on the 29 milestones and the progress of D-2027-1 ($43.6 billion) are also unchanged. The monitor linked this headline to T1 (4Q26 earnings), but the matching trigger is T5 (GPU master lease) (source: sections 0 to 4 below).\n\n---\n"
+ }
+}

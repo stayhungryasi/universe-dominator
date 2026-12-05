@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-05-event-r3-s2",
+ "lang": "en",
+ "src_hash": "ee6405fa7a36",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-06 08:44",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. Primary source re-check — 8-K Item 2.03",
+  "md": "\n| Item | 8-K wording | Run 32 record | Result | Source |\n|---|---|---|---|---|\n| Total equipment purchase price | 'up to approximately $51.3 billion' | Up to approx. $51.3 billion | Same | [8-K](https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm), 2026-12-04 |\n| Schedule term | Approx. 5 years from commencement date | Approx. 5 years | Same | Same as above |\n| Quarterly rent | 1/19 of financing cost + interest | 1/19 + interest | Same | Same as above |\n| Interest rate | Approx. 8.28% weighted average over the lease term | Approx. 8.28% | Same | Same as above |\n| Total rent attributable to financing cost | Approx. $43.6B | Approx. $43.6 billion | Same | Same as above |\n| Initial rent | 15% per tranche (approx. $7.7B for all) | 15% · approx. $7.7 billion | Same | Same as above |\n| Signature | 2026-12-04 · CFO Bret Johnsen | Same | Same | Same as above |\n\n- **Formula recheck**: 0.15 × 51.3 = 7.7 · 0.85 × 51.3 = 43.6 (financing cost = 85% of purchase price) (source: formula · the 8-K above).\n- **Still missing**: Collateral and guarantees, place of use, delivery timing, and accounting treatment (whether off-balance-sheet) are not in the 8-K. Proposal ③ will be judged from the first 10-Q after commencement or the 10-K lease note (source: the 8-K above · `state.probability_adjustment_rules`).\n\n---\n"
+ }
+}

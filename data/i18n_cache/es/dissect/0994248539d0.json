@@ -1,0 +1,28 @@
+{
+ "kind": "dissect",
+ "id": "0994248539d0",
+ "lang": "es",
+ "src_hash": "658774715efd",
+ "model": "claude-haiku-4-5",
+ "at": "2026-12-06 08:44",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "sections.0.h": "El cambio de API de Google y el sistema de restricción de acceso",
+  "sections.1.h": "Aplicación en cadena en aplicaciones de automoción y servicios gubernamentales",
+  "sections.2.h": "Fundamentos de seguridad presentados por Google",
+  "sections.3.h": "Contra-argumentos del sector de sistemas operativos alternativos: decisión comercial, no de seguridad",
+  "sections.4.h": "Crítica ampliada sobre los mecanismos de control de acceso de Google",
+  "sections.5.h": "Surgimiento de alternativas de código abierto y sus limitaciones",
+  "sections.6.h": "Movimientos en el lado del hardware: alianza con Motorola",
+  "sections.0.ko": "Google reemplazó la API SafetyNet existente en 2022 por Play Integrity API y completó la suspensión de la API anterior en enero de 2025. Play Integrity API realiza la autenticación de dispositivos directamente por Google, por lo que las aplicaciones que requieren verificación de integridad del dispositivo o integridad reforzada solo funcionan en sistemas operativos aprobados por Google. Estos niveles de integridad solo están disponibles en dispositivos con versión Android 13 o superior, por lo que Google ha asegurado una posición que le permite restringir técnicamente la accesibilidad de la plataforma.",
+  "sections.1.ko": "En 2026, los usuarios de GrapheneOS reportaron que la aplicación oficial de Volkswagen suspendió las funciones de control de sus vehículos. Volkswagen especificó en correos de soporte que la aplicación no admite ROM personalizados (GrapheneOS, LineageOS, etc.) y que requiere componentes del sistema relacionados con seguridad y estándares oficiales de Android. La cartera de identidad digital de la UE y la aplicación de verificación de edad de julio de 2025 también adoptaron requisitos equivalentes de Play Integrity, y los usuarios señalaron que estas políticas excluyen de los servicios gubernamentales a dispositivos con LineageOS, GrapheneOS, bootloader desbloqueado y dispositivos antiguos.",
+  "sections.2.ko": "Google posiciona Play Integrity API como una herramienta de prevención de fraude y bloqueo de abuso, afirmando que ayuda a los desarrolladores a verificar que la aplicación sea una versión auténtica, que se haya instalado desde Google Play y que se ejecute en un dispositivo Android certificado. La documentación de Google especifica que el objetivo es defender contra binarios de aplicaciones manipulados, bots automatizados y acceso desde entornos peligrosos. Esta justificación proporciona, en apariencia, legitimidad en términos de seguridad y protección del usuario.",
+  "sections.3.ko": "GrapheneOS argumenta que esta exclusión es una decisión comercial, no de seguridad. La guía de compatibilidad de atestación de GrapheneOS señala que las aplicaciones pueden admitir GrapheneOS utilizando la API estándar de atestación de hardware de Android y claves de firma de lanzamiento oficial, argumentando que este método es más robusto que Play Integrity al permitir incluir en lista blanca las claves de sistemas operativos alternativos. GrapheneOS sostiene que la única razón por la que los desarrolladores de aplicaciones rechazan esto es «porque no obtienen una licencia de Google Mobile Services», y que en realidad se trata de proteger los intereses comerciales de Google.",
+  "sections.4.ko": "En mayo de 2026, Android Authority citó argumentos de GrapheneOS, informando que Play Integrity API excluye un sistema operativo significativamente más seguro que GrapheneOS. GrapheneOS definió el propósito esencial de estas herramientas de verificación como «prohibir el uso de hardware y software no aprobados por Apple y Google». Este argumento amplió el debate más allá de la lógica técnica de seguridad hacia cuestiones de soberanía digital e independencia de plataforma.",
+  "sections.5.ko": "Unified Attestation, liderada por Volla Systeme GmbH, fue presentada como alternativa de código abierto a Google Play Integrity API, diseñada para que las aplicaciones pudieran usarla junto con la verificación de Google. Sin embargo, GrapheneOS también rechaza este enfoque, evaluando que simplemente sustituye el control de acceso de Google por una lista de permitidos gestionada por proveedores sin avanzar hacia un acceso completamente abierto. Esto demuestra que el sector de sistemas operativos alternativos exige una apertura fundamental del ecosistema más que un simple circunvalo técnico.",
+  "sections.6.ko": "En marzo de 2026, Motorola anunció una alianza con GrapheneOS Foundation, planeando el lanzamiento de smartphones con GrapheneOS e introduciendo funciones de seguridad en otros dispositivos Motorola. Sin embargo, ambas empresas no han publicado un calendario de lanzamiento específico, por lo que actualmente se trata de un movimiento a nivel de declaración de intenciones. Esto refleja un intento del sector de sistemas operativos alternativos de establecer fundamentos del ecosistema a través de colaboración con fabricantes de hardware, más allá de respuestas a nivel de software.",
+  "caveat": "El texto original asume un punto de referencia temporal futuro en 2026 o constituye un material archivado, por lo que mezcla eventos que realmente ocurrieron hasta finales de 2024 y eventos futuros estimados, siendo necesaria verificación separada de la veracidad de los hechos.",
+  "title": "Google Play Integrity cierra el acceso a sistemas operativos alternativos"
+ }
+}

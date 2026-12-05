@@ -1,0 +1,27 @@
+{
+ "kind": "dissect",
+ "id": "0994248539d0",
+ "lang": "en",
+ "src_hash": "02da5c448ee6",
+ "model": "claude-haiku-4-5",
+ "at": "2026-12-06 08:44",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "sections.0.h": "Google's API Transition and Access Restriction System",
+  "sections.1.h": "Sequential Application in Automotive Apps and Government Services",
+  "sections.2.h": "Security Rationale Presented by Google",
+  "sections.3.h": "Alternative OS Camp's Rebuttal: Business Decision, Not Security",
+  "sections.4.h": "Expanding Criticism of Google's Gatekeeper Mechanism",
+  "sections.5.h": "Emergence and Limitations of Open-Source Alternatives",
+  "sections.6.h": "Hardware-Side Movement: Motorola Partnership",
+  "sections.0.ko": "Google replaced its existing SafetyNet attestation API with Play Integrity API in 2022 and completely discontinued the legacy API in January 2025. Play Integrity API operates through Google's direct device authentication, so apps requiring device integrity or enhanced integrity verification function only on operating systems approved by Google. Since these integrity levels are available only on devices running Android 13 or later, Google has secured a position to technically restrict platform accessibility.",
+  "sections.1.ko": "In 2026, GrapheneOS users reported that Volkswagen's official app discontinued vehicle control functions on their devices. Volkswagen stated in a support email that the app does not support custom ROMs (GrapheneOS, LineageOS, etc.) and requires security-related system components and official Android standards. The EU's digital identity wallet app and an age verification app in July 2025 adopted identical Play Integrity requirements, and users pointed out that these policies exclude LineageOS and GrapheneOS, bootloader-unlocked devices, and older devices from government services.",
+  "sections.2.ko": "Google positions Play Integrity API as a fraud prevention and abuse-blocking tool, explaining that it helps developers verify that apps are genuine versions, installed from Google Play, and running on certified Android devices. Google's documentation specifies that the aim is to defend against tampered app binaries, automated bots, and access from dangerous environments. This rationale ostensibly provides legitimacy grounded in security and user protection.",
+  "sections.3.ko": "GrapheneOS argues that this exclusion is a business decision, not a security one. GrapheneOS's attestation compatibility guide presents that apps can support GrapheneOS by using standard Android hardware attestation APIs and official release signing keys, arguing this method is stronger than Play Integrity because it can whitelist alternative operating system keys. GrapheneOS points out that the only reason app developers reject this approach is that they «do not license Google Mobile Services,» and that this actually protects Google's business interests.",
+  "sections.4.ko": "In May 2026, Android Authority reported citing GrapheneOS's claims that Play Integrity API excludes an operating system significantly more secure than GrapheneOS. GrapheneOS defined the essential purpose of these verification tools as «prohibiting the use of hardware and software not approved by Apple and Google.» This argument expanded the debate beyond technical security logic to issues of digital sovereignty and platform independence.",
+  "sections.5.ko": "Unified Attestation, led by Volla Systeme GmbH, was presented as an open-source alternative to Google's Play Integrity API and designed for apps to use in parallel with Google's verification. However, GrapheneOS rejects this approach as well, evaluating it as merely substituting Google's gatekeeper with vendor-managed allowlists without advancing toward fully open access. This demonstrates that the alternative OS camp demands fundamental ecosystem openness rather than mere technical workarounds.",
+  "sections.6.ko": "In March 2026, Motorola announced a partnership with the GrapheneOS Foundation, stating plans to launch smartphones equipped with GrapheneOS in the future and to implement security features in other Motorola devices. However, both companies did not disclose specific launch timelines, so current movement represents an intention-level statement. This reflects the alternative OS camp's attempt to build ecosystem foundations through cooperation with hardware manufacturers, moving beyond software-level responses.",
+  "caveat": "The source text assumes a future timepoint in 2026 or comprises archived materials, with actual events as of end-2024 and estimated future events intermixed; verification of factual accuracy is necessary."
+ }
+}

@@ -4,12 +4,31 @@
  "lang": "es",
  "src_hash": "4b5a7d769a5d",
  "model": "claude-haiku-4-5",
- "at": "2026-11-17 18:40",
- "attempts": 2,
- "status": "failed",
- "fields": {},
- "reasons": [
-  "[sections.6.ko] 숫자: 원문에 없는 숫자 1.500",
-  "[sections.6.ko] 숫자: 원문의 숫자가 빠짐 1500"
- ]
+ "at": "2026-12-06 08:44",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "sections.0.h": "La tecnología implementada hace un año se convierte en tema de la industria",
+  "sections.1.h": "Rendimiento clave de Laya: inferencia ultrarrápida de 33ms",
+  "sections.2.h": "El cuello de botella creado por el uso excesivo de LLM generativos",
+  "sections.3.h": "Estructura diseñada con tres tipos primitivos de operación básica",
+  "sections.4.h": "Tres puntos de control especializados en lenguaje y tarea",
+  "sections.5.h": "Varianza de precisión por idioma y la necesidad del enrutamiento",
+  "sections.6.h": "Comparativa de puntos de referencia: Laya vs Jev",
+  "sections.7.h": "Rendimiento validado en entornos operativos reales",
+  "sections.8.h": "Integración para desarrolladores y casos de uso prácticos",
+  "sections.9.h": "Ecosistema de código abierto y rutas de acceso",
+  "sections.0.ko": "El autor desarrolló en marzo de 2025 un modelo de toma de decisiones no autoregresivo basado en aprendizaje reforzado y publicó un artículo en arXiv como código abierto. En ese momento, este enfoque no recibió atención; sin embargo, en septiembre de 2026, TypeSafe AI, fundada por un investigador procedente de OpenAI, lanzó Jev con un concepto casi idéntico como «tecnología revolucionaria», generando controversia. Aunque el autor sintió frustración, esto lo motivó a mejorar todos los límites del diseño existente y decidió construir Laya, una suite de modelos de toma de decisiones del Sistema 1 completamente de código abierto.",
+  "sections.1.ko": "Laya está diseñado con un codificador bidireccional y funciona en una única GPU en 32,8ms (7,2ms por pregunta en procesamiento por lotes). Esta velocidad es 6-8 veces más rápida que Jev, admite más de 100 idiomas y no tiene cargos por suscripción a API. Todos los pesos se publican bajo licencia Apache 2.0, lo que permite autoalojamiento e implementación en entornos aislados.",
+  "sections.2.ko": "Un gran problema en los canales de IA modernos es el uso de LLM generativos incluso para decisiones estructuradas simples. Al invocar modelos de 8B a decenas de B parámetros para tareas simples como clasificación de tickets de soporte al cliente o triaje de correo electrónico, se producen retrasos de 500ms a 2 segundos e incurren costos de inferencia. Un problema más grave es que los LLM no calibran matemáticamente los valores de confianza sino que solo predicen basándose en probabilidades de tokens, haciendo que un valor de confianza de 0,95 sea prácticamente poco confiable. Por lo tanto, se necesita un modelo que, como el Sistema 1 del cerebro humano, devuelva probabilidades calibradas e inmediatas dentro de 30-35ms.",
+  "sections.3.ko": "Laya admite solo tres operaciones: choice (selección de opciones), score (evaluación en escala ordinal) y noul (juicio binario verdadero/falso). Dado que todas las salidas son probabilidades y números, no genera texto, por lo que las alucinaciones son imposibles, y las violaciones de esquema o errores de formato JSON no pueden ocurrir físicamente. Se elimina la necesidad de canales complejos para extraer etiquetas estructuradas de texto sin procesar.",
+  "sections.4.ko": "El autor descubrió que un único modelo no puede optimizarse para todos los idiomas y tareas, desarrollando así tres puntos de control especializados: laya, optimizado para clasificación de texto en inglés y triaje de correo electrónico; laya-multilingual, que admite más de 100 idiomas; y laya-typed-decisions, especializado en monitoreo de agentes y procesamiento de envíos. Se integran en un único repositorio de Hugging Face, permitiendo a los usuarios descargar selectivamente solo los puntos de control que necesitan mediante allow_patterns.",
+  "sections.5.ko": "Las pruebas de referencia MASSIVE en 51 idiomas mostraron que el modelo en inglés falló fatalmente con caracteres no latinos. Por ejemplo, el jemer mostró 0% de precisión pero 95,2% de confianza, y el armenio mostró ~5% de precisión (nivel de lanzamiento de moneda) con 88,5% de confianza. Esto indica que la limitación de confianza por sí sola no puede resolver el problema; se debe decidir qué modelo usar antes del cálculo de propagación hacia adelante. Laya incluye un enrutador integrado que inspecciona el script Unicode, reconoce 22 sistemas de escritura, con un sobrecosto de procesamiento de aproximadamente 2%, y precargar modelos en memoria elimina completamente los retrasos de 7-10 segundos en cambios de idioma.",
+  "sections.6.ko": "En pruebas de referencia reales, Laya superó a Jev en varios indicadores. En un conjunto de datos de 2000 decisiones, 76,6% vs 72,7% de precisión; en AG News, 95,0% vs 91,0%; en error de calibración de probabilidad (ECE), 0,081 vs 0,246, mostrando 3 veces mejor desempeño. La velocidad de respuesta es 7,8 veces más rápida en preguntas únicas (32,8ms vs 236-276ms) y 20 veces más rápida en procesamiento por lotes (72,3ms vs ~1500ms). En términos de costo, Laya es completamente gratuito cuando se autoaloja, mientras que Jev cobra $0,042 por millón de tokens.",
+  "sections.7.ko": "Laya demostró calidad de decisión a nivel de producto en 9 flujos de trabajo empresariales. Logró 99,3% de precisión en filtrado de spam de correo electrónico, 75,5-76,2% en filtros de seguridad de LLM, y 65,7% en filtrado de relevancia de canales RAG. El autor también divulgó honestamente limitaciones, recomendando limitar esquemas a 20 opciones o menos, o usar filtrado por etapas, ya que el rendimiento cae significativamente con 20 o más opciones.",
+  "sections.8.ko": "Laya se puede instalar con pip install. Después de inicializar el Router, se pueden evaluar varias preguntas simultáneamente con un único cálculo de propagación hacia adelante. En el ejemplo de tickets de soporte al cliente, el autor muestra código para evaluar simultáneamente tres aspectos: asignación de cola (choice), urgencia (score) y riesgo de abandono (noul). El enrutador selecciona automáticamente el modelo apropiado independientemente de si la entrada es inglés o hindi, y también es posible especificar el modelo explícitamente.",
+  "sections.9.ko": "Todos los pesos del modelo de Laya se publican en el repositorio convaiinnovations/laya de Hugging Face, con todo el código disponible en GitHub. Los usuarios pueden probar 8 flujos de trabajo en tiempo real en un espacio de demostración interactivo que se ejecuta en ZeroGPU. Esto contrasta con TypeSafe Jev, que solo ofrece API cerrada y pesos propietarios.",
+  "caveat": "Las afirmaciones del autor enfatizan la superioridad del modelo que desarrolló, por lo que es probable que los números de puntos de referencia e interpretaciones hayan sido seleccionados bajo condiciones favorables. Es necesario confirmar mediante validación independiente.",
+  "title": "Construí modelos de toma de decisiones no autoregresivos con aprendizaje reforzado hace un año"
+ }
 }

@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-05-event-r3-s3",
+ "lang": "es",
+ "src_hash": "1d1e245cb147",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-06 08:44",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "2. Puntos que afectan a la capa de juicio",
+  "md": "\n| Objeto | Relación | Tratamiento | Fuente |\n|---|---|---|---|\n| T5 (arrendamiento maestro de GPU) | La edición 32 del 05/12 lo cambió a «confirmado» | Sin cambios. Quedan pendientes el inicio del tramo y la nota de arrendamientos del 10-K | `state.triggers_next_12m[T5]` |\n| T1 (resultados del 4T26) | El vigilante vinculó este titular | Sin relación. La corrección de la vinculación corresponde a la capa de medición, por lo que solo se registra | `state.triggers_next_12m[T1]` |\n| D-2027-1 (financiación) | Avance de 43.600 millones de $ (costo financiero del 8-K) | Sin cambios · sin elemento de ampliación de capital | [8-K](https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm) |\n| Propuesta ② (confirmación de tasa de arrendamiento superior al 8 %) | Condición cumplida (8,28 %) · propuesta no adoptada | Los números siguen sin reflejarlo. La deliberación sobre su adopción es en la próxima edición mensual | `state.probability_adjustment_rules` |\n| R1~R6 | Fuera de condición | Sin activación | ídem |\n| 29 hitos | Sin cambios de juicio | En curso 24 · sin juzgar 4 · incumplido 1 | `state.milestones` |\n\n- **Propuesta de nueva regla**: ninguna. Solo se reconfirmó el mismo hecho, por lo que no se mueve ninguna casilla de los escenarios.\n\n---\n"
+ }
+}
