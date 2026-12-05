@@ -2,14 +2,17 @@
  "kind": "research",
  "id": "fae04f65d1ac",
  "lang": "es",
- "src_hash": "83aa758524a5",
+ "src_hash": "45a8e0c58996",
  "model": "claude-haiku-4-5",
- "at": "2026-12-04 18:44",
- "attempts": 1,
- "status": "ok",
- "fields": {
-  "summary_ko.0": "Anthropic (ANT) recaudó 9.350 millones de dólares en la IPO más grande de la historia el 19 de noviembre, cayendo por debajo del precio de IPO de 83 dólares antes de recuperarse, registrando una gran volatilidad.",
-  "summary_ko.1": "La rentabilidad promedio del primer año de las 10 IPO más grandes de EE.UU. de 2000 a 2024 fue del -26%, con Anthropic registrando ingresos de 1.700 millones de dólares en Q3 con crecimiento de 12 veces interanual, pero con una pérdida operativa de 567 millones de dólares y un compromiso de gasto de 452.000 millones de dólares hasta 2030.",
-  "title": "Predicción: El stock de Anthropic valdrá esto para finales de 2027"
- }
+ "at": "2026-12-05 18:44",
+ "attempts": 2,
+ "status": "failed",
+ "fields": {},
+ "reasons": [
+  "[6§summary_ko.0] 숫자: 원문에 없는 숫자 9350 billion",
+  "[6§summary_ko.0] 숫자: 원문의 숫자가 빠짐 93.5억",
+  "[6§summary_ko.1] 숫자: 원문에 없는 숫자 1700 billion",
+  "[6§summary_ko.1] 숫자: 원문의 숫자가 빠짐 17억",
+  "[6§title] 번역이 비었다"
+ ]
 }

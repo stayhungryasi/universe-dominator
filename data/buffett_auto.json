@@ -1,6 +1,6 @@
 {
- "generated_label": "2026-12-05 12:27",
- "generated_at": "2026-12-05T12:27:37.822166+09:00",
+ "generated_label": "2026-12-05 18:27",
+ "generated_at": "2026-12-05T18:27:14.697484+09:00",
  "items": {
   "NVDA": {
    "as_of": "2026-12-05",
@@ -186,7 +186,7 @@
     "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
     "ai_view": {
      "display": "B",
-     "reason": "클라우드 기록적 성장 대비 자본지출 부담으로 인한 단기 수익성 압박"
+     "reason": "클라우드 기록 성장 대비 자본지출 미인정 충격으로 실적 신뢰도 훼손"
     }
    },
    "conversion": {
@@ -243,12 +243,12 @@
     "score": 3,
     "period": "2026Q3"
    },
-   "notes": "검색 해자는 견고하나 TPU 풀스택 투자의 owner earnings 전환 시점 불확실; 2027년 대폭적 자본지출 증가 예고는 단기 가치 평가에 부담",
+   "notes": "검색 해자 견고하나 반독점 규제 리스크와 2027 대규모 자본지출 계획이 수익성 경로 불확실성 가중",
    "_evidence": {
-    "franchise": "Search moat remains defensible despite antitrust scrutiny; record Cloud growth demonstrates competitive positioning in AI infrastructure",
-    "risk5": "2026 capex unchanged but expects significant increase in 2027; stock down 13% signals market repricing of capital intensity and earnings trajectory uncertainty",
-    "capalloc": "Alphabet holds 2026 capex unchanged, maintains buyback discipline, generates positive operating cash flow despite elevated investment cycle",
-    "owner_earnings": "Record Cloud growth offset by disappointing quarterly revenue expectations and elevated capex guidance creating earnings visibility gap"
+    "franchise": "Search moat remains substitution-resistant; Google misses Wall Street expectations despite record Cloud Growth",
+    "risk5": "Alphabet sinks 13% for worst day ever, losing $500 billion in value; holds 2026 capex unchanged, expects significant increase in 2027",
+    "capalloc": "Alphabet raises $4.19 billion in Canadian bond offering; maintains buyback discipline amid capex uncertainty",
+    "owner_earnings": "Why Isn't Alphabet Stock Taking Off After Reporting Record Cloud Growth?"
    }
   },
   "MSFT": {
@@ -374,7 +374,7 @@
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 / us-gaap_NetIncomeLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 (FY−Q1~Q3) ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 44건",
-   "confidence": "중",
+   "confidence": "하",
    "ttm_window": [
     {
      "period": "2026Q3",
@@ -392,7 +392,9 @@
      "period": "2025Q4",
      "end": "2025-12-31"
     }
-   ]
+   ],
+   "notes": "혼합형 사업구조(고이익률 AWS + 저마진 리테일)에서 AI 인프라 투자의 ROI 불확실성이 평가의 주요 변수",
+   "_evidence": {}
   },
   "TSM": {
    "as_of": "2026-12-05",
@@ -509,7 +511,7 @@
    "period": null,
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
-    "value": 0.24
+    "value": 0.23
    },
    "eps_status": null,
    "roe_tangible": -0.0238,
@@ -1514,7 +1516,7 @@
    "period": null,
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
-    "value": 0.87
+    "value": 0.92
    },
    "eps_status": null,
    "roe_tangible": 0.1339,
@@ -1595,7 +1597,7 @@
    "g_forward_source": null,
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − (us-gaap_EquitySecuritiesFvNiUnrealizedGainLoss)×0.79 / us-gaap_NetIncomeLoss − (us-gaap_EquitySecuritiesFvNiUnrealizedGainLoss)×0.79 (FY−Q1~Q3) / us-gaap_NetIncomeLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 13건",
-   "confidence": "중",
+   "confidence": "하",
    "ttm_window": [
     {
      "period": "2027Q1",
@@ -1615,7 +1617,29 @@
     }
    ],
    "g_forward_status": "전망치 이상(100%) — 취재 필요",
-   "notes": "전망치 이상(100%) — 취재 필요"
+   "notes": "낸드 메모리 순환주기의 예측 불가능성이 근본 약점; 주가 변동성과 실적 불일치로 평가 난제",
+   "franchise": {
+    "need": "○",
+    "no_substitute": "△",
+    "no_price_reg": "✕"
+   },
+   "risk5": {
+    "business_certainty": "✕",
+    "mgmt_ability": "△",
+    "price": "△"
+   },
+   "capalloc": {
+    "cash_positive": 1,
+    "buyback": 1,
+    "debt_discipline": 1,
+    "score": 3,
+    "period": "2026H1"
+   },
+   "_evidence": {
+    "franchise": "NAND flash memory는 필수 부품이나 상품화 정도가 높음",
+    "risk5": "NAND 순수 사이클 — 메모리 중 예측 가능성 최하단; Spot price 급락에 대한 CEO의 과소 평가 지적",
+    "capalloc": "SanDisk's 2027 Setup: Why a $15.5B Buyback; 12% Cash Return; 8 For 1 Stock Split"
+   }
   },
   "STX": {
    "as_of": "2026-12-05",
@@ -1773,7 +1797,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 64.77
+    "value": 63.31
    },
    "eps_status": null,
    "roe_tangible": 0.2731,
@@ -1910,15 +1934,15 @@
    "method": "GAAP 미조정 (해외 공시 — 투자손익 조정 없음)",
    "source": "yfinance TTM 희석 EPS",
    "confidence": "중",
-   "g_forward_status": "전망치 이상(284%) — 취재 필요",
-   "notes": "전망치 이상(284%) — 취재 필요"
+   "g_forward_status": "전망치 이상(283%) — 취재 필요",
+   "notes": "전망치 이상(283%) — 취재 필요"
   },
   "8035.T": {
    "as_of": "2026-12-05",
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 165.85
+    "value": 178.17
    },
    "eps_status": null,
    "roe_tangible": 0.3295,
@@ -1953,7 +1977,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 787.92
+    "value": 839.41
    },
    "eps_status": null,
    "roe_tangible": 0.5398,
@@ -2077,5 +2101,5 @@
    ]
   }
  ],
- "scout_label": "2026-12-05 12:28"
+ "scout_label": "2026-12-05 18:28"
 }
