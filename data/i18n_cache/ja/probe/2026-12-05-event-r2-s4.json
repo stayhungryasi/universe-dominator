@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-05-event-r2-s4",
+ "lang": "ja",
+ "src_hash": "2926f813a6a1",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-05 12:39",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "3. 判断層に関わる点",
+  "md": "\n| 対象 | 関係 | 処理 | 出所 |\n|---|---|---|---|\n| C-2027-1(AI 年間売上 $400億) | Cursor の売上が含まれる。供給停止リスクはなくなった | 数値入力なし。本レポートと未決の質問にのみ記録 | `state.milestones[C-2027-1]` |\n| C-2027-2(GWあたり年間売上) | 定義は被買収ソフトウェアの売上を除く | 入力なし。定義名メモ(Cursor → Grok Build、定義は不変) | `state.definitions.revenue_per_gw.name_note` |\n| R1~R6 · 提案 ①~⑤ | 条件外 | 発動なし | `state.probability_adjustment_rules` |\n| T16(フロンティア AI 訴訟) | OpenAI と SpaceX の AI 系列が同じ訴訟の共同被告である | 関係なし。今回の合意は訴訟とは別件である | `state.triggers_next_12m[T16]` |\n| マイルストーン29件 | 判定変化なし | 進行 24 · 未判定 4 · 未達 1 | `state.milestones` |\n\n- **見落とした事実**: OpenAI の 8/28 の供給停止通知と 11/12 の延長は、判断層に記録がなかった。測定層は SpaceX の開示・IR・打ち上げ記録を見ており、ニュース監視役は SpaceX を照会する。そのため相手方企業のブログにのみ載った出来事は通り過ぎた。今回、C 軸の背景と未決の質問に登録する (出所: `state.open_questions_for_next_run`)。\n- **ルール新設の提案**: なし。金額が公開されていない供給契約は、シナリオのどの欄にも数値として入らない。\n\n---\n"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-05-event-r2-s4",
+ "lang": "en",
+ "src_hash": "2926f813a6a1",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-05 12:39",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "3. Where it touches the judgment layer",
+  "md": "\n| Item | Relationship | Handling | Source |\n|---|---|---|---|\n| C-2027-1 (AI annual revenue $40 billion) | Includes Cursor revenue. The risk of supply interruption has disappeared | No numeric input. Recorded only in this report and the open questions | `state.milestones[C-2027-1]` |\n| C-2027-2 (annual revenue per GW) | The definition excludes acquired software revenue | No input. Definition name memo (Cursor → Grok Build, definition unchanged) | `state.definitions.revenue_per_gw.name_note` |\n| R1–R6 · Proposals ①–⑤ | Outside conditions | Not triggered | `state.probability_adjustment_rules` |\n| T16 (frontier AI lawsuit) | OpenAI and the SpaceX AI affiliate are co-defendants in the same lawsuit | No relationship. This agreement is separate from the lawsuit | `state.triggers_next_12m[T16]` |\n| 29 milestones | No change in rulings | In progress 24 · Undetermined 4 · Missed 1 | `state.milestones` |\n\n- **Missed fact**: OpenAI's 8/28 supply termination notice and the 11/12 extension were not recorded in the judgment layer. The measurement layer looks at SpaceX filings, IR and launch records, and the news watcher queries SpaceX. So events published only on the counterparty's company blog slipped through. They are now registered in the C-axis background and the open questions (source: `state.open_questions_for_next_run`).\n- **Proposal for a new rule**: None. A supply contract whose amount is not disclosed does not enter any cell of the scenarios as a number.\n\n---\n"
+ }
+}

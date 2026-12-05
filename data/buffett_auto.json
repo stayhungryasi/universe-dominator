@@ -1,6 +1,6 @@
 {
- "generated_label": "2026-12-05 08:28",
- "generated_at": "2026-12-05T08:28:28.264269+09:00",
+ "generated_label": "2026-12-05 12:27",
+ "generated_at": "2026-12-05T12:27:37.822166+09:00",
  "items": {
   "NVDA": {
    "as_of": "2026-12-05",
@@ -186,7 +186,7 @@
     "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
     "ai_view": {
      "display": "B",
-     "reason": "클라우드 고성장 대비 capex 급증 계획으로 주주귀속 현금흐름 압박"
+     "reason": "클라우드 기록적 성장 대비 자본지출 부담으로 인한 단기 수익성 압박"
     }
    },
    "conversion": {
@@ -241,14 +241,14 @@
     "buyback": 1,
     "debt_discipline": 1,
     "score": 3,
-    "period": "2026H2"
+    "period": "2026Q3"
    },
-   "notes": "검색 해자는 견고하나 반독점 규제 리스크와 2027년 capex 급증 계획이 가치 창출 경로를 불명확하게 함",
+   "notes": "검색 해자는 견고하나 TPU 풀스택 투자의 owner earnings 전환 시점 불확실; 2027년 대폭적 자본지출 증가 예고는 단기 가치 평가에 부담",
    "_evidence": {
-    "franchise": "Search moat remains defensible; record cloud growth demonstrates competitive positioning",
-    "risk5": "Alphabet sinks 10% as it holds 2026 capex unchanged, expects significant increase in 2027; Alphabet tanks nearly 13% for worst day ever - antitrust uncertainty and capex guidance deterioration",
-    "capalloc": "Alphabet raises $4.19 billion in Canadian bond offering; maintains buyback capability despite elevated capex trajectory",
-    "owner_earnings": "Why Isn't Alphabet Stock Taking Off After Reporting Record Cloud Growth? - capex growth outpacing earnings growth visibility"
+    "franchise": "Search moat remains defensible despite antitrust scrutiny; record Cloud growth demonstrates competitive positioning in AI infrastructure",
+    "risk5": "2026 capex unchanged but expects significant increase in 2027; stock down 13% signals market repricing of capital intensity and earnings trajectory uncertainty",
+    "capalloc": "Alphabet holds 2026 capex unchanged, maintains buyback discipline, generates positive operating cash flow despite elevated investment cycle",
+    "owner_earnings": "Record Cloud growth offset by disappointing quarterly revenue expectations and elevated capex guidance creating earnings visibility gap"
    }
   },
   "MSFT": {
@@ -509,7 +509,7 @@
    "period": null,
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
-    "value": 0.23
+    "value": 0.24
    },
    "eps_status": null,
    "roe_tangible": -0.0238,
@@ -558,12 +558,7 @@
     "asof": "2026-09-30",
     "source": "yfinance 대차대조표·손익계산서"
    },
-   "owner_earnings": {
-    "ai_view": {
-     "display": "C",
-     "reason": "유가 사이클 종속성으로 인한 순이익의 예측 불가능성"
-    }
-   },
+   "owner_earnings": null,
    "conversion": null,
    "conversion_status": {
     "state": "foreign"
@@ -575,31 +570,7 @@
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "GAAP 미조정 (해외 공시 — 투자손익 조정 없음)",
    "source": "yfinance TTM 희석 EPS",
-   "confidence": "하",
-   "franchise": {
-    "need": "○",
-    "no_substitute": "○",
-    "no_price_reg": "✕"
-   },
-   "risk5": {
-    "business_certainty": "✕",
-    "mgmt_ability": "○",
-    "price": "✕"
-   },
-   "capalloc": {
-    "cash_positive": 1,
-    "buyback": 1,
-    "debt_discipline": 1,
-    "score": 3,
-    "period": "2026H1"
-   },
-   "notes": "지정학적 공급 차질(후티 공격)이 단기 수익성을 부양하나 구조적 가시성 결여",
-   "_evidence": {
-    "franchise": "에너지는 대체 불가능한 필수재 — 'energy realism' 경영진 입장 표명",
-    "risk5": "Crude Oil 변동성이 순이익을 직결 — 'Crude Oil Extends Gains as Houthi Attacks' 헤드라인 반복",
-    "capalloc": "Q4 2025·Q3 FY2026 강한 현금흐름 & 35% 이익 증가 & 프랑스 기업과 $3.7bn 계약 체결",
-    "owner_earnings": "Houthi 공격 등 외부 충격이 단기 수익성을 왜곡 — 정상 사이클 추출 불가"
-   }
+   "confidence": "중"
   },
   "META": {
    "as_of": "2026-12-05",
@@ -723,7 +694,7 @@
     "adj_ni": 2537810000.0
    },
    "g_cagr3y": -0.3823,
-   "g_forward": 0.1417,
+   "g_forward": 0.142,
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − (us-gaap_UnrealizedGainLossOnInvestments)×0.79 / us-gaap_NetIncomeLoss − (us-gaap_UnrealizedGainLossOnInvestments)×0.79 (FY−Q1~Q3) ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 45건",
@@ -1055,11 +1026,7 @@
     },
     "fcf_ttm": 12913000000.0,
     "display": "C",
-    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
-    "ai_view": {
-     "display": "A",
-     "reason": "디지털 성장과 마진 개선으로 실적 상향, 하지만 저마진 구조는 불변"
-    }
+    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정"
    },
    "conversion": {
     "value": 0.3579,
@@ -1079,7 +1046,7 @@
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − (us-gaap_GainLossOnInvestments)×0.79 / us-gaap_NetIncomeLoss − (us-gaap_GainLossOnInvestments)×0.79 (FY−Q1~Q3) ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 51건",
-   "confidence": "하",
+   "confidence": "중",
    "ttm_window": [
     {
      "period": "2027Q3",
@@ -1097,31 +1064,7 @@
      "period": "2026Q4",
      "end": "2026-01-31"
     }
-   ],
-   "franchise": {
-    "need": "○",
-    "no_substitute": "○",
-    "no_price_reg": "△"
-   },
-   "risk5": {
-    "business_certainty": "○",
-    "mgmt_ability": "○",
-    "price": "△"
-   },
-   "capalloc": {
-    "cash_positive": 1,
-    "buyback": 1,
-    "no_dilution": 1,
-    "score": 3,
-    "period": "2027H1"
-   },
-   "notes": "예측 가능한 비즈니스 모델과 강한 경영진 역량이 확인되나, 주가는 충분히 평가됨",
-   "_evidence": {
-    "franchise": "Walmart hikes outlook as CEO tells CNBC retailer aims to keep prices low; Walmart's Digital Sales Are Now Driving Its Growth, Not Stores",
-    "risk5": "Walmart Tops Q3 Forecasts; Walmart Post-Earnings: Stock Helped By Market Turmoil; 예측 가능성 최상급 평가",
-    "capalloc": "Walmart offering to buy back up to 14% of eligible Flipkart employee stock; raises 2027 forecast",
-    "owner_earnings": "Walmart Tops Q3 Forecasts With $188.8B Revenue; Digital Sales driving growth momentum"
-   }
+   ]
   },
   "AMD": {
    "as_of": "2026-12-05",
@@ -1571,7 +1514,7 @@
    "period": null,
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
-    "value": 0.92
+    "value": 0.87
    },
    "eps_status": null,
    "roe_tangible": 0.1339,
@@ -1593,7 +1536,7 @@
    "conversion_check": null,
    "eps_divergence": null,
    "g_cagr3y": null,
-   "g_forward": 0.3223,
+   "g_forward": 0.3222,
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "GAAP 미조정 (해외 공시 — 투자손익 조정 없음)",
    "source": "yfinance TTM 희석 EPS",
@@ -1632,11 +1575,7 @@
     },
     "fcf_ttm": 17365000000.0,
     "display": "C",
-    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
-    "ai_view": {
-     "display": "C",
-     "reason": ""
-    }
+    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정"
    },
    "conversion": {
     "value": 0.9986,
@@ -1656,7 +1595,7 @@
    "g_forward_source": null,
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − (us-gaap_EquitySecuritiesFvNiUnrealizedGainLoss)×0.79 / us-gaap_NetIncomeLoss − (us-gaap_EquitySecuritiesFvNiUnrealizedGainLoss)×0.79 (FY−Q1~Q3) / us-gaap_NetIncomeLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 13건",
-   "confidence": "하",
+   "confidence": "중",
    "ttm_window": [
     {
      "period": "2027Q1",
@@ -1676,30 +1615,7 @@
     }
    ],
    "g_forward_status": "전망치 이상(100%) — 취재 필요",
-   "notes": "낸드 사이클 바닥에서의 변동성 큼; CEO의 가격 하락 경시와 대규모 자사주 매입(15.5B) 간 메시지 불일치.",
-   "franchise": {
-    "need": "○",
-    "no_substitute": "△",
-    "no_price_reg": "✕"
-   },
-   "risk5": {
-    "business_certainty": "✕",
-    "mgmt_ability": "△",
-    "price": "△"
-   },
-   "capalloc": {
-    "cash_positive": 1,
-    "buyback": 1,
-    "debt_discipline": 1,
-    "score": 3,
-    "period": "2026H1"
-   },
-   "_evidence": {
-    "franchise": "NAND flash memory는 필수 부품이나 가격 규제 불가능한 상품화 시장",
-    "risk5": "NAND 순수 사이클로 사업 확실성 최하단; CEO 대외 메시지 일관성 의문; 1개월 35%, 40% 낙폭 후 급반등으로 가격 변동성 극심",
-    "capalloc": "15.5B 규모 자사주 매입 계획, 12% 현금 환원, 8:1 주식분할 시행으로 적극적 자본배분",
-    "owner_earnings": "낸드 가격 사이클 하강국면에서 수익 예측 불가능; 헤드라인 간 목표가 광범위(90→200달러)"
-   }
+   "notes": "전망치 이상(100%) — 취재 필요"
   },
   "STX": {
    "as_of": "2026-12-05",
@@ -1828,7 +1744,7 @@
     "adj_ni": 85968960.0
    },
    "g_cagr3y": null,
-   "g_forward": 0.3332,
+   "g_forward": 0.3336,
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − (us-gaap_GainLossOnInvestments+us-gaap_EquitySecuritiesFvNiGainLoss)×0.79 / us-gaap_NetIncomeLoss − (us-gaap_GainLossOnInvestments+us-gaap_EquitySecuritiesFvNiGainLoss)×0.79 (FY−Q1~Q3) ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 24건",
@@ -1857,7 +1773,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 63.31
+    "value": 64.77
    },
    "eps_status": null,
    "roe_tangible": 0.2731,
@@ -2037,7 +1953,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 839.41
+    "value": 787.92
    },
    "eps_status": null,
    "roe_tangible": 0.5398,
@@ -2161,5 +2077,5 @@
    ]
   }
  ],
- "scout_label": "2026-12-05 08:29"
+ "scout_label": "2026-12-05 12:28"
 }

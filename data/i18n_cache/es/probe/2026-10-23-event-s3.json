@@ -4,11 +4,11 @@
  "lang": "es",
  "src_hash": "3febe3a3c4df",
  "model": "claude-sonnet-5-5",
- "at": "2026-11-20 09:58",
+ "at": "2026-12-05 12:39",
  "attempts": 2,
- "status": "failed",
- "fields": {},
- "reasons": [
-  "[1§md] 숫자: 원문에 없는 숫자 4T"
- ]
+ "status": "ok",
+ "fields": {
+  "title": "3. Disparadores — previsto vs. real, corrección del método de previsión",
+  "md": "\n| Disparador | Previsión del número de octubre | Real (10/23) | Veredicto | Corrección del método de previsión |\n|---|---|---|---|---|\n| T4 Amazon Leo | 2026-4Q ~ 2027-1H | No iniciado. Próximo suceso previo = Vulcan LV-01 el 10/29 | **No era erróneo, pero resultó inútil** — la fecha de inicio del intervalo coincidió con la de lanzamiento y sonó sin suceso | Se anota no como intervalo, sino como **suceso previo + retraso de verificación**: un mes después del primer lanzamiento de Vulcan (10/29) → nueva revisión el **2026-12-01**, se mantiene el límite superior 2027-1H. Se indica expresamente como método de verificación «publicación en la página oficial de tarifas» |\n| T5 8-K de $40.000 millones | 2026-4Q ~ 2027-1H | Sin 8-K. Según la prensa, precio fijado «la próxima semana» | Mismo problema — sonó en la fecha de inicio del intervalo | **2026-10-26 ~ 2026-11-06** (Semafor, fijación de precio «la próxima semana» + norma de 4 días hábiles del 8-K, estimación). La capa de medición detecta por separado los 8-K 1.01/2.03 como suceso de tipo «financiación», así que la fecha es una línea auxiliar |\n\n(Fuente: valor previo de `state.triggers_next_12m` · apartados 1 y 2 anteriores)\n\n**Lección en una línea**: las **previsiones por intervalo** trimestrales o semestrales **se leen en la capa de medición como fecha de inicio del intervalo**, de modo que la ronda se abre aunque no haya suceso. La fecha del disparador debe anotarse como un único punto de verificación: «mirando después de este día se puede saber». Esta ronda pagó ese coste (una ronda incremental sin suceso).\n\n---\n"
+ }
 }

@@ -4,12 +4,11 @@
  "lang": "en",
  "src_hash": "9d60e0fd1303",
  "model": "claude-sonnet-5-5",
- "at": "2026-11-23 12:41",
+ "at": "2026-12-05 12:39",
  "attempts": 2,
- "status": "failed",
- "fields": {},
- "reasons": [
-  "[md] 한글이 남았다 — 전부 옮길 것",
-  "[md] 숫자: 원문에 없는 숫자 1,995 billion"
- ]
+ "status": "ok",
+ "fields": {
+  "title": "4. Probabilities, Rules, Triggers",
+  "md": "\n- **Probability**: Bull 25 / Base 50 / Bear 25 — **no change**. None of R1–R6 conditions on geopolitics. Adjustments outside the rules are prohibited (source: `state.probability_adjustment_rules` · `prompts/monthly_run.md` item 2).\n- **Proposed new rule ④ (not applied)**: \"If involvement in a conflict is confirmed by official government announcement for the **2nd case**, or a foreign government's Starlink contract termination or replacement procurement is confirmed by **official announcement** (e.g., EU IRIS²·Eutelsat transition contract signed, defense contract terminated) → Bear +5 / Bull −5\". Reason: geopolitics is missing from the bear scenario's rationale (customer concentration, procurement interest rates, merger dilution, Starship). The 1st case is recorded only as a missed milestone and is not used in the probabilities (source: `state.scenarios.bear.rationale`).\n- **Fair value**: $32 · band $32~$121 — **not recalculated** (event mode). Because the reference price is the same $146.90, the price-dependent arithmetic values are also the same as before (market cap $1,995 (billions) · −55% versus band center · AI intrinsic value $1,453 (billions)) (source: `state.valuation`, 2026-10-27).\n- **New trigger T7** — \"Follow-up to the Ukraine Starlink restriction: ① Department of Defense investigation report (30-day deadline in the congressional letter) ② Official announcement of a foreign government contract exit or replacement procurement ③ Recurrence of the restriction\". Expected **2026-11-19** (estimate: letter 10/19 (Mon) + 30 days = 11/18 + 1 day KST) ~ 2027-1H. Confirmation: House Appropriations Committee public materials·Department of Defense announcements (①) · official announcements by governments·EU (②) · Ukraine's Ministry of Defense·Office of the President (③) · news watcher 'regulation·geopolitics' query (source: [American Legion 10/22](https://www.legion.org/information-center/news/security/2026/october/lawmakers-call-for-investigation-into-source-of-starlink-disruptions-in-ukraine)).\n- **T4·T5**: no change — T5 remaining checkpoint 2027-01-07 (signed 8-K·fixed rate), T4 12/01 (Vulcan LV-01 → pushed to November, 2nd live measurement) (source: `state.triggers_next_12m` · `CLAUDE.md` ⑳ 2nd live run).\n- **News watcher assessment**: this detection was a **republication on day 3 after the event** (original announcement 10/24, detection 10/27). The restriction start (10/13), the Reuters exclusive (10/15), and the restoration (10/24) were all not detected — why the watcher's 'regulation·geopolitics' query missed this event (query terms·publisher grade) is the measurement layer's concern, but the judgment layer records the fact that **the next monthly round (11/01) would have nearly passed having missed the 10/13~24 events** (source: `data/spacex_watch.json` due·dispatch_queue).\n\n---\n"
+ }
 }

@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-05-event-r2-s5",
+ "lang": "es",
+ "src_hash": "9fa118000a4d",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-05 12:39",
+ "attempts": 2,
+ "status": "ok",
+ "fields": {
+  "title": "4. Precio, probabilidad y valor",
+  "md": "\n- **Precio de referencia**: $132,01 (cierre del 4/12) y no ha cambiado. Tras el anuncio del acuerdo del 2/12 se abrieron las sesiones del 3/12 y del 4/12, pero, como no se separaron de la firma del arrendamiento de la misma semana ni del conjunto del mercado, no se atribuye el movimiento del precio (fuente: `state.market.event_run_note`).\n- **Valores aritméticos dependientes del precio (sin cambios)**: capitalización bursátil 132,01 × 13.581 millones de acciones = $1.793 (en miles de millones de dólares), valor intrínseco de la IA $1.251 (en miles de millones de dólares) (fuente: fórmula · `state.valuation`).\n- **Valor ponderado por probabilidad**: 0,30 × 76,6 + 0,50 × 24,2 + 0,20 × 3,3 = 35,75 → **$36** (valor calculado mensualmente, sin cambios). La banda va de **$36 a $121** y el centro es **$68**. Al comparar el centro con el precio de referencia: 68 ÷ 132,01 − 1 = **−48 %** (fuente: fórmula).\n- **Nota sobre la tasa libre de riesgo**: el bono estadounidense a 10 años está en 5,08 % (2026-12-03), 14 pb por encima del 4,94 % usado como dato de entrada mensual. El recálculo de la tasa de descuento corresponde a la próxima edición mensual (fuente: `data/latest.json meta.macro.ust10` — FRED, medido el 2026-12-05 a las 08:17 KST).\n\n---\n"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-05-event-r2-s4",
+ "lang": "es",
+ "src_hash": "2926f813a6a1",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-05 12:39",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "3. Dónde toca a la capa de juicio",
+  "md": "\n| Objeto | Relación | Tratamiento | Fuente |\n|---|---|---|---|\n| C-2027-1 (ingresos anuales de IA de $40.000 millones) | Incluye los ingresos de Cursor. El riesgo de interrupción del suministro desapareció | Sin entrada numérica. Solo se registra en este informe y en las preguntas pendientes | `state.milestones[C-2027-1]` |\n| C-2027-2 (ingresos anuales por GW) | La definición excluye los ingresos del software adquirido | Sin entrada. Nota de nombre en la definición (Cursor → Grok Build, definición sin cambios) | `state.definitions.revenue_per_gw.name_note` |\n| R1~R6 · propuestas ①~⑤ | Fuera de condición | Sin activación | `state.probability_adjustment_rules` |\n| T16 (litigio de IA de frontera) | OpenAI y la rama de IA de SpaceX son codemandados en el mismo litigio | Sin relación. Este acuerdo es independiente del litigio | `state.triggers_next_12m[T16]` |\n| 29 hitos | Sin cambios de determinación | En curso 24 · sin determinar 4 · incumplido 1 | `state.milestones` |\n\n- **Hecho omitido**: la notificación de OpenAI del 28/8 sobre la interrupción del suministro y la prórroga del 12/11 no tenían registro en la capa de juicio. La capa de medición observa las divulgaciones, IR y registros de lanzamientos de SpaceX, y el vigilante de noticias consulta sobre SpaceX. Por eso pasó inadvertido un hecho publicado solo en el blog de la empresa contraparte. Esta vez se registra en el contexto del eje C y en las preguntas pendientes (fuente: `state.open_questions_for_next_run`).\n- **Propuesta de nueva regla**: ninguna. Un contrato de suministro cuyo importe no se ha hecho público no entra como cifra en ninguna casilla de los escenarios.\n\n---\n"
+ }
+}

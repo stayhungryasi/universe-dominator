@@ -1,0 +1,13 @@
+{
+ "kind": "probe",
+ "id": "2026-12-05-event-r2-s0",
+ "lang": "es",
+ "src_hash": "53d1b0984dd2",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-05 12:39",
+ "attempts": 2,
+ "status": "ok",
+ "fields": {
+  "md": "\n- **Fecha de referencia de redacción**: 2026-12-05 (KST). Id de la ronda `2026-12-05-event` · modo **event** (incremental). La ronda anterior es `2026-12-05-event` del mismo día (ronda 32, 8-K de arrendamiento maestro de GPU) (fuente: información de ronda inyectada por el flujo de trabajo)\n- **Motivo**: el vigilante de noticias detectó un titular: «OpenAI y SpaceX, contrato sorpresa relacionado con programación con IA» (gurufocus · yahoo finance). La noticia no es base de juicio, sino un objeto de verificación. El resto de la tabla due son sucesos ya procesados por las rondas del 02/12 al 05/12 que volvieron a sonar (fuente: motivo inyectado por el flujo de trabajo · `state.triggers_next_12m`)\n- **Precio de referencia**: $132,01 — cierre del viernes 2026-12-04. El 5/12 (KST) es sábado y no hay nueva jornada de negociación (fuente: [historial diario de stockanalysis](https://stockanalysis.com/stocks/spcx/history/), 2026-12-04)\n- **Alcance**: se verifica la fuente primaria del acuerdo y solo se corrige lo que toca la capa de juicio. Las cifras de escenarios y la tasa de descuento son las calculadas en la ronda mensual `2026-12` (fuente: `prompts/monthly_run.md`)\n\n> **Conclusión primero**: el 2/12 OpenAI actualizó su aviso y declaró que, tras un nuevo acuerdo con SpaceX, **mantiene los modelos de OpenAI en Grok Build (antes Cursor)**. Con ello revierte la interrupción del suministro comunicada el 28/8 (fecha prevista 12/11, con prórroga temporal ese día). El acuerdo incluye mayor acceso al modelo Astra y mayor protección de uso, y **no se han divulgado importe ni plazo**. No hay 8-K ni IR de SpaceX. En agosto, los modelos de OpenAI suponían cerca del 5% del tráfico de usuarios de Cursor (no es peso en ingresos). Al ser un mantenimiento del suministro sin condiciones económicas, **no hay entrada para hitos ni reglas de probabilidad**. Probabilidades 30/50/20 · valor ponderado por probabilidad $36 · banda $36 a $121 · centro $68 se mantienen **todos sin cambios**, y tampoco cambia la evaluación de los 29 hitos. La capa de juicio no había registrado el aviso del 28/8 ni la prórroga del 12/11. Se incluye como hecho omitido en el contexto del eje C (fuente: apartados 1 a 6 siguientes).\n\n---\n"
+ }
+}

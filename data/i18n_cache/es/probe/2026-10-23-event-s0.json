@@ -4,11 +4,10 @@
  "lang": "es",
  "src_hash": "b8c9100f6671",
  "model": "claude-sonnet-5-5",
- "at": "2026-11-20 09:58",
+ "at": "2026-12-05 12:39",
  "attempts": 2,
- "status": "failed",
- "fields": {},
- "reasons": [
-  "[2§md] 숫자: 원문에 없는 숫자 4T"
- ]
+ "status": "ok",
+ "fields": {
+  "md": "\n- **Fecha de referencia de redacción**: 2026-10-23 (KST) · id de ronda `2026-10-23-event` · modo **event** (incremental) · ronda anterior `2026-10` (2026-10-23, ronda 2) (fuente: información de ronda inyectada por el flujo de trabajo · `state.run`)\n- **Motivo**: la capa de medición detectó la llegada de la fecha de inicio del intervalo previsto (2026-4Q) de los disparadores T4 (inicio comercial de Amazon Leo para consumidores en EE. UU.) y T5 (condición de confirmación del 8-K de financiación de $40.000 millones) y lanzó la ronda (fuente: lista due de `data/spacex_watch.json`, 2026-10-23)\n- **Precio de referencia**: $144,75 — cierre del 2026-10-22 sin cambios. En el momento de redactar esta ronda (mañana en KST) el mercado estadounidense del 10/23 no había abierto ([historial diario de stockanalysis](https://stockanalysis.com/stocks/spcx/history/), consultado el 2026-10-23: última fila 10/22)\n- **Alcance**: solo lo que tocan los dos disparadores — eje D (finanzas) · competencia del eje A (Amazon Leo), hito D-2027-1, regla R5 · propuesta de nueva regla ②, disparadores T4 y T5. No se hace el recálculo completo de las FASES 1 a 4 (norma de la ronda mensual) (fuente: `state.triggers_next_12m` · `state.probability_adjustment_rules`).\n\n> **Conclusión primero**: en ambos disparadores **llegó la fecha prevista, pero no el suceso.** A 10/23 no hay 8-K de la financiación de $40.000 millones (las últimas presentaciones son el 10-Q y el S-8 del 10/22), ni anuncio de tarifas para consumidores de EE. UU. ni de regiones de inicio de Amazon Leo. Probabilidades, valor razonable y evaluación de hitos **sin cambios**. Lo que cambió son el método de previsión y la fecha de los dos disparadores, y la degradación de la fuente de 2 cifras que el número de octubre había atribuido al artículo de Semafor del 10/07.\n\n---\n"
+ }
 }

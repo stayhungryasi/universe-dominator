@@ -1,0 +1,13 @@
+{
+ "kind": "probe",
+ "id": "2026-12-05-event-r2-s0",
+ "lang": "en",
+ "src_hash": "53d1b0984dd2",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-05 12:39",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "md": "\n- **Reference date**: 2026-12-05 (KST). Run id `2026-12-05-event-r2` · mode **event** (incremental). The previous run was `2026-12-05-event` from the same day (run 32, GPU master lease 8-K) (source: run info injected by the workflow)\n- **Reason**: The news monitor detected one headline, 'OpenAI and SpaceX strike surprise AI coding deal' (gurufocus · yahoo finance). A news report is an item to verify, not a basis for judgment. The remaining rows of the due table are events already handled by the 12/02–12/05 runs that triggered again (source: reason injected by the workflow · `state.triggers_next_12m`)\n- **Reference share price**: $132.01 — close on 2026-12-04 (Fri). 12/5 (KST) is a Saturday, so there is no new trading day (source: [stockanalysis daily history](https://stockanalysis.com/stocks/spcx/history/), 2026-12-04)\n- **Scope**: Check the primary source of the agreement and fix only the parts that reach the judgment layer. Scenario figures and discount rates use the values computed in the monthly run `2026-12` as they are (source: `prompts/monthly_run.md`)\n\n> **Conclusion first**: On 12/2, OpenAI updated its own notice, stating that it 'reached a new agreement with SpaceX and will **keep OpenAI models in Grok Build (formerly Cursor)**'. This reverses the supply cutoff notified on 8/28 (scheduled for 11/12, temporarily extended that day). The agreement includes expanded access to Astra models and stronger usage protections, and **the amount and term were not disclosed**. There is no 8-K or IR release from SpaceX. As of August, OpenAI models accounted for about 5% of Cursor user traffic (not a revenue share). Because this is a continuation of supply with no monetary terms, **there is no input to the milestone or probability rules**. The probabilities 30/50/20, the probability-weighted value $36, the band $36–$121, and the center $68 are **all unchanged**, and the verdicts on the 29 milestones have not changed. The judgment layer had not recorded the 8/28 notification or the 11/12 extension. They are registered in the C-axis background as missed facts (source: sections 1–6 below).\n\n---\n"
+ }
+}
