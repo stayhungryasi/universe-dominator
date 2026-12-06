@@ -4,11 +4,29 @@
  "lang": "es",
  "src_hash": "2b75496b7de6",
  "model": "claude-haiku-4-5",
- "at": "2026-11-19 18:46",
+ "at": "2026-12-06 12:43",
  "attempts": 2,
- "status": "failed",
- "fields": {},
- "reasons": [
-  "[sections.8.ko] 준법: 원문에 없는 권고 표현(매매·비중·목표가) — Se proporciona cómo contactar al desarrollador para usuarios que prefieren comprar un producto terminado en lugar de con"
- ]
+ "status": "ok",
+ "fields": {
+  "sections.0.h": "Descripción general del proyecto: Identificación de nuevas especies basada en detección de voz",
+  "sections.1.h": "Estructura técnica: BirdNET-Go y actualización de página dinámica",
+  "sections.2.h": "Hardware y modo de uso",
+  "sections.3.h": "Curaduría de más de 800 ilustraciones de materiales públicos",
+  "sections.4.h": "Cobertura geográfica y planes de expansión",
+  "sections.5.h": "Fuentes de inspiración y proyectos relacionados",
+  "sections.6.h": "Método de instalación y ejecución",
+  "sections.7.h": "Licencias y fuentes de datos",
+  "sections.8.h": "Contribuciones y posibilidades de comercialización",
+  "sections.0.ko": "Un proyecto que utiliza Raspberry Pi y paneles de tinta electrónica para detectar cantos de aves en tiempo real, identificar pájaros que se escuchan en el jardín e ilustrarlos con grabados de historia natural de los años 1800. Adopta un enfoque de procesamiento local (IA en dispositivo) que elimina la dependencia de la nube, y se opera actualmente en una ventana de cocina en Bergen, Noruega. Aún se encuentra en fase de desarrollo inicial, y se esperan continuas adiciones de funcionalidades.",
+  "sections.1.ko": "El sistema consta de un módulo BirdNET-Go que recibe entrada de micrófono y realiza clasificación de especies, y un software principal que consulta esta API, empareja cada especie con su ilustración correspondiente y actualiza la pantalla del panel de tinta electrónica solo cuando hay cambios. También funciona en modo quiosco web, lo que permite ver la misma pantalla en displays HDMI o dispositivos de red, y mediante una página de administración se pueden controlar configuraciones de visualización y actualizaciones automáticas. Si ya se está ejecutando BirdNET-Go, se puede reutilizar esa instancia especificándola, u obtenida desde otro lugar en la red.",
+  "sections.2.ko": "Consiste en Raspberry Pi 5, un panel de tinta electrónica Inky Impression de 13,3 pulgadas (Spectra 6), micrófono y marco A4; una lista detallada de piezas y opciones alternativas se proporcionan en documentación aparte. Puede funcionar solo en web sin el panel de tinta electrónica, pero se recomienda montaje del panel para la experiencia prevista.",
+  "sections.3.ko": "El núcleo del proyecto es la selección de más de 800 ilustraciones de historia natural de dominio público que cubren más de 400 especies de aves. Todas las ilustraciones se extrajeron manualmente de grabados históricos; no hay imágenes generadas por IA, aunque algunas se han restaurado y refinado con IA. Cada ilustración de especie se coloca sistemáticamente sobre un fondo de papel texturado después de remover el fondo, con tamaños ajustados por biomasa de modo que los pájaros más grandes se encuentren en el centro.",
+  "sections.4.ko": "Las ilustraciones recopiladas actualmente se centran en Europa del Norte, Reino Unido y Europa Central, con la mejor cobertura de especies en Escandinavia y la región alemana, mientras que otras regiones aún tienen déficit. Se está en curso la adquisición de ilustraciones para un rango más amplio de Europa y América del Norte.",
+  "sections.5.ko": "Se extrajo inspiración estética del cartel World Wildlife Fund de Axe Torell, se tomó el concepto de marco en vivo del proyecto Avian Visitors visto en Instagram, y se adoptó la tecnología de detección de BirdNET-Go, combinándolos con la intención de crear un cartel que represente aves reales en el jardín. Se enumeran varios proyectos anteriores con funcionalidad similar como referencias.",
+  "sections.6.ko": "Se presentan diversos métodos de instalación: configuración del entorno de desarrollo, script de instalación automática para Raspberry Pi, despliegue de contenedor Docker, y ejecución de pila completa en entorno Linux local. Después de la instalación, la interfaz de quiosco se ejecuta en el puerto 8080 por defecto, y la página de administración en 8080/admin, con todos los ajustes guardados en el directorio '/data'.",
+  "sections.7.ko": "El modelo de detección utiliza BirdNET desarrollado por el Laboratorio de Ornitología del Museo de Historia Natural de Cornell y la Universidad Tecnológica de Chemnitz, siguiendo una licencia no comercial (CC BY-NC-SA 4.0). Las ilustraciones de aves tienen licencias independientes por carpeta de estilo, siendo el estilo clásico CC BY-SA 4.0. Los datos de biomasa de aves se proporcionan desde la base de datos AVONET, y la nomenclatura de clasificación desde el mapa de taxonomía de OpenFauna.",
+  "sections.8.ko": "Se acogen contribuciones como corrección de errores, mejora de documentación y adición de ilustraciones. Para usuarios que prefieren adquirir un producto terminado en lugar de construir el suyo, se indica cómo contactar al desarrollador. El proyecto demuestra ser de código abierto mientras reconoce la demanda comercial.",
+  "caveat": "Este texto es el README del repositorio GitHub del desarrollador; describe el estado técnico de avance y la experiencia del usuario, pero no incluye verificación práctica como estabilidad de campo, precisión de detección o evaluaciones de usuarios.",
+  "title": "Show HN: Un marco de tinta electrónica que escucha pájaros y los dibuja como ilustraciones de los años 1800"
+ }
 }

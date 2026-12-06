@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-06-event-s3",
+ "lang": "es",
+ "src_hash": "72042d9531b0",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-06 12:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "2. Dos datos de contexto que la capa de juicio había omitido (solo registro)",
+  "md": "\n| Fecha | Hecho | Tratamiento de la capa de juicio | Fuente |\n|---|---|---|---|\n| 2026-05-26 | La SSC otorgó a SpaceX un OTA de 2.290 millones de $ para Space Data Network Backbone (antes MILNET, basado en Starshield). El prototipo operativo llega hasta finales de 2027 | Es anterior a la línea base del 2/9, por lo que no es un delta. Es un contrato que ya está en la vía de ingresos gubernamentales. Se registra como contexto de A-2032-1 | [DefenseScoop 5/27](https://defensescoop.com/2026/05/27/space-force-awards-spacex-contract-backbone-satcom-network/) (cita nota de prensa de la SSC; no se consultó el original de la SSC) |\n| 2026-11-12 | La SDA otorgó a SpaceX un contrato de estudio de integración de terminales láser de 9,9 millones de $ (unos 12,7 millones de $ con opciones, hasta 2027-10-07). El portavoz de la SDA lo calificó de «primer paso» y mencionó como una opción comprar Plaser e instalarlo en satélites de seguimiento | El importe es pequeño y no hay decisión aún. Se registra como contexto de A-2032-1 | [Breaking Defense 11/12](https://breakingdefense.com/2026/11/sda-explores-integration-of-spacex-laser-communication-terminals-with-missile-tracking-sats/) |\n\n- **Dos direcciones**: la vía del satélite traductor es una conexión estándar que abre el backbone a otros proveedores, por lo que reduce la dependencia de SpaceX. La vía de compra de Plaser, al contrario, se convertiría en ingresos de SpaceX. Ninguna está decidida, así que no se incluyen en las cifras (fuente: los dos artículos citados arriba).\n- **Contexto de escala**: los ingresos gubernamentales anualizados son de unos 9.700 millones de $ (3T26, `state.milestones[A-2032-1]`). Los 2.290 millones de $ del backbone ya son un contrato dentro de esta vía de ingresos, por lo que no se suman de nuevo (fuente: [10-Q R12](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/R12.htm)).\n\n---\n"
+ }
+}
