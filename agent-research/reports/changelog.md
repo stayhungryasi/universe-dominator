@@ -1,5 +1,13 @@
 # Changelog — 지난달 대비 변화만 누적
 
+## 2026-12-06-event-r2 (36회차, 사건·증분 · FCC 궤도 데이터센터 면허 원문 확인 · CI 실행)
+
+**사건**: FCC 우주국이 2026-11-25 결정문 DA 26-1273 으로 SpaceX 궤도 데이터센터 위성 최대 1,000,000기(고도 500~1,002km, 50km 껍질 6개)를 '일부 허가·일부 유보'했다. 허가 범위는 예비·비상 관제(TT&C) 무선이다. 우주 쓰레기 경감 계획은 600km 아래만 인정됐고, 그 위는 배치 전 수정 신청이 필요하다. 배치 기한은 1기 2033-11-25 · 10% 2035-11-25 · 50% 2038-11-25 · 나머지 2040-11-25 이고, 못 지키면 무효다. 면허 기간은 15년이다. Viasat·Kuiper·미국천문학회 청원은 기각됐다. 컴퓨트·전력은 결정문이 다루지 않았다. EDGAR 최신 공시는 여전히 12/4 8-K 다 (출처: [FCC DA 26-1273](https://docs.fcc.gov/public/attachments/DA-26-1273A1.txt) · [CNBC 11/25](https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html)).
+
+**확률·가치·이정표**: 30/50/20 · $36 · 밴드 $36~$121 · 중심 $68 **변화 없음**. 이정표 29개 판정 변화 없음. C-2030-1(궤도 데이터센터 매출) 진척은 $0 그대로이고 배경 메모만 남겼다. 기준가 $132.01(12/4)은 새 거래일이 없어 그대로다.
+
+**기록**: 12/03 회차의 미결 'FCC 원문 미발견'을 닫았다. 예상 방법을 고쳤다 — FCC 결정은 보도가 링크한 문서 번호(DA)로 먼저 연다. 결정 11/25 → 엔진 12/6(11일 지연)은 측정층 미결(FCC 우주국 결정 감시)로 기록만 했다. 미게시 5회차는 추가 채택이 없다.
+
 ## 2026-12-06-event (35회차, 사건·증분 · '국방부 $10억' 보도 원천 확인 · CI 실행)
 
 **사건**: '국방부가 머스크 네트워크 접속에 약 $10억' 헤드라인의 출처는 Paradigm Press Group 의 GlobeNewswire 홍보 보도자료(12/5)다. 숫자에는 출처가 적혀 있지 않다. 뿌리는 Breaking Defense 11/6 기사의 익명 추정이다. SpaceX 레이저 단말(Plaser)이 SDA·SSC 미사일 경보·추적 위성과 맞지 않아, 번역 위성 12~13기(1기 $1,200만~$1,400만)를 포함한 개편에 최대 약 $10억이 들 수 있다는 내용이다. SSC 는 논평을 거부했다. 번역 위성 시제는 경쟁사 5곳이 만든다. EDGAR 최신 공시는 여전히 12/4 8-K 다 (출처: [Manila Times 게재본](https://www.manilatimes.net/2026/12/06/tmt-newswire/globenewswire/the-pentagon-may-spend-1-billion-just-to-plug-into-elon-musks-network/2484359) · [Breaking Defense 11/6](https://breakingdefense.com/2026/11/key-space-force-satellites-cant-talk-to-each-other-likely-requiring-1b-solution-sources/)).
