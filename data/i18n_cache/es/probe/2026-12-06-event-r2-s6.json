@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-06-event-r2-s6",
+ "lang": "es",
+ "src_hash": "1590234917a8",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-06 18:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "5. Revisión del método de previsión de disparadores",
+  "md": "\n| Objeto | Previsto | Real | Corrección | Fuente |\n|---|---|---|---|---|\n| Pendiente del 03/12 | 'No se encontró el texto original de la FCC' | El texto original estaba publicado en el repositorio de documentos de la FCC desde el 25/11. La edición del 03/12 solo llegó, por número de solicitud, hasta el aviso de recepción (febrero) | Las decisiones de la FCC se buscan primero por número de documento (DA) y no por número de solicitud. Se abre en primer lugar el número de documento enlazado por la prensa | Esta edición · [DA 26-1273](https://docs.fcc.gov/public/attachments/DA-26-1273A1.txt) |\n| Vínculo con el vigilante | Sin vínculo (—) | Correcto. No es un evento disparador, sino contexto de C-2030-1 | Ninguna | Motivo de inyección del flujo de trabajo |\n| Retraso | Decisión el 25/11 | El motor despertó el 6/12 (11 días después). El vigilante no consulta directamente la lista de decisiones de la FCC | Se deja pendiente en la capa de medición (vigilancia de decisiones de la oficina espacial de la FCC) | Ídem |\n\n---\n"
+ }
+}

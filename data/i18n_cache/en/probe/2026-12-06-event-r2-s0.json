@@ -1,0 +1,13 @@
+{
+ "kind": "probe",
+ "id": "2026-12-06-event-r2-s0",
+ "lang": "en",
+ "src_hash": "079abcb36a8f",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-06 18:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "md": "\n- **Reference date**: 2026-12-06 (KST). Run id `2026-12-06-event-r2` · mode **event** (incremental). The previous run was `2026-12-06-event` (run 35, confirming the original source of the 'Department of Defense $1 billion' report) (source: run information injected by the workflow)\n- **Reason**: The news monitor detected one headline: 'The FCC approved SpaceX's plan to place 1 million data-center satellites in orbit' (cbs news · smithsonian magazine). The monitor did not link this headline to any trigger. Press reports are items to verify, not grounds for judgment. The rest of the due table consists of events already handled by the 12/02–12/06 runs that fired again (source: workflow-injected reason · `state.triggers_next_12m`)\n- **Reference price**: $132.01 — close on 2026-12-04 (Fri). 12/6 (KST) is a Sunday, so there is no new trading day (source: [stockanalysis daily history](https://stockanalysis.com/stocks/spcx/history/), 2026-12-04 close)\n- **Scope**: Open the original FCC decision and record what it authorized and what it did not. Close the open item left by the 12/03 run ('FCC original not found'). Scenario numbers and discount rates use the figures calculated in the monthly run `2026-12` as they are (source: `prompts/monthly_run.md` · `state.open_questions_for_next_run`)\n\n> **Conclusion first**: The approval is a **fact**. The original is the FCC Space Bureau decision DA 26-1273 (adopted and released 2026-11-25). However, its scope is narrower than the headline. ① The decision is 'partly granted, partly deferred'. ② What was granted is **backup/emergency control wireless communications (TT&C)** for the data-center satellites. The decision does not address compute capacity or power. ③ The orbital debris mitigation plan was approved **only for the orbital shell below 600 km**. Launching above that requires filing an amended application. ④ The deployment deadlines are 2033-11-25 for the first satellite, 2035-11-25 for 10%, 2038-11-25 for 50%, and 2040-11-25 for all. If the deadlines are missed, the authorization becomes void. The opposing petitions from Amazon (Kuiper), Viasat and the American Astronomical Society were all rejected. At the judgment layer, this is a regulatory authorization, not revenue. So progress on C-2030-1 (orbital data-center revenue > $0) remains $0. The probabilities 30/50/20 · probability-weighted value $36 · band $36–$121 · center $68 are **all unchanged**, and the verdicts on the 29 milestones have not changed either (source: sections 0–4 below).\n\n---\n"
+ }
+}

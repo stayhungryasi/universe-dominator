@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-06-event-r2-s4",
+ "lang": "ja",
+ "src_hash": "0e9c42ff11ae",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-06 18:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "3. 判断層に触れる箇所",
+  "md": "\n| 対象 | 関係 | 処理 | 出典 |\n|---|---|---|---|\n| C-2030-1(軌道データセンター売上 > $0、別途開示) | 規制上の先行条件がひとつ満たされた | 進捗 $0 · 「進行」のまま。売上でのみ測る。背景メモ `event_note_2026_12_06` を追加 | `state.milestones` · [DA 26-1273](https://docs.fcc.gov/public/attachments/DA-26-1273A1.txt) |\n| E-2027-2(衝突回避機動・軌道喪失) | 背景 | 600km超のシェルのデブリ軽減の判断が留保された。このマイルストーンの測定値は変わらない | 同上 |\n| T8(FCC周波数経路) | 条件外 | T8 は D2D 周波数の事案である。今回の決定は別の申請である | `state.triggers_next_12m[T8]` |\n| R1~R6 · 提案①~⑤ | 条件外 | 発動なし | `state.probability_adjustment_rules` |\n| マイルストーン29件 | 判定変化なし | 進行 24 · 未判定 4 · 未達 1 | `state.milestones` |\n\n- **ルール新設の提案**: なし。認可は売上でも支出の約定でもない。軌道データセンターはシナリオ上、強気の選択要素であり必須条件ではない (出典: `state.scenarios`)。\n- **競争の文脈(記録のみ)**: Carr 氏は承認の投稿で、競合のコンステレーションも太陽光により米国の優位を広げるだろうと述べた。CNBC は Blue Origin が3月に「Project Sunrise」で最大51,600基を申請したと伝えた。今回の回次はその申請原文を開いていない (出典: [CNBC 11/25](https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html))。\n\n---\n"
+ }
+}

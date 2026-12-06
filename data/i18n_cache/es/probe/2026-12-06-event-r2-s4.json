@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-06-event-r2-s4",
+ "lang": "es",
+ "src_hash": "0e9c42ff11ae",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-06 18:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "3. Puntos que tocan la capa de juicio",
+  "md": "\n| Objeto | Relación | Tratamiento | Fuente |\n|---|---|---|---|\n| C-2030-1 (ingresos de centros de datos orbitales > $0, informados por separado) | Se ha cumplido una condición regulatoria previa | Avance $0 · se mantiene 'en curso'. Se mide solo por ingresos. Se añade la nota de contexto `event_note_2026_12_06` | `state.milestones` · [DA 26-1273](https://docs.fcc.gov/public/attachments/DA-26-1273A1.txt) |\n| E-2027-2 (maniobras de evitación de colisión · pérdida de órbita) | Contexto | Se ha aplazado la decisión sobre la mitigación de residuos en las capas por encima de 600 km. El valor medido de este hito no cambia | Ídem |\n| T8 (vía de espectro de la FCC) | Fuera de condición | T8 es un evento de espectro D2D. Esta decisión es una solicitud distinta | `state.triggers_next_12m[T8]` |\n| R1~R6 · propuestas ①~⑤ | Fuera de condición | Sin activación | `state.probability_adjustment_rules` |\n| 29 hitos | Sin cambios de juicio | En curso 24 · sin juzgar 4 · incumplido 1 | `state.milestones` |\n\n- **Propuesta de nueva regla**: ninguna. Una autorización no es ni ingreso ni compromiso de gasto. Los centros de datos orbitales son un elemento opcional alcista en los escenarios, no una condición imprescindible (fuente: `state.scenarios`).\n- **Contexto competitivo (solo registro)**: Carr dijo en su mensaje de aprobación que las constelaciones competidoras también ampliarán la ventaja de EE. UU. con energía solar. CNBC informó de que Blue Origin solicitó en marzo hasta 51.600 satélites con 'Project Sunrise'. Esta edición no abrió el texto original de esa solicitud (fuente: [CNBC 11/25](https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html)).\n\n---\n"
+ }
+}

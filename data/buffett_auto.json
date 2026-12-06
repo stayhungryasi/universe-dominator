@@ -1,6 +1,6 @@
 {
- "generated_label": "2026-12-06 12:28",
- "generated_at": "2026-12-06T12:28:47.195760+09:00",
+ "generated_label": "2026-12-06 18:27",
+ "generated_at": "2026-12-06T18:27:14.956155+09:00",
  "items": {
   "NVDA": {
    "as_of": "2026-12-06",
@@ -481,7 +481,7 @@
    "period": null,
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
-    "value": 0.23
+    "value": 0.24
    },
    "eps_status": null,
    "roe_tangible": -0.0238,
@@ -998,7 +998,11 @@
     },
     "fcf_ttm": 12913000000.0,
     "display": "C",
-    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정"
+    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
+    "ai_view": {
+     "display": "B",
+     "reason": "디지털 성장이 주도하나 저마진 구조로 순이익 확대 한계"
+    }
    },
    "conversion": {
     "value": 0.3579,
@@ -1018,7 +1022,7 @@
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − (us-gaap_GainLossOnInvestments)×0.79 / us-gaap_NetIncomeLoss − (us-gaap_GainLossOnInvestments)×0.79 (FY−Q1~Q3) ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 51건",
-   "confidence": "중",
+   "confidence": "하",
    "ttm_window": [
     {
      "period": "2027Q3",
@@ -1036,7 +1040,29 @@
      "period": "2026Q4",
      "end": "2026-01-31"
     }
-   ]
+   ],
+   "franchise": {
+    "need": "○",
+    "no_substitute": "○",
+    "no_price_reg": "○"
+   },
+   "risk5": {
+    "business_certainty": "○",
+    "mgmt_ability": "○",
+    "price": "△"
+   },
+   "capalloc": {
+    "cash_positive": 1,
+    "buyback": 1,
+    "score": 2
+   },
+   "notes": "예측 가능성 최상이나 Costco 멤버십 모델 대비 경제적 해자 약함",
+   "_evidence": {
+    "franchise": "retailer aims to keep prices low despite soaring fuel costs",
+    "risk5": "Walmart tops Q3 forecasts; stock helped by market turmoil suggests earnings 안정성",
+    "capalloc": "Walmart raises 2027 forecast indicates cash generation 능력",
+    "owner_earnings": "Walmart's Digital Sales Are Now Driving Its Growth, Not Stores"
+   }
   },
   "AMD": {
    "as_of": "2026-12-06",
@@ -1486,7 +1512,7 @@
    "period": null,
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
-    "value": 0.92
+    "value": 0.87
    },
    "eps_status": null,
    "roe_tangible": 0.1339,
@@ -1547,11 +1573,7 @@
     },
     "fcf_ttm": 17365000000.0,
     "display": "C",
-    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
-    "ai_view": {
-     "display": "C",
-     "reason": ""
-    }
+    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정"
    },
    "conversion": {
     "value": 0.9986,
@@ -1571,7 +1593,7 @@
    "g_forward_source": null,
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − (us-gaap_EquitySecuritiesFvNiUnrealizedGainLoss)×0.79 / us-gaap_NetIncomeLoss − (us-gaap_EquitySecuritiesFvNiUnrealizedGainLoss)×0.79 (FY−Q1~Q3) / us-gaap_NetIncomeLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 13건",
-   "confidence": "하",
+   "confidence": "중",
    "ttm_window": [
     {
      "period": "2027Q1",
@@ -1591,30 +1613,7 @@
     }
    ],
    "g_forward_status": "전망치 이상(100%) — 취재 필요",
-   "notes": "낸드 플래시 메모리의 극심한 사이클성으로 인해 예측 불가능한 사업 환경에서 주가 변동성 극대.",
-   "franchise": {
-    "need": "○",
-    "no_substitute": "△",
-    "no_price_reg": "✕"
-   },
-   "risk5": {
-    "business_certainty": "✕",
-    "mgmt_ability": "△",
-    "price": "✕"
-   },
-   "capalloc": {
-    "cash_positive": 1,
-    "buyback": 1,
-    "no_dilution": 1,
-    "score": 3,
-    "period": "2026H1"
-   },
-   "_evidence": {
-    "franchise": "NAND 메모리는 필수 부품이나 가격 규제 불가능한 상품화 시장",
-    "risk5": "CEO가 현물가격 하락에 대한 과도한 해석을 부정했으나, 'NAND Apocalypse' 시나리오 논의 존재; 순이익 예측 불확실성 높음",
-    "capalloc": "$15.5B 규모 자사주매입 계획, 8:1 주식분할 실행, 현금 창출 능력 입증",
-    "owner_earnings": "분기별 실적 발표 후 40% 하락 후 반등의 반복은 순이익 가시성 부족을 시사"
-   }
+   "notes": "전망치 이상(100%) — 취재 필요"
   },
   "STX": {
    "as_of": "2026-12-06",
@@ -1772,7 +1771,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 63.31
+    "value": 64.77
    },
    "eps_status": null,
    "roe_tangible": 0.2731,
@@ -1952,7 +1951,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 839.41
+    "value": 787.94
    },
    "eps_status": null,
    "roe_tangible": 0.5398,
@@ -2076,5 +2075,5 @@
    ]
   }
  ],
- "scout_label": "2026-12-06 12:30"
+ "scout_label": "2026-12-06 18:28"
 }

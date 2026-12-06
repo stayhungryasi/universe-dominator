@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-06-event-r2-s6",
+ "lang": "en",
+ "src_hash": "1590234917a8",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-06 18:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "5. Review of trigger prediction methods",
+  "md": "\n| Item | Expected | Actual | What was fixed | Source |\n|---|---|---|---|---|\n| 12/03 open item | 'FCC original text not found' | The original text had been published in the FCC document repository on 11/25. The 12/03 run searched by application number and only found the acceptance notice (February) | FCC decisions are now searched by document number (DA) before application number. The document number linked in news coverage is opened first | This run · [DA 26-1273](https://docs.fcc.gov/public/attachments/DA-26-1273A1.txt) |\n| Watcher link | No link (—) | Correct. It is not a trigger event but background for C-2030-1 | None | Workflow injection reason |\n| Delay | Decision 11/25 | The engine woke up on 12/6 (11 days later). The watcher does not directly monitor the FCC decision list | Left as an open item in the measurement layer (FCC Space Bureau decision monitoring) | Same as above |\n\n---\n"
+ }
+}
