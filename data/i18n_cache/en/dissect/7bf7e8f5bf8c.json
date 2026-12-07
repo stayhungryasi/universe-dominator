@@ -1,0 +1,29 @@
+{
+ "kind": "dissect",
+ "id": "7bf7e8f5bf8c",
+ "lang": "en",
+ "src_hash": "c34edb742a49",
+ "model": "claude-haiku-4-5",
+ "at": "2026-12-07 12:44",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "sections.0.h": "The invisible load created by AI crawlers",
+  "sections.1.h": "The goldmine appeal of Linux development assets",
+  "sections.2.h": "The surge in inefficient scraping methods",
+  "sections.3.h": "An arms race with evolving evasion techniques",
+  "sections.4.h": "Temporary effects and limits of proof-of-work approach",
+  "sections.5.h": "Hidden scale revealed through traffic analysis",
+  "sections.6.h": "Future outlook and limited options",
+  "sections.7.h": "Structural contradictions and inevitable compromise",
+  "sections.0.ko": "The author presents quantified data on the impact of web crawlers for AI model training on Linux kernel infrastructure. The key finding is that of 90 CPU cores distributed across servers in five regions, 14–16 cores are used solely for rendering git commits to HTML for crawlers. This consumes more processing power than all other legitimate access types combined, including normal clones.",
+  "sections.1.ko": "The Linux ecosystem has a perfectly open structure with cloneable git repositories and real-time accessible discussion records. From an LLM perspective, this is a valuable trove of training data. In particular, the kernel's complete commit history contains no AI-generated content, allowing the learning process to avoid distortions like 'digital prion disease'.",
+  "sections.2.ko": "The core issue the author points out is that scrapers adopt the most inefficient method. With approximately 1.48 million commits in the Linux kernel alone, instead of directly cloning the git repository, they render and parse HTML for every commit. When accounting for 922 repository forks and billions of possible URLs generated from each, this amounts to endlessly requesting duplicates of 1.48 million commits.",
+  "sections.3.ko": "Initially, log analysis identified and blocked scraper bots, but as attackers spoofed User-Agent headers, the defense shifted to IP-based blocking. Even this proved ineffective as bots dispersed across multiple subnets and used major cloud provider IPs. Eventually, millions of one-time residential and mobile IPs began launching waves of requests, suggesting the existence of a substantial business model around 'proxy SDK monetization'.",
+  "sections.4.ko": "About a year ago, developers introduced the Anubis challenge, requiring scrapers to perform cryptographic calculations of specific difficulty. Initially highly effective, as scrapers began solving difficulty 4, the difficulty was raised to 5, now causing several seconds of delay on mobile devices and user inconvenience. Currently, of 6 million daily requests, 66% are blocked, but 33% solve the challenge and pass through.",
+  "sections.5.ko": "A generous analysis of git.kernel.org traffic estimates legitimate requests at approximately 2% of total traffic, with the remainder being scrapers. To date, the primary cause of service interruptions has actually been inadequately designed CI systems attempting shallow clones simultaneously from 20 nodes. Nevertheless, 14–16 of 90 cores being consistently devoted solely to scraper rendering means approximately 20% of total capacity is being lost.",
+  "sections.6.ko": "The author presents two scenarios—an AI bubble collapse or changed scraper behavior—but views neither as certain. The only countermeasures are reducing crawlable URLs and constraining resource-intensive operations, which necessarily leads to functional restrictions for anonymous access users. The problem is the absence of a fundamental solution.",
+  "sections.7.ko": "Every day, new AI model companies search for training data, and app developers turn home devices into attack vectors, with no way to stop the flow. The author commits to continuing data download access but conveys that the access procedure will necessarily become more complex. This reveals a point where the good faith of public infrastructure collides with monetization pressure.",
+  "caveat": "While the author, as an operator of git.kernel.org, bases observations on directly monitored server logs and metrics, estimates such as '2% legitimate traffic' incorporate technical judgment; caution is warranted in generalizing to broader industry trends."
+ }
+}

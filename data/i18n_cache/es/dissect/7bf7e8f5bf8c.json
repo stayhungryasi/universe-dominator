@@ -1,0 +1,30 @@
+{
+ "kind": "dissect",
+ "id": "7bf7e8f5bf8c",
+ "lang": "es",
+ "src_hash": "fd57aa7c3620",
+ "model": "claude-haiku-4-5",
+ "at": "2026-12-07 12:44",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "sections.0.h": "La carga invisible que crean los rastreadores de IA",
+  "sections.1.h": "El atractivo de mina de oro de los activos de desarrollo de Linux",
+  "sections.2.h": "El auge exponencial de métodos de raspado ineficientes",
+  "sections.3.h": "La carrera armamentística con técnicas de evasión en evolución",
+  "sections.4.h": "El efecto temporal y los límites del método de prueba de trabajo",
+  "sections.5.h": "La escala oculta revelada por el análisis de tráfico",
+  "sections.6.h": "Perspectivas futuras y opciones limitadas",
+  "sections.7.h": "Contradicciones estructurales y compromisos inevitables",
+  "sections.0.ko": "El autor presenta datos que cuantifican el impacto de los rastreadores web para el entrenamiento de modelos de IA en la infraestructura del kernel de Linux. El hallazgo clave es que entre los 90 núcleos de CPU distribuidos en servidores de cinco regiones, 14-16 se dedican exclusivamente a renderizar confirmaciones de git en HTML para rastreadores. Esto consume más capacidad de procesamiento que todos los demás tipos de acceso legítimo combinados, incluidos los clones normales.",
+  "sections.1.ko": "El ecosistema de Linux tiene una estructura perfectamente abierta con repositorios de git clonables y registros de discusiones accesibles en tiempo real. Desde la perspectiva de los LLM, este es un valioso repositorio de datos de entrenamiento. En particular, el historial completo de confirmaciones del kernel no contiene contenido generado por IA generativa, lo que permite evitar distorsiones como la \"enfermedad de los priones digitales\" durante el proceso de entrenamiento.",
+  "sections.2.ko": "El núcleo del problema que señala el autor es que los raspadores eligen el método más ineficiente. Con aproximadamente 1,48 millones de confirmaciones solo en el kernel de Linux, en lugar de clonar directamente el repositorio de git, renderizan y analizan HTML para cada confirmación. Considerando 922 bifurcaciones del repositorio y miles de millones de URLs potencialmente generadas para cada una, el resultado es una solicitud interminable de duplicados de 1,48 millones de confirmaciones.",
+  "sections.3.ko": "Inicialmente, se identificaban y bloqueaban bots raspadores analizando registros, pero cuando los atacantes falsificaban el User-Agent, se pasó al bloqueo basado en IP. Incluso esto perdió efectividad cuando los bots se distribuyeron en múltiples subredes y utilizaron direcciones IP de grandes proveedores de nube. Eventualmente, llegaron solicitudes en forma de ataques de millones de direcciones IP residenciales y móviles de un solo uso, lo que sugiere la existencia de un modelo de negocio sustancial en la industria de \"monetización de SDK de proxy\".",
+  "sections.4.ko": "Hace aproximadamente un año, el equipo de desarrollo implementó el desafío Anubis, que requería a los raspadores resolver cálculos criptográficos de dificultad específica, y fue muy efectivo inicialmente. Sin embargo, cuando los raspadores comenzaron a resolver la dificultad 4, se aumentó a 5, lo que ahora toma varios segundos en dispositivos móviles y causa molestias a los usuarios. Actualmente, de los 6 millones de solicitudes diarias, el 66% se bloquea, pero el 33% resuelve el desafío y pasa.",
+  "sections.5.ko": "Un análisis generoso del tráfico de git.kernel.org estima que las solicitudes legítimas representan aproximadamente el 2% del tráfico total, siendo el resto raspadores. Hasta ahora, la causa principal de interrupciones del servicio ha sido más bien un sistema CI mal diseñado que intenta clonaciones superficiales simultáneas en 20 nodos. Aun así, que 14-16 de los 90 núcleos se dediquen continuamente solo al renderizado para raspadores significa que se pierden aproximadamente el 20% de la capacidad total.",
+  "sections.6.ko": "El autor presenta dos escenarios: el colapso de la burbuja de IA o un cambio en el comportamiento de los raspadores, pero considera que ninguno es seguro. Las medidas de respuesta se limitan a reducir las URL rastreables e imponer restricciones en tareas intensivas en recursos, lo que inevitablemente conduciría a limitar funcionalidades para usuarios con acceso anónimo. El problema es que no existe una solución fundamental.",
+  "sections.7.ko": "Cada día emergen nuevas empresas de modelos de IA buscando datos de entrenamiento, y desarrolladores de aplicaciones transforman dispositivos domésticos en vectores de ataque, sin forma de detener este flujo. El autor promete seguir proporcionando acceso a descargas de datos, pero señala que los procedimientos de acceso inevitablemente se volverán más complejos. Esto expone el punto donde la buena fe de la infraestructura pública colisiona con las presiones de monetización.",
+  "caveat": "El autor, como operador de git.kernel.org, se basa en registros de servidor y métricas observados directamente, pero estimaciones como \"tráfico legítimo del 2%\" incluyen criterio técnico, por lo que se debe tener cuidado al generalizar a tendencias de toda la industria.",
+  "title": "Rastreadores Inquietantes"
+ }
+}
