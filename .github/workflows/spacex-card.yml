@@ -62,6 +62,7 @@ jobs:
         run: python scripts/spacex_card.py --send --out _card ${{ inputs.dry && '--dry' || '' }}
         env:
           CARD_FORCE: ${{ (inputs.force || inputs.dry) && 'true' || 'false' }}
+          CARD_PREVIEW_LOG: ${{ inputs.dry && '1' || '0' }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_ALERT_CHAT_ID: ${{ secrets.TELEGRAM_ALERT_CHAT_ID }}
           SPACEX_CARD_CHAT_ID: ${{ vars.SPACEX_CARD_CHAT_ID }}

@@ -666,6 +666,11 @@ def render(cards, out_dir):
             path = out_dir / f"{name}.png"
             pg.locator(".card").screenshot(path=str(path))
             paths.append(path)
+            if os.environ.get("CARD_PREVIEW_LOG") == "1":       # 시험 실행 전용 — CI 가 그린 그림을 로그로 실측(아티팩트를 못 받는 곳에서)
+                import base64
+                b64 = base64.b64encode(pg.locator(".card").screenshot(type="jpeg", quality=50, scale="css")).decode()
+                for i in range(0, len(b64), 4000):
+                    print(f"PREVIEW {name} {i // 4000} {b64[i:i + 4000]}")
             print(f"[카드] {path.name} · 글자 {fit.get('k')}배 · 서체 {fam[:40]}")
         br.close()
     for w in warns:
