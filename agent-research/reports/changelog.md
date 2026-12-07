@@ -1,5 +1,13 @@
 # Changelog — 지난달 대비 변화만 누적
 
+## 2026-12-07-event-r2 (38회차, 사건·증분 · Tesla 결합 협상 결렬 8-K · CI 실행)
+
+**사건**: SpaceX 와 Tesla 가 12/7 미국 장 개장 전에 각각 8-K(Item 8.01)를 냈다. SpaceX 는 "unable to reach agreement on price and other terms"라고 적었고, Tesla 는 밸류에이션 등 조건에 합의하지 못했다고 적었다. 두 회사 모두 특별위원회를 해산했고, SpaceX 는 독자 전략에 집중한다고 밝혔다. 교환비율·제시 가격·재개 가능성은 없다. Tesla 12/3 주총은 안건 3개가 모두 가결됐고 합병 언급은 없다(Tesla 8-K 5.07, 12/4) (출처: [SpaceX 8-K 2026-12-07](https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm) · [Tesla 8-K 2026-12-07](https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm) · [Tesla 8-K 2026-12-04](https://www.sec.gov/Archives/edgar/data/1318605/000162828026077324/tsla-20261203.htm)).
+
+**확률·가치·이정표**: 30/50/20 · $36 · 밴드 $36~$121 · 중심 $68 **변화 없음**. 이정표 29개 판정 변화 없음. 기준가 $132.01(12/4)은 정규장 전이라 그대로다. 주식수 135.81억주에는 합병 희석을 넣은 적이 없어 바뀌는 칸이 없다.
+
+**트리거·규칙**: T6 을 '대기'에서 '확인(결렬)'로 바꿨다. 예상(2027-1H, 합의 전제)보다 약 1분기 빠르고 결과는 반대다. 예상 방법을 고쳤다 — 협상형 트리거는 결론을 합의·결렬·연장 셋으로 적는다. 규칙 신설 제안 ①(합병 확정 계약)은 '휴면'으로 두었고, 폐기 여부는 다음 월간이 정한다. 약세 논거의 '합병 희석'은 근거가 사라졌지만 규칙 밖이라 확률은 그대로다. 측정층이 이 8.01 을 '대형 계약'으로 잘못 분류한 것은 기록만 했다. 미게시 11/23 사본의 합병 재보도 몫은 결말(양사 8-K)로 채택했고, 나머지 4회차는 추가 채택이 없다.
+
 ## 2026-12-07-event (37회차, 사건·증분 · Trump Account 신주 배분 발언 확인 · CI 실행)
 
 **사건**: 머스크가 12/6 X 에 "Hoping to be able to distribute the first SpaceX shares within a week or so"라고 썼다(CNBC 12/6 21:20 EST). 희망 표현이라 판단 근거가 아니다. 회사 약속의 원문(11/25 IR)은 활성 Trump Account 마다 신주 Class A 1주이고, 계좌 수와 일정은 없다. 만들어진 계좌는 약 7,000만 개이고 활성 수는 알려지지 않았다. EDGAR 최신 공시는 여전히 12/4 8-K 다. '국방부 $10억' 보도는 35회차가 처리한 재울림이다 (출처: [CNBC 12/6](https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html) · [SpaceX IR 11/25](https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx)).
