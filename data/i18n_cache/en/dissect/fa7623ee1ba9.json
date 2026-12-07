@@ -1,0 +1,33 @@
+{
+ "kind": "dissect",
+ "id": "fa7623ee1ba9",
+ "lang": "en",
+ "src_hash": "ca06c3c24443",
+ "model": "claude-haiku-4-5",
+ "at": "2026-12-07 18:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "sections.0.h": "The Emergence of an AI Executive Team",
+  "sections.1.h": "Knowledge Retrieval and Memory Mechanisms",
+  "sections.2.h": "Technology Stack and Architecture",
+  "sections.3.h": "Multi-Channel Interface",
+  "sections.4.h": "Document Upload and Context Management",
+  "sections.5.h": "Deployment and Environment Strategy",
+  "sections.6.h": "Authentication and Security",
+  "sections.7.h": "Onboarding and Customization",
+  "sections.8.h": "Configuration and Model Selection Flexibility",
+  "sections.9.h": "The Significance of an Open-Source Project",
+  "sections.0.ko": "The open-source project OpenExecutive implements a virtual executive team composed of eight specialized AI agents. Designed so that each agent handles a specific role—from Chief Strategy Officer to Board Communications Officer—and responds as a single unified management voice, the system routes user queries through an orchestrator that executes required specialist agents in parallel. The system delivers Harvard MBA-level knowledge without exposing the internal agent structure to users.",
+  "sections.1.ko": "OpenExecutive enables customized responses through a two-tier retrieval layer. First, foundational MBA knowledge in markdown format is loaded into a vector store at system startup, and second, company documents uploaded by users are processed and stored separately. Additionally, after each response, a background process records key decisions and initiatives in a SQLite database, allowing previous decisions to be referenced in subsequent sessions. This episodic memory function ensures the system maintains persistent context.",
+  "sections.2.ko": "The backend is built on Python 3.11 and FastAPI, with the Claude API serving as the LLM backbone (Claude Sonnet by default; Claude Opus for roles requiring deep reasoning). The vector store uses ChromaDB, memory management uses SQLite, and the frontend is developed in Next.js 15. The system prompt is optimized with a caching structure, achieving cache hit rates up to 85% after the first few interactions. The built-in scheduler operates with a single-instance architecture to prevent duplicate execution.",
+  "sections.3.ko": "Users can interact with the AI executive through multiple channels including web UI, Slack, email, Telegram, Google Chat, and Discord. For Discord, DMs, channel mentions, and slash commands are all supported, while email is automatically monitored via IMAP/SMTP poller. All channels share the same backend database and vector store, so consistent management context is maintained regardless of which platform users choose.",
+  "sections.4.ko": "Users can upload pitch decks, financial models, strategy documents, and more through the web UI or CLI. Uploaded documents are categorized by domain and chunked into the vector store, so executive agents automatically reference them when providing recommendations in company-specific contexts. This combines general MBA knowledge with company-specific circumstances to generate customized advice.",
+  "sections.5.ko": "The project configures two environments—dev and qa—on Fly.io. Pushes or merges to the main branch automatically deploy the dev environment, while explicit promotion to the qa branch updates the qa environment. The API runs as a single instance maintaining state over a persistent volume (max_machines_running = 1), while the UI is stateless. This configuration enables reliable continuous deployment while preventing duplicate scheduler execution.",
+  "sections.6.ko": "The deployed UI is protected by Google login and an email allowlist, while the public API authenticates through a shared secret header between the UI proxy and FastAPI backend. Runtime secrets such as Fly.io deployment tokens, Anthropic API keys, and integration service tokens are managed as environment variables, while GitHub Actions workflows use app-specific tokens stored as repository secrets. User access control is managed through the /people UI.",
+  "sections.7.ko": "On first visit, users undergo a wizard process to set up a company profile. Company information configured in this step is reflected in all subsequent responses, ensuring executive agents always provide advice within the organization's specific context. Onboarding is implemented reliably and repeatably using a state machine foundation.",
+  "sections.8.ko": "The only required environment variable is ANTHROPIC_API_KEY, though local models or OpenRouter backends can optionally be used. DEFAULT_MODEL is set to Claude Sonnet 4.6 (for base executives), while strategy, finance, legal, and board roles optionally use the more powerful Claude Opus 4.7. Claude Haiku is used for routing, and all these choices can be easily changed via environment variables. Vector store, episodic memory path, and company profile path are also configurable.",
+  "sections.9.ko": "Released under the Apache 2.0 license, this project gives the developer community direct access to executive automation technology. Detailed repository structure, installation guides, and deployment documentation are provided, allowing independent execution on one's own infrastructure. This can be interpreted as an attempt to democratize AI-based decision-making systems.",
+  "caveat": "This dissection is based on the technical documentation in the GitHub repository README, so separate verification is required for the system's actual performance, accuracy, and operational effectiveness."
+ }
+}
