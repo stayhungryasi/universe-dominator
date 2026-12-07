@@ -1202,6 +1202,21 @@ def watch_message(dues, records, fired, migration_note=None):
     return "\n".join(lines)
 
 
+def card_line(cd, now):
+    """일일 점검의 '데일리 카드뉴스' 줄(2026-12-07) — 카드가 안 오면 무언가 멈춘 것이다. 30시간 넘게 없으면 ⚠️."""
+    at = (cd or {}).get("sent_at") or ""
+    if not at:
+        return "· 데일리 카드뉴스: 아직 발송 기록 없음"
+    try:
+        t = datetime.fromisoformat(at)
+        hrs = (now - t).total_seconds() / 3600
+    except Exception:
+        return f"· 데일리 카드뉴스 마지막 발송: {at[:16]}"
+    mode = f"카드 {cd.get('cards')}장" if cd.get("mode") == "cards" else "글 판 — 카드 렌더 실패"
+    return (f"· 데일리 카드뉴스 마지막 발송: {t.month}/{t.day} {t:%H:%M} ({mode})"
+            + (" ⚠️ 하루 넘게 발송 없음" if hrs > 30 else ""))
+
+
 def heartbeat_message(watch, hstate, st, now, status=None, daily=None):
     """3중 — 하루 한 번 소장 DM. 아무 일이 없어도 온다: 이 메시지가 안 오면 감시가 멈춘 것이다."""
     today = now.date()
@@ -1276,6 +1291,7 @@ def heartbeat_message(watch, hstate, st, now, status=None, daily=None):
                         f"헤드라인 {nr.get('judged', 0)}건 · 엔진 깨움 {nr.get('wake', 0)} · 보도 단계 {nr.get('report', 0)}")
                      + (f" · ⚠️ 이월 {nr['deferred']}건" if nr.get("deferred") else "")
                      + (" · ⚠️ 판정 모델 실패" if nr.get("model_ok") is False else ""))
+    lines.append(card_line(read_json(DATA_DIR / "spacex_card.json", {}) or {}, now))
     au = read_json(DATA_DIR / "spacex_audit.json", {}) or {}
     if au.get("n"):
         lines.append(f"· 숫자 감사 {au.get('quarter', '')}: {au.get('ok', 0)}/{au.get('n')} 원문 일치"

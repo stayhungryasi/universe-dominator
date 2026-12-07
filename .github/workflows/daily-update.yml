@@ -466,6 +466,15 @@ jobs:
           TELEGRAM_ALERT_CHAT_ID: ${{ secrets.TELEGRAM_ALERT_CHAT_ID }}
         continue-on-error: true
 
+      # 🛰 SpaceX 데일리 카드뉴스 — 커밋 뒤에(카드가 이번 회차 수집을 읽게). 오늘 이미 보냈거나 08시 전이면 침묵.
+      #    무거운 일(서체·Chromium·발송)은 spacex-card.yml 이 따로 한다 — 데일리를 늘리지 않는다.
+      - name: Dispatch SpaceX daily card
+        if: ${{ !cancelled() && env.FULL_RUN == 'true' }}
+        run: python scripts/spacex_card.py --dispatch
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        continue-on-error: true
+
       # ── 경성 실패 경보 — sentinel조차 못 도는 대참사용 ──
       # sentinel과 완전 독립(파이썬·스크립트 무관, curl 한 줄). 워크플로 자체가
       # 죽으면 이 스텝만이 유일한 목소리다.
