@@ -1,5 +1,13 @@
 # Changelog — 지난달 대비 변화만 누적
 
+## 2026-12-07-event (37회차, 사건·증분 · Trump Account 신주 배분 발언 확인 · CI 실행)
+
+**사건**: 머스크가 12/6 X 에 "Hoping to be able to distribute the first SpaceX shares within a week or so"라고 썼다(CNBC 12/6 21:20 EST). 희망 표현이라 판단 근거가 아니다. 회사 약속의 원문(11/25 IR)은 활성 Trump Account 마다 신주 Class A 1주이고, 계좌 수와 일정은 없다. 만들어진 계좌는 약 7,000만 개이고 활성 수는 알려지지 않았다. EDGAR 최신 공시는 여전히 12/4 8-K 다. '국방부 $10억' 보도는 35회차가 처리한 재울림이다 (출처: [CNBC 12/6](https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html) · [SpaceX IR 11/25](https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx)).
+
+**확률·가치·이정표**: 30/50/20 · $36 · 밴드 $36~$121 · 중심 $68 **변화 없음**. 이정표 29개 판정 변화 없음. 기준가 $132.01(12/4)은 미국장 개장 전이라 그대로다. 주식수 135.81억주도 그대로다(신주 상한 추정 약 0.52%, 공시 전).
+
+**기록**: 감시관의 T2(12/8 락업) 연결은 틀렸다 — 신주 증여는 해제 물량이 아니다. T2 `log_check` 에 기록했다. 주식수 미결에 발언과 계좌 수를 더했다. 미게시 5회차는 추가 채택이 없다.
+
 ## 2026-12-06-event-r2 (36회차, 사건·증분 · FCC 궤도 데이터센터 면허 원문 확인 · CI 실행)
 
 **사건**: FCC 우주국이 2026-11-25 결정문 DA 26-1273 으로 SpaceX 궤도 데이터센터 위성 최대 1,000,000기(고도 500~1,002km, 50km 껍질 6개)를 '일부 허가·일부 유보'했다. 허가 범위는 예비·비상 관제(TT&C) 무선이다. 우주 쓰레기 경감 계획은 600km 아래만 인정됐고, 그 위는 배치 전 수정 신청이 필요하다. 배치 기한은 1기 2033-11-25 · 10% 2035-11-25 · 50% 2038-11-25 · 나머지 2040-11-25 이고, 못 지키면 무효다. 면허 기간은 15년이다. Viasat·Kuiper·미국천문학회 청원은 기각됐다. 컴퓨트·전력은 결정문이 다루지 않았다. EDGAR 최신 공시는 여전히 12/4 8-K 다 (출처: [FCC DA 26-1273](https://docs.fcc.gov/public/attachments/DA-26-1273A1.txt) · [CNBC 11/25](https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html)).
