@@ -437,6 +437,12 @@ color:var(--ink2);margin-right:8px;vertical-align:3px;white-space:nowrap}
 .ft .s{font-size:12.5px;color:var(--dim);margin-top:6px;line-height:1.5}
 """
 
+# 허브와 같은 웹 서체(Noto Sans KR 900·IBM Plex Mono) — 못 받으면 러너에 깐 시스템 서체(Noto Sans CJK KR·IBM Plex)로 그린다.
+# 실측(2026-12-07 CI 시험 실행): 시스템 Noto CJK 는 Bold 까지라 제목이 허브보다 가늘었다.
+FONT_LINK = ('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800;900'
+             '&family=IBM+Plex+Mono:wght@500;600;700&display=block">')
+FONTS_READY_JS = "() => Promise.race([document.fonts.ready.then(() => 'ready'), new Promise(r => setTimeout(() => r('timeout'), 8000))])"
+
 FIT_JS = """() => {
   const m = document.querySelector('.main'); let k = 1;
   const over = () => m.scrollHeight > m.clientHeight + 1;
@@ -461,7 +467,7 @@ def _verify_line(dg):
 
 
 def _frame(dg, idx, total, main):
-    return (f'<!doctype html><html lang="ko"><head><meta charset="utf-8"><style>{CSS}</style></head><body>'
+    return (f'<!doctype html><html lang="ko"><head><meta charset="utf-8">{FONT_LINK}<style>{CSS}</style></head><body>'
             f'<div class="card"><div class="top"><span><i class="dot"></i>STAY HUNGRY.ASI · SPACEX DAILY</span>'
             f'<span class="pg">CARD <b>{idx}</b>/{total}</span></div>'
             f'<div class="main">{main}</div>'
@@ -657,8 +663,11 @@ def render(cards, out_dir):
         br = p.chromium.launch()
         pg = br.new_page(viewport={"width": W, "height": H}, device_scale_factor=SCALE)
         for name, doc in cards:
-            pg.set_content(doc, wait_until="load")
-            pg.evaluate("document.fonts.ready.then(() => true)")
+            pg.set_content(doc, wait_until="load", timeout=30000)
+            fonts = pg.evaluate(FONTS_READY_JS)
+            # document.fonts.check 는 받을 서체가 없으면(스타일시트 차단) 참을 돌려준다 — 실제로 받은 서체 면을 센다
+            webfont = pg.evaluate("() => [...document.fonts].some(f => f.family.replace(/[\"']/g, '') === 'Noto Sans KR'"
+                                  " && f.status === 'loaded')")
             fit = pg.evaluate(FIT_JS)
             if fit.get("over"):
                 warns.append(f"{name}: 최소 글자에서도 넘침")
@@ -671,7 +680,7 @@ def render(cards, out_dir):
                 b64 = base64.b64encode(pg.locator(".card").screenshot(type="jpeg", quality=50, scale="css")).decode()
                 for i in range(0, len(b64), 4000):
                     print(f"PREVIEW {name} {i // 4000} {b64[i:i + 4000]}")
-            print(f"[카드] {path.name} · 글자 {fit.get('k')}배 · 서체 {fam[:40]}")
+            print(f"[카드] {path.name} · 글자 {fit.get('k')}배 · 서체 {fam[:24]} · 웹서체 {'적용' if webfont else '못 받음(시스템 서체)'} · {fonts}")
         br.close()
     for w in warns:
         print(f"[카드] ⚠️ {w}")
