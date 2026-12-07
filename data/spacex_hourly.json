@@ -4,6 +4,7 @@
   "0001426012-26-000007",
   "0001628280-26-071689",
   "0001628280-26-077444",
+  "0001628280-26-077534",
   "0f867f0c-5422-4d44-93b8-d7faaae7019b",
   "ir:https://ir.spacex.com/updates/releases-details/2026/SpaceX-Thanks-Don-Harrison-for-His-Service-on-the-Board--2026-Si4CNaX_y_/default.aspx",
   "ir:https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx",
@@ -22,11 +23,6 @@
  },
  "heartbeat_date": "2026-12-07",
  "dm_log": [
-  {
-   "at": "2026-11-23T08:01+09:00",
-   "ok": true,
-   "head": "🫀 SpaceX 관제 일일 점검 — 11/23(월)"
-  },
   {
    "at": "2026-11-24T08:00+09:00",
    "ok": true,
@@ -121,6 +117,11 @@
    "at": "2026-12-07T08:01+09:00",
    "ok": true,
    "head": "🫀 SpaceX 관제 일일 점검 — 12/7(월)"
+  },
+  {
+   "at": "2026-12-07T21:30+09:00",
+   "ok": true,
+   "head": "🛰 SpaceX 감시 — 엔진 깨움 1건(긴급 0 · 중요 1) · 기록 0건"
   }
  ],
  "due": [
@@ -316,6 +317,17 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm",
    "detected_at": "2026-12-05",
    "grade": "major"
+  },
+  {
+   "key": "contract:0001628280-26-077534",
+   "trigger_id": null,
+   "name": "대형 계약 공시",
+   "reason": "대형 계약 공시",
+   "event": "수시공시 — 기타 중요 사건",
+   "event_date": "2026-12-07",
+   "detected_at": "2026-12-07",
+   "grade": "major",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm"
   }
  ],
  "dispatches": [
@@ -445,9 +457,33 @@
     "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm"
    ],
    "http": 204
+  },
+  {
+   "key": "q:2026-12-07:2130:1",
+   "run_id": "47820764441",
+   "queued_at": "2026-12-07T21:30+09:00",
+   "state": "sent",
+   "trigger_id": "",
+   "name": "대형 계약 공시",
+   "reason": "트리거·중요 사건 1건",
+   "urls": [
+    "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm"
+   ],
+   "http": 204
   }
  ],
  "events": [
+  {
+   "date": "2026-12-07",
+   "form": "8-K",
+   "items": "8.01",
+   "title": "수시공시 — 기타 중요 사건",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm",
+   "accn": "0001628280-26-077534",
+   "source": "SEC EDGAR",
+   "kind": "contract",
+   "grade": "major"
+  },
   {
    "date": "2026-12-04",
    "form": "8-K",
