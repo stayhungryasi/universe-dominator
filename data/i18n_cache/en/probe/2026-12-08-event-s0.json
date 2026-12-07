@@ -1,0 +1,13 @@
+{
+ "kind": "probe",
+ "id": "2026-12-08-event-s0",
+ "lang": "en",
+ "src_hash": "9f1661639a51",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-08 08:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "md": "\n- **Reference date**: 2026-12-08 (KST). Run id `2026-12-08-event` · mode **event** (incremental). The previous run is `2026-12-07-event-r2` (run 38, the Tesla merger negotiation breakdown 8-K) (source: workflow-injected run information)\n- **Reason**: The measurement layer read the expected date of T2 (30-day trading volume and share price after the 12/8 lockup release), '2026-12-08 ~ 2027-01-07', as the start date of the window. So the engine was woken at 12/8 00:00 KST. In US time that is 12/7 10:00 EST, when the regular session is open (source: workflow-injected reason · `state.triggers_next_12m[T2]`)\n- **Reference price**: $132.01 — the close of 2026-12-04 (Fri). The latest row at the time of lookup, 12/7, is an intraday value that the page labels 'Market open', so it is not used (source: [stockanalysis daily history](https://stockanalysis.com/stocks/spcx/history/), retrieved 2026-12-08 00:03 KST)\n- **Scope**: Re-read the 424B4 release clause in the original text and record the pre-release baseline. Correct the judging yardstick and expected date of T2. Scenario numbers and the discount rate use the figures calculated in the monthly run `2026-12` as they are (source: `prompts/monthly_run.md`)\n\n> **Conclusion first**: According to the 424B4 release table, the volume released on 12/8 is **at most 797.6 million shares**. This is 5.87% of 13.581 billion shares. However, the contractual wording says the restriction lasts until '**immediately after the close** of the 180th trading day'. So the first day the released shares can trade in the regular session is read as **12/9 (US)**. This run took place before the release, and the number of trading days to judge is 0. So T2 **remains 'pending'**. The expected date was corrected to **2027-01-09**, the first KST midnight after the window ends. Probabilities 30/50/20 · probability-weighted value $36 · band $36~$121 · center $68 are **all unchanged**. The judgments on the 29 milestones also did not change (source: sections 0~4 below).\n\n---\n"
+ }
+}

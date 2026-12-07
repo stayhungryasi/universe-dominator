@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-07-event-r2-s5",
+ "lang": "en",
+ "src_hash": "149bb96f1b68",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-08 08:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "4. Review of trigger forecasting methods",
+  "md": "\n| Target | Expected | Actual | What was fixed | Source |\n|---|---|---|---|---|\n| T6 outcome | Agreement (exchange ratio · new share size) | **Breakdown** | Committee and negotiation-type triggers record the outcome as one of three: agreement, breakdown, or extension, and place the filing form for each outcome (1.01 · 8.01 · proxy) in the check column | `state.triggers_next_12m[T6].prev` |\n| T6 date | 2027-1H (estimate) | 2026-12-07 | About one quarter earlier. The two reports (Bloomberg 11/13 · WSJ 11/29) spoke only of the 'timing of an agreement' and were not grounds for the date | Same as above |\n| Measurement-layer classification | — | 8.01 was reclassified as a 'major contract' by body keywords (presumed to be because the word 'agreement' matched the contract pattern) | None (the measurement layer's responsibility, recorded only) | Workflow-injected reason · `data/spacex_hourly.json` |\n| Detection speed | — | Filed 07:28 EST (21:28 KST) → the hourly monitoring run at 21:30 KST woke the engine | None | Same as above · EDGAR submissions |\n\n---\n"
+ }
+}

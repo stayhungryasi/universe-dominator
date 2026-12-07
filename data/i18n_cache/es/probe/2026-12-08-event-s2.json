@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-08-event-s2",
+ "lang": "es",
+ "src_hash": "bb560a4c9e23",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-08 08:43",
+ "attempts": 2,
+ "status": "ok",
+ "fields": {
+  "title": "1. Relectura de la cláusula de liberación del 424B4",
+  "md": "\n| Punto | Texto original | Lectura | Fuente |\n|---|---|---|---|\n| Volumen del 8/12 | \"December 8, 2026 (180th day after the date of this prospectus) Up to (i) 328.4 million shares ... or (ii) up to 797.6 million shares if the Additional Release Shares were not released\" | La liberación adicional condicional de agosto no se produjo por no cumplirse la condición (juicio del 2026-11-01). Por tanto, rige (ii) **un máximo de 797,6 M**. Es todo lo que queda de lo sujeto al lock-up de 180 días | [424B4](https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm) · `state.triggers_next_12m[T2].detail_note` |\n| Hora de liberación | \"until immediately after the close of the trading day on the 180th day after the date of this prospectus\" | La restricción se levanta justo después del cierre de la sesión regular del 8/12 (EE. UU.). El primer día en que lo liberado puede negociarse en sesión regular es el **9/12 (EE. UU.)** (interpretación). La casilla 'primer día de venta posible' de la tabla indica el 8/12 | Ídem |\n| Peso | — | 797,6 ÷ 13.581 = **5,87%**. El denominador es el número de acciones de la portada del 10-Q, 13.581 millones (2026-10-15). La propia tabla del 424B4 suponía el número de acciones del 2026-03-31 | Fórmula · [portada del 10-Q](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm) |\n| Siguiente volumen | Segundo día de negociación tras los resultados del 4T26: 351,9 M → 2027-03-18: 176,0 M → … | El lock-up extendido y las acciones de Musk (366 días, 2027-06-12) son independientes de esta liberación | 424B4 |\n\n- El texto original se leyó de lo que la capa de medición extrajo automáticamente del 424B4 (`data/spacex_watch.json` facts.lockup, extraído el 2026-10-27). El 424B4 es demasiado grande para abrirse directamente con la herramienta (fuente: `reports/2026-10-27-event-r2.md`).\n- Entre las noticias secundarias de noviembre, alguna recoge de otro modo el volumen del 8/12. Esta edición usa solo las cifras del texto original del 424B4 (fuente: `prompts/monthly_run.md` punto 1 — si las fuentes difieren, la más cercana a ①).\n\n---\n"
+ }
+}

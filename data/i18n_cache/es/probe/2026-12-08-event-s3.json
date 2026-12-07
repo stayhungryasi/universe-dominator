@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-08-event-s3",
+ "lang": "es",
+ "src_hash": "f8a29cdba199",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-08 08:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "2. Línea base antes de la liberación",
+  "md": "\n| Indicador | Valor | Fuente |\n|---|---|---|\n| Volumen medio de 20 días | **90.196.860 acciones**: valor actualizado el 2026-12-07. La página no aclara si se incluyó el volumen intradía del 7/12 | [estadísticas de stockanalysis](https://stockanalysis.com/stocks/spcx/statistics/), consultado el 2026-12-08 KST |\n| Volumen liberado ÷ promedio de 20 días | Aprox. **8,8 días** (fórmula 797,6 ÷ 90,2) | Fórmula |\n| Precedente: liberación del 22/10 | Día en que se liberó el 28% (hasta 1.300 millones de acciones). Volumen de 197 millones de acciones, −9,1% ese día | `state.market.monthly_run_note` (mensual 2026-11) |\n| Precio de referencia | $132,01 (cierre del 4/12) | [stockanalysis](https://stockanalysis.com/stocks/spcx/history/) |\n\n- El volumen y el precio no son insumos de las reglas de probabilidad (R1~R6). T2 es un disparador para registro y contexto (fuente: `state.probability_adjustment_rules`).\n- El 7/12 es el día de la divulgación de la ruptura con Tesla, y esa misma semana se abre la ventana de T2. Por eso el movimiento de precio de esa semana no se atribuye a ningún evento (fuente: `state.market.event_run_note`).\n\n---\n"
+ }
+}

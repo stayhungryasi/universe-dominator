@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-08-event-s2",
+ "lang": "en",
+ "src_hash": "bb560a4c9e23",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-08 08:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. Rereading the 424B4 release clause",
+  "md": "\n| Item | Original text | Reading | Source |\n|---|---|---|---|\n| 12/8 volume | \"December 8, 2026 (180th day after the date of this prospectus) Up to (i) 328.4 million shares ... or (ii) up to 797.6 million shares if the Additional Release Shares were not released\" | The conditional additional release in August did not occur because the condition was not met (judged 2026-11-01). So it is (ii), **up to 797.6M**. This is all that remains of the 180-day lockup | [424B4](https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm) · `state.triggers_next_12m[T2].detail_note` |\n| Release time | \"until immediately after the close of the trading day on the 180th day after the date of this prospectus\" | The restriction lifts immediately after the 12/8 (US) regular session close. The first day the released shares can trade in a regular session is **12/9 (US)** (interpretation). The table's 'earliest sale date' column says 12/8 | Same as above |\n| Share of total | — | 797.6 ÷ 13,581 = **5.87%**. The denominator is the 13.581 billion shares on the 10-Q cover (2026-10-15). The 424B4 table itself assumed the 2026-03-31 share count | Formula · [10-Q cover](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm) |\n| Next tranches | Second trading day after 4Q26 results 351.9M → 2027-03-18 176.0M → … | The extended lockup and Musk's holdings (366 days, 2027-06-12) are separate from this release | 424B4 |\n\n- The original sentences were read from what the measurement layer had machine-extracted from the 424B4 (`data/spacex_watch.json` facts.lockup, extracted 2026-10-27). The 424B4 is too large to be opened directly by the tool (source: `reports/2026-10-27-event-r2.md`).\n- Some November secondary reports state the 12/8 volume differently. This run uses only the numbers in the 424B4 original (source: `prompts/monthly_run.md` item 1 — when sources differ, the one closer to ①).\n\n---\n"
+ }
+}

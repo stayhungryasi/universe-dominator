@@ -2,15 +2,17 @@
  "kind": "probe_trig",
  "id": "T6",
  "lang": "en",
- "src_hash": "a91b7e46bb40",
+ "src_hash": "ebfd5e1c444e",
  "model": "claude-haiku-4-5",
- "at": "2026-12-02 09:53",
+ "at": "2026-12-08 08:43",
  "attempts": 1,
  "status": "ok",
  "fields": {
-  "name": "Tesla Merger Special Committee Conclusion — Exchange Ratio & New Share Size",
-  "expected": "2027-1H (estimated)",
-  "check": "SpaceX·Tesla 8-K (Item 1.01 merger agreement) · proxy statement (S-4/DEFM14A) · committee composition disclosure. Tesla 12/3 shareholder meeting agenda 3 items contain no merger (DEF 14A source confirmed, 2026-11-24). Details in detail_check",
-  "note": "2026-12-02: no merger 8-K·S-4 (EDGAR). Next checkpoint Tesla 12/3 shareholder meeting"
+  "name": "Tesla Merger Special Committee Conclusion — Terminated in Breakdown (2026-12-07 confirmed: Both Companies 8-K 8.01 · Committee Dissolved) · Remaining: Whether Resumption Disclosure Will Be Filed",
+  "expected": "Terminated (2026-12-07). No remaining checkpoints — Resumption determined only by new 8-K · proxy statement (no expected date)",
+  "check": "Terminated (2026-12-07 both companies 8-K 8.01 — breakdown · committee dissolved). Resumption determination by new 8-K (1.01 merger agreement or 8.01 committee reconstitution) · proxy statement (S-4/DEFM14A) only. Press coverage and statements subject to verification. Details in detail_check",
+  "note": "2026-12-07-event-r2: breakdown — both companies 8-K 8.01 (12/7, before market open) · committee dissolved · reason 'disagreement on terms including valuation (Tesla)'",
+  "prev": "T6 — expected 'conclusion 2027-1H (estimate) — exchange ratio · new share issuance' → actual breakdown 2026-12-07 (both companies 8-K 8.01). Error: ① outcome: trigger name and verification column only recorded 'agreement (exchange ratio · new issuance)' as conclusion and did not place breakdown path in checkpoint — judgment was by 8-K so not incorrect, but only recorded direction from press coverage (Bloomberg 11/13 'agreement in December or early 2027' · WSJ 11/29 'end of year or shortly after agreement') and grouped signals of opposite outcome (Tesla 12/3 shareholder meeting no merger item · CEO DealBook 11/18 remarks) only under 'waiting' ② date: about one quarter earlier than 2027-1H. Revised forecast method: for committee and negotiation-type triggers, record conclusions as three paths 'agreement / breakdown / extension' and place each disclosure type (1.01 · 8.01 · proxy statement) in verification column. First detection was performed by measurement layer (8-K detection hourly — 21:30 KST round, fired approximately 50 minutes after receipt). However, measurement layer reclassified this 8.01 as 'major contract' by core keyword in body text (original text is end of negotiation, not contract execution — 'agreement' word estimated to have matched contract pattern). Recorded as measurement layer responsibility.",
+  "statusText": "confirmed"
  }
 }

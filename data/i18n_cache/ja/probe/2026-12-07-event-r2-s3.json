@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-07-event-r2-s3",
+ "lang": "ja",
+ "src_hash": "50da97c4d03e",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-08 08:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "2. 判断層に届く箇所",
+  "md": "\n| 対象 | 関係 | 処理 | 出所 |\n|---|---|---|---|\n| T6 Tesla合併特別委員会の結論 | 結論が出た(決裂) | 「待機」→ **「確認」**。再開は新たな8-K・委任状でのみ判定する | `state.triggers_next_12m[T6]` · 両社8-K |\n| ルール新設提案①(合併確定契約 · 新株50%以上 → 基本 −5 · 弱気 +5) | 条件が生じる道が閉ざされた | 「休眠」としておき、廃棄するかどうかは次の月間が決める。未採択のため戻すべき数字はない | `state.rule_proposals_not_applied` |\n| 弱気の論拠「Tesla合併の希薄化」 | 現時点では根拠がない | 確率はルールによってのみ動く(R1~R6の条件外)。論拠の文章の整理は次の月間が行う | `state.scenarios.bear` |\n| 株式数 135.81億株 | 合併の希薄化を織り込んだことはない | 変わる欄はない | `state.valuation.share_count_basis` · [10-Q 表紙](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm) |\n| R1~R6 · 提案②~⑤ | 条件外 | 発動なし | `state.probability_adjustment_rules` |\n| マイルストーン29件 | 合併を条件としたマイルストーンはない | 判定の変化なし(進行 24 · 未判定 4 · 未達 1) | `state.milestones` |\n\n- **ルール新設提案**: なし。決裂は希薄化リスクが一つ消えた出来事だが、それを確率に反映するルールはあらかじめ定めていなかった。事後にルールを作ると結果に合わせた調整になる (出所: `prompts/monthly_run.md` 2項)。\n\n---\n"
+ }
+}

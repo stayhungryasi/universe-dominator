@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-08-event-s4",
+ "lang": "es",
+ "src_hash": "f1f20cc962aa",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-08 08:43",
+ "attempts": 2,
+ "status": "ok",
+ "fields": {
+  "title": "3. Dónde toca la capa de juicio",
+  "md": "\n| Objeto | Tratamiento | Fuente |\n|---|---|---|\n| Estado de T2 | **Se mantiene 'en espera'**. Las operaciones por juzgar son 0 | `state.triggers_next_12m[T2]` |\n| Regla de juicio de T2 | Fijada en la casilla check. ① Volumen de la primera sesión regular tras la liberación (9/12) ② Volumen medio diario de la ventana de 30 días, comparado con la media de las 20 sesiones previas a la liberación ③ Cierre al final de la ventana, comparado con el cierre del 8/12 | Ídem |\n| Fecha prevista de T2 | '2026-12-08 ~ 2027-01-07' se corrigió a **'2027-01-09 (KST)'**. El cierre de la sesión regular del 7/1 (EE. UU.), cuando termina la ventana, es el 8/1 a las 06:00 KST, y la primera medianoche KST posterior es el 9/1 | Ídem · apartado 4 |\n| Número de acciones: 13.581 millones | No cambia. La liberación del lock-up levanta la restricción de venta sobre acciones ya existentes | `state.valuation` |\n| R1~R6 · propuestas ①~⑤ | Quedan fuera de la condición, por lo que no se activan | `state.probability_adjustment_rules` |\n| 29 hitos | Sin cambios de juicio (en curso 24 · sin juzgar 4 · incumplido 1) | `state.milestones` |\n\n---\n"
+ }
+}

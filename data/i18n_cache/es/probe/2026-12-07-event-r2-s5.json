@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-07-event-r2-s5",
+ "lang": "es",
+ "src_hash": "149bb96f1b68",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-08 08:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "4. Revisión del método de previsión de activadores",
+  "md": "\n| Objeto | Previsión | Real | Qué se corrigió | Fuente |\n|---|---|---|---|---|\n| Resultado de T6 | Acuerdo (relación de canje · volumen de acciones nuevas) | **Ruptura** | En los activadores de tipo comité o negociación, la conclusión se anota en tres opciones: acuerdo, ruptura o prórroga, y la forma de divulgación de cada una (1.01 · 8.01 · poder de representación) se sitúa en la casilla de verificación | `state.triggers_next_12m[T6].prev` |\n| Fecha de T6 | 1S de 2027 (estimada) | 2026-12-07 | Casi un trimestre antes. Dos noticias (Bloomberg 13/11 · WSJ 29/11) hablaban solo del 'momento del acuerdo' y no eran base para la fecha | ídem |\n| Clasificación de la capa de medición | — | El 8-K 8.01 se reclasificó como 'contrato grande' por una palabra clave del cuerpo (se presume que la palabra 'agreement' coincidió con el patrón de contrato) | Ninguno (corresponde a la capa de medición, solo registro) | motivo inyectado por el flujo de trabajo · `data/spacex_hourly.json` |\n| Velocidad de detección | — | Recepción 07:28 EST (21:28 KST) → la entrega de vigilancia horaria de las 21:30 KST activó el motor | Ninguno | ídem · EDGAR submissions |\n\n---\n"
+ }
+}

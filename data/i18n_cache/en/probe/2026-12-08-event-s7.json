@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-08-event-s7",
+ "lang": "en",
+ "src_hash": "6f8a066b861c",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-08 08:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "6. Three data points to check yourself before the next run",
+  "md": "\n1. **12/7 and 12/8 closing prices and 12/9 trading volume**: Compare the volume of the first regular session after the release with the 20-day average of 90,196,860 shares (source: `state.triggers_next_12m[T2].check`).\n2. **Early release and secondary offering filings**: Check whether a resale registration (S-1, 424B) covering the released shares, or an affiliate Form 144, is filed (source: `state.open_questions_for_next_run`).\n3. **T12 12/9 Starbase city committee vote**: Check the result of the public hearing on the compute complex. The checkpoint is 2026-12-11 (KST) (source: `state.triggers_next_12m[T12]`)."
+ }
+}

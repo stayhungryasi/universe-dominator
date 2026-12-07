@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-07-event-s4",
+ "lang": "en",
+ "src_hash": "58e48611670e",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-08 08:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "3. Where it touches the judgment layer",
+  "md": "\n| Target | Relation | Handling | Source |\n|---|---|---|---|\n| T2 (12/8 lockup release, up to 797.6 million shares) | The watcher linked it, but **wrongly** | The gift of new shares is not released volume. CNBC mentioned it only as context for happening the same week. The mislink was recorded in T2's `log_check` | `state.triggers_next_12m[T2]` · [CNBC 12/6](https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html) |\n| Undecided share count | Remarks and account counts were added | An upper-bound estimate was recorded. The share count is left as is | `state.open_questions_for_next_run` |\n| R1~R6 · Proposals ①~⑤ | Outside conditions | Not triggered | `state.probability_adjustment_rules` |\n| 29 milestones | No change in judgments | In progress 24 · Undetermined 4 · Missed 1 | `state.milestones` |\n\n- **Proposal for new rules**: None. Dilution of 0.5% or less does not move the scenario numbers even at the rounding unit (estimate) (source: formula · `state.scenarios`).\n\n---\n"
+ }
+}

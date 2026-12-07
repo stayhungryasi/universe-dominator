@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-08-event-s3",
+ "lang": "ja",
+ "src_hash": "f8a29cdba199",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-08 08:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "2. 解除前の基準線",
+  "md": "\n| 指標 | 値 | 出典 |\n|---|---|---|\n| 20日平均出来高 | **90,196,860株** — 2026-12-07更新値である。12/7の場中分が含まれているかはページに記載がない | [stockanalysis 統計](https://stockanalysis.com/stocks/spcx/statistics/), 2026-12-08 KST照会 |\n| 解除株数 ÷ 20日平均 | 約**8.8日分**(算式 797.6 ÷ 90.2) | 算式 |\n| 先例: 10/22の解除日 | 28%(最大13億株)が解除された日である。出来高1.97億株、当日−9.1% | `state.market.monthly_run_note`(2026-11月次) |\n| 基準価格 | $132.01(12/4終値) | [stockanalysis](https://stockanalysis.com/stocks/spcx/history/) |\n\n- 出来高と株価は確率規則(R1~R6)の入力ではない。T2は記録と背景のためのトリガーである (出典: `state.probability_adjustment_rules`)。\n- 12/7はTesla決裂の開示日で、同じ週にT2の窓が開く。そのためその週の値動きは、どの事象にも帰属させない (出典: `state.market.event_run_note`)。\n\n---\n"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-08-event-s5",
+ "lang": "en",
+ "src_hash": "5f6ab2311575",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-08 08:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "4. Review of how trigger dates are projected",
+  "md": "\n| Item | Expected | Actual | What was fixed | Source |\n|---|---|---|---|---|\n| T2 check time | '2026-12-08 ~ 2027-01-07' (observation window) | The measurement layer woke at 00:00 KST on 12/8, the start date. That is about 30 hours before the release (12/9 06:00 KST) | For window-type triggers, the expected-date field holds only one date: the first KST midnight after the regular session close at the end of the window. The window itself goes in the name and check fields | `state.triggers_next_12m[T2].prev_2026_12_08` |\n| Same trap | T4 fired early on 2026-10-23 for the same reason | The rule fixed then was not applied retroactively to T2 | The expected-date fields of the remaining 18 triggers were checked. T2 was the only one in the 'start date ~ end date' form | `state.triggers_next_12m[T4].detail_prev` |\n\n---\n"
+ }
+}

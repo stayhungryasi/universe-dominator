@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-07-event-s4",
+ "lang": "ja",
+ "src_hash": "58e48611670e",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-08 08:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "3. 判断層に触れる箇所",
+  "md": "\n| 対象 | 関係 | 処理 | 出典 |\n|---|---|---|---|\n| T2(12/8 ロックアップ解除、最大7億9,760万株) | 監視官が連結したが**誤りだった** | 新株の贈与は解除株数ではない。CNBC も同じ週に起こるという文脈でのみ言及した。T2 の `log_check` に誤連結を記録した | `state.triggers_next_12m[T2]` · [CNBC 12/6](https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html) |\n| 株式数未決 | 発言と口座数が加わった | 上限の推定を記録した。株式数はそのままにする | `state.open_questions_for_next_run` |\n| R1~R6 · 提案①~⑤ | 条件外 | 発動なし | `state.probability_adjustment_rules` |\n| マイルストーン29件 | 判定変化なし | 進行24 · 未判定4 · 未達1 | `state.milestones` |\n\n- **ルール新設の提案**: なし。0.5% 以下の希薄化は、シナリオの数値を丸め単位でも動かさない(推定) (出典: 算式 · `state.scenarios`)。\n\n---\n"
+ }
+}

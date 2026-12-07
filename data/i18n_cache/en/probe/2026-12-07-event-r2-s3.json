@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-07-event-r2-s3",
+ "lang": "en",
+ "src_hash": "50da97c4d03e",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-08 08:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "2. Where It Reaches the Judgment Layer",
+  "md": "\n| Subject | Relationship | Handling | Source |\n|---|---|---|---|\n| T6 Tesla merger special committee conclusion | Concluded (talks failed) | 'Pending' → **'Confirmed'**. Resumption is judged only by a new 8-K or proxy statement | `state.triggers_next_12m[T6]` · both companies' 8-Ks |\n| Proposed new rule ① (definitive merger agreement · new shares of 50% or more → base −5 · bear +5) | The path to the condition arising has closed | Left 'dormant'; whether to discard it is decided by the next monthly run. It was not adopted, so there is no number to revert | `state.rule_proposals_not_applied` |\n| Bear argument 'Tesla merger dilution' | No basis for now | Probabilities move only by rule (outside the conditions of R1–R6). Cleaning up the argument wording is left to the next monthly run | `state.scenarios.bear` |\n| Share count 13.581 billion shares | Merger dilution was never included | No field changes | `state.valuation.share_count_basis` · [10-Q cover](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm) |\n| R1–R6 · proposals ②–⑤ | Outside conditions | Not triggered | `state.probability_adjustment_rules` |\n| 29 milestones | No milestone is conditioned on a merger | No change in judgments (in progress 24 · unjudged 4 · missed 1) | `state.milestones` |\n\n- **Proposed new rule**: None. The failure of talks removed one dilution risk, but no rule for putting that into probabilities was set in advance. Creating a rule after the fact would be an adjustment fitted to the outcome (Source: `prompts/monthly_run.md` item 2).\n\n---\n"
+ }
+}

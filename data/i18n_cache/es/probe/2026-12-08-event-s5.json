@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-08-event-s5",
+ "lang": "es",
+ "src_hash": "5f6ab2311575",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-08 08:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "4. Revisión del método de predicción de disparadores",
+  "md": "\n| Objeto | Previsto | Real | Corrección | Fuente |\n|---|---|---|---|---|\n| Hora de verificación de T2 | '2026-12-08 ~ 2027-01-07' (ventana de observación) | La capa de medición se activó a las 00:00 KST del 8/12, día de inicio. Unas 30 horas antes de la liberación (9/12 06:00 KST) | En los disparadores de ventana de observación, la casilla de fecha prevista solo recoge una fecha: la primera medianoche KST posterior al cierre de la sesión regular del fin de la ventana. La ventana en sí se deja en las casillas de nombre y check | `state.triggers_next_12m[T2].prev_2026_12_08` |\n| La misma trampa | T4 sonó antes de tiempo el 2026-10-23 por el mismo motivo | La regla corregida entonces no se aplicó retroactivamente a T2 | Se revisaron las casillas de fecha prevista de los otros 18 disparadores. El formato 'fecha inicial ~ fecha final' solo estaba en T2 | `state.triggers_next_12m[T4].detail_prev` |\n\n---\n"
+ }
+}

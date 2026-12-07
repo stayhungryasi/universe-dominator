@@ -1,0 +1,13 @@
+{
+ "kind": "probe",
+ "id": "2026-12-07-event-r2-s0",
+ "lang": "en",
+ "src_hash": "7ed5582bca2c",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-08 08:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "md": "\n- **Reference date**: 2026-12-07 (KST). Run id `2026-12-07-event-r2` · mode **event** (incremental). The previous run is `2026-12-07-event` from the same day (run 37, confirmation of the Trump Account remarks) (Source: run information injected by the workflow)\n- **Reason**: The measurement layer's hourly monitoring (the 21:30 KST run) caught the SpaceX 8-K (Item 8.01). The measurement layer classified this filing as a 'large contract disclosure', but the original text is not about signing a contract; it discloses that combination talks with Tesla failed (Source: [8-K 2026-12-07](https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm))\n- **Reference price**: $132.01 — close on 2026-12-04 (Fri). The 8-K was accepted before the US regular session opened on 12/7 (Mon), so that day's close does not yet exist (Source: [stockanalysis daily history](https://stockanalysis.com/stocks/spcx/history/), 2026-12-04 close · [EDGAR submissions](https://data.sec.gov/submissions/CIK0001181412.json) acceptance time)\n- **Scope**: Compares the original text of both 8-Ks with the Tesla shareholder meeting results 8-K. Covers only the T6 judgment, the merger-related rule proposal, and share count handling. Scenario numbers and the discount rate use the values calculated in the monthly run `2026-12` as they are (Source: `prompts/monthly_run.md`)\n\n> **Conclusion first**: SpaceX and Tesla each disclosed in an 8-K before the market opened on 12/7 that **combination talks failed**. SpaceX wrote \"unable to reach agreement on price and other terms\", and Tesla wrote that it could not agree on terms including valuation. Both companies dissolved their special committees. SpaceX said it would focus on its \"stand-alone strategy\". So T6 was changed from **'Pending' → 'Confirmed (talks failed)'**. Proposed new merger rule ① was left 'dormant'. This proposal was not adopted, so it never entered the numbers, and merger dilution was not included in the share count of 13.581 billion shares either. So no numbers change. The probabilities of 30/50/20 · the probability-weighted value of $36 · the band of $36–$121 · the center of $68 are **all unchanged**, and the judgments on the 29 milestones also did not change (Source: Sections 0–4 below).\n\n---\n"
+ }
+}

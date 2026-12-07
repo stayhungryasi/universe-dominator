@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-07-event-s4",
+ "lang": "es",
+ "src_hash": "58e48611670e",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-08 08:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "3. Puntos que tocan la capa de juicio",
+  "md": "\n| Objeto | Relación | Tratamiento | Fuente |\n|---|---|---|---|\n| T2 (fin del lock-up del 8/12, hasta 797,6 millones de acciones) | El vigilante lo vinculó, pero **era erróneo** | La donación de acciones nuevas no es volumen liberado. CNBC solo la mencionó como contexto de que ocurre la misma semana. Se registró la vinculación errónea en el `log_check` de T2 | `state.triggers_next_12m[T2]` · [CNBC 6/12](https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html) |\n| Número de acciones pendiente | Se sumaron las declaraciones y el número de cuentas | Se registró la estimación del límite superior. El número de acciones se mantiene | `state.open_questions_for_next_run` |\n| R1~R6 · propuestas ①~⑤ | Fuera de condición | Sin activación | `state.probability_adjustment_rules` |\n| 29 hitos | Sin cambios de evaluación | En curso 24 · sin evaluar 4 · no alcanzado 1 | `state.milestones` |\n\n- **Propuesta de nueva regla**: ninguna. Una dilución de 0,5 % o menos no mueve las cifras de los escenarios ni siquiera en la unidad de redondeo (estimación) (fuente: fórmula · `state.scenarios`).\n\n---\n"
+ }
+}

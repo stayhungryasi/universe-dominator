@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-07-event-r2-s3",
+ "lang": "es",
+ "src_hash": "50da97c4d03e",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-08 08:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "2. Dónde toca la capa de juicio",
+  "md": "\n| Objeto | Relación | Tratamiento | Fuente |\n|---|---|---|---|\n| Conclusión del comité especial de fusión con Tesla (T6) | Hay conclusión (ruptura) | 'En espera' → **'Confirmado'**. La reanudación solo se juzgará con un nuevo 8-K o poder de representación | `state.triggers_next_12m[T6]` · 8-K de ambas compañías |\n| Propuesta de nueva regla ① (contrato de fusión firme · emisión de acciones nuevas ≥ 50% → base −5 · bajista +5) | Se cerró el camino por el que podría surgir la condición | Se deja en 'latente'; el informe mensual siguiente decidirá si se descarta. Al no estar adoptada, no hay cifras que revertir | `state.rule_proposals_not_applied` |\n| Argumento bajista 'dilución por fusión con Tesla' | Ahora mismo no tiene sustento | La probabilidad solo se mueve por reglas (fuera de las condiciones R1~R6). El informe mensual siguiente depurará la redacción del argumento | `state.scenarios.bear` |\n| Número de acciones: 13.581 millones | Nunca se incluyó dilución por fusión | No hay casillas que cambien | `state.valuation.share_count_basis` · [Portada del 10-Q](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm) |\n| R1~R6 · propuestas ②~⑤ | Fuera de condiciones | Sin activación | `state.probability_adjustment_rules` |\n| 29 hitos | Ningún hito tiene la fusión como condición | Sin cambios en el juicio (en curso 24 · sin juzgar 4 · incumplido 1) | `state.milestones` |\n\n- **Propuesta de nueva regla**: ninguna. La ruptura es un suceso que elimina un riesgo de dilución, pero no se fijó de antemano una regla que lo incorpore a la probabilidad. Crear una regla a posteriori sería un ajuste hecho a la medida del resultado (fuente: `prompts/monthly_run.md`, apartado 2).\n\n---\n"
+ }
+}

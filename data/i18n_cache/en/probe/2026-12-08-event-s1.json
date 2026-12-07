@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-08-event-s1",
+ "lang": "en",
+ "src_hash": "b706faa64d53",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-08 08:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "0. Events confirmed since the previous run",
+  "md": "\n| Date | Source | Content | Touches | Source |\n|---|---|---|---|---|\n| Queried 12/8 KST | ① SEC EDGAR | The latest filing is still the 12/7 8-K Item 8.01 (Tesla combination talks broke down). There is no new filing after it. There is also no 8-K on early lockup release or waiver | T2 | [EDGAR submissions](https://data.sec.gov/submissions/CIK0001181412.json) · [8-K 2026-12-07](https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm) |\n| Queried 12/8 KST | ① SEC EDGAR | The last Form 144 was filed on 2026-09-22. There is no notice of sale by an affiliate yet | T2 | [Form 144 accn 0001950047-26-009740](https://www.sec.gov/Archives/edgar/data/1181412/000195004726009740/xsl144X01/primary_doc.xml) |\n| 12/4 (revised after the fact) | Price record | The 12/4 volume was revised after the fact from 71,364,266 to 71,974,552. The closing price of $132.01 is unchanged | Record | [stockanalysis](https://stockanalysis.com/stocks/spcx/history/) |\n\n- Form 144 is filed only by affiliates. So whether a non-affiliate holder sells the released shares cannot be measured by 144. Whether a 144 is filed is noted for reference only (source: Rule 144 description in the [424B4](https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm)).\n- The rest of the measurement layer's due items (Flight 15 · New Glenn 120 times · 8-K 2.03 · OpenAI agreement · $51.3 billion lease · Department of Defense $1 billion · FCC 1 million units · Trump Account) are events already handled by the 12/02~12/07 runs firing again. There are no new facts (source: `state.run` previous-run record).\n\n---\n"
+ }
+}

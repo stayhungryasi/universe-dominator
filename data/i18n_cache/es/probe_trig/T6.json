@@ -2,15 +2,17 @@
  "kind": "probe_trig",
  "id": "T6",
  "lang": "es",
- "src_hash": "a91b7e46bb40",
+ "src_hash": "ebfd5e1c444e",
  "model": "claude-haiku-4-5",
- "at": "2026-12-02 09:53",
+ "at": "2026-12-08 08:43",
  "attempts": 1,
  "status": "ok",
  "fields": {
-  "name": "Tesla Comité Especial de Fusión — Conclusión sobre ratio de canje y volumen de nuevas acciones",
-  "expected": "2027-1H (estimado)",
-  "check": "SpaceX·Tesla 8-K (Artículo 1.01 Contrato de fusión) · Declaración de poder (S-4/DEFM14A) · Divulgación de composición del comité. Junta general de accionistas Tesla 12/3 sin fusión en los 3 asuntos (texto original DEF 14A confirmado, 2026-11-24). Detalles en detail_check",
-  "note": "2026-12-02: Sin 8-K de fusión·S-4 (EDGAR). Siguiente punto de control: Junta general de accionistas Tesla 12/3"
+  "name": "Tesla Comité Especial de Fusión — Conclusión por ruptura (confirmado 2026-12-07: 8-K 8.01 de ambas sociedades · disolución del comité) · Pendiente: confirmación de reapertura de divulgación",
+  "expected": "Conclusión (2026-12-07). Sin puntos de confirmación pendientes — reapertura se determina solo por nuevo 8-K·circular (sin fecha prevista)",
+  "check": "Conclusión (2026-12-07 8-K 8.01 de ambas sociedades — ruptura·disolución del comité). Determinación de reapertura solo por nuevo 8-K (1.01 contrato de fusión u 8.01 reconstitución del comité)·circular (S-4/DEFM14A). Noticias y declaraciones sujetas a confirmación. Detalles en detail_check",
+  "note": "2026-12-07-event-r2: ruptura — 8-K 8.01 de ambas sociedades (12/7, antes de apertura de mercado) · disolución del comité · causa 'desacuerdo en términos incluida valuación (Tesla)'",
+  "prev": "T6 — previsión '2027-1H (estimado) conclusión — proporción de canje·volumen de nuevas acciones' → ruptura real 2026-12-07 (8-K 8.01 de ambas sociedades). Errores ① resultado: nombre del disparador y columna de confirmación registraron solo 'acuerdo (proporción de canje·nuevas acciones)' como conclusión y no colocaron ruta de ruptura en puntos de confirmación — determinación fue por 8-K así que no fue incorrecto, pero registraron solo dirección de reportajes (Bloomberg 11/13 'acuerdo en diciembre o inicio de 2027' · WSJ 11/29 'fin de año o poco después') y marcaron como 'en espera' solo señales del resultado opuesto (Tesla 12/3 sin tema de fusión en junta · comentario del CEO en DealBook 11/18) ② fecha: aproximadamente 1 trimestre antes que 2027-1H. Revisión de método de previsión: disparadores de tipo comité·negociación deben registrar conclusión como 'acuerdo / ruptura / extensión' y colocar respectivas formas de divulgación (1.01 · 8.01 · circular) en columna de confirmación. Primera detección: capa de medición (detección 8-K cada hora — ciclo 21:30 KST, lanzamiento aproximadamente 50 minutos después de recepción) funcionó. Sin embargo, capa de medición reclasificó este 8.01 como 'contrato de gran envergadura' por palabra clave en texto (original no fue conclusión de contrato sino fin de negociación — se estima que palabra 'agreement' coincidió con patrón de contrato). Registro del trabajo de capa de medición",
+  "statusText": "confirmado"
  }
 }

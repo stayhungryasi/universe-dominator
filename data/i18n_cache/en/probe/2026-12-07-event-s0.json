@@ -1,0 +1,13 @@
+{
+ "kind": "probe",
+ "id": "2026-12-07-event-s0",
+ "lang": "en",
+ "src_hash": "922e601f0dab",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-08 08:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "md": "\n- **Reference date**: 2026-12-07 (KST). Run id `2026-12-07-event` · mode **event** (incremental). The previous run is `2026-12-06-event-r2` (run 36, verification of the original text of the FCC orbital data center license) (Source: workflow-injected run information)\n- **Reason**: The news monitor detected two headlines. ① 'Musk's remark that the first SpaceX shares could reach Trump Accounts within a week' (biggo finance · cnbc · mlq.ai). The monitor linked this to T2 (12/8 lockup). ② 'The Department of Defense spending about $1 billion on Starlink network access' (pluang · the manila times). This is a report whose source run 35 already verified, echoing again. Reports are items to verify, not grounds for judgment (Source: workflow-injected reason)\n- **Reference price**: $132.01 — close on 2026-12-04 (Fri). The US market on Monday 12/7 (KST) has not yet opened (Source: [stockanalysis daily history](https://stockanalysis.com/stocks/spcx/history/), 2026-12-04 close)\n- **Scope**: Compare the original text of the remark with the original text of the company's commitment. Record only what has been added to the undecided share count. Scenario figures and discount rates use the values calculated in the monthly run `2026-12` as they are (Source: `prompts/monthly_run.md` · `state.open_questions_for_next_run`)\n\n> **Conclusion first**: The remark is **a fact**, but it is not a commitment. On 12/6 Musk wrote on X, \"Hoping to be able to distribute the first SpaceX shares within a week or so\". It expresses a hope, so it is not used as grounds for judgment. The original text of the company's commitment is the 11/25 IR release. It says each active account receives 1 newly issued Class A share, and it gives neither an account count nor a schedule. About 70 million accounts have been created. How many of them are 'active' accounts is not known. EDGAR has no filing for a new share issuance. So the share count stays at 13.581 billion shares. The monitor's link to T2 was wrong. A gift of newly issued shares is not volume released from the lockup. The probabilities 30/50/20 · probability-weighted value $36 · band $36~$121 · center $68 are **all unchanged**, and the verdicts on the 29 milestones have not changed either (Source: Sections 0–4 below).\n\n---\n"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-08-event-s2",
+ "lang": "ja",
+ "src_hash": "bb560a4c9e23",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-08 08:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. 424B4の解除条項の再読",
+  "md": "\n| 項目 | 原文 | 読み取り | 出典 |\n|---|---|---|---|\n| 12/8の株数 | \"December 8, 2026 (180th day after the date of this prospectus) Up to (i) 328.4 million shares ... or (ii) up to 797.6 million shares if the Additional Release Shares were not released\" | 8月の条件付き追加解除は条件未達で行われなかった(2026-11-01判定)。そのため(ii)の**最大797.6M**である。180日ロックアップ対象の残り全部である | [424B4](https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm) · `state.triggers_next_12m[T2].detail_note` |\n| 解除時刻 | \"until immediately after the close of the trading day on the 180th day after the date of this prospectus\" | 制限は12/8(米国)の通常取引終了直後に外れる。解除分が通常取引で初めて売買され得る日は**12/9(米国)**である(解釈)。表の'最初の売却可能日'欄は12/8である | 同上 |\n| 比率 | — | 797.6 ÷ 13,581 = **5.87%**である。分母は10-Q表紙の株式数135.81億株(2026-10-15)である。424B4の表自体は2026-03-31の株式数を前提としていた | 算式 · [10-Q表紙](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm) |\n| 次の株数 | 4Q26決算後2取引日目 351.9M → 2027-03-18 176.0M → … | 延長ロックアップとマスク氏保有分(366日、2027-06-12)は今回の解除とは別である | 424B4 |\n\n- 原文の文は、測定層が424B4から機械的に抽出したものを読んだ(`data/spacex_watch.json` facts.lockup、2026-10-27抽出)。424B4は容量が大きく、ツールで直接開けない (出典: `reports/2026-10-27-event-r2.md`)。\n- 11月の二次報道のうち、12/8の株数を異なって記しているものがある。今回は424B4原文の数字のみを用いる (出典: `prompts/monthly_run.md` 1項 — 原典が異なる場合は①に近い方)。\n\n---\n"
+ }
+}
