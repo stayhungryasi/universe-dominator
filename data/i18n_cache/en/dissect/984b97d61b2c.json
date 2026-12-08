@@ -1,0 +1,25 @@
+{
+ "kind": "dissect",
+ "id": "984b97d61b2c",
+ "lang": "en",
+ "src_hash": "ff3fc9a9fd96",
+ "model": "claude-haiku-4-5",
+ "at": "2026-12-09 08:44",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "sections.0.h": "Security Incident Detection and Initial Response",
+  "sections.1.h": "Key Investigation Findings to Date",
+  "sections.2.h": "Repository Integrity and Distributed Binary Verification",
+  "sections.3.h": "Ongoing Verification and Scope Expansion",
+  "sections.4.h": "Preventive Measures Recommended for Customers and Users",
+  "sections.5.h": "New Release Restrictions and Commitment to Restoring Trust",
+  "sections.0.ko": "HashiCorp detected malicious activity in its continuous integration (CI) system on December 5, 2026, and immediately initiated an investigation. The company is assessing the potential for unauthorized access to credentials used in software build, signing, and distribution processes, and is determining the impact on publicly released software. This is a critical security incident directly affecting the reliability of HashiCorp products that serve as pivotal infrastructure in DevOps.",
+  "sections.1.ko": "In investigation and verification work to date, HashiCorp has found no evidence that publicly released community or enterprise products have been compromised. Investigation of the signing key (Signore1) revealed no evidence of key leakage or theft, and review of release signing activity logs from December 4–8 found no unauthorized successful signatures. These findings are limited to specific systems, credentials, and software artifacts that were reviewed.",
+  "sections.2.ko": "Following HashiCorp's review of commits and merges in public and private repositories, related GitHub Actions, and workflow logs, no evidence of compromised public releases was found. The company has also completed integrity verification of Vault Enterprise and Vault Community Edition release binaries with no integrity issues reported. However, the investigation team continues to evaluate other potentially affected credentials, software releases, and deployment processes.",
+  "sections.3.ko": "HashiCorp continues to assess the integrity of additional HashiCorp software releases and components, with priority given to HashiCorp-managed Terraform providers and Vault credential engines. The company is simultaneously working to determine the overall scope of unauthorized activity, implement appropriate protective measures, and verify recovery. The company clarified that forensic assessments completed to date do not constitute completion of the full incident investigation.",
+  "sections.4.ko": "While investigation is ongoing, HashiCorp recommends that customers and users review activity logs for suspicious activity, pin Terraform dependencies to lock files, and obtain providers from official distribution channels. The company particularly urged temporary suspension of automatic upgrades for Terraform, providers, and other HashiCorp software during the investigation period. These recommendations may change based on investigation completion and security verification progress.",
+  "sections.5.ko": "As a precautionary measure, HashiCorp has decided to restrict new software releases during investigation completion and security verification fulfillment. The company recognizes the importance of ensuring the security and integrity of its products and customers, and stated it will continue investigation, implement protective measures, and assess impact. The company demonstrated its commitment to providing updates as additional information is verified and publication appropriateness is confirmed.",
+  "caveat": "This notice reflects an ongoing investigation and may be subject to new findings or adverse results; independent verification by third-party monitors has not been indicated to date."
+ }
+}

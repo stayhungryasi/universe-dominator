@@ -1,0 +1,26 @@
+{
+ "kind": "dissect",
+ "id": "984b97d61b2c",
+ "lang": "es",
+ "src_hash": "d06a32fa6797",
+ "model": "claude-haiku-4-5",
+ "at": "2026-12-09 08:44",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "sections.0.h": "Incidente de seguridad y respuesta inicial",
+  "sections.1.h": "Principales hallazgos de la investigación hasta la fecha",
+  "sections.2.h": "Integridad del repositorio y verificación de binarios distribuidos",
+  "sections.3.h": "Verificación continua y ampliación del alcance",
+  "sections.4.h": "Medidas preventivas recomendadas para clientes y usuarios",
+  "sections.5.h": "Restricción de nuevas versiones y compromiso de recuperación de confianza",
+  "sections.0.ko": "HashiCorp detectó actividad maliciosa en su sistema de integración continua (CI) el 5 de diciembre de 2026 e inició una investigación inmediata. La investigación está en curso para evaluar la posible accesibilidad no autorizada a credenciales utilizadas en los procesos de compilación, firma y distribución de software, e identificar el impacto en las versiones de software disponibles públicamente. Se trata de un incidente de seguridad crítico que afecta directamente la confiabilidad de los productos de HashiCorp, que juegan un papel central en la infraestructura de DevOps.",
+  "sections.1.ko": "En la investigación y verificación realizadas hasta ahora, HashiCorp no ha encontrado evidencia de que las versiones de productos de comunidad o empresariales disponibles públicamente hayan sido comprometidas. La investigación de las claves de firma (Signore1) tampoco encontró evidencia de fuga o robo de claves, ni se confirmaron firmas no autorizadas exitosas en los registros de actividad de firma de versiones del 4 al 8 de diciembre. Estos hallazgos se limitan a los sistemas específicos, credenciales y artefactos de software revisados.",
+  "sections.2.ko": "Tras revisar los commits y fusiones de repositorios públicos y privados, así como los registros asociados de GitHub Actions y flujos de trabajo, HashiCorp no encontró evidencia de que las versiones públicas hayan sido comprometidas. Además, se completó la verificación de integridad de los binarios de versiones de Vault Enterprise y Vault Community Edition sin reportar problemas de integridad. Sin embargo, el equipo de investigación continúa evaluando otras credenciales potencialmente afectadas, versiones de software y procesos de distribución.",
+  "sections.3.ko": "HashiCorp continúa evaluando la integridad de versiones y componentes adicionales de software de HashiCorp, priorizando la verificación de proveedores de Terraform administrados por HashiCorp y el motor de credenciales de Vault. Simultáneamente, está comprendiendo el alcance general de la actividad no autorizada, implementando medidas de protección adecuadas y verificando la recuperación. Se aclaró que la evaluación forense completada hasta ahora no significa la finalización de la investigación completa del incidente.",
+  "sections.4.ko": "Durante la investigación, HashiCorp recomienda que clientes y usuarios revisen la actividad sospechosa en los registros de actividad, fijen las dependencias de Terraform con archivos de bloqueo y adquieran proveedores de canales de distribución oficial. En particular, enfatizó suspender temporalmente las actualizaciones automáticas de Terraform, proveedores y otro software de HashiCorp durante el período de investigación. Estas recomendaciones pueden cambiar según el avance de la investigación y la verificación de seguridad.",
+  "sections.5.ko": "Como medida preventiva, HashiCorp ha decidido implementar restricciones en las nuevas versiones de software durante la finalización de la investigación y verificación de seguridad. La empresa reconoce la importancia de garantizar la seguridad e integridad de sus productos y clientes, y ha indicado que continúa con la investigación, implementación de medidas de protección y evaluación del impacto. Expresó su intención de proporcionar actualizaciones conforme se verifique información adicional y se confirme la conveniencia de su divulgación.",
+  "caveat": "Esta notificación es el resultado de una investigación en curso, por lo que descubrimientos adicionales o resultados negativos podrían surgir posteriormente, y hasta ahora no se ha especificado verificación independiente por observadores de terceros.",
+  "title": "Actualización de seguridad relacionada con sistemas CI de HashiCorp"
+ }
+}
