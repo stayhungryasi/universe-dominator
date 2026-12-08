@@ -1,6 +1,6 @@
 {
- "generated_label": "2026-12-08 08:29",
- "generated_at": "2026-12-08T08:29:49.642311+09:00",
+ "generated_label": "2026-12-08 12:29",
+ "generated_at": "2026-12-08T12:29:32.882956+09:00",
  "items": {
   "NVDA": {
    "as_of": "2026-12-08",
@@ -126,7 +126,7 @@
     "adj_ni": 131247540000.0
    },
    "g_cagr3y": 0.1044,
-   "g_forward": 0.0864,
+   "g_forward": 0.0865,
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − 비영업(us-gaap_NonoperatingIncomeExpense)×0.79 (FY−Q1~Q3) / us-gaap_NetIncomeLoss − 비영업(us-gaap_NonoperatingIncomeExpense)×0.79 ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 50건",
@@ -342,7 +342,7 @@
     "adj_ni": 79845560000.0
    },
    "g_cagr3y": 0.9275,
-   "g_forward": 0.22,
+   "g_forward": 0.2212,
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 / us-gaap_NetIncomeLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 (FY−Q1~Q3) ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 44건",
@@ -371,7 +371,7 @@
    "period": null,
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
-    "value": 15.43
+    "value": 14.67
    },
    "eps_status": null,
    "roe_tangible": 0.3627,
@@ -434,7 +434,11 @@
     },
     "fcf_ttm": 39403000000.0,
     "display": "C",
-    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정"
+    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
+    "ai_view": {
+     "display": "B",
+     "reason": "AI 칩 수요 불확실성으로 인한 추정치 편차 ±30% 초과"
+    }
    },
    "conversion": {
     "value": 0.9836,
@@ -454,7 +458,7 @@
    "g_forward_source": null,
    "method": "SEC XBRL 조정 · us-gaap_ProfitLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 / us-gaap_ProfitLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 (FY−Q1~Q3) ÷ us-gaap_EarningsPerShareDiluted 역산",
    "source": "Finnhub financials-reported · 분기 36건",
-   "confidence": "중",
+   "confidence": "하",
    "ttm_window": [
     {
      "period": "2026Q3",
@@ -474,7 +478,29 @@
     }
    ],
    "g_forward_status": "전망치 이상(68%) — 취재 필요",
-   "notes": "전망치 이상(68%) — 취재 필요"
+   "notes": "12월 9일 실적 발표 앞두고 AI 칩 셀오프 와중 수요 전망 갈림길",
+   "franchise": {
+    "need": "○",
+    "no_substitute": "○",
+    "no_price_reg": "△"
+   },
+   "risk5": {
+    "business_certainty": "△",
+    "mgmt_ability": "○",
+    "price": "△"
+   },
+   "capalloc": {
+    "cash_positive": 1,
+    "buyback": 1,
+    "score": 2,
+    "period": "2026H1"
+   },
+   "_evidence": {
+    "franchise": "Broadcom's AI Growth Looks Underpriced, AI 칩 세트에서 대체 불가능한 포지션",
+    "risk5": "Recent $139 Billion value swing potential indicates high price sensitivity; AI Chip Demand In Focus suggests business certainty under pressure",
+    "capalloc": "Recent insider trading activity and hedge fund positioning documented",
+    "owner_earnings": "커스텀 AI 칩 쿠폰의 10년 추정 범위 ±30% 초과"
+   }
   },
   "SPCX": {
    "as_of": "2026-12-08",
@@ -533,7 +559,7 @@
    "owner_earnings": {
     "ai_view": {
      "display": "C",
-     "reason": "유가 사이클 종속성과 현금흐름 위기가 실제 소유자이익의 예측가능성을 훼손"
+     "reason": "유가 사이클 종속성으로 인한 수익 예측 불가능성"
     }
    },
    "conversion": null,
@@ -561,14 +587,15 @@
    "capalloc": {
     "cash_positive": 1,
     "buyback": 1,
-    "score": 2
+    "debt_discipline": 1,
+    "score": 3
    },
-   "notes": "고유가 환경에서 기록적 수익에도 불구하고 구조적 현금흐름 위기와 공급망 불확실성이 프랜차이즈 가치를 제한",
+   "notes": "고유 자산성은 강하나 유가 변동에 따른 사이클적 수익 왜곡으로 내재가치 평가 곤란",
    "_evidence": {
-    "franchise": "Oil as commodity; global substitution pressures (renewables, EVs); no pricing power",
-    "risk5": "Houthi attacks disrupt supply chain predictability; 'Growing cash flow crisis' despite record profits indicates fundamental earnings quality problem",
-    "capalloc": "Profits jump 35% and strong cash flow reported; working on gas unit monetization (Evercore engagement)",
-    "owner_earnings": "Aramco's Record Profits Hide a Growing Cash Flow Crisis; cyclicality undermines normalized earnings visibility"
+    "franchise": "에너지 필수재로서 대체 불가능한 수요 기반",
+    "risk5": "유가 사이클이 쿠폰을 결정 — 예측 가능성 구조적 한계; Aramco's Record Profits Hide a Growing Cash Flow Crisis",
+    "capalloc": "Profit Beats Expectations as Oil Prices Soar; strong cash flow 보고",
+    "owner_earnings": "Higher oil prices boost Saudi Aramco profits despite disruption"
    }
   },
   "META": {
@@ -785,11 +812,7 @@
     },
     "fcf_ttm": 58963000000.0,
     "display": "C",
-    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
-    "ai_view": {
-     "display": "B",
-     "reason": "AI 데이터센터 수익은 강하나 메모리 사이클 호황 종료 시 급락 가능"
-    }
+    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정"
    },
    "conversion": {
     "value": 0.7519,
@@ -809,7 +832,7 @@
    "g_forward_source": null,
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 (FY−Q1~Q3) / us-gaap_NetIncomeLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 48건",
-   "confidence": "하",
+   "confidence": "중",
    "ttm_window": [
     {
      "period": "2026Q4",
@@ -829,30 +852,7 @@
     }
    ],
    "g_forward_status": "전망치 이상(65%) — 취재 필요",
-   "notes": "메모리 순수 사이클이므로 호황 정점 근처; 자본배분 규율 있으나 사업 불확실성 높음",
-   "franchise": {
-    "need": "○",
-    "no_substitute": "△",
-    "no_price_reg": "✕"
-   },
-   "risk5": {
-    "business_certainty": "△",
-    "mgmt_ability": "○",
-    "price": "△"
-   },
-   "capalloc": {
-    "cash_positive": 1,
-    "buyback": 1,
-    "debt_discipline": 1,
-    "score": 3,
-    "period": "2024H2"
-   },
-   "_evidence": {
-    "franchise": "Memory pure cycle — rent raise requires expansion construction each time",
-    "risk5": "Micron is 'the canary in the AI coal mine'; data center revenue jumps 11-fold but cyclical exposure remains",
-    "capalloc": "Can start buying back up to $35 billion; beats earnings with strong guidance",
-    "owner_earnings": "Revenue guided at $61.5 billion with data center jump, but Bernstein notes buyback and DRAM upside already baked in"
-   }
+   "notes": "전망치 이상(65%) — 취재 필요"
   },
   "BRK-B": {
    "as_of": "2026-12-08",
@@ -931,7 +931,7 @@
    "g_forward_source": null,
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − 비영업(us-gaap_NonoperatingIncomeExpense)×0.79 / us-gaap_NetIncomeLoss − 비영업(us-gaap_NonoperatingIncomeExpense)×0.79 (FY−Q1~Q3) ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 51건",
-   "confidence": "하",
+   "confidence": "중",
    "ttm_window": [
     {
      "period": "2026Q3",
@@ -951,29 +951,7 @@
     }
    ],
    "g_forward_status": "전망치 이상(45%) — 취재 필요",
-   "notes": "비만치료제 급성장으로 매출 모멘텀 강하나, 특허절벽(2026-2027)이 현재주가에 충분히 반영되지 않은 위험.",
-   "franchise": {
-    "need": "○",
-    "no_substitute": "△",
-    "no_price_reg": "△"
-   },
-   "risk5": {
-    "business_certainty": "△",
-    "mgmt_ability": "○",
-    "price": "✕"
-   },
-   "capalloc": {
-    "cash_positive": 1,
-    "buyback": 1,
-    "no_dilution": 1,
-    "score": 3,
-    "period": "2025H2"
-   },
-   "_evidence": {
-    "franchise": "Only 'Around 1%' of People With Obesity Have Been Treated. That's Eli Lilly's Runway; CEO says there's room for 'dramatic' obesity market expansion",
-    "risk5": "Eli Lilly Stopped Touting Dose Counts. Should You Worry?; 월세는 최고인데 임대차 계약에 만기(특허절벽)가 인쇄돼 있다",
-    "capalloc": "Authorizes $30 Billion Stock Repurchase and Raises Quarterly Dividend 15%"
-   }
+   "notes": "전망치 이상(45%) — 취재 필요"
   },
   "JPM": {
    "as_of": "2026-12-08",
@@ -1383,7 +1361,7 @@
     "adj_ni": 8416960000.0
    },
    "g_cagr3y": 0.0956,
-   "g_forward": 0.3861,
+   "g_forward": 0.3919,
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − (us-gaap_GainLossOnInvestments)×0.79 / us-gaap_NetIncomeLoss − (us-gaap_GainLossOnInvestments)×0.79 (FY−Q1~Q3) ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 50건",
@@ -1792,7 +1770,7 @@
     "adj_ni": 85968960.0
    },
    "g_cagr3y": null,
-   "g_forward": 0.3336,
+   "g_forward": 0.3339,
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − (us-gaap_GainLossOnInvestments+us-gaap_EquitySecuritiesFvNiGainLoss)×0.79 / us-gaap_NetIncomeLoss − (us-gaap_GainLossOnInvestments+us-gaap_EquitySecuritiesFvNiGainLoss)×0.79 (FY−Q1~Q3) ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 24건",
@@ -1958,8 +1936,8 @@
    "method": "GAAP 미조정 (해외 공시 — 투자손익 조정 없음)",
    "source": "yfinance TTM 희석 EPS",
    "confidence": "중",
-   "g_forward_status": "전망치 이상(285%) — 취재 필요",
-   "notes": "전망치 이상(285%) — 취재 필요"
+   "g_forward_status": "전망치 이상(283%) — 취재 필요",
+   "notes": "전망치 이상(283%) — 취재 필요"
   },
   "8035.T": {
    "as_of": "2026-12-08",
@@ -2125,5 +2103,5 @@
    ]
   }
  ],
- "scout_label": "2026-12-08 08:30"
+ "scout_label": "2026-12-08 12:30"
 }

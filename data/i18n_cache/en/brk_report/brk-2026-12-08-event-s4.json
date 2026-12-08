@@ -1,0 +1,14 @@
+{
+ "kind": "brk_report",
+ "id": "brk-2026-12-08-event-s4",
+ "lang": "en",
+ "src_hash": "cada8c3bdc89",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-08 12:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "3. Trigger updates",
+  "md": "| ID | What | Expected date | How to confirm | Change |\n|---|---|---|---|---|\n| T10 | Follow-up to Buffett's death — director vacancy · block reporting person · who exercises the votes | 2027-02-27 (estimated: 4Q26 10-K, same day as T2) | 10-K signature page and board listing · 13D/A (ad hoc) · 2027 DEF 14A | **Forecast missed** (no filing by 12-08) · checkpoint moved · forecasting method revised |\n| T2 | 4Q26 earnings · 10-K | 2027-02-27 (estimated) | Press release · 10-K | Question added — check the number of directors on the signature page |\n\nSources: T10 ruling [SEC submissions](https://data.sec.gov/submissions/CIK0001067983.json) (retrieved 2026-12-08 KST). T3, T4, T5, T6, T7 and T9 are unchanged from the previous round (state.triggers_next_12m). Preventing repeated firing by the measurement layer: if the T10 expected-date cell is left at a past date, the measurement layer may wake it as 'due' every round, so the date is moved so that it fires only once (convention source: CLAUDE.md 'trigger due (only pending items whose ISO expected date has passed, once)').\n"
+ }
+}
