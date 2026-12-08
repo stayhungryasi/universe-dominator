@@ -1,5 +1,13 @@
 # Changelog — 지난달 대비 변화만 누적
 
+## 2026-12-09-event (40회차, 사건·증분 · NYT 저작권 소송 · FCC 상호주의 NPRM · 하원 NDA 서한 · CI 실행)
+
+**사건**: NYT 가 12/7 샌프란시스코 연방법원에 SpaceX Super Intelligence LLC 를 Grok 저작권 침해로 제소했다(N.D. Cal. 26-cv-15533). 기사 수백만 건을 학습에 무단으로 썼다는 주장이고, 청구는 '수십억 달러'로 금액이 특정되지 않았다. SpaceXSI 는 즉답하지 않았다. FCC 는 12/17 공개회의에 위성 시장 접근 상호주의 NPRM(GN Docket 26-48)을 올렸다. ANI 는 이를 Starlink 인도 지연과 엮었지만 FCC 는 그 지연을 사유로 적지 않았다. 하원 법사위 민주당 간사 Raskin 은 12/7 Musk(SpaceXSI) 앞으로 Memphis Colossus·Southaven 데이터센터의 NDA·전력·용수 자료를 요구했다. EDGAR 최신 공시는 여전히 12/7 8-K 8.01 이다 (출처: [Reuters 12/7](https://www.investing.com/news/stock-market-news/new-york-times-sues-musksspacexsi-for-copyright-infringement-over-ai-training-5072553) · [Bloomberg 12/8](https://www.claimsjournal.com/news/national/2026/12/08/341704.htm) · [FCC 잠정 의제](https://www.benton.org/headlines/fcc-announces-tentative-agenda-december-2026-open-meeting) · [하원 법사위 민주당](https://democrats-judiciary.house.gov/media-center/press-releases/ranking-member-raskin-expands-data-center-secrecy-probe-to-elon-musk-s-spacexsi-and-qts)).
+
+**확률·가치·이정표**: 30/50/20 · $36 · 밴드 $36~$121 · 중심 $68 **변화 없음**. 이정표 29개 판정 변화 없음. 기준가 $132.01(12/4) → $135.13(12/8 종가, 해제 전 마지막 정규장)이다. 그래서 시가총액 $1,835십억 · AI 내재가치 $1,293십억 · 배수 43/50/65 · 중심 대비 −50% 가 됐다. 12/7 은 $128.20(−2.89%)이다.
+
+**트리거·규칙**: T19(NYT 소송)·T20(FCC 12/17 표결, 예상일 2026-12-19 KST)을 신설했다. Raskin 서한은 T10 에 기록했다(정보 요구, 상태 불변). 감시관의 T12 연결 2건은 틀렸다. T2 는 해제 뒤 첫 정규장(12/9 미국) 전이라 '대기'이고, 판정 자 ③의 기준점으로 12/8 종가를 적었다. 규칙 발동은 없다. 미게시 12/08 r2 사본의 NYT 소송·Blue Origin 조달($100억 초과·평가 $1,400억 → T13 배경, 대기 유지)은 1차 보도로 다시 확인해 채택했다. 나머지 4회차는 추가 채택이 없다.
+
 ## 2026-12-08-event (39회차, 사건·증분 · T2 180일 락업 만기 확인점 · CI 실행)
 
 **사건**: 측정층이 T2 예상일 '2026-12-08 ~ 2027-01-07' 을 시작일로 읽고 12/8 00:00 KST 에 엔진을 깨웠다. 미국 시각으로는 12/7 장중이다. 424B4 해제 표에 따르면 12/8 물량은 최대 7억 9,760만주(135.81억주의 5.87%)다. 약정 문장은 제한이 '180일째 거래일 마감 직후'에 풀린다고 적으므로, 해제분이 정규장에서 처음 거래될 수 있는 날은 12/9(미국)다. EDGAR 에는 12/7 8-K 8.01 뒤 새 공시가 없고, 조기 해제·면제 8-K 도 없다. 마지막 Form 144 는 9/22 다 (출처: [424B4](https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm) · [EDGAR submissions](https://data.sec.gov/submissions/CIK0001181412.json)).

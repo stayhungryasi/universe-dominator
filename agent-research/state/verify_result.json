@@ -1,35 +1,48 @@
 {
-  "run_id": "2026-12-08-event",
-  "checked": 24,
-  "match": 21,
-  "rounding": 3,
+  "run_id": "2026-12-09-event",
+  "report": "agent-research/reports/2026-12-09-event.md",
+  "checked": 29,
+  "match": 25,
+  "rounding": 4,
   "mismatch": [],
   "unverifiable": [],
-  "verified_at": "2026-12-08T00:20+09:00",
-  "items": [
-    {"claim": "12/8 해제 물량 (ii)", "value": 797.6, "result": "일치", "note": "424B4 본문은 10MB 넘어 WebFetch 로 직접 열리지 않음 → SEC EDGAR 전문검색(efts)에서 '797.6 million shares' 가 424B4 accn 0001628280-26-042639 spaceexplorationtechnologi.htm(과 S-1/A 0001628280-26-040364)에 있음을 확인. 측정층 facts.lockup 의 원문 문장에서도 797.6. 보고서 결론·1절, state T2.note_2026_12_08 모두 797.6"},
-    {"claim": "12/8 해제 물량 (i)", "value": 328.4, "result": "일치", "note": "EDGAR 전문검색에서 '328.4 million shares' 가 같은 424B4 에 있음 · facts.lockup 원문 문장 일치"},
-    {"claim": "180일째 거래일 마감 직후", "value": "180th day", "result": "일치", "note": "EDGAR 전문검색 구절 'immediately after the close of the trading day on the 180th day' 가 같은 424B4 에 있음"},
-    {"claim": "4Q26 실적 뒤 둘째 거래일 해제 물량", "value": 351.9, "result": "일치", "note": "EDGAR 전문검색 '351.9 million shares' 424B4 적중 · facts.lockup 문장 일치"},
-    {"claim": "2027-03-18 해제 물량", "value": 176.0, "result": "일치", "note": "EDGAR 전문검색 '176.0 million shares' 424B4 적중 · facts.lockup 'March 18, 2027 (280th day ...) Up to 176.0 million shares'"},
-    {"claim": "12/8 해제 물량 비중", "value": 0.0587, "result": "반올림 차이", "note": "산식 재현 797.6 ÷ 13,581.06 = 0.05873 → 0.0587(차이 0.05%). 보고서 5.87%"},
-    {"claim": "10-Q 표지 발행주식수(십억주)", "value": 13.581, "result": "일치", "note": "10-Q 표지 2026-10-15: Class A 8,246,541,218 + Class B 5,334,522,491 = 13,581,063,709"},
-    {"claim": "최신 공시 12/7 8-K 접수번호", "value": "0001628280-26-077534", "result": "일치", "note": "EDGAR submissions 최신 1행 8-K 2026-12-07 0001628280-26-077534, 그 뒤 공시 없음(조회 시점)"},
-    {"claim": "마지막 Form 144 접수일", "value": "2026-09-22", "result": "일치", "note": "submissions 의 가장 최근 144 = 2026-09-22"},
-    {"claim": "마지막 Form 144 접수번호", "value": "0001950047-26-009740", "result": "일치"},
-    {"claim": "기준가 12/4 종가", "value": 132.01, "result": "일치", "note": "stockanalysis 이력 Dec 4, 2026 종가 132.01"},
-    {"claim": "12/4 거래량(사후 수정)", "value": 71974552, "result": "일치", "note": "stockanalysis 이력 71,974,552 · state.market.volume_recent 2026-12-04 같음"},
-    {"claim": "20일 평균 거래량", "value": 90196860, "result": "일치", "note": "stockanalysis 통계 'Average Volume (20 Days)' 90,196,860 · 갱신 2026-12-07"},
-    {"claim": "해제 물량 ÷ 20일 평균(일 치)", "value": 8.8, "result": "반올림 차이", "note": "산식 재현 797.6M ÷ 90.19686M = 8.843 → 8.8(차이 0.49%)"},
-    {"claim": "확률가중 가치", "value": 35.75, "result": "반올림 차이", "note": "산식 재현 0.30×76.6 + 0.50×24.2 + 0.20×3.3 = 22.98 + 12.10 + 0.66 = 35.74(state 기재 '12.11'·'35.75' 와 0.01 차이, 0.03%). 보고서 표기 $36 은 어느 쪽이든 같음. 10-Q 표지 주식수 135.81억주는 위 항목에서 일치 확인"},
-    {"claim": "UST10 2026-12-03", "value": 5.08, "result": "일치", "note": "FRED DGS10 2026-12-03 = 5.08"},
-    {"claim": "2Q26 영업현금흐름", "value": 2419, "result": "일치", "note": "6M2026 3,466 은 FWP 에 없음(FWP 는 6/4 발행) → 2Q26 10-Q(accn 0001628280-26-052535, spcx-20260630.htm) 현금흐름표에서 3,466 확인. 1Q26 1,047 은 FWP. 3,466 − 1,047 = 2,419 · state.kpi_history 2Q26.ocf_usd_m 2419 같음"},
-    {"claim": "1Q26 영업현금흐름", "value": 1047, "result": "일치", "note": "FWP 'three months ended March 31, 2026' 영업현금흐름 1,047 · state 1047"},
-    {"claim": "4Q25 매출", "value": 4960, "result": "일치", "note": "FY2025 18,674(FWP) − 9M2025 13,714(3Q26 10-Q 비교 칸, accn 0001628280-26-066880) = 4,960 · state 4960. 9M2025 값은 source_url(FWP) 이 아니라 10-Q 에서 확인"},
-    {"claim": "4Q25 영업손익", "value": -1373, "result": "일치", "note": "FY2025 −2,589(FWP) − 9M2025 −1,216(10-Q) = −1,373 · state −1373"},
-    {"claim": "4Q25 순손익", "value": -2347, "result": "일치", "note": "FY2025 −4,937(FWP) − 9M2025 −2,590(10-Q, 지배주주 귀속도 −2,590) = −2,347 · state −2347"},
-    {"claim": "4Q25 영업현금흐름", "value": 2665, "result": "일치", "note": "FY2025 6,785(FWP) − 9M2025 4,120(10-Q) = 2,665 · state 2665"},
-    {"claim": "1Q25 영업현금흐름", "value": 727, "result": "일치", "note": "FWP 'three months ended March 31, 2025' 727 · state 727"},
-    {"claim": "2Q25 영업현금흐름", "value": -376, "result": "일치", "note": "6M2025 351(2Q26 10-Q 비교 칸에서 확인) − 1Q25 727(FWP) = −376 · state −376"}
-  ]
+  "rounding_detail": [
+    {
+      "claim": "12/8 거래량",
+      "value": 79475480,
+      "source_value": 79501042,
+      "diff_pct": 0.032,
+      "note": "stockanalysis 재조회(2026-12-09 KST 검증 시점) 값이 25,562주(+0.03%) 많다. 사후 집계 보정으로 보이며 ±0.5% 이내. 보고서 3절 문단·state.market.volume_recent 는 verify_list 값 79,475,480 과 같다"
+    },
+    {
+      "claim": "확률가중 가치",
+      "value": 35.75,
+      "source_value": 35.74,
+      "note": "0.30×76.6 + 0.50×24.2 + 0.20×3.3 = 35.74. state 산식 문자열은 0.50×24.2 를 12.11 로 적어 35.75(시나리오 가치 원값의 반올림 차이로 보임). 보고서 표시는 $36 으로 둘 다 같다"
+    },
+    {
+      "claim": "Blue Origin 평가 ÷ SPCX 시가총액",
+      "value": 0.076,
+      "source_value": 0.0763,
+      "note": "140 ÷ 1,835 = 0.0763. 보고서 5절 '약 7.6%' 와 일치"
+    },
+    {
+      "claim": "시가총액(USD 십억)",
+      "value": 1835,
+      "source_value": 1835.2,
+      "note": "135.13 × 13.581063709십억주(10-Q 표지 A 8,246,541,218 + B 5,334,522,491, 2026-10-15) = 1,835.2"
+    }
+  ],
+  "match_notes": [
+    "NYT 제소일 2026-12-07(Reuters 'on Monday', Dec 7) · 청구 'billions of dollars in damages' · 사건번호 26-cv-15533 N.D. Cal. · 피고 SpaceX Super Intelligence LLC — 원문 일치",
+    "FCC 12/17(목) 공개회의 · 'Ensuring Satellite Market Access Reciprocity' NPRM · GN Docket No. 26-48 — 일치",
+    "Raskin 보도자료 2026-12-07 · Southaven '$20 billion data center' — 일치",
+    "Blue Origin 'over $10 billion at a $140 billion valuation'(Reuters) · New Glenn 제작 중 11기(TechCrunch) — 일치",
+    "EDGAR 최신 공시 8-K 2026-12-07 accn 0001628280-26-077534 Item 8.01, 그 뒤 새 공시 없음 — 일치",
+    "12/8 종가 135.13 · 12/7 종가 128.20 · 12/7 거래량 84,815,413 — 일치",
+    "DGS10 2026-12-07 = 5.01% — 일치",
+    "kpi_history: 1Q26 OCF 1,047·1Q25 OCF 727·FY2025 매출 18,674·영업손실 −2,589·순손실 −4,937·OCF 6,785(FWP) / 9M2025 매출 13,714·영업손실 −1,216·순손실 −2,590·OCF 4,120(3Q26 10-Q) / 6M2026 OCF 3,466·6M2025 OCF 351(2Q26 10-Q accn 0001628280-26-052535) — 원문 확인, 산식 결과 2,419·4,960·−1,373·−2,347·2,665·−376 이 state 칸과 같다",
+    "출처 표기 주의(불일치 아님): 2Q26·2Q25 OCF 항목의 source_url 은 FWP(2026-06-04)이나 6M 값은 FWP 에 있을 수 없고 2Q26 10-Q 에서 확인했다 — state fin_note 는 10-Q 를 정확히 밝히고 있다. 4Q25 의 9M2025 값도 3Q26 10-Q 에서 확인"
+  ],
+  "verified_at": "2026-12-09T08:58+09:00"
 }
