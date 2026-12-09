@@ -1,0 +1,13 @@
+{
+ "kind": "probe",
+ "id": "2026-12-09-event-r2-s0",
+ "lang": "en",
+ "src_hash": "21ffdd7763a5",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-10 08:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "md": "\n- **Reference date**: 2026-12-09 (KST). Run id `2026-12-09-event-r2` · mode **event** (incremental). The previous run is `2026-12-09-event` (run 40) from the same day. That run newly created and published T19 (NYT lawsuit) and T20 (FCC 12/17 vote) (source: workflow-injected run information)\n- **Reason**: The news monitor linked two reports on the NYT lawsuit to T19 — 'Grok outputs articles verbatim' and 'copyright/DMCA lawsuit'. Reports are items to verify, not grounds for judgment (source: workflow-injected reason)\n- **Reference price**: $135.13 — the close on 2026-12-08 (Tue). The page shows 'At close: Dec 8, 2026, 4:00 PM EST'. The run time is before the U.S. regular session on 12/9 (source: [stockanalysis daily history](https://stockanalysis.com/stocks/spcx/history/), re-queried 2026-12-09 KST)\n- **Scope**: Only new facts since the previous run are checked. Scenario numbers and the discount rate use the figures calculated in the monthly run `2026-12` as they are (source: `prompts/monthly_run.md`)\n\n> **Conclusion first**: This alert is an echo of the lawsuit already handled by the previous run. One new fact was confirmed after the previous run. Fox News (12/8) reported that the claim targets **both training and retrieval-augmented generation (RAG)** in Grok. The permanent injunction and the demand to destroy models and training data appear only in the aggregator, not in the first-tier report as published. The **DMCA claim in the monitor's headline was not confirmed in any source opened this time**. The case number is also written differently across sources. There is no lawsuit 8-K on EDGAR. T19 is 'on hold'. The probabilities 30/50/20 · probability-weighted value $36 · band $36–$121 · center $68 · the verdicts on all 29 milestones are **all unchanged** (source: sections 0–3 below).\n\n---\n"
+ }
+}

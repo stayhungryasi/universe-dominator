@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-09-event-r2-s3",
+ "lang": "es",
+ "src_hash": "8989db8f006b",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-10 08:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "2. Puntos que tocan la capa de juicio",
+  "md": "\n| Objeto | Tratamiento | Fuente |\n|---|---|---|\n| T19 | Se mantiene en «espera». Los nuevos hechos se anotaron en `note_2026_12_09_r2`. La discrepancia del número de caso la resolverá el punto de verificación ① (registros judiciales) | `state.triggers_next_12m[T19]` |\n| R1~R6 · propuestas ①~⑤ | No se activa ninguna. No hay reglas que tengan el riesgo legal como condición, no se ha fijado el monto reclamado y tampoco hay decisión judicial | `state.probability_adjustment_rules` |\n| 29 hitos | Sin cambios en la determinación (en curso 24 · sin determinar 4 · incumplido 1). La solicitud de destrucción es solo una solicitud y tampoco se ha confirmado con cobertura de primer nivel. Por eso no es un insumo de los hitos del eje de IA | `state.milestones` |\n| Escenarios · valor | Sin cambios. No hay casilla de costes de litigio y el monto no está fijado, por lo que no es un insumo de la fórmula | `state.valuation` |\n\n---\n"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-09-event-r2-s3",
+ "lang": "en",
+ "src_hash": "8989db8f006b",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-10 08:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "2. Where it touches the judgment layer",
+  "md": "\n| Item | Handling | Source |\n|---|---|---|\n| T19 | Stays 'pending'. New facts were recorded in `note_2026_12_09_r2`. The case number conflict will be settled by check item ① (court record) | `state.triggers_next_12m[T19]` |\n| R1~R6 · Proposals ①~⑤ | Not triggered. No rule is conditioned on legal risk, the claim amount is not specified, and no court ruling has been made | `state.probability_adjustment_rules` |\n| 29 milestones | No change in verdicts (in progress 24 · undetermined 4 · missed 1). The destruction demand is only a claim, and it was not confirmed by top-tier reporting. So it is not an input to the AI-axis milestones | `state.milestones` |\n| Scenarios · value | Unchanged. There is no litigation cost line and the amount is not set, so it is not an input to the formula | `state.valuation` |\n\n---\n"
+ }
+}
