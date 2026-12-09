@@ -2,6 +2,12 @@
 
 1~11회차(2026-09 ~ 2026-11-05-event) 기록은 `reports/changelog_archive.md` 에 있다(2026-12-09-event 가 옮김, 내용 불변).
 
+## 2026-12-09-event-r2 (41회차, 사건·증분 · NYT 저작권 소송 재울림 · CI 실행)
+
+**사건**: 앞선 40회차가 처리한 NYT 소송의 재울림이다. 새로 확인한 것은 Fox 12/8 보도다 — 청구는 Grok 의 LLM 학습과 검색 증강 생성(RAG) 양쪽을 겨냥하고, SpaceX 는 즉답하지 않았다. 영구 금지명령·모델 폐기 청구는 집계 매체(Particle)에만 있다. DMCA 청구는 원천에서 확인되지 않았다. 사건번호 표기가 상충한다(Bloomberg 게재본 26-cv-15533 · stockanalysis 5:26-cv-15533). EDGAR 에 소송 8-K 는 없다 (출처: [Fox News 12/8](https://www.foxnews.com/media/new-york-times-sues-elon-musk-spacex-accuses-ai-chatbot-grok-copyright-infringement) · [EDGAR submissions](https://data.sec.gov/submissions/CIK0001181412.json)).
+
+**판단층**: T19 '대기' 유지(`note_2026_12_09_r2`). 확률 30/50/20 · $36 · 밴드 $36~$121 · 중심 $68 · 이정표 29개 **변화 없음**. 기준가 $135.13(12/8 종가, 12/9 정규장 전) 그대로. 12/8 거래량 재조회값 80,375,000 은 잠정값으로 보고 기록에 반영하지 않았다. 미게시 5회차에서 추가로 채택한 것은 없다.
+
 ## 2026-12-09-event (40회차, 사건·증분 · NYT 저작권 소송 · FCC 상호주의 NPRM · 하원 NDA 서한 · CI 실행)
 
 **사건**: NYT 가 12/7 샌프란시스코 연방법원에 SpaceX Super Intelligence LLC 를 Grok 저작권 침해로 제소했다(26-cv-15533). 청구는 '수십억 달러'로 금액이 특정되지 않았다. FCC 는 12/17 회의에 위성 시장 접근 상호주의 NPRM(GN Docket 26-48)을 올렸다. 하원 법사위 민주당 Raskin 은 Memphis·Southaven 데이터센터 NDA 자료를 요구했다. Blue Origin 은 첫 외부 조달로 $100억 넘게 모았다(평가 $1,400억). 소송 8-K 는 없다 (출처: [Reuters 12/7](https://www.investing.com/news/stock-market-news/new-york-times-sues-musksspacexsi-for-copyright-infringement-over-ai-training-5072553)).
