@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-09-event-s3",
+ "lang": "es",
+ "src_hash": "a3f4e10c9219",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-09 18:41",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "2. Dónde llega a la capa de juicio",
+  "md": "\n| Objeto | Tratamiento | Fuente |\n|---|---|---|\n| T19 nuevo | **Demanda por derechos de autor del NYT**. Hay cuatro elementos de verificación: ① registros judiciales (juez y cláusulas de la demanda) ② contestación y solicitud de desestimación ③ decisión sobre la petición de orden de cesación y de eliminación del modelo ④ nota de procedimientos legales del 10-K del 4T26. La fecha prevista es principios de febrero de 2027 (estimación: 10-K) | `state.triggers_next_12m[T19]` |\n| T20 nuevo | **NPRM de reciprocidad de la FCC**. Los elementos de verificación son ① votación y texto original del 17/12 ② países y medidas ③ aprobación de India. La fecha prevista es el 19/12/2026 (KST) | `state.triggers_next_12m[T20]` |\n| T10 registro | La carta de Raskin es una solicitud de información y no una orden judicial. El estado sigue siendo 'confirmación parcial' | `state.triggers_next_12m[T10]` |\n| T13 registro | La financiación de Blue Origin es una captación privada de una competidora no cotizada. No corresponde a ninguno de los elementos ①~④, así que se mantiene 'en espera' | `state.triggers_next_12m[T13]` |\n| R1~R6 · propuestas ①~⑤ | No hay reglas que tengan como condición riesgos legales o propuestas regulatorias, así que no hay activación. Como no se ha especificado la vía de pérdidas y ganancias, tampoco se propone crear reglas (mismo tratamiento que T16 y T18) | `state.probability_adjustment_rules` |\n| 29 hitos | No hay cambios de veredicto (en curso 24 · sin veredicto 4 · incumplido 1). La eliminación del modelo es solo una petición, por lo que no es entrada de los hitos del eje de IA | `state.milestones` |\n\n- Los supuestos de valor de IA del escenario no tienen una partida aparte para costes de litigio, y el monto reclamado tampoco está determinado. Por eso no es entrada de la fórmula de valor (fuente: `state.valuation`).\n\n---\n"
+ }
+}

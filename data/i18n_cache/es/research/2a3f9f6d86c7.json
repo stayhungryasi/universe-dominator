@@ -2,14 +2,16 @@
  "kind": "research",
  "id": "2a3f9f6d86c7",
  "lang": "es",
- "src_hash": "67d6889c5c62",
+ "src_hash": "9b6bb28d2587",
  "model": "claude-haiku-4-5",
- "at": "2026-12-09 12:41",
- "attempts": 1,
- "status": "ok",
- "fields": {
-  "summary_ko.0": "Wedbush elevó el precio objetivo de Palo Alto Networks (PANW) de $400 a $525, representando un margen alcista del 11% frente al precio actual de $471,11; los ingresos fiscales Q1 crecieron un 39% alcanzando $3.440 millones, mientras que el ARR de Next-Generation Security aumentó un 66% a $9.730 millones.",
-  "summary_ko.1": "Se negocia actualmente con un P/E forward de 104 veces, cerca del máximo de 5 años, y alcanzar el objetivo de $525 requeriría un crecimiento del EPS fiscal 2028 del 13% y el mantenimiento de múltiplos de valoración elevados; la transición de la NSA a criptografía resistente a cuántica y el aumento de ataques basados en IA se espera que impulsen la demanda de seguridad a largo plazo.",
-  "title": "Wedbush eleva su objetivo de Palo Alto Networks a $525. ¿Sigue siendo demasiado bajo?"
- }
+ "at": "2026-12-09 18:41",
+ "attempts": 2,
+ "status": "failed",
+ "fields": {},
+ "reasons": [
+  "[9§summary_ko.0] 숫자: 원문의 숫자가 빠짐 11",
+  "[9§summary_ko.1] 숫자: 원문에 없는 숫자 1452, 1457 billion",
+  "[9§summary_ko.1] 숫자: 원문의 숫자가 빠짐 14.57억, 14.52",
+  "[9§title] 준법: 원문에 없는 권고 표현(매매·비중·목표가) — Wedbush eleva su precio objetivo de Palo Alto Networks a $525."
+ ]
 }

@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-09-event-s5",
+ "lang": "es",
+ "src_hash": "9b559f6cf530",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-09 18:41",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "4. Revisión del método de previsión de disparadores",
+  "md": "\n| Objeto | Previsto | Real | Corregido | Fuente |\n|---|---|---|---|---|\n| T19 | No figuraba en la tabla de previsiones | Una demanda de medios por derechos de autor en el entrenamiento despertó al motor mediante la detección de noticias | La demanda del NYT contra OpenAI fue un precedente del mismo tipo. Si hay en curso una demanda por derechos de autor contra empresas similares, se anota la demanda sobre la división de IA de SpaceX como candidata a punto de verificación | `state.triggers_next_12m[T19].prev` |\n| T20 | No figuraba en la tabla de previsiones | La agenda de la FCC se publicó el 24/11, pero el motor despertó el 9/12 por una noticia | La publicación de la agenda de un regulador no es fuente de la capa de medición. Solo se registra | `state.triggers_next_12m[T20].prev` |\n| T2 | 9/1/2027 (KST) | La sesión regular del 9/12 (EE. UU.), en la que se negociará por primera vez lo liberado, es posterior a esta edición. Se anotó el cierre del 8/12, $135,13, punto de referencia de la regla ③ del veredicto | Nada que corregir | `state.triggers_next_12m[T2].note_2026_12_09` |\n| T12 | 11/12/2026 (KST) | El vigilante vinculó una noticia no relacionada. La votación del comité municipal del 9/12 aún no se ha producido | Nada que corregir | `state.triggers_next_12m[T12].note_2026_12_09` |\n\n---\n"
+ }
+}

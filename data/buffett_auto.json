@@ -1,6 +1,6 @@
 {
- "generated_label": "2026-12-09 12:27",
- "generated_at": "2026-12-09T12:27:25.203200+09:00",
+ "generated_label": "2026-12-09 18:26",
+ "generated_at": "2026-12-09T18:26:58.139089+09:00",
  "items": {
   "NVDA": {
    "as_of": "2026-12-09",
@@ -239,11 +239,11 @@
     "score": 3,
     "period": "2026Q3"
    },
-   "notes": "검색 해자는 견고하나 반독점 규제 리스크와 2027년 대규모 capex 전환 불확실성이 평가 복잡도를 높임; 최근 주가 급락(-13%)은 과도한 패닉 매도로 판단되나 capex 가시성 부족이 근본 원인.",
+   "notes": "검색 해자는 견고하나 2027년 대규모 capex 증가 공시로 ROI 불확실성 증대; 반독점 리스크는 정량화 불가능한 상태.",
    "_evidence": {
-    "franchise": "Google Search maintains dominant moat with no viable substitute; Cloud growth record reported but constrained by competitive pressure",
-    "risk5": "Alphabet holds 2026 capex unchanged but expects significant increase in 2027—timing and magnitude undefined; antitrust scrutiny remains unresolved regulatory uncertainty",
-    "capalloc": "Stock buyback program active; positive cash generation; debt discipline maintained despite elevated capex trajectory"
+    "franchise": "Google 검색·광고의 대체불가능한 지위; 광고 수익 시장 지배력",
+    "risk5": "Alphabet holds 2026 capex unchanged, expects significant increase in 2027",
+    "capalloc": "Record Revenue Growth 달성 중 현금 창출 지속; capex 규율 2027년까지 미결정"
    }
   },
   "MSFT": {
@@ -349,11 +349,7 @@
     },
     "fcf_ttm": -46892000000.0,
     "display": "C",
-    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
-    "ai_view": {
-     "display": "C",
-     "reason": "음의 자유현금흐름(-$42.4B)과 급증하는 자본배분($220B capex)으로 순이익 가시성 불명확"
-    }
+    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정"
    },
    "conversion": {
     "value": -0.7013,
@@ -392,29 +388,8 @@
      "end": "2025-12-31"
     }
    ],
-   "franchise": {
-    "need": "○",
-    "no_substitute": "○",
-    "no_price_reg": "△"
-   },
-   "risk5": {
-    "business_certainty": "△",
-    "mgmt_ability": "○",
-    "price": "✕"
-   },
-   "capalloc": {
-    "cash_positive": 0,
-    "debt_discipline": 0,
-    "score": 0,
-    "period": "2026H1"
-   },
-   "notes": "씨즈형 할인 적용 필요: AWS 통행료성은 강하나 리테일 저마진과 초고자본집약 구조가 복합 리스크",
-   "_evidence": {
-    "franchise": "AWS는 높은 마진의 통행료 사업; 리테일은 저마진 고자본",
-    "risk5": "Amazon posts negative free cash flow of $42.4 billion; Amazon hikes 2026 capex to $220 billion due to higher memory costs",
-    "capalloc": "negative free cash flow of $42.4 billion, holds 2026 capex unchanged then hikes to $220 billion; $12.96 billion convertible notes offering",
-    "owner_earnings": "Q3 2026 sales in line with estimates but stock drops; Profit Reset 반영"
-   }
+   "notes": "고자본 혼합체로 순수 씨즈보다 한 단계 할인, 현재 capex 사이클 고점에서 현금창출력 약화 중",
+   "_evidence": {}
   },
   "TSM": {
    "as_of": "2026-12-09",
@@ -580,7 +555,12 @@
     "asof": "2026-09-30",
     "source": "yfinance 대차대조표·손익계산서"
    },
-   "owner_earnings": null,
+   "owner_earnings": {
+    "ai_view": {
+     "display": "C",
+     "reason": "유가 사이클 종속성으로 인한 수익 예측 불가능성"
+    }
+   },
    "conversion": null,
    "conversion_status": {
     "state": "foreign"
@@ -592,7 +572,31 @@
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "GAAP 미조정 (해외 공시 — 투자손익 조정 없음)",
    "source": "yfinance TTM 희석 EPS",
-   "confidence": "중"
+   "confidence": "하",
+   "franchise": {
+    "need": "○",
+    "no_substitute": "○",
+    "no_price_reg": "✕"
+   },
+   "risk5": {
+    "business_certainty": "✕",
+    "mgmt_ability": "△",
+    "price": "✕"
+   },
+   "capalloc": {
+    "cash_positive": 1,
+    "buyback": 1,
+    "debt_discipline": 1,
+    "score": 3,
+    "period": "2026H1"
+   },
+   "notes": "기록적 수익에도 현금흐름 위기 신호; 지정학적 공급망 리스크(후티 공격) 상존; 사우디 정부 적자 확대가 배당정책에 영향 가능",
+   "_evidence": {
+    "franchise": "Oil prices soar 주도로 수익 급증; 에너지 필수재 수요 ○; 석유 대체불가 ○; 유가 가격규제 ✕",
+    "risk5": "유가 사이클이 쿠폰을 결정하는 구조적 한계로 사업 확실성 ✕; Houthi 공격으로 공급망 리스크 ✕; Q4 2025 강한 현금흐름 대비 Q3 수익성 악화 신호 △",
+    "capalloc": "Record profits & strong cash flow; gas unit 구조조정(Evercore 협업); 장기공급계약 체결($3.7bn MoU) 기반 현금 배분 규율",
+    "owner_earnings": "Aramco's Record Profits Hide a Growing Cash Flow Crisis"
+   }
   },
   "META": {
    "as_of": "2026-12-09",
@@ -1048,7 +1052,11 @@
     },
     "fcf_ttm": 12913000000.0,
     "display": "C",
-    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정"
+    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
+    "ai_view": {
+     "display": "A",
+     "reason": "디지털 성장이 견인하고 있으나 저마진 구조로 인한 제약"
+    }
    },
    "conversion": {
     "value": 0.3579,
@@ -1068,7 +1076,7 @@
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − (us-gaap_GainLossOnInvestments)×0.79 / us-gaap_NetIncomeLoss − (us-gaap_GainLossOnInvestments)×0.79 (FY−Q1~Q3) ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 51건",
-   "confidence": "중",
+   "confidence": "하",
    "ttm_window": [
     {
      "period": "2027Q3",
@@ -1086,7 +1094,30 @@
      "period": "2026Q4",
      "end": "2026-01-31"
     }
-   ]
+   ],
+   "franchise": {
+    "need": "○",
+    "no_substitute": "○",
+    "no_price_reg": "△"
+   },
+   "risk5": {
+    "business_certainty": "○",
+    "mgmt_ability": "○",
+    "price": "△"
+   },
+   "capalloc": {
+    "cash_positive": 1,
+    "buyback": 1,
+    "debt_discipline": 1,
+    "score": 3
+   },
+   "notes": "예측 가능성 최상급이나 주가 평가는 현재 충분히 반영된 상태",
+   "_evidence": {
+    "franchise": "Walmart hikes outlook as CEO tells CNBC retailer aims to keep prices low; 소비자에게 필수 상품 제공으로 수요 확실성 높음",
+    "risk5": "Walmart Tops Q3 Forecasts; Digital Sales Are Now Driving Its Growth, Not Stores; 경영진의 일관된 성장 가이던스 제시",
+    "capalloc": "Walmart stock tumbles 9% after outlook disappoints; 긍정적 현금흐름 기반 운영 중",
+    "owner_earnings": "Walmart's Digital Sales Are Now Driving Its Growth, Not Stores"
+   }
   },
   "AMD": {
    "as_of": "2026-12-09",
@@ -1194,16 +1225,17 @@
    "g_forward_source": null,
    "method": "GAAP 미조정 (해외 공시 — 투자손익 조정 없음)",
    "source": "yfinance TTM 희석 EPS",
-   "confidence": null,
+   "confidence": "하",
    "g_forward_status": "전망치 이상(198%) — 취재 필요",
-   "notes": "전망치 이상(198%) — 취재 필요"
+   "notes": "정부 규제(가격 인상 한계) + 미국 수출 제한 + 순환 산업 특성으로 버핏 기준 '확실한 경제적 해자' 미충족",
+   "_evidence": {}
   },
   "ASML": {
    "as_of": "2026-12-09",
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 40.64
+    "value": 40.52
    },
    "eps_status": null,
    "roe_tangible": 0.7976,
@@ -1795,7 +1827,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 64.77
+    "value": 62.2
    },
    "eps_status": null,
    "roe_tangible": 0.2731,
@@ -1905,7 +1937,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 746.24
+    "value": 731.67
    },
    "eps_status": null,
    "roe_tangible": 1.0681,
@@ -1940,7 +1972,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 187.75
+    "value": 178.17
    },
    "eps_status": null,
    "roe_tangible": 0.3295,
@@ -1975,7 +2007,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 787.94
+    "value": 787.92
    },
    "eps_status": null,
    "roe_tangible": 0.5398,
@@ -2010,7 +2042,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 33.24
+    "value": 33.09
    },
    "eps_status": null,
    "roe_tangible": 0.3547,
@@ -2099,5 +2131,5 @@
    ]
   }
  ],
- "scout_label": "2026-12-09 12:28"
+ "scout_label": "2026-12-09 18:28"
 }

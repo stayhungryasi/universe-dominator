@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-09-event-s3",
+ "lang": "en",
+ "src_hash": "a3f4e10c9219",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-09 18:41",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "2. Where it touches the judgment layer",
+  "md": "\n| Item | Handling | Source |\n|---|---|---|\n| T19 newly added | **NYT copyright lawsuit**. There are four items to check — ① court record (judge, claims cited) ② answer or motion to dismiss ③ ruling on the injunction and model destruction claims ④ legal proceedings note in the 4Q26 10-K. The expected date is early 2027-02 (estimate: 10-K) | `state.triggers_next_12m[T19]` |\n| T20 newly added | **FCC reciprocity NPRM**. Items to check are ① the 12/17 vote and original text ② target countries and measures ③ India approval. The expected date is 2026-12-19 (KST) | `state.triggers_next_12m[T20]` |\n| T10 recorded | The Raskin letter is an information request, not a court order. The status remains 'partially confirmed' | `state.triggers_next_12m[T10]` |\n| T13 recorded | The Blue Origin fundraising is a private raise by an unlisted competitor. It is none of check items ①–④, so it stays 'pending' | `state.triggers_next_12m[T13]` |\n| R1–R6 · Proposals ①–⑤ | No rule is conditioned on legal risk or regulatory proposals, so nothing is triggered. Because the profit-and-loss path is not specified, no proposal for a new rule is made either (same handling as T16 and T18) | `state.probability_adjustment_rules` |\n| 29 milestones | No change in judgments (in progress 24 · undetermined 4 · missed 1). Model destruction is only a claim, so it is not an input to the AI-axis milestones | `state.milestones` |\n\n- The scenario's AI value assumptions have no separate line for litigation costs, and the claimed amount has not been set. Therefore it is not an input to the value formula (source: `state.valuation`).\n\n---\n"
+ }
+}

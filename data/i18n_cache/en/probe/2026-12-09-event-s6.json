@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-09-event-s6",
+ "lang": "en",
+ "src_hash": "39009f543dcc",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-09 18:41",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "5. Picking up unpublished runs",
+  "md": "\n| Run | Handling in this run | Source |\n|---|---|---|\n| 12/08 r2 | Reopened the NYT lawsuit with Reuters 12/7 and Bloomberg 12/8 and adopted it (T19 newly added). Reopened the Blue Origin fundraising with Reuters 12/7 and adopted it (T13 and T4 remain pending). The 12/7 trading volume in the copy was replaced with the re-queried value | `state.run.unpublished_runs` |\n| 12/09 (earlier execution with the same id) | Reopened the FCC agenda, ANI, the House press release, stockanalysis and EDGAR and adopted the same facts. For the 12/8 volume, uses the re-queried value of 80,073,404 shares, which was revised after the fact | Same as above |\n| 11/23 · 11/27 · 12/04 | No additional adoption. Earlier runs had completed the adoption | Same as above |\n\n- The 12/08 r2 and the earlier 12/09 execution were blocked by the repository selftest because of the Mission Control data budget. This was because the change history grows every run. In this run, the records of runs 1–11 were moved to `reports/changelog_archive.md` to free up budget. The content was not changed (source: gate failure record · `state.run.notes`).\n\n---\n"
+ }
+}

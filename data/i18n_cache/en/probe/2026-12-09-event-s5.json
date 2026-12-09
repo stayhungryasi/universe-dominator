@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-09-event-s5",
+ "lang": "en",
+ "src_hash": "9b559f6cf530",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-09 18:41",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "4. Review of trigger forecasting methods",
+  "md": "\n| Item | Expected | Actual | What was fixed | Source |\n|---|---|---|---|---|\n| T19 | Not in the forecast table | A press copyright lawsuit over training woke the engine through news detection | The NYT lawsuit against OpenAI was a precedent of the same kind. If a copyright lawsuit against a peer company is in progress, the lawsuit on the SpaceX AI unit's side is listed as a checkpoint candidate | `state.triggers_next_12m[T19].prev` |\n| T20 | Not in the forecast table | The FCC agenda was announced on 11/24, but the engine woke on 12/9 from news coverage | Announcement of a regulator's agenda is not a measurement-layer source. Record only | `state.triggers_next_12m[T20].prev` |\n| T2 | 2027-01-09 (KST) | The regular session of 12/9 (US), when the released shares first trade, comes after this run. Recorded the 12/8 close of $135.13, the reference point for judgment criterion ③ | Nothing to fix | `state.triggers_next_12m[T2].note_2026_12_09` |\n| T12 | 2026-12-11 (KST) | The monitor linked an unrelated news report. The 12/9 city council vote has not yet taken place | Nothing to fix | `state.triggers_next_12m[T12].note_2026_12_09` |\n\n---\n"
+ }
+}

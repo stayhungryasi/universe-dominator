@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-09-event-s6",
+ "lang": "es",
+ "src_hash": "39009f543dcc",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-09 18:41",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "5. Continuación de las ediciones no publicadas",
+  "md": "\n| Edición | Tratamiento en esta edición | Fuente |\n|---|---|---|\n| 8/12 r2 | La demanda del NYT se volvió a abrir con Reuters del 7/12 y Bloomberg del 8/12 y se adoptó (T19 nuevo). La financiación de Blue Origin se volvió a abrir con Reuters del 7/12 y se adoptó (T13 y T4 se mantienen en espera). El volumen del 7/12 de la copia se sustituyó por el valor de la nueva consulta | `state.run.unpublished_runs` |\n| 9/12 (ejecución anterior con el mismo id) | Se volvieron a abrir la agenda de la FCC, ANI, el comunicado de la Cámara de Representantes, stockanalysis y EDGAR, y se adoptaron los mismos hechos. Para el volumen del 8/12 se usa el valor de la nueva consulta, corregido a posteriori, de 80.073.404 acciones | Ídem |\n| 23/11 · 27/11 · 4/12 | Sin nuevas adopciones. Las ediciones anteriores ya completaron la adopción | Ídem |\n\n- La 8/12 r2 y la ejecución anterior del 9/12 quedaron bloqueadas por el selftest del repositorio debido al presupuesto de datos del centro de control. Se debe a que el historial de cambios crece en cada edición. En esta edición se movieron los registros de las ediciones 1 a 11 a `reports/changelog_archive.md` para liberar presupuesto. El contenido no se modificó (fuente: registro de fallo de la compuerta · `state.run.notes`).\n\n---\n"
+ }
+}
