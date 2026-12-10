@@ -2,6 +2,12 @@
 
 1~11회차(2026-09 ~ 2026-11-05-event) 기록은 `reports/changelog_archive.md` 에 있다(2026-12-09-event 가 옮김, 내용 불변).
 
+## 2026-12-11-event-r2 (44회차, 사건·증분 · Amazon Leo·Relativity Terran R 발사 계약 · CI 실행)
+
+**사건**: Amazon 이 12/10 Relativity Space 의 Terran R 발사를 확정 28회, 최대 70회 이상 확보했다고 발표했다. 첫 Leo 임무는 2028년이고 금액은 발표되지 않았다. Relativity 는 플로리다에 두 번째 공장·시험장·발사대를 짓는다(초기 확장 $565M — Florida Today 보도). Amazon 의 기존 발사 계약은 200회를 넘고, 궤도 위성은 400기를 넘는다. 초기 서비스는 여전히 'in the coming weeks'다. EDGAR 최신 공시는 12/7 8-K 8.01 그대로다 (출처: [Amazon 뉴스룸 12/10](https://www.aboutamazon.com/news/amazon-leo/amazon-leo-relativity-space-terran-r-launches) · [Florida Today 12/10](https://finance.yahoo.com/technology/articles/relativity-space-launch-70-amazon-150109571.html) · [EDGAR submissions](https://data.sec.gov/submissions/CIK0001181412.json)).
+
+**판단층**: T4 '대기' 유지 — 요금·지역 게시가 아니라 발사 용량 확보다(`detail_note` 2026-12-11 r2). R5 입력 없음, T13 입력 아님. 확률 30/50/20 · $36 · 밴드 $36~$121 · 중심 $68 · 이정표 29개 **변화 없음**. 기준가 $137.98(12/9) → $139.22(12/10 종가) → 시가총액 $1,891십억 · 중심 대비 −51% · AI 내재가치 $1,349십억. T2 판정 자: 12/10 거래량은 해제 전 20일 평균의 약 1.03배. 미게시 11/27·12/04·12/08 r2 사본의 Amazon·경쟁 발사 계열 후속을 같은 원문으로 채택했다.
+
 ## 2026-12-11-event (43회차, 사건·증분 · T12 Starbase 시 위원회 의결 확인점 · CI 실행)
 
 **사건**: Starbase 시 위원회가 12/9 SpaceX 의 가스 발전소·슈퍼컴퓨트 시설(약 444에이커, 초기 단계 추정 자본투자 약 $240억)에 대해 재산세 감면 협정과 경제개발 협정을 승인했다. SpaceX 는 2030-12-31 까지 최소 $50억 투자와 상시 고용 100명 이상을 약속했다. 시는 2051년까지 고정 금액으로 26회, 합계 5억 5,600만 달러 넘게 받는다. 감면 비율·기간과 위원별 표결은 공개되지 않았다. 12/9 회의록은 12/14 특별회의 의제에 올랐다. TCEQ 허가 원문·SpaceX 공시·컴퓨트 GW 공식 수치는 없다(EDGAR 최신은 12/7 8-K 8.01) (출처: [Starbase 시 보도자료 12/9](https://cdn.prod.website-files.com/67fcab04e05680343de9ea4e/6b1a07d39fbc16232809e801_6b19caf9f4c4a7acc8b0e94b_Press%2520Release%2520-%2520SpaceX%2520Agreements%2520and%2520Intent%2520to%2520Eliminate%2520Property%2520Taxes%2520(12.09.26).pdf) · [12/14 특별회의 의제](https://cdn.prod.website-files.com/67fcab04e05680343de9ea4e/6b188d8511c54f240ff3e333_City_Commission_Special_Meeting_Agenda_2026-12-14.pdf) · [EDGAR submissions](https://data.sec.gov/submissions/CIK0001181412.json)).
