@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-11-event-s3",
+ "lang": "es",
+ "src_hash": "ffc2894a7345",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-11 08:45",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "2. Dónde toca la capa de juicio",
+  "md": "\n| Objeto | Tratamiento | Fuente |\n|---|---|---|\n| T12 | **'En espera' → 'Confirmación parcial'**. ① Se confirmó la votación de la ciudad. ② Texto original de la TCEQ · ③ comunicación de SpaceX · ④ GW de cómputo · ⑤ política estatal: no hay textos originales nuevos en esta edición. La fecha prevista pasó a '2026-12-16 (KST: procesamiento del acta del 14/12 + 2 días KST) → principios de 2027-02 (estimado: 10-K del 4T26)' | `state.triggers_next_12m[T12]` |\n| C-2027-1 | Sin datos nuevos. La inversión mínima de $5.000 millones y las instalaciones de generación no equivalen a los GW de cómputo de placa | `state.milestones[C-2027-1]` |\n| Supuesto de CAPEX | No se modifica. Los $5.000 millones no son una comunicación de SpaceX, sino un compromiso dentro de un acuerdo con el gobierno local. El texto original tampoco dice si es inversión incremental o dinero ya incluido en planes existentes | `state.valuation` |\n| Escenarios · valor | Sin cambios. Los pagos sustitutivos son unos 21 millones de dólares anuales de media (fórmula 556 ÷ 26), una magnitud que no mueve los supuestos de la división de IA | `state.scenarios` |\n| R1~R6 · propuestas ①~⑤ | No se activan. No hay reglas que tomen un acuerdo fiscal de gobierno local como condición | `state.probability_adjustment_rules` |\n| T2 | Corrección del punto ① del veredicto. El volumen del 9/12 se revisó posteriormente a 119.593.005 acciones (antes 118.888.170). Es unas 1,33 veces el promedio de 20 días previo a la liberación, 90.196.860 acciones (fórmula 119,59 ÷ 90,20). Veredicto el 9/1 | `state.triggers_next_12m[T2].note_2026_12_11` |\n\n- El vigilante volvió a vincular a T12 el titular 'investigación demócrata de la Cámara sobre NDA' con el mismo due. Se mantiene el juicio de la edición del 09/12. La carta señala Memphis y Southaven y no menciona Starbase (fuente: `state.triggers_next_12m[T12].note_2026_12_09`).\n\n---\n"
+ }
+}

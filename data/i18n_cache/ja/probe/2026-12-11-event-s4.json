@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-11-event-s4",
+ "lang": "ja",
+ "src_hash": "494c50fd5233",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-11 08:45",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "3. 価格によって変わる値",
+  "md": "\n| 指標 | 前回(12/10) | 今回 | 出典 |\n|---|---|---|---|\n| 基準価格 | $137.98(12/9) | **$137.98**(変化なし) | [stockanalysis](https://stockanalysis.com/stocks/spcx/history/) |\n| 時価総額 | $1,874十億 | **$1,874十億** | 137.98 × 135.81億株([10-Q 表紙](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm)) |\n| 中心比 | −51% | **−51%** | 68 ÷ 137.98 − 1 |\n\n- 市の議決は12/9 19:00 CST、取引終了後だった。価格反応は12/10の取引から現れ、次の回が記録するが帰属させない (出典: `state.market.event_run_note`)。\n- 米10年債は5.01%(2026-12-08)のままである (出典: data/latest.json meta.macro.ust10)。\n\n---\n"
+ }
+}

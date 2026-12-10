@@ -1,0 +1,33 @@
+{
+ "kind": "dissect",
+ "id": "8eb2d8d2a437",
+ "lang": "en",
+ "src_hash": "2e81374ac0f8",
+ "model": "claude-haiku-4-5",
+ "at": "2026-12-11 08:45",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "sections.0.h": "January 2027, Belgium service discontinuation decision",
+  "sections.1.h": "Concerns about broad harms from tightened regulation",
+  "sections.2.h": "Pressure from court order and daily €100,000 fine",
+  "sections.3.h": "Appeal in progress but temporary withdrawal inevitable",
+  "sections.4.h": "Over one year of legal struggle beginning March 2025",
+  "sections.5.h": "Criticism of DNS blocking inefficiency and overreach",
+  "sections.6.h": "Belgium blocking implementation and widespread disruption expected",
+  "sections.7.h": "Irreversible outage of firmware hardcoded equipment",
+  "sections.8.h": "Additional disruption due to geolocation boundary imprecision",
+  "sections.9.h": "Appeal to policymakers and copyright holders",
+  "sections.0.ko": "Cloudflare has decided to discontinue its public DNS resolver service 1.1.1.1 in Belgium starting January 2, 2027. This measure follows an order issued by a Belgian court. Users requesting the service from IP addresses in the Belgium region will be unable to access websites or applications without explanation. Cloudflare has announced this in advance to allow affected users to switch to alternative DNS services.",
+  "sections.1.ko": "Cloudflare clearly recognizes the negative impact this decision will have on the internet ecosystem. Its position is that removing a reliable, security and privacy-protecting DNS resolver from the market ultimately harms internet users while providing no substantive help in preventing online piracy. In the short term, eliminating a public DNS resolver in one country creates a risk of widespread internet outages.",
+  "sections.2.ko": "Cloudflare's only choice to withdraw 1.1.1.1 from Belgium is to avoid substantial court-ordered fines. The Brussels French-language commercial court, at the request of copyright holders DAZN and the 12th player, ordered Cloudflare, Google, and Cisco to block illegal piracy sites, imposing a daily fine of €100,000 for non-compliance. Like Quad9's recent withdrawal from France, fundamentally restructuring 1.1.1.1 to block websites is realistically impossible and problematic, leaving no choice but to take the same measure.",
+  "sections.3.ko": "Cloudflare has appealed the court order and plans to continue fighting these blocking attempts. However, it anticipates that at least a temporary withdrawal of 1.1.1.1 will be unavoidable while the appeal proceeds. There are cases where German courts have refused DNS blocking obligations and Portuguese courts have dismissed requests on procedural grounds, but the risk remains that each new court with less technical understanding will reach different judgments.",
+  "sections.4.ko": "The Belgian court issued a unilateral order in March 2025 without Cloudflare's participation, and Cloudflare was notified a month later in April. For over a year, Cloudflare has presented expert reports and evidence arguing that there is no need to rebuild the public DNS resolver for content blocking. It has also negotiated directly with copyright holders requesting that fine enforcement be suspended while litigation proceeds, but fines are set to begin in January and appellate proceedings are likely to follow.",
+  "sections.5.ko": "Cloudflare argues that blocking through public DNS resolvers is technically inefficient and an excessive measure. A DNS resolver is an essential component of internet infrastructure that translates domain names to IP addresses; attempting to block websites through public DNS resolvers provides almost no help in preventing piracy while causing substantive damage to the internet. While copyright holders' interest in preventing piracy is legitimate, Cloudflare's position is that far more effective methods exist than blocking public DNS resolvers.",
+  "sections.6.ko": "Starting January 2, 2027, Cloudflare will respond with DNS errors to 1.1.1.1 requests from Belgium IP addresses. Users will not see the error directly but will experience websites and apps failing to load. Because 1.1.1.1 is designed not to track user identity, direct notification is impossible, but Cloudflare is aware that households across Belgium, government agencies, hospitals, universities, railways, energy operators, banks, and EU institutions use 1.1.1.1.",
+  "sections.7.ko": "While DNS resolver switching is expected to be straightforward in most cases, some devices such as routers, thermostats, and sensors have 1.1.1.1 hardcoded, making it impossible for users to change. There are also cases where someone configured it years ago and nobody remembers how. As happened when Quad9 withdrew from France, these devices will fail to resolve domain names, with unclear causes creating confusion and hardship. If manufacturers do not provide updates, some devices may remain non-functional until replacement.",
+  "sections.8.ko": "Although 1.1.1.1 service blocking applies only to IP addresses in Belgium, the accuracy of IP geolocation is not perfect. Users actually outside Belgium, like those in northern France or southern Netherlands, who are identified as having Belgium IPs will also experience the outage. This is another unfortunate consequence of a court order fundamentally inconsistent with how public DNS resolvers and the internet operate.",
+  "sections.9.ko": "Cloudflare is working with Belgium's cybersecurity authorities to promote information dissemination and plans to continue updating on this matter. Long-term, Cloudflare evaluates this case as demonstrating the costs of content blocking across each layer of the internet. Cloudflare urges policymakers and copyright holders to reconsider the current approach and focus on collaborative efforts consistent with internet architecture.",
+  "caveat": "This article represents Cloudflare's official position and should be read bearing in mind that it is not a neutral assessment of the court order's validity or the value of piracy prevention as a policy objective."
+ }
+}
