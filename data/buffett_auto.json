@@ -1,6 +1,6 @@
 {
- "generated_label": "2026-12-10 08:27",
- "generated_at": "2026-12-10T08:27:21.920077+09:00",
+ "generated_label": "2026-12-10 12:28",
+ "generated_at": "2026-12-10T12:28:04.027790+09:00",
  "items": {
   "NVDA": {
    "as_of": "2026-12-10",
@@ -34,7 +34,11 @@
     },
     "fcf_ttm": 127006000000.0,
     "display": "C",
-    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정"
+    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
+    "ai_view": {
+     "display": "C",
+     "reason": "경영진 교체, 법적 문제, 고객 이탈 예고로 미래 현금흐름 예측 불가"
+    }
    },
    "conversion": {
     "value": 0.9783,
@@ -54,7 +58,7 @@
    "g_forward_source": null,
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − (us-gaap_GainLossOnInvestments)×0.79 / us-gaap_NetIncomeLoss − (us-gaap_GainLossOnInvestments)×0.79 (FY−Q1~Q3) ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 49건",
-   "confidence": "중",
+   "confidence": "하",
    "ttm_window": [
     {
      "period": "2027Q2",
@@ -74,7 +78,24 @@
     }
    ],
    "g_forward_status": "전망치 이상(87%) — 취재 필요",
-   "notes": "전망치 이상(87%) — 취재 필요"
+   "notes": "대형 고객의 자체칩 이탈 예고는 10년 내 사업 기초를 훼손할 수 있는 구조적 위협",
+   "franchise": {
+    "need": "○",
+    "no_substitute": "✕",
+    "no_price_reg": "✕"
+   },
+   "risk5": {
+    "business_certainty": "✕",
+    "mgmt_ability": "△",
+    "mgmt_fidelity": "✕",
+    "price": "✕",
+    "tax_inflation": "△"
+   },
+   "_evidence": {
+    "franchise": "대형 세입자 전원이 자체칩으로 이탈 예고 — 10년 뒤 월세를 적을 수 없다",
+    "risk5": "Jensen Huang 급여 $1로 삭감, 신규 법적 문제 공시, 경영진 교체 예고, 거버넌스 우려로 Citi 목표가 20% 인하",
+    "owner_earnings": "Record Revenue 보도와 70% FY2028 성장 가이던스에도 불구하고 고객 이탈 구조적 위험으로 장기 현금흐름 불확실"
+   }
   },
   "AAPL": {
    "as_of": "2026-12-10",
@@ -183,8 +204,8 @@
     "display": "C",
     "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
     "ai_view": {
-     "display": "A",
-     "reason": ""
+     "display": "B",
+     "reason": "검색 해자는 견고하나 대규모 capex 증가 예고와 반독점 불확실성이 순이익 가시성을 훼손"
     }
    },
    "conversion": {
@@ -233,23 +254,22 @@
     "business_certainty": "△",
     "mgmt_ability": "○",
     "mgmt_fidelity": "○",
-    "price": "△",
+    "price": "✕",
     "tax_inflation": "○"
    },
    "capalloc": {
     "cash_positive": 1,
     "buyback": 1,
-    "no_dilution": 1,
     "debt_discipline": 1,
-    "score": 4,
-    "period": "2024H2"
+    "score": 3,
+    "period": "2026Q3"
    },
-   "notes": "검색 해자는 검증되나 반독점 규제 리스크가 사업 확실성을 감소시키는 주요 변수.",
+   "notes": "2027년 대폭 capex 증가 공시가 시장 충격; 클라우드 성장은 기록적이나 AI 수익화 시간축 불명확; 반독점 리스크는 검증 가능한 공포 수준",
    "_evidence": {
-    "franchise": "광고 시장의 대체 불가능한 검색 해자, 클라우드·AI 풀스택 경쟁력",
-    "risk5": "반독점 소송 진행 중으로 비즈니스 구조 변화 가능성 존재",
-    "capalloc": "버크셔 하더웨이의 지속적 순매수 포지션 유지",
-    "owner_earnings": "광고 수익 성장과 클라우드 마진 개선으로 보유 수익 증가세"
+    "franchise": "Search moat remains defensible with no viable substitute; Google News, cloud growth record reported",
+    "risk5": "Q3 earnings miss and revenue miss reduce business certainty; capex guidance unchanged 2026 but significant increase expected 2027; stock down 13% worst day, lost $500B indicating price compression from uncertainty",
+    "capalloc": "Record cloud growth; sustained buyback and positive cash generation evident from market cap preservation attempts",
+    "owner_earnings": "CNBC reports capex unchanged 2026 but significant 2027 increase expected; Yahoo Finance notes Q3 earnings and revenue misses despite record cloud growth—earnings quality deteriorating"
    }
   },
   "MSFT": {
@@ -398,7 +418,7 @@
    "period": null,
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
-    "value": 15.29
+    "value": 15.46
    },
    "eps_status": null,
    "roe_tangible": 0.3627,
@@ -460,7 +480,11 @@
     },
     "fcf_ttm": 39403000000.0,
     "display": "C",
-    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정"
+    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
+    "ai_view": {
+     "display": "B",
+     "reason": "AI 칩 수요 급증(245%)으로 단기 성장은 명확하나 10년 추정 범위 ±30% 초과로 장기 예측가능성 제한"
+    }
    },
    "conversion": {
     "value": 0.9836,
@@ -480,7 +504,7 @@
    "g_forward_source": null,
    "method": "SEC XBRL 조정 · us-gaap_ProfitLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 / us-gaap_ProfitLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 (FY−Q1~Q3) ÷ us-gaap_EarningsPerShareDiluted 역산",
    "source": "Finnhub financials-reported · 분기 36건",
-   "confidence": "중",
+   "confidence": "하",
    "ttm_window": [
     {
      "period": "2026Q3",
@@ -500,7 +524,30 @@
     }
    ],
    "g_forward_status": "전망치 이상(68%) — 취재 필요",
-   "notes": "전망치 이상(68%) — 취재 필요"
+   "notes": "AI 인프라 칩셋 공급자로서 현 사이클 수혜는 분명하나 고객 집중도(Google, Nvidia 영향도)와 경쟁 심화가 주요 불확실성",
+   "franchise": {
+    "need": "○",
+    "no_substitute": "○",
+    "no_price_reg": "△"
+   },
+   "risk5": {
+    "business_certainty": "△",
+    "mgmt_ability": "○",
+    "price": "△"
+   },
+   "capalloc": {
+    "cash_positive": 1,
+    "buyback": 1,
+    "debt_discipline": 1,
+    "score": 3,
+    "period": "2026H1"
+   },
+   "_evidence": {
+    "franchise": "AI chip sales soar 245%, strong guidance issued - essential AI infrastructure provider",
+    "risk5": "What Is Broadcom Telling Investors With Its AI Infrastructure Push, AVGO Stock Faces High Earnings Bar, Says Market Strategist Seeking Clarity On Google, Nvidia Impact",
+    "capalloc": "$20B Buyback announced in Q4 2026",
+    "owner_earnings": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%"
+   }
   },
   "SPCX": {
    "as_of": "2026-12-10",
@@ -556,12 +603,7 @@
     "asof": "2026-09-30",
     "source": "yfinance 대차대조표·손익계산서"
    },
-   "owner_earnings": {
-    "ai_view": {
-     "display": "C",
-     "reason": "유가 사이클 종속성으로 인한 순이익 예측 불가능성이 실제 주인수익을 모호하게 함"
-    }
-   },
+   "owner_earnings": null,
    "conversion": null,
    "conversion_status": {
     "state": "foreign"
@@ -573,31 +615,7 @@
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "GAAP 미조정 (해외 공시 — 투자손익 조정 없음)",
    "source": "yfinance TTM 희석 EPS",
-   "confidence": "하",
-   "franchise": {
-    "need": "○",
-    "no_substitute": "○",
-    "no_price_reg": "✕"
-   },
-   "risk5": {
-    "business_certainty": "✕",
-    "mgmt_ability": "△",
-    "price": "✕"
-   },
-   "capalloc": {
-    "cash_positive": 1,
-    "buyback": 1,
-    "debt_discipline": 1,
-    "score": 3,
-    "period": "2026H1"
-   },
-   "notes": "Houthi 공격과 지정학적 위험이 공급망을 압박하는 동시에 구조적 성장동력 부재가 현안",
-   "_evidence": {
-    "franchise": "Oil prices soar 시 이익 급증 → 유가에 완전 종속; 대체 불가능한 에너지원 위치 확보",
-    "risk5": "Aramco's Record Profits Hide a Growing Cash Flow Crisis; Houthi Attacks on Saudi Refineries Tighten Supply Chain → 유가 사이클 불확실성과 공급망 취약성",
-    "capalloc": "announces first buyback; strong cash flow; Saudi budget deficit more than doubles → 현금 창출은 견조하나 정부 재정압박 증가",
-    "owner_earnings": "Profit Beats Expectations as Oil Prices Soar vs. Aramco posts drop in annual profit → 유가 변동에 따른 이익 변동성 극심"
-   }
+   "confidence": "중"
   },
   "META": {
    "as_of": "2026-12-10",
@@ -762,7 +780,12 @@
     "asof": "2026-09-30",
     "source": "yfinance 대차대조표·손익계산서"
    },
-   "owner_earnings": null,
+   "owner_earnings": {
+    "ai_view": {
+     "display": "B",
+     "reason": "Record nominal profits ($80B quarterly) mask cyclical memory oversupply and capex intensity reducing true owner earnings."
+    }
+   },
    "conversion": null,
    "conversion_status": {
     "state": "foreign"
@@ -774,9 +797,34 @@
    "g_forward_source": null,
    "method": "GAAP 미조정 (해외 공시 — 투자손익 조정 없음)",
    "source": "yfinance TTM 희석 EPS",
-   "confidence": null,
+   "confidence": "하",
    "g_forward_status": "전망치 이상(239%) — 취재 필요",
-   "notes": "전망치 이상(239%) — 취재 필요"
+   "notes": "Diversification vs SK hynix noted; near-term AI tailwinds offset by 2027-2028 supply glut warnings and foundry investment drag.",
+   "franchise": {
+    "need": "○",
+    "no_substitute": "○",
+    "no_price_reg": "△"
+   },
+   "risk5": {
+    "business_certainty": "△",
+    "mgmt_ability": "○",
+    "mgmt_fidelity": "△",
+    "price": "✕",
+    "tax_inflation": "△"
+   },
+   "capalloc": {
+    "cash_positive": 1,
+    "buyback": 1,
+    "no_dilution": 1,
+    "score": 3,
+    "period": "2026H1"
+   },
+   "_evidence": {
+    "franchise": "Memory supply crunch to last through 2028; AI frenzy driving record revenue",
+    "risk5": "Memory stocks enter bear market; stock down 6% despite profit records; worker pay deal pressures",
+    "capalloc": "$80 billion shareholder return program; $7.2 billion buyback after price plunge",
+    "owner_earnings": "Samsung chip profit jumps almost 50-fold but supply shortage to worsen in 2027"
+   }
   },
   "MU": {
    "as_of": "2026-12-10",
@@ -830,7 +878,7 @@
    "g_forward_source": null,
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 (FY−Q1~Q3) / us-gaap_NetIncomeLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 48건",
-   "confidence": "하",
+   "confidence": "중",
    "ttm_window": [
     {
      "period": "2026Q4",
@@ -850,28 +898,7 @@
     }
    ],
    "g_forward_status": "전망치 이상(65%) — 취재 필요",
-   "notes": "메모리 반도체의 순수 사이클 사업; CHIPS Act 제약 해제로 $130B 규모 자사주 매입 개시 임박하나 실제 현금화는 불확실.",
-   "franchise": {
-    "need": "○",
-    "no_substitute": "✕",
-    "no_price_reg": "✕"
-   },
-   "risk5": {
-    "business_certainty": "✕",
-    "price": "△"
-   },
-   "capalloc": {
-    "cash_positive": 1,
-    "buyback": 1,
-    "no_dilution": 0,
-    "score": 2,
-    "period": "2024Q4~2026H1"
-   },
-   "_evidence": {
-    "franchise": "메모리 순수 사이클 — 월세 올리려면 매번 증축 공사 (참고 판단); 대체재 존재로 가격 규제 불가피",
-    "risk5": "Market Is Pricing In An Earnings Collapse (Seeking Alpha); 메모리 사이클 국면에서 사업 확실성 저하",
-    "capalloc": "Micron's $130B Buyback Opportunity; Micron's Expanded Buyback Can Start on Dec. 9; 2년간의 CHIPS Act 자사주 매입 제약 만료"
-   }
+   "notes": "전망치 이상(65%) — 취재 필요"
   },
   "BRK-B": {
    "as_of": "2026-12-10",
@@ -1002,7 +1029,7 @@
     "display_reason": "자동 — 캐펙스 전액 기준 산출 불가",
     "ai_view": {
      "display": "B",
-     "reason": ""
+     "reason": "Q3 실적 미스 후 주가 정체, 멀티플 프리미엄 과다 반영 의심"
     }
    },
    "conversion": null,
@@ -1049,21 +1076,22 @@
     "business_certainty": "△",
     "mgmt_ability": "○",
     "mgmt_fidelity": "○",
-    "price": "✕",
+    "price": "△",
     "tax_inflation": "△"
    },
    "capalloc": {
     "cash_positive": 1,
     "buyback": 1,
     "debt_discipline": 1,
-    "score": 3
+    "score": 3,
+    "period": "2026H1"
    },
-   "notes": "시클리컬 금융사로서 멀티플 평가는 사이클 위치에 민감하며 레버리지 구조상 경제 충격에 취약.",
+   "notes": "레버리지 사이클 중심 금융주로서 사이클 국면 판단이 수익성 예측의 핵심; CEO 다이먼의 경제 위험 경고('increasingly complex') 주목.",
    "_evidence": {
-    "franchise": "금융 중개 기능의 필수성과 규제 진입장벽은 높으나 금리 환경과 경제 사이클에 따른 대체 가능성 존재.",
-    "risk5": "금융사의 사업 확실성은 거시경제와 신용사이클에 의존하고, 경영진 능력과 충성도는 역사적으로 검증되었으나 금리 경로와 인플레이션 환경은 불확실.",
-    "capalloc": "주요 미국 은행의 자본배분 규율과 현금 창출 능력은 증명되었고 자사주 매입과 배당 정책이 일관.",
-    "owner_earnings": "시클리컬 기업으로서 순환 정점에서의 순이익은 정규화 조정이 필요하며 순환 저점 대비 상당한 수익 편차 가능."
+    "franchise": "JPMorgan Chase's (JPM) Explores Direct Card Payments For AI Agents - 금융 시스템의 중추적 지위 유지",
+    "risk5": "JPMorgan tops estimates on Wall Street results, Dimon flags 'increasingly complex' economic risks - 경제 불확실성 증대; JPMorgan Chase (JPM) Misses Third Quarter Earnings, Is The Upside Already Priced In? - Q3 미스로 인한 사이클 리스크 노출",
+    "capalloc": "JP Morgan Chase & (JPM): JPMorgan prices $3B subordinated notes due 2037 at 6.216% - 채무 관리 규율 유지",
+    "owner_earnings": "JPMorgan Stock Has Stalled While the Bank Keeps Winning - 실적 대비 주가 평탄화 현상"
    }
   },
   "WMT": {
@@ -1098,7 +1126,11 @@
     },
     "fcf_ttm": 12913000000.0,
     "display": "C",
-    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정"
+    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
+    "ai_view": {
+     "display": "B",
+     "reason": "예측 가능성은 최상급이나 저마진 구조로 인한 수익 성장 제약"
+    }
    },
    "conversion": {
     "value": 0.3579,
@@ -1153,11 +1185,12 @@
     "debt_discipline": 1,
     "score": 3
    },
-   "notes": "통행료형 프랜차이즈이나 코스토코 멤버십 모델 대비 모우 가치 창출 한계",
+   "notes": "디지털 채널 성장이 전체 성장을 주도하고 있으며 오토메이션 투자로 경쟁력 강화 중이나 주가는 순환적 조정",
    "_evidence": {
-    "franchise": "CEO tells CNBC retailer aims to keep prices low despite soaring fuel costs",
-    "risk5": "Walmart Tops Q3 Forecasts; Why The Stock Is Lower",
-    "capalloc": "Walmart raises 2027 forecast with strong cash generation from operations"
+    "franchise": "Walmart's Digital Sales Are Now Driving Its Growth, Not Stores; CEO tells CNBC retailer aims to keep prices low despite soaring fuel costs",
+    "risk5": "Walmart Tops Q3 Forecasts; Walmart hikes outlook as Q3 2027 earnings call shows resilience",
+    "capalloc": "Walmart Post-Earnings: Stock Helped By Market Turmoil suggests capital allocation discipline through cycles",
+    "owner_earnings": "Q3 2027 Earnings Call Transcript shows $188.8B Revenue with margin pressure typical of low-price retail model"
    }
   },
   "AMD": {
@@ -1253,12 +1286,7 @@
     "asof": "2026-09-30",
     "source": "yfinance 대차대조표·손익계산서"
    },
-   "owner_earnings": {
-    "ai_view": {
-     "display": "B",
-     "reason": "Record earnings masked by cyclical demand volatility and near-term Nasdaq debut correction signaling narrative risk."
-    }
-   },
+   "owner_earnings": null,
    "conversion": null,
    "conversion_status": {
     "state": "foreign"
@@ -1270,32 +1298,9 @@
    "g_forward_source": null,
    "method": "GAAP 미조정 (해외 공시 — 투자손익 조정 없음)",
    "source": "yfinance TTM 희석 EPS",
-   "confidence": "하",
+   "confidence": null,
    "g_forward_status": "전망치 이상(198%) — 취재 필요",
-   "notes": "Cyclical semiconductor play with temporary AI-driven margin expansion (76-80%) offset by regulatory headwinds (US export controls, Huang scandal) and sentiment reversal post-listing.",
-   "franchise": {
-    "need": "○",
-    "no_substitute": "○",
-    "no_price_reg": "△"
-   },
-   "risk5": {
-    "business_certainty": "△",
-    "mgmt_ability": "○",
-    "price": "✕"
-   },
-   "capalloc": {
-    "cash_positive": 1,
-    "buyback": 1,
-    "no_dilution": 1,
-    "score": 3,
-    "period": "2026H1-Q3"
-   },
-   "_evidence": {
-    "franchise": "HBM4 mass production entry; 257% YoY growth Q2 2026; ₩20T capex requirement gates pricing.",
-    "risk5": "CLSA 'AI demand underpins earnings longevity'; Reuters 'memory chip euphoria cools' post-Nasdaq; Seoul Economic Daily 'AI profit fears overshadow record earnings'; Huang scandal triggering US Congressional export blocks.",
-    "capalloc": "Reuters 'SK Hynix plans $28.6 billion buyback'; Q3 2026 'unveils ₩100 trillion shareholder return'.",
-    "owner_earnings": "BigGo 'Q3 posts record ₩104.6T revenue, 80% operating margin'; Reuters 'plunges after Nasdaq debut'; DS Investment cuts target to ₩2.64M."
-   }
+   "notes": "전망치 이상(198%) — 취재 필요"
   },
   "ASML": {
    "as_of": "2026-12-10",
@@ -1887,7 +1892,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 64.77
+    "value": 62.2
    },
    "eps_status": null,
    "roe_tangible": 0.2731,
@@ -1996,7 +2001,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 746.24
+    "value": 731.67
    },
    "eps_status": null,
    "roe_tangible": 1.0681,
@@ -2190,5 +2195,5 @@
    ]
   }
  ],
- "scout_label": "2026-12-10 08:28"
+ "scout_label": "2026-12-10 12:29"
 }

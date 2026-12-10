@@ -1,0 +1,13 @@
+{
+ "kind": "probe",
+ "id": "2026-12-10-event-s0",
+ "lang": "en",
+ "src_hash": "eec79db4c00b",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-10 12:41",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "md": "\n- **Reference date**: 2026-12-10 (KST). Run id `2026-12-10-event` · mode **event** (incremental). The previous run was `2026-12-09-event-r2` (run no. 41) (source: workflow-injected run info)\n- **Reason**: The news monitor detected two reports. ① 'SpaceX is targeting as early as next month for the first Starship launch from Florida' ② 'SpaceX will launch Rocket Lab satellites for the Space Force' (the monitor linked it to T13). Reports are items to verify, not grounds for judgment (source: workflow-injected reason)\n- **Reference price**: $137.98 — close on 2026-12-09 (Wed). The page shows 'At close: Dec 9, 2026, 4:00 PM EST' (source: [stockanalysis daily history](https://stockanalysis.com/stocks/spcx/history/), queried 2026-12-10 KST)\n- **Scope**: Only new facts since the previous run are verified. Scenario figures and the discount rate use the values calculated in the monthly run `2026-12` as they are (source: `prompts/monthly_run.md`)\n\n> **Conclusion first**: Of the two reports, only SDA-5 was confirmed by a primary source. The Space Force SSC announced on 12/7 that on 11/30 it awarded the NSSL Phase 3 Lane 1 mission SDA-5 to SpaceX for a total of $93 million. The payload is satellites built by Rocket Lab. Rocket Lab enters as a **satellite builder**, not a launch provider, and the Lane 1 launch order again went to SpaceX. So T13 (launch supply diversification) remains 'on hold'. The Starship first Florida launch 'next month' is a **report of CEO remarks**, so it is not grounds for judgment. There is no FAA license or date announcement. The probabilities 30/50/20 · probability-weighted value $36 · band $36 to $121 · center $68 · the verdicts on all 29 milestones are **all unchanged** (source: sections 0 to 3 below).\n\n---\n"
+ }
+}

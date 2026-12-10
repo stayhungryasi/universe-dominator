@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-10-event-s3",
+ "lang": "es",
+ "src_hash": "3f1173476558",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-10 12:41",
+ "attempts": 2,
+ "status": "ok",
+ "fields": {
+  "title": "2. Dónde toca la capa de juicio",
+  "md": "\n| Objeto | Tratamiento | Fuente |\n|---|---|---|\n| T13 | Se mantiene en 'espera'. La entrada de ④ asignación NSSL es 'se mantiene la cuota de SpaceX'. Rocket Lab entró solo como fabricante de satélites, por lo que no es entrada de ①~③ (fomento de lanzadores competidores). La conexión de T13 hecha por el supervisor está en la casilla correcta (④). Se anotó en `note_2026_12_10` | `state.triggers_next_12m[T13]` |\n| T2 | Se registró el criterio ①. El volumen de la primera sesión regular tras la liberación, el 12/9, es de 118.888.170 acciones. Es cerca de 1,32 veces el promedio de 20 días previos a la liberación, 90.196.860 acciones (fórmula 118,89 ÷ 90,20), y es menor que las 197 millones de acciones del día de liberación del 10/22. El veredicto de la ventana de 30 días es el 1/9, así que queda en 'espera' | `state.triggers_next_12m[T2]` · [stockanalysis](https://stockanalysis.com/stocks/spcx/history/) |\n| E-2027-1 | El valor medido (69 vuelos anuales según la aprobación ambiental = Starbase 25 + LC-39A 44) no cambió. Tampoco hay noticias de licencias por vuelo | [NSF 2026-01](https://www.nasaspaceflight.com/2026/01/faa-advances-approval-44-starship-launches-39a/) |\n| E-2027-4 | Es un hito del año 2027, por lo que la asignación del 11/30 no es una entrada de avance. Se deja solo como contexto | `state.milestones` |\n| R1~R6 · propuestas ①~⑤ | No hay activación. No existe ninguna regla condicionada a pedidos de lanzamiento ni a declaraciones del CEO sobre calendarios | `state.probability_adjustment_rules` |\n| Escenarios · valor | Sin cambios. SDA-5 corresponde a un lanzamiento de 2027-4Q, por lo que queda fuera de la base anualizada del 3Q26 y tampoco tiene tamaño para cambiar el supuesto del segmento Space ($141 MM) | `state.valuation` |\n\n---\n"
+ }
+}

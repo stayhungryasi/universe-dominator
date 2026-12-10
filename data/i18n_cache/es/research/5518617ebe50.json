@@ -2,14 +2,16 @@
  "kind": "research",
  "id": "5518617ebe50",
  "lang": "es",
- "src_hash": "88950fe2980c",
+ "src_hash": "1a23cde76cbf",
  "model": "claude-haiku-4-5",
- "at": "2026-12-10 08:43",
- "attempts": 1,
- "status": "ok",
- "fields": {
-  "summary_ko.0": "Alphabet (GOOGL) registró ganancias de valoración de acciones acumuladas de $127.300 millones en los nueve meses hasta enero de 2026, con ingresos del Q3 creciendo un 25% a $127.600 millones, ingresos de Google Cloud creciendo un 103% a $30.700 millones y alcanzando un registro de cartera pendiente de $561.000 millones.",
-  "summary_ko.1": "Alphabet tiene una guía de gastos de capital de 2026 de $195-205 mil millones, casi 4 veces la de 2024, y posee un 13,7% de Anthropic, demostrando una participación profunda en la competencia de IA.",
-  "title": "Musk dice que inició OpenAI porque \"Google tenía casi todo el talento de investigación de IA\". Aquí es donde Alphabet se encuentra ahora"
- }
+ "at": "2026-12-10 12:41",
+ "attempts": 2,
+ "status": "failed",
+ "fields": {},
+ "reasons": [
+  "[1§summary_ko.0] 숫자: 원문에 없는 숫자 12760 billion, 3070 billion",
+  "[1§summary_ko.0] 숫자: 원문의 숫자가 빠짐 127.6억, 30.7억",
+  "[1§summary_ko.1] 숫자: 원문에 없는 숫자 195000",
+  "[1§summary_ko.1] 숫자: 원문의 숫자가 빠짐 1,950"
+ ]
 }

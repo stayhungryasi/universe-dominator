@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-10-event-s3",
+ "lang": "ja",
+ "src_hash": "3f1173476558",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-10 12:41",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "2. 判断層に関わる箇所",
+  "md": "\n| 対象 | 処理 | 出典 |\n|---|---|---|\n| T13 | 「待機」を維持する。④NSSL配分の入力は「SpaceXのシェア維持」である。Rocket Labは衛星製造会社として入っただけで、①~③(競合打ち上げ企業の育成)の入力ではない。監視官のT13の結び付けは正しい欄(④)である。`note_2026_12_10`に記した | `state.triggers_next_12m[T13]` |\n| T2 | 判定指標①を記録した。解除後最初の通常取引日である12/9の出来高は118,888,170株である。解除前20日平均90,196,860株の約1.32倍(算式 118.89 ÷ 90.20)で、10/22解除日の1.97億株より少ない。30日ウィンドウの判定は1/9のため「待機」である | `state.triggers_next_12m[T2]` · [stockanalysis](https://stockanalysis.com/stocks/spcx/history/) |\n| E-2027-1 | 測定値(環境承認基準で年69回 = Starbase 25 + LC-39A 44)に変化はない。飛行ごとのライセンス発給の知らせもない | [NSF 2026-01](https://www.nasaspaceflight.com/2026/01/faa-advances-approval-44-starship-launches-39a/) |\n| E-2027-4 | 2027年のマイルストーンのため、11/30の配分は進捗の入力ではない。背景としてのみ置く | `state.milestones` |\n| R1~R6 · 提案①~⑤ | 発動はない。打ち上げ注文やCEOの日程発言を条件とする規則がない | `state.probability_adjustment_rules` |\n| シナリオ · 価値 | 変更なし。SDA-5は2027-4Q打ち上げ分のため3Q26年換算基準線の外にあり、Space部門の仮定($141十億)を変える規模でもない | `state.valuation` |\n\n---\n"
+ }
+}
