@@ -2,6 +2,12 @@
 
 1~11회차(2026-09 ~ 2026-11-05-event) 기록은 `reports/changelog_archive.md` 에 있다(2026-12-09-event 가 옮김, 내용 불변).
 
+## 2026-12-11-event (43회차, 사건·증분 · T12 Starbase 시 위원회 의결 확인점 · CI 실행)
+
+**사건**: Starbase 시 위원회가 12/9 SpaceX 의 가스 발전소·슈퍼컴퓨트 시설(약 444에이커, 초기 단계 추정 자본투자 약 $240억)에 대해 재산세 감면 협정과 경제개발 협정을 승인했다. SpaceX 는 2030-12-31 까지 최소 $50억 투자와 상시 고용 100명 이상을 약속했다. 시는 2051년까지 고정 금액으로 26회, 합계 5억 5,600만 달러 넘게 받는다. 감면 비율·기간과 위원별 표결은 공개되지 않았다. 12/9 회의록은 12/14 특별회의 의제에 올랐다. TCEQ 허가 원문·SpaceX 공시·컴퓨트 GW 공식 수치는 없다(EDGAR 최신은 12/7 8-K 8.01) (출처: [Starbase 시 보도자료 12/9](https://cdn.prod.website-files.com/67fcab04e05680343de9ea4e/6b1a07d39fbc16232809e801_6b19caf9f4c4a7acc8b0e94b_Press%2520Release%2520-%2520SpaceX%2520Agreements%2520and%2520Intent%2520to%2520Eliminate%2520Property%2520Taxes%2520(12.09.26).pdf) · [12/14 특별회의 의제](https://cdn.prod.website-files.com/67fcab04e05680343de9ea4e/6b188d8511c54f240ff3e333_City_Commission_Special_Meeting_Agenda_2026-12-14.pdf) · [EDGAR submissions](https://data.sec.gov/submissions/CIK0001181412.json)).
+
+**판단층**: T12 '대기' → **'부분 확인'**(① 확인, ②~⑤ 미확인 · 다음 확인점은 12/16 KST 회의록). 예상일 12/11 은 맞았다. 투자 약속·발전 설비는 컴퓨트 GW 가 아니라서 C-2027-1 입력이 없다. T2 판정 자 ① 정정 — 12/9 거래량이 119,593,005 로 사후 수정됐다(약 1.33배). 확률 30/50/20 · $36 · 밴드 $36~$121 · 중심 $68 · 이정표 29개 **변화 없음**. 기준가 $137.98(12/9 종가 — 12/10 행은 장중 값) 그대로. 미게시 5회차가 모두 다음 확인점으로 적어 둔 'T12 12/9 의결'을 시 원문으로 채택했다.
+
 ## 2026-12-10-event (42회차, 사건·증분 · SDA-5 발사 주문 · Starship 플로리다 일정 보도 · CI 실행)
 
 **사건**: 우주군 SSC 가 12/7 발표했다 — 11/30 NSSL Phase 3 Lane 1 임무 SDA-5 를 SpaceX 에 총액 $93M 로 배정했다. Falcon 9 로 Cape Canaveral 에서 FY2028 1분기에 쏘며, 화물은 Rocket Lab 이 만든 Tranche 2 Transport Layer 위성 여러 기다(기수 미공개). Starship 플로리다 첫 발사 '다음 달'은 CEO 발언 보도다(WESH 12/7). FAA 면허·날짜 공지는 없고, LL2 의 다음 Starship 은 Starbase 의 Flight 16(월 단위 12월, 미정)이다. EDGAR 최신 공시는 여전히 12/7 8-K 8.01 이다 (출처: [SSC 보도자료 12/7 — 전재본](https://www.satelliteevolution.com/post/space-force-awards-task-orders-to-launch-space-vehicles-for-high-volume-data-connectivity) · [WESH 12/7](https://www.wesh.com/article/spacex-starship-booster-prepares-for-move-to-florida/74633262) · [EDGAR submissions](https://data.sec.gov/submissions/CIK0001181412.json)).
