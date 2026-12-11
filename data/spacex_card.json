@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "sent_date": "2026-12-11",
- "sent_at": "2026-12-11T08:48+09:00",
- "mode": "cards",
- "cards": 5,
+ "sent_date": "2026-12-12",
+ "sent_at": "2026-12-12T08:45+09:00",
+ "mode": "text",
+ "cards": 0,
  "counts": {
-  "engine": 2,
+  "engine": 1,
   "events": 0,
-  "news": 30,
+  "news": 21,
   "urgent": 0,
   "major": 0
  },
@@ -20,7 +20,8 @@
    "2026-12-09-event-r2",
    "2026-12-09-event",
    "2026-12-11-event",
-   "2026-12-10-event"
+   "2026-12-10-event",
+   "2026-12-11-event-r2"
   ],
   "events": [
    "0001628280-26-077534",
@@ -50,7 +51,12 @@
    "relativity-amazon-leo",
    "att-800mhz-dispute",
    "att-800mhz-fcc",
-   "arizona-data-center-zoning"
+   "arizona-data-center-zoning",
+   "amazon-leo-relativity",
+   "arizona-data-center",
+   "arizona-supercomputer-campus",
+   "arizona-data-center-approval",
+   "fcc-space-datacenter-approval"
   ]
  },
  "dm_log": [
@@ -91,6 +97,21 @@
    "ok": true,
    "mode": "cards",
    "n": 5,
+   "why": null,
+   "dest": "소장 DM"
+  },
+  {
+   "at": "2026-12-12T08:45+09:00",
+   "ok": false,
+   "mode": "cards",
+   "n": 4,
+   "why": "ConnectionError",
+   "dest": "소장 DM"
+  },
+  {
+   "at": "2026-12-12T08:45+09:00",
+   "ok": true,
+   "mode": "text",
    "why": null,
    "dest": "소장 DM"
   }
