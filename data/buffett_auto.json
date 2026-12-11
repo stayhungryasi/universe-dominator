@@ -1,6 +1,6 @@
 {
- "generated_label": "2026-12-11 12:27",
- "generated_at": "2026-12-11T12:27:34.610553+09:00",
+ "generated_label": "2026-12-11 18:27",
+ "generated_at": "2026-12-11T18:27:48.516806+09:00",
  "items": {
   "NVDA": {
    "as_of": "2026-12-11",
@@ -34,7 +34,11 @@
     },
     "fcf_ttm": 148723000000.0,
     "display": "C",
-    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정"
+    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
+    "ai_view": {
+     "display": "C",
+     "reason": ""
+    }
    },
    "conversion": {
     "value": 0.9705,
@@ -54,7 +58,7 @@
    "g_forward_source": null,
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − (us-gaap_GainLossOnInvestments)×0.79 / us-gaap_NetIncomeLoss − (us-gaap_GainLossOnInvestments)×0.79 (FY−Q1~Q3) ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 50건",
-   "confidence": "중",
+   "confidence": "하",
    "ttm_window": [
     {
      "period": "2027Q3",
@@ -74,7 +78,23 @@
     }
    ],
    "g_forward_status": "전망치 이상(87%) — 취재 필요",
-   "notes": "전망치 이상(87%) — 취재 필요"
+   "notes": "대형 고객의 자체칩 이탈 예고로 10년 사업 지속성 의문; CEO 교체 및 다중 소송 중; 현재 밸류에이션 타당성 불명확",
+   "franchise": {
+    "need": "○",
+    "no_substitute": "✕",
+    "no_price_reg": "✕"
+   },
+   "risk5": {
+    "business_certainty": "✕",
+    "mgmt_ability": "△",
+    "mgmt_fidelity": "✕",
+    "price": "✕"
+   },
+   "_evidence": {
+    "franchise": "대형 세입자 전원이 자체칩으로 이탈 예고 — 10년 뒤 월세를 적을 수 없다",
+    "risk5": "Jensen Huang 급여 $1로 삭감, 'multiple securities lawsuits' 관련 Megaspeed, CEO 교체, 내부통제 검토 진행 중",
+    "owner_earnings": "Q3 결과는 긍정적이나 사업의 장기 지속성 불확실로 인해 현재 owner earnings 신뢰도 C 등급"
+   }
   },
   "AAPL": {
    "as_of": "2026-12-11",
@@ -184,7 +204,7 @@
     "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
     "ai_view": {
      "display": "B",
-     "reason": "AI 수익화 견인력 있으나 2027년 대규모 자본지출 증가 예고로 현금 창출 불확실성 증가"
+     "reason": "검색 해자 견고하나 반독점 규제 위험과 2027 대규모 자본지출 계획이 단기 수익성 불확실성 야기"
     }
    },
    "conversion": {
@@ -239,14 +259,14 @@
     "buyback": 1,
     "debt_discipline": 1,
     "score": 3,
-    "period": "2026H1"
+    "period": "2026Q3"
    },
-   "notes": "검색 해자 견고하나 반독점 규제 위험과 2027년 capex 급증이 단기 가치평가 불안요소; 현재 가격은 이러한 불확실성을 과도하게 반영",
+   "notes": "Q3 적자 돌파 후 주가 13% 급락, 2027 자본지출 대폭 증가 예고로 성장성 재평가 국면",
    "_evidence": {
-    "franchise": "Google Ad Revenue Up 10.5%; Google Services여전히 주요 수익엔진",
-    "risk5": "Alphabet tanks nearly 13% for worst day ever, losing $500 billion in value; 2026 capex unchanged, expects significant increase in 2027; 반독점 공포는 검증 가능한 규제 위험",
-    "capalloc": "Alphabet raises $4.19 billion in Canadian bond offering; Google Parent Posts Disappointing $127.6 Billion In Quarterly Revenue but maintained capital discipline signals",
-    "owner_earnings": "Strong AI Monetization Continues to Spearhead Results but capex guidance inversion creates earnings visibility gap"
+    "franchise": "Google Services 여전히 주요 수익원, 검색 기반 광고 해자 유지 중",
+    "risk5": "반독점 소송·규제 진행 중(검증 가능한 공포), 2027 자본지출 대폭 증가 예정으로 불확실성 증대",
+    "capalloc": "Alphabet holds 2026 capex unchanged, expects significant increase in 2027",
+    "owner_earnings": "Q3 earnings miss on Wall Street estimates, $500 billion value loss in single day"
    }
   },
   "MSFT": {
@@ -395,7 +415,7 @@
    "period": null,
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
-    "value": 14.82
+    "value": 15.43
    },
    "eps_status": null,
    "roe_tangible": 0.3627,
@@ -539,7 +559,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 1.86
+    "value": 1.85
    },
    "eps_status": null,
    "roe_tangible": 0.3005,
@@ -1232,11 +1252,7 @@
     },
     "fcf_ttm": 6537364000.0,
     "display": "C",
-    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
-    "ai_view": {
-     "display": "B",
-     "reason": "웨이퍼팹 캐펙스 사이클 의존으로 수익 변동성 높음"
-    }
+    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정"
    },
    "conversion": {
     "value": 0.9313,
@@ -1256,7 +1272,7 @@
    "g_forward_source": null,
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 / us-gaap_NetIncomeLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 (FY−Q1~Q3) ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 49건",
-   "confidence": "하",
+   "confidence": "중",
    "ttm_window": [
     {
      "period": "2027Q1",
@@ -1276,29 +1292,7 @@
     }
    ],
    "g_forward_status": "전망치 이상(45%) — 취재 필요",
-   "notes": "반도체 장비 과점 기업이지만 고객 투자 사이클에 완전 종속되어 있으며 최근 6개월 41% 하락과 애널리스트 타겟 조정 불일치로 가격 불확실성 높음",
-   "franchise": {
-    "need": "○",
-    "no_substitute": "○",
-    "no_price_reg": "△"
-   },
-   "risk5": {
-    "business_certainty": "△",
-    "mgmt_ability": "○",
-    "price": "✕"
-   },
-   "capalloc": {
-    "cash_positive": 1,
-    "buyback": 1,
-    "score": 2,
-    "period": "2026H1"
-   },
-   "_evidence": {
-    "franchise": "장비 과점 우량이며 대체재 없는 반도체 제조공정 필수 장비 공급자",
-    "risk5": "웨이퍼팹 캐펙스 사이클에 쿠폰 종속; Needham $290→$230 하향, Citigroup $335 등 애널리스트 의견 광범위 불일치",
-    "capalloc": "Fresh Buyback News 보도 있음; Q1 2027 실적 발표 후 쇼트 인터에스트 증가",
-    "owner_earnings": "Q1 2027 Earnings Call Transcript 존재하나 실적의 사이클성으로 인해 정상 수익력 추정 곤란"
-   }
+   "notes": "전망치 이상(45%) — 취재 필요"
   },
   "AMAT": {
    "as_of": "2026-12-11",
@@ -1585,11 +1579,7 @@
     },
     "fcf_ttm": 17365000000.0,
     "display": "C",
-    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
-    "ai_view": {
-     "display": "C",
-     "reason": "NAND 사이클 최저점의 예측 불가능성으로 인해 실적 가시성 부재"
-    }
+    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정"
    },
    "conversion": {
     "value": 0.9986,
@@ -1609,7 +1599,7 @@
    "g_forward_source": null,
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − (us-gaap_EquitySecuritiesFvNiUnrealizedGainLoss)×0.79 / us-gaap_NetIncomeLoss − (us-gaap_EquitySecuritiesFvNiUnrealizedGainLoss)×0.79 (FY−Q1~Q3) / us-gaap_NetIncomeLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 13건",
-   "confidence": "하",
+   "confidence": "중",
    "ttm_window": [
     {
      "period": "2027Q1",
@@ -1629,30 +1619,7 @@
     }
    ],
    "g_forward_status": "전망치 이상(100%) — 취재 필요",
-   "notes": "AI 메모리 수요 주기론 vs NAND 공급 과잉 사이클의 모순된 신호; $15.5B 자사주 매입 선언은 긍정적이나 사이클 타이밍 위험 상존",
-   "franchise": {
-    "need": "○",
-    "no_substitute": "△",
-    "no_price_reg": "✕"
-   },
-   "risk5": {
-    "business_certainty": "✕",
-    "mgmt_ability": "△",
-    "price": "✕"
-   },
-   "capalloc": {
-    "cash_positive": 1,
-    "buyback": 1,
-    "no_dilution": 1,
-    "score": 3,
-    "period": "2026H1"
-   },
-   "_evidence": {
-    "franchise": "Memory 제품은 필수 용도(AI, 모바일, PC)로 수요 존재하나 대체 경로 증가",
-    "risk5": "NAND 순수 사이클 최하단으로 예측 불가능성 최대; CEO의 조심스러운 가이던스('turned around' 표현의 이중성)",
-    "capalloc": "$15.5B 자사주 매입 발표, 8-for-1 스플릿 실행, 현금 반환 정책 활성화",
-    "owner_earnings": "6배 PER, 69% 낙폭에도 CEO가 소비자 수요 전망 유보적 → 실적 신뢰도 훼손"
-   }
+   "notes": "전망치 이상(100%) — 취재 필요"
   },
   "STX": {
    "as_of": "2026-12-11",
@@ -1917,7 +1884,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 746.24
+    "value": 731.67
    },
    "eps_status": null,
    "roe_tangible": 1.0681,
@@ -1952,7 +1919,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 177.0
+    "value": 178.17
    },
    "eps_status": null,
    "roe_tangible": 0.3295,
@@ -2111,5 +2078,5 @@
    ]
   }
  ],
- "scout_label": "2026-12-11 12:28"
+ "scout_label": "2026-12-11 18:29"
 }
