@@ -1,0 +1,26 @@
+{
+ "kind": "dissect",
+ "id": "9a4edaca56c9",
+ "lang": "es",
+ "src_hash": "5cc535462850",
+ "model": "claude-haiku-4-5",
+ "at": "2026-12-12 08:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "sections.0.h": "Base técnica del archivo distribuido",
+  "sections.1.h": "Tres formas de participación",
+  "sections.2.h": "Clasificación y selección de archivos por nivel de riesgo",
+  "sections.3.h": "Despliegue regional y trabajo de verificación",
+  "sections.4.h": "Diversas formas de participación y herramientas",
+  "sections.5.h": "Costes operativos y accesibilidad",
+  "sections.0.ko": "OpenFace preserva modelos de IA de código abierto y conjuntos de datos combinando BitTorrent v2, HTTP WebSeeds y puntos finales compatibles con Hugging Face. Basado en licencia MIT, es no comercial y sin repositorio central, por lo que cualquiera puede hacer espejo. Los pesos abiertos y conjuntos de datos verificados circulan activamente en toda la red, y los usuarios pueden acceder a listas clasificadas por navegador de modelos, catálogo de conjuntos de datos, modelos bidireccionales, versiones cuantificadas (GGUF), y archivos Tier-0 en peligro de extinción.",
+  "sections.1.ko": "Los usuarios de OpenFace pueden funcionar como clientes completos verificados, participar como sembradores voluntarios u operar espejos independientes. Las descargas de múltiples fuentes verificadas con hash SHA-256 se garantizan a través de BitTorrent y HTTP WebSeeds, y pueden adoptar automáticamente archivos Tier-0 en peligro de extinción con solo espacio en disco libre o sembrar la caché de Hugging Face tal cual.",
+  "sections.2.ko": "OpenFace clasifica los archivos como 'inmortales (10 o más copias)', 'vulnerables (3-9 copias)' o 'en peligro de extinción (menos de 3 copias)' según el número de copias existentes. Al seleccionar el espacio en disco que puede ceder, el sistema asigna automáticamente los archivos más críticos al nodo, y los nodos voluntarios que monitorean la replicación priorizan la siembra de archivos en riesgo dentro del límite de disco. Las opciones de ordenamiento permiten filtrar por prioridad, relevancia, tamaño, estado de siembra y si ha habido actualización reciente.",
+  "sections.3.ko": "Los usuarios pueden seleccionar regiones como Global, Este/Oeste de EE.UU., Centro/Norte de EU, Este de AP para aumentar la disponibilidad local. En el modo de trabajador de verificación, al pegar cualquier URL de modelo o conjunto de datos público, el trabajador realiza hash de streaming en memoria del archivo (sin usar disco), verifica el SHA-256 ascendente, firma con Ed25519 e emite un archivo de torrent estándar.",
+  "sections.4.ko": "Los usuarios pueden elegir entre guías paso a paso para participar: siembra de disco libre, siembra de caché de Hugging Face, instalación CLI, operación de espejo, trabajo de verificación o configuración de agentes de IA. La CLI y el sembrador admiten conmutación automática por error en espejos de red clearnet global, y se puede acceder a través de puntos finales Tor v3 en línea sin DNS.",
+  "sections.5.ko": "OpenFace retiene solo metadatos centralmente con un coste base de VPS de 40-50 dólares mensuales, y el almacenamiento de pesos se distribuye de forma gratuita a través de P2P y WebSeeds. Proporciona acceso completamente abierto sin muro de pago ni requisito de tokens, a través del rastreador UDP (BEP-15, udp://tracker.openface.co:6969/announce).",
+  "caveat": "La arquitectura técnica de OpenFace, el tamaño actual del catálogo, el número real de nodos en operación y la tasa de éxito en preservación no se especifican en la fuente, por lo que es necesario visitar directamente el sitio para verificar.",
+  "title": "OpenFace – Un archivo permanente para modelos de IA de código abierto"
+ }
+}

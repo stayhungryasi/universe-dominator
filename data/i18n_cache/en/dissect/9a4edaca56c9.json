@@ -1,0 +1,25 @@
+{
+ "kind": "dissect",
+ "id": "9a4edaca56c9",
+ "lang": "en",
+ "src_hash": "6d88467c4b9f",
+ "model": "claude-haiku-4-5",
+ "at": "2026-12-12 08:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "sections.0.h": "Technical Foundation of Distributed Archive",
+  "sections.1.h": "Three Participation Methods",
+  "sections.2.h": "Archive Classification by Risk Level and Selection",
+  "sections.3.h": "Regional Deployment and Evidence Work",
+  "sections.4.h": "Diverse Participation Forms and Tools",
+  "sections.5.h": "Operating Costs and Accessibility",
+  "sections.0.ko": "OpenFace preserves open-source AI models and datasets by combining BitTorrent v2, HTTP WebSeeds, and Hugging Face-compatible endpoints. Based on MIT license, it is non-commercial and has no central repository, so anyone can mirror it. Verified open weights and datasets are actively distributed across the network, and users can access categorized lists including model browser, dataset catalog, bidirectional models, quantized versions (GGUF), and endangered Tier-0 archives.",
+  "sections.1.ko": "OpenFace users can function as verified full clients, participate as voluntary seeders, or operate independent mirrors. Multi-source downloads verified by SHA-256 hash are guaranteed via BitTorrent and HTTP WebSeeds, and users can automatically adopt endangered Tier-0 archives with only disk space available or seed Hugging Face cache as-is.",
+  "sections.2.ko": "OpenFace classifies archives by existing copy count as 'Immortal (10 or more)', 'Vulnerable (3–9)', or 'Endangered (fewer than 3)'. When users select spare disk space they can allocate, the system automatically assigns the most endangered archives to the node, and volunteer nodes conducting replication monitoring prioritize seeding endangered archives within disk limits. Sort options allow filtering by priority, relevance, size, seeding status, and recent updates.",
+  "sections.3.ko": "Users can select regions—Global, US East/West, EU Central/North, AP East—to increase local availability. In evidence worker mode, pasting any public model or dataset URL causes the worker to stream-hash files in memory (no disk use), verify upstream SHA-256, sign with Ed25519, and issue a standard torrent file.",
+  "sections.4.ko": "Users can participate by selecting step-by-step guides: spare disk seeding, Hugging Face cache seeding, CLI installation, mirror operation, evidence work, or AI agent setup. CLI and seeder support automatic failover across clearnet mirror globals, and Tor v3 online endpoints allow access without DNS.",
+  "sections.5.ko": "OpenFace retains only metadata centrally and operates at baseline VPS cost of $40–50 per month, with weight storage distributed free via P2P and WebSeeds. It provides fully open access with no paywall or token requirement via UDP tracker (BEP-15, udp://tracker.openface.co:6969/announce).",
+  "caveat": "OpenFace's technical architecture, current catalog scale, actual number of operating nodes, and preservation success rate are not specified in the source, so direct verification by visiting the site is necessary."
+ }
+}
