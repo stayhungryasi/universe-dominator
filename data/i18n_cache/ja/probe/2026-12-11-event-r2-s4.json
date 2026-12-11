@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-11-event-r2-s4",
+ "lang": "ja",
+ "src_hash": "d79725124200",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-11 12:41",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "3. 価格によって変わる値",
+  "md": "\n| 指標 | 直前(12/11) | 今回 | 出典 |\n|---|---|---|---|\n| 基準価格 | $137.98(12/9) | **$139.22**(12/10, +0.90%) | [stockanalysis](https://stockanalysis.com/stocks/spcx/history/) |\n| 時価総額 | $1,874十億 | **$1,891十億** | 139.22 × 135.81億株([10-Q 表紙](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm)) |\n| 中心比 | −51% | **−51%** | 68 ÷ 139.22 − 1 = −0.512 (`state.valuation`) |\n| AI内在価値 | $1,332十億 | **$1,349十億** | 1,891 − 350 − 141 − 51 (`state.valuation.implied_ai_segment_value_basis`) |\n| AI倍率(年換算売上・契約ARR・調整後EBITDA) | 44/51/67 | **45/52/68** | 1,349 ÷ 30.24 · 26 · 19.81 (`state.valuation.implied_ai_multiple_basis`) |\n\n- 12/10はStarbase市の議決(12/9の取引終了後)の翌取引日であり、Amazonの発表日でもある。どちらにも価格の動きを帰属させない (出典: `state.market.event_run_note`)。\n- 米10年債は4.92%(2026-12-09)である。月次入力の4.94%より2bp低い。割引率は次回の月次回で改めて算定する (出典: data/latest.json meta.macro.ust10)。\n\n---\n"
+ }
+}

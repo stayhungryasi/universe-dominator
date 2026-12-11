@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-11-event-r2-s3",
+ "lang": "ja",
+ "src_hash": "c3e618c4cc4a",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-11 12:41",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "2. 判断層に関わる箇所",
+  "md": "\n| 対象 | 処理 | 出典 |\n|---|---|---|\n| T4 | **「待機」を維持**。T4は消費者向け料金・開始地域の掲載を見る。今回の出来事は2028年以降の打ち上げ容量の確保である。2次確認点2027-01-04(公言期限12/31 + 米国営業日 + KST 1日)を維持する | `state.triggers_next_12m[T4]` |\n| R5 | 発動なし。条件は「Kuiperが2027年末までに米国の消費者向け商用料金プランを未提供」で、提供の有無だけで判定する | `state.probability_adjustment_rules` |\n| シナリオ · 価値 | そのままである。競合の打ち上げ予約はSpaceXの売上・費用の欄に入らない。Terran Rは飛行前のため、Space部門の仮定($141十億)の入力でもない | `state.valuation.event_run_note` |\n| T13 | 入力ではない。国防の打ち上げではなく商業衛星の打ち上げである | `state.triggers_next_12m[T13]` |\n| マイルストーン | 29件の判定に変化なし。競合の打ち上げ契約を条件とするマイルストーンはない | `state.milestones` |\n| T2 | 判定の自己記録。12/10の出来高93,230,855株は、解除前20日平均90,196,860株の約1.03倍である(算式 93.23 ÷ 90.20)。判定は1/9 | [stockanalysis](https://stockanalysis.com/stocks/spcx/history/) · `state.triggers_next_12m[T2]` |\n\n---\n"
+ }
+}

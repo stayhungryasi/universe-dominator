@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-11-event-r2-s5",
+ "lang": "en",
+ "src_hash": "3f69e8a26f31",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-11 12:41",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "4. Trigger forecast method check",
+  "md": "\n| Target | Expected | Actual | What was fixed | Source |\n|---|---|---|---|---|\n| T4 | 2027-01-04 (KST) second checkpoint | The expected date has not yet arrived. This event is a launch contract outside the T4 definition (pricing, region) | Nothing to fix. The monitor's judgment not to link it to the trigger is also correct | `state.triggers_next_12m[T4]` |\n\n---\n"
+ }
+}
