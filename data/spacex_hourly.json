@@ -1,5 +1,6 @@
 {
  "alerted": [
+  "0001104659-26-136663",
   "0001213900-26-120715",
   "0001426012-26-000007",
   "0001628280-26-071689",
@@ -24,11 +25,6 @@
  },
  "heartbeat_date": "2026-12-12",
  "dm_log": [
-  {
-   "at": "2026-11-30T08:00+09:00",
-   "ok": true,
-   "head": "🫀 SpaceX 관제 일일 점검 — 11/30(월)"
-  },
   {
    "at": "2026-12-01T00:01+09:00",
    "ok": true,
@@ -123,6 +119,11 @@
    "at": "2026-12-12T08:01+09:00",
    "ok": true,
    "head": "🫀 SpaceX 관제 일일 점검 — 12/12(토)"
+  },
+  {
+   "at": "2026-12-12T11:45+09:00",
+   "ok": true,
+   "head": "🛰 SpaceX 감시 — 엔진 깨움 0건(긴급 0 · 중요 0) · 기록 1건"
   }
  ],
  "due": [
@@ -512,6 +513,38 @@
   }
  ],
  "events": [
+  {
+   "date": "2026-12-11",
+   "form": "4",
+   "items": "",
+   "accn": "0001104659-26-136663",
+   "title": "내부자 거래 보고 — Johnsen Bret W(Chief Financial Officer): 매도 외 처분 7,401주(코드 G) · 보유의 0.2% 처분 · 거래 후 보유 3,860,159주",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926136663/xslF345X06/tm2631805-1_4seq1.xml",
+   "source": "SEC EDGAR",
+   "kind": "insider",
+   "grade": "record",
+   "insider": {
+    "owners": [
+     {
+      "name": "Johnsen Bret W",
+      "roles": [
+       "Chief Financial Officer"
+      ]
+     }
+    ],
+    "sold_shares": 0,
+    "sold_usd": 0,
+    "disposed_shares": 7401.0,
+    "acquired_shares": 0,
+    "codes": [
+     "G"
+    ],
+    "after": 3860159.0,
+    "pct_disposed": 0.0019136096143304822,
+    "plan_10b5_1": false,
+    "n_tx": 1
+   }
+  },
   {
    "id": "ir:https://ir.spacex.com/updates/releases-details/2026/SpaceX-Discontinues-Evaluation-of-Potential-Tesla-Combination-2026-kr83nkXnmc/default.aspx",
    "date": "2026-12-07",
