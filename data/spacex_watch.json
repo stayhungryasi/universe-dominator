@@ -1,5 +1,5 @@
 {
- "form4_30d": 0,
+ "form4_30d": 1,
  "launches": {
   "ok": true,
   "fetched_at": "2026-12-12T08:32+09:00",
@@ -48,7 +48,7 @@
   ]
  },
  "engine": {
-  "checked_at": "2026-12-12T08:32+09:00",
+  "checked_at": "2026-12-12T12:29+09:00",
   "last_run": {
    "conclusion": "success",
    "created_at": "2026-12-10T23:47:34Z",
@@ -59,6 +59,38 @@
   "in_progress": false
  },
  "events": [
+  {
+   "date": "2026-12-11",
+   "form": "4",
+   "items": "",
+   "accn": "0001104659-26-136663",
+   "title": "내부자 거래 보고 — Johnsen Bret W(Chief Financial Officer): 매도 외 처분 7,401주(코드 G) · 보유의 0.2% 처분 · 거래 후 보유 3,860,159주",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926136663/xslF345X06/tm2631805-1_4seq1.xml",
+   "source": "SEC EDGAR",
+   "kind": "insider",
+   "grade": "record",
+   "insider": {
+    "owners": [
+     {
+      "name": "Johnsen Bret W",
+      "roles": [
+       "Chief Financial Officer"
+      ]
+     }
+    ],
+    "sold_shares": 0,
+    "sold_usd": 0,
+    "disposed_shares": 7401.0,
+    "acquired_shares": 0,
+    "codes": [
+     "G"
+    ],
+    "after": 3860159.0,
+    "pct_disposed": 0.0019136096143304822,
+    "plan_10b5_1": false,
+    "n_tx": 1
+   }
+  },
   {
    "id": "ir:https://ir.spacex.com/updates/releases-details/2026/SpaceX-Discontinues-Evaluation-of-Potential-Tesla-Combination-2026-kr83nkXnmc/default.aspx",
    "date": "2026-12-07",
@@ -1003,17 +1035,6 @@
    "source": "SEC EDGAR",
    "kind": "filing",
    "grade": "record"
-  },
-  {
-   "date": "2022-06-13",
-   "form": "D",
-   "items": "06b",
-   "title": "사모 발행 신고",
-   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000118141222000001/xslFormDX08/primary_doc.xml",
-   "accn": "0001181412-22-000001",
-   "source": "SEC EDGAR",
-   "kind": "filing",
-   "grade": "record"
   }
  ],
  "seen": [
@@ -1024,6 +1045,7 @@
   "0000876796-26-000014",
   "0001104659-26-095936",
   "0001104659-26-118614",
+  "0001104659-26-136663",
   "0001181412-09-000003",
   "0001181412-10-000001",
   "0001181412-15-000001",
@@ -1133,20 +1155,8 @@
   "ir:https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Post-Third-Quarter-2026-Results-and-Host-Webcast-on-October-20-2026-2026-QssQGye3im/default.aspx"
  ],
  "cik": "0001181412",
- "generated_at": "2026-12-12T08:32+09:00",
+ "generated_at": "2026-12-12T12:29+09:00",
  "due": [
-  {
-   "key": "news:virginia-oregon-grok-lawsuit:2026-11-24",
-   "trigger_id": null,
-   "name": "두 개 주가 Grok AI 이미지와 관련해 SpaceX를 상대로 소송을 제기했다.",
-   "reason": "보도 감지(boing boing·cryptopolitan·dailyvoice.com)",
-   "event": "2 States Sue SpaceX Over Grok AI Images: Why Now",
-   "event_date": "2026-11-24",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcXYwa3B0Z2RGVXJjWXo1RndURjBGM1JWRXB4U1hBMXNZT3F1TGVRQklycENPT0lRWXJka3BLNGRtZlYzNjZnVnBPNFZWeUVET2NBbnF3b09EckV3SzQ2Tm54VGd6MHlzT2dnSTRMQV9yb0dGY1RiQW1MelFuTDRSSFg4bUw5UQ?oc=5",
-   "detected_at": "2026-11-24",
-   "grade": "urgent",
-   "source": "news"
-  },
   {
    "key": "news:grok-csam-state-suits:2026-11-24",
    "trigger_id": null,
@@ -1762,13 +1772,38 @@
    "detected_at": "2026-12-11",
    "grade": "major",
    "source": "news"
+  },
+  {
+   "key": "news:publisher-grok-suit:2026-12-12",
+   "trigger_id": null,
+   "name": "한 도서 출판사가 Grok AI 학습을 이유로 SpaceXSI를 상대로 소송을 제기했다.",
+   "reason": "보도 감지(reuters)",
+   "event": "Book publisher sues SpaceXSI over Grok AI training",
+   "event_date": "2026-12-12",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZjJSbWFvNm5NRzFkckRPeERBQjA5cTJYbWlGanVJbklSZEY0cGtIV0h3LXhkRDNNUVNoLTM3Mlhnc1VQUlh5bnhCN0NFdTFoU3dObGRxaXBrOXZ0VlUyR2l1d3ktQnRTUXhyVlU1bHlQY3BVNm9nX05tbHdYM3huRnZzY3d2cU5ZMmdvSzlrYTJ3bE9NUTQ1cjMwOHlpR3ZvU3JnR2tUaU5VUQ?oc=5",
+   "detected_at": "2026-12-12",
+   "grade": "major",
+   "source": "news"
   }
  ],
- "dispatch_queue": [],
+ "dispatch_queue": [
+  {
+   "key": "qn:2026-12-12:1230",
+   "run_id": "48924068137",
+   "queued_at": "2026-12-12T12:30+09:00",
+   "state": "queued",
+   "trigger_id": "",
+   "name": "한 도서 출판사가 Grok AI 학습을 이유로 SpaceXSI를 상대로 소송을 제기했다.",
+   "reason": "보도 감지 1건(확인 대상 — 보도는 판단 근거가 아니다)",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZjJSbWFvNm5NRzFkckRPeERBQjA5cTJYbWlGanVJbklSZEY0cGtIV0h3LXhkRDNNUVNoLTM3Mlhnc1VQUlh5bnhCN0NFdTFoU3dObGRxaXBrOXZ0VlUyR2l1d3ktQnRTUXhyVlU1bHlQY3BVNm9nX05tbHdYM3huRnZzY3d2cU5ZMmdvSzlrYTJ3bE9NUTQ1cjMwOHlpR3ZvU3JnR2tUaU5VUQ?oc=5"
+   ]
+  }
+ ],
  "hourly": {
-  "checked_at": "2026-12-12T08:32+09:00",
-  "last_success_at": "2026-12-11T23:31:19Z",
-  "last_run_at": "2026-12-11T23:30:20Z",
+  "checked_at": "2026-12-12T12:30+09:00",
+  "last_success_at": "2026-12-12T03:15:54Z",
+  "last_run_at": "2026-12-12T03:15:13Z",
   "last_conclusion": "success",
   "runs_24h": 50,
   "ok_24h": 50
