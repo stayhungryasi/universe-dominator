@@ -2,6 +2,12 @@
 
 1~11회차(2026-09 ~ 2026-11-05-event) 기록은 `reports/changelog_archive.md` 에 있다(2026-12-09-event 가 옮김, 내용 불변).
 
+## 2026-12-12-event (45회차, 사건·증분 · 출판사 Skyhorse 의 Grok 학습 저작권 소송 · CI 실행)
+
+**사건**: Skyhorse Publishing 이 12/11 캘리포니아 북부 연방지법에 SpaceX 의 AI 부문(SpaceXSI)을 저작권 침해로 제소했다. Grok 학습에 불법 '섀도 라이브러리'의 도서를 썼다는 주장이다. 출판사 도서는 1만 2,000권이 넘지만 청구 대상 권수는 소장을 보지 못해 모른다. 청구 금액은 특정되지 않았다. 10-Q 주석 16 에는 AI 학습 저작권 소송이 없다(저작권 사건은 2026-07-16 에 끝난 NMPA 건뿐). 판단층이 놓친 동종 소송도 기록했다 — Chicken Soup for the Soul 이 2026-03-17 xAI 를 포함한 AI 8개사를 제소했다. EDGAR 에 소송 8-K 는 없고, 12/7 뒤 새 공시는 12/11 CFO Form 4(증여 7,401주)뿐이다 (출처: [Reuters 헤드라인](https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47M0X1:0-book-publisher-sues-spacexsi-over-grok-ai-training/) · [Wisevoter 12/11](https://wisevoter.com/world/us/2026/12/11/skyhorse-publishing-sues-spacex-grok-training) · [10-Q R25](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/R25.htm) · [Publishers Weekly 3/20](https://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/99973-new-lawsuit-links-ai-copyright-infringement-to-a-single-act.html)).
+
+**판단층**: T19 를 'Grok 학습 저작권 소송(NYT · Skyhorse)' 묶음으로 넓혔다. 상태는 '대기'다(옛 이름은 `log_name`). 예상 방법을 고쳤다 — 같은 종류의 소송은 묶음에 더하고, 공동 피고 소송도 기록한다. 확률 30/50/20 · $36 · 밴드 $36~$121 · 중심 $68 · 이정표 29개 **변화 없음**. 기준가 $139.22(12/10) → $144.76(12/11 종가, +3.98%) → 시가총액 $1,966십억 · 중심 대비 −53% · AI 내재가치 $1,424십억. T2 판정 자: 12/11 거래량은 해제 전 20일 평균의 약 2.45배이고, 원인은 귀속하지 않았다. 미게시 12/08 r2 사본의 10-Q 주석 16 서술을 R25 원문으로 채택했다.
+
 ## 2026-12-11-event-r2 (44회차, 사건·증분 · Amazon Leo·Relativity Terran R 발사 계약 · CI 실행)
 
 **사건**: Amazon 이 12/10 Relativity Space 의 Terran R 발사를 확정 28회, 최대 70회 이상 확보했다고 발표했다. 첫 Leo 임무는 2028년이고 금액은 발표되지 않았다. Relativity 는 플로리다에 두 번째 공장·시험장·발사대를 짓는다(초기 확장 $565M — Florida Today 보도). Amazon 의 기존 발사 계약은 200회를 넘고, 궤도 위성은 400기를 넘는다. 초기 서비스는 여전히 'in the coming weeks'다. EDGAR 최신 공시는 12/7 8-K 8.01 그대로다 (출처: [Amazon 뉴스룸 12/10](https://www.aboutamazon.com/news/amazon-leo/amazon-leo-relativity-space-terran-r-launches) · [Florida Today 12/10](https://finance.yahoo.com/technology/articles/relativity-space-launch-70-amazon-150109571.html) · [EDGAR submissions](https://data.sec.gov/submissions/CIK0001181412.json)).
