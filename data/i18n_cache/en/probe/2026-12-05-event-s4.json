@@ -4,11 +4,11 @@
  "lang": "en",
  "src_hash": "5a8249fb3f0f",
  "model": "claude-sonnet-5-5",
- "at": "2026-12-05 08:42",
+ "at": "2026-12-13 08:45",
  "attempts": 2,
- "status": "failed",
- "fields": {},
- "reasons": [
-  "[4§md] 한글이 남았다 — 전부 옮길 것"
- ]
+ "status": "ok",
+ "fields": {
+  "title": "3. Where it reaches the judgment layer",
+  "md": "\n| Subject | Relationship | Handling | Source |\n|---|---|---|---|\n| T5 | Executed 8-K and confirmed interest rate | **Confirmed** · remaining items are the 10-K lease note and tranche commencement | `state.triggers_next_12m[T5]` |\n| D-2027-1 | Additional financing (definition ②: off-balance-sheet vehicle financing amount) | Progress 440 → **436** (eok dollars, hundred-million units) · headroom 64 · 0 equity raises · remains untested | `state.milestones[D-2027-1]` · formula 500 − 436 |\n| Proposal ② | Lease rate confirmed above 8% | **Condition met** · not included in the numbers because it is an unadopted proposal · the next monthly run will deliberate | `state.rule_proposals_not_applied` |\n| Proposal ③ | Whether it is recognized as consolidated debt rather than off-balance-sheet | No input — the 8-K has no accounting treatment · first 10-Q after commencement | Same as above |\n| R3 | 2027 equity raise | No equity, convertible or warrant element → not triggered | `state.probability_adjustment_rules[R3]` |\n| R1~R6 remainder | Outside conditions | Not triggered | Same as above |\n| 29 milestones | Only the D-2027-1 progress number changed | In progress 24 · Untested 4 · Missed 1, unchanged | `state.milestones` |\n\n- **Why Proposal ② is not put into the numbers**: The protocol states that probability adjustments are made only by rules written in `probability_adjustment_rules`. Proposal ② was registered on 10/23 and has not yet been adopted. Moving the numbers as soon as the condition is met would be an adjustment outside the rules (source: `prompts/monthly_run.md` item 2).\n- **Issues for deliberating Proposal ②**: First, the condition wording was originally 'bond issuance confirmed'. On 10/27 the reading was changed to 'master financial lease fixed rate'; this was changed before the event, so it was not fitted after the fact. Second, the 8-K says 'weighted average', not 'fixed'. Third, we need to examine whether the rationale sentence's 'gap between discount rate and cost of debt' holds as a comparison of the equity discount rate against the lease rate (source: note history of `state.rule_proposals_not_applied`).\n- **Context of Item 2.03**: The company disclosed this event as a 'direct financial obligation'. This suggests the company regards it as its own debt, but it is not an accounting determination (source: 8-K 12/4).\n\n---\n"
+ }
 }

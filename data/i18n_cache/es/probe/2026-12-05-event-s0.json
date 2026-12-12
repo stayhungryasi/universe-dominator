@@ -4,11 +4,10 @@
  "lang": "es",
  "src_hash": "9e1150f4e908",
  "model": "claude-sonnet-5-5",
- "at": "2026-12-05 08:42",
- "attempts": 2,
- "status": "failed",
- "fields": {},
- "reasons": [
-  "[3§md] 한글이 남았다 — 전부 옮길 것"
- ]
+ "at": "2026-12-13 08:45",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "md": "\n- **Fecha base de elaboración**: 2026-12-05 (KST). ID de ronda `2026-12-05-event` · modo **event** (incremental). La ronda publicada anterior es `2026-12-03-event` (ronda 31). Entretanto, la ronda del 12/04 quedó bloqueada en la compuerta y no se publicó (fuente: información de ronda inyectada por el flujo de trabajo)\n- **Motivo**: la capa de medición detectó una divulgación ocasional. Es el 8-K Item 2.03 (generación de obligación financiera directa) y es el punto de confirmación de T5. El resto de elementos de la tabla due son eventos ya procesados por las rondas del 12/01~12/03 y la no publicada del 12/04 que volvieron a activarse (fuente: motivo inyectado por el flujo de trabajo · `state.triggers_next_12m`)\n- **Precio de referencia**: $132,01 — cierre del viernes 2026-12-04, −4,85% (fuente: [historial diario de stockanalysis](https://stockanalysis.com/stocks/spcx/history/), consultado el 2026-12-05 KST — coincide con la indicación 'At close: Dec 4, 2026, 4:00 PM EST')\n- **Alcance**: se confirman las condiciones del cierre con el texto original del 8-K y solo se corrige lo que toca la capa de juicio. Las cifras de escenarios y la tasa de descuento no se recalculan; se usan tal cual los valores de la ronda mensual `2026-12` (fuente: `prompts/monthly_run.md`)\n\n> **Conclusión primero**: el arrendamiento financiero de GPU, que en octubre solo era un compromiso, **se cerró el 12/1**. El precio de compra de los equipos es de hasta unos $51.300 millones y la empresa paga por adelantado el 15%. El 85% restante (unos $43.600 millones) se amortiza en 19 cuotas trimestrales iguales (1/19 cada trimestre) y el interés promedio ponderado es de aproximadamente **8,28%**. T5 pasa a **confirmado**. Llegó cerca de 1 mes antes de lo previsto (2027-01-07). El avance de D-2027-1 se corrige de $44.000 millones a **$43.600 millones** (la fuente primaria sustituye al anuncio de Apollo). La propuesta ② (confirmación de tasa de arrendamiento superior al 8%) tiene la **condición cumplida**. Sin embargo, al ser una propuesta no adoptada, no se incluye en las cifras de esta ronda, y la próxima ronda mensual deliberará si se adopta. **Probabilidades 30/50/20 · valor ponderado por probabilidad $36 · banda $36~$121 · centro $68 permanecen sin cambios**. Tampoco cambió el juicio de los 29 hitos. El centro está un 48% por debajo del precio de referencia (68 ÷ 132,01 − 1 = **−48%**) (fuente: secciones 1~6 siguientes · `state.probability_adjustment_rules`).\n\n---\n"
+ }
 }
