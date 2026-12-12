@@ -107,14 +107,19 @@
    "sentinel:feed-zero:latent:잠재지배자 선정:2026-12-09",
    "sentinel:probe-fail-recover:2026-12-09",
    "sentinel:probe-fail:2026-12-09"
+  ],
+  "2026-12-12": [
+   "sentinel:probe-fail:2026-12-12"
   ]
  },
  "last_verdict": {
-  "at": "2026-12-12 12:40",
-  "ok": true,
-  "alerts": []
+  "at": "2026-12-12 18:42",
+  "ok": false,
+  "alerts": [
+   "SpaceX 월간 엔진: 마지막 실행 실패(2026-12-12) — https://github.com/stayhungryasi/universe-dominator/actions/runs/48926472989"
+  ]
  },
- "last_run": "2026-12-12 12:40",
+ "last_run": "2026-12-12 18:42",
  "materials": {
   "streak": 0,
   "alerted": false
@@ -907,7 +912,7 @@
   },
   "latent:잠재지배자 선정": {
    "err_streak": 0,
-   "zero_streak": 12,
+   "zero_streak": 13,
    "err_alerted": false,
    "zero_alerted": true,
    "zero_alerted_first": "2026-12-09",
@@ -1445,12 +1450,14 @@
  },
  "probe": {
   "stale": false,
-  "fail_alerted": false
+  "fail_alerted": true,
+  "fail_alerted_first": "2026-12-12",
+  "fail_alerted_last": "2026-12-12"
  },
  "i18n": {
   "streak": 0,
   "alerted": false,
-  "last_ts": "2026-12-12 12:40"
+  "last_ts": "2026-12-12 18:42"
  },
  "auto_axes": {
   "zero_g_forward": false,

@@ -2,15 +2,16 @@
  "kind": "research",
  "id": "2cd32c6c681f",
  "lang": "es",
- "src_hash": "f1ab87cf5c68",
+ "src_hash": "2411b9941514",
  "model": "claude-haiku-4-5",
- "at": "2026-12-11 18:41",
- "attempts": 1,
- "status": "ok",
- "fields": {
-  "summary_ko.0": "Broadcom (AVGO) recibió una rebaja de precio objetivo de KeyBanc de $575 a $490 (-15%) a pesar de ganancias sólidas, manteniendo un margen alcista del 50% desde el actual $326.",
-  "summary_ko.1": "Los ingresos del cuarto trimestre fiscal alcanzaron $35.400 millones, un aumento del 97%, mientras que los ingresos de chips de IA llegaron a $22.300 millones, un aumento del 245%, elevando la previsión de ingresos de IA de 2027 a $12.500 millones.",
-  "summary_ko.2": "Se espera que $26.000 millones de los ingresos de chips de IA de 2027 provengan del trimestre actual, con estimaciones de que solo el 60% de los aproximadamente 40 centros de datos planeados por clientes para 2028 serán completados.",
-  "title": "Las acciones de Broadcom acaban de recibir un corte de precio objetivo del 15% después de ganancias, pero un analista aún ve un margen alcista del 50%. ¿Es una compra?"
- }
+ "at": "2026-12-12 18:42",
+ "attempts": 2,
+ "status": "failed",
+ "fields": {},
+ "reasons": [
+  "[0§summary_ko.0] 숫자: 원문에 없는 숫자 35400 million",
+  "[0§summary_ko.0] 숫자: 원문의 숫자가 빠짐 35.4억",
+  "[0§summary_ko.1] 숫자: 원문에 없는 숫자 22300 million, 1500 million",
+  "[0§summary_ko.1] 숫자: 원문의 숫자가 빠짐 22.3억, 1.5억"
+ ]
 }
