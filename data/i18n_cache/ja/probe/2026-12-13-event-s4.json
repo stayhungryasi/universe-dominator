@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-13-event-s4",
+ "lang": "ja",
+ "src_hash": "466fc0fa6261",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-13 12:38",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "3. 価格によって変わる値",
+  "md": "\n| 指標 | 直前(12/11 r2) | 今回 | 出典 |\n|---|---|---|---|\n| 基準価格 | $139.22(12/10) | **$144.76**(12/11, +3.98%) | [stockanalysis](https://stockanalysis.com/stocks/spcx/history/) |\n| 時価総額 | $1,891十億 | **$1,966十億** | 144.76 × 135.81億株([10-Q表紙](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm)) |\n| 中心値比 | −51% | **−53%** | 68 ÷ 144.76 − 1 = −0.530 (`state.valuation`) |\n| AI内在価値 | $1,349十億 | **$1,424十億** | 1,966 − 350 − 141 − 51 (`state.valuation.implied_ai_segment_value_basis`) |\n| AI倍率(年換算売上・契約ARR・調整後EBITDA) | 45/52/68 | **47/55/72** | 1,424 ÷ 30.24 · 26 · 19.81 (`state.valuation.implied_ai_multiple_basis`) |\n\n- 12/11はAVO発表日であり、Skyhorseの提訴日であり、CFOのForm 4提出日である。市場全体と照合していないため、価格・出来高の動きをどちらにも帰属させない (出典: `state.market.event_run_note`)。\n- 12/10の出来高は94,417,565株に事後修正された(直前の記録は93,230,855)。終値$139.22は同じである (出典: stockanalysis 2026-12-13 KST)。\n- 米10年債利回りは4.93%(2026-12-10)である。月次入力の4.94%より1bp低い。割引率は次回の月次回で再算定する (出典: data/latest.json meta.macro.ust10)。\n\n---\n"
+ }
+}

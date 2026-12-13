@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-13-event-s6",
+ "lang": "en",
+ "src_hash": "3f61e5da6cc3",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-13 12:38",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "5. Carrying over unpublished runs",
+  "md": "\n| Run | Handling in this run | Source |\n|---|---|---|\n| 12/12 | The Skyhorse lawsuit fact in the copy was reopened via Wisevoter, Reuters headline, 10-Q R25 and Publishers Weekly, and adopted. The 12/11 closing price and volume were also confirmed by re-query. The copy's \"3 separate lawsuits on 11/4\" is not adopted because no primary source was found | `state.run.unpublished_runs` |\n| 12/08 r2 | The copy's \"the copyright case in 10-Q Note 16 is a single music publisher claim (closed)\" was reopened against the R25 original and adopted | `state.run.unpublished_runs` |\n| 11/23 · 11/27 · 12/04 | No additional adoption. The copy has no facts about the defense prototype or the publisher lawsuit. This verify_list also carries all 8 reported-financials cells of kpi_history | `state.run.unpublished_runs` |\n\n- Mission Control data budget: the reason for the 12/12 gate failure could not be confirmed because the branch could not be opened. In case the cause of the earlier unpublished runs (Mission Control data budget) has recurred, change history runs 12–26 were moved to `reports/changelog_archive.md` (content unchanged) (source: `state.run.notes` ⑦).\n\n---\n"
+ }
+}

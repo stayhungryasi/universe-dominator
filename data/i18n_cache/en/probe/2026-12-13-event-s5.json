@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-13-event-s5",
+ "lang": "en",
+ "src_hash": "14f6df5ad120",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-13 12:38",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "4. Review of trigger forecasting methods",
+  "md": "\n| Target | Expected | Actual | What was fixed | Source |\n|---|---|---|---|---|\n| T21 | Was not in the forecast table | Bloomberg reported participation in February, but the judgment layer did not record that competition | If SpaceX or SpaceXSI participation is reported in a DoD prize competition or prototype competition, list the result announcement as a checkpoint candidate | `state.triggers_next_12m[T21].prev` |\n| T19 | Forecast method of the 12/09 run: \"if there is a copyright lawsuit against a peer, make it a checkpoint candidate for the SpaceX AI segment\" | A second lawsuit of the same kind arrived four days later. However, the judgment layer missed the March Chicken Soup lawsuit | Add lawsuits of the same kind to the bundle. Record joint-defendant lawsuits too if xAI or SpaceXSI is on the defendant list | `state.triggers_next_12m[T19].prev_2026_12_13` |\n\n---\n"
+ }
+}

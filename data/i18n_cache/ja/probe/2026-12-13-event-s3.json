@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-13-event-s3",
+ "lang": "ja",
+ "src_hash": "f275aa32b03a",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-13 12:38",
+ "attempts": 2,
+ "status": "ok",
+ "fields": {
+  "title": "2. 判断層に届く箇所",
+  "md": "\n| 対象 | 処理 | 出典 |\n|---|---|---|\n| T21(新設) | **「待機」**。名称は「国防総省 無人機体艦隊指揮ソフトウェア(AVO)試作」である。確認項目は ① 契約公告・USAspending の金額 ② 量産転換 ③ 10-K の記述である。予想日は2027-02初(4Q26 10-K と推定)である | `state.triggers_next_12m[T21]` |\n| E-2027-4 | 進捗入力ではない。2027年の連邦契約のマイルストーンであり、今回の試作契約は2026年の出来事で、金額もない。背景を一行だけ記した | `state.milestones[E-2027-4].progress_reason` |\n| A-2032-1 · 軸 C | 入力ではない。政府売上は10-Q・10-Kの数字でのみ測る。GW当たり年間売上の定義に国防ソフトウェアの試作は含まれない | `state.definitions` |\n| T19 | **「待機」維持 · 範囲拡大**。名称を「Grok 学習著作権訴訟(NYT 12/7 · Skyhorse 12/11、いずれも N.D. Cal.)」に変更した(旧名称は `log_name`)。確認項目 ①~④ は両事件に共通して適用する | `state.triggers_next_12m[T19].note_2026_12_13` |\n| 確率ルール | 発動なし。R1~R6 と提案 ①~⑤ のうち、国防の試作や著作権訴訟を条件としたものはない | `state.probability_adjustment_rules` |\n| シナリオ · 価値 | そのままである。両事件とも金額がなく、シナリオに入れる数字がない | `state.valuation.event_run_note` |\n| マイルストーン | 29件、判定の変化なし | `state.milestones` |\n| T2 | 判定者の記録。12/11の出来高220,583,068株は、解除前20日平均90,196,860株の約2.45倍である(算式 220.58 ÷ 90.20)。10/22の解除日の1.97億株より多い。同日に事件が重なっており、原因は帰属させない。判定は1/9 | [stockanalysis](https://stockanalysis.com/stocks/spcx/history/) · `state.triggers_next_12m[T2].note_2026_12_13` |\n\n---\n"
+ }
+}

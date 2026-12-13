@@ -2,14 +2,16 @@
  "kind": "research",
  "id": "9f7cd9991368",
  "lang": "es",
- "src_hash": "777b0849906a",
+ "src_hash": "523a3156662e",
  "model": "claude-haiku-4-5",
- "at": "2026-12-13 08:45",
- "attempts": 1,
- "status": "ok",
- "fields": {
-  "summary_ko.0": "JPMorgan Chase & Co. (NYSE:JPM) mantuvo los ingresos netos por intereses de aproximadamente $107.000 millones para 2027 y elevó la perspectiva de gastos a $116.000-$117.000 millones, siendo el aumento de inversiones en banca de consumo y ciberseguridad el factor principal.",
-  "summary_ko.1": "Se prevé un crecimiento de las comisiones de banca de inversión en Q4 en el rango de teens bajo, y un crecimiento de ingresos de mercado en el rango de single digits alto, respaldado por un fuerte desempeño del mercado de valores.",
-  "title": "JPMorgan Chase & Co. Raises 2027 Expense Outlook to $117 Billion as Investment Plans Grow"
- }
+ "at": "2026-12-13 12:38",
+ "attempts": 2,
+ "status": "failed",
+ "fields": {},
+ "reasons": [
+  "[11§summary_ko.0] 숫자: 원문에 없는 숫자 117 billion",
+  "[11§summary_ko.0] 숫자: 원문의 숫자가 빠짐 117억",
+  "[11§summary_ko.1] 숫자: 원문에 없는 숫자 107 billion",
+  "[11§summary_ko.1] 숫자: 원문의 숫자가 빠짐 107억"
+ ]
 }

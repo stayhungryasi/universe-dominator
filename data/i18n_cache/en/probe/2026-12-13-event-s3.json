@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-13-event-s3",
+ "lang": "en",
+ "src_hash": "f275aa32b03a",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-13 12:38",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "2. Where this touches the judgment layer",
+  "md": "\n| Target | Handling | Source |\n|---|---|---|\n| T21 (new) | **\"Pending\"**. The name is \"DoD unmanned fleet command software (AVO) prototype\". The items to check are ① contract announcement and USAspending amount ② transition to production ③ 10-K narrative. The expected date is early 2027-02 (4Q26 10-K estimate) | `state.triggers_next_12m[T21]` |\n| E-2027-4 | Not a progress input. It is a 2027 federal contract milestone, and this prototype contract is a 2026 event with no amount. Only a one-line background note was added | `state.milestones[E-2027-4].progress_reason` |\n| A-2032-1 · Axis C | Not an input. Government revenue is measured only from 10-Q and 10-K figures. The annual revenue per GW definition does not include defense software prototypes | `state.definitions` |\n| T19 | **Kept \"pending\" · scope expanded**. The name was changed to \"Grok training copyright lawsuits (NYT 12/7 · Skyhorse 12/11, both N.D. Cal.)\" (the old name is `log_name`). Check items ①–④ apply to both cases alike | `state.triggers_next_12m[T19].note_2026_12_13` |\n| Probability rules | Not triggered. None of R1–R6 and proposals ①–⑤ is conditioned on a defense prototype or a copyright lawsuit | `state.probability_adjustment_rules` |\n| Scenarios · value | Unchanged. Neither case has an amount, so there is no number to put into the scenarios | `state.valuation.event_run_note` |\n| Milestones | No change in the 29 judgments | `state.milestones` |\n| T2 | Judgment recorded separately. The 12/11 volume of 220,583,068 shares is about 2.45 times the 20-day average of 90,196,860 shares before the release (formula 220.58 ÷ 90.20). It is higher than the 197 million shares on the 10/22 release date. Events overlapped on the same day, so no cause is attributed. The judgment is 1/9 | [stockanalysis](https://stockanalysis.com/stocks/spcx/history/) · `state.triggers_next_12m[T2].note_2026_12_13` |\n\n---\n"
+ }
+}

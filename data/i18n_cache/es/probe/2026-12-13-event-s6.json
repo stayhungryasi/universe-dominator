@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-13-event-s6",
+ "lang": "es",
+ "src_hash": "3f61e5da6cc3",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-13 12:38",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "5. Retomar las ediciones no publicadas",
+  "md": "\n| Edición | Tratamiento en esta edición | Fuente |\n|---|---|---|\n| 12/12 | El hecho de la demanda de Skyhorse en la copia se volvió a abrir con Wisevoter, el titular de Reuters, el 10-Q R25 y Publishers Weekly, y se adoptó. El cierre y el volumen del 11/12 también se confirmaron con una nueva consulta. Las '3 demandas separadas del 4/11' de la copia no se adoptan por no haberse hallado una fuente primaria | `state.run.unpublished_runs` |\n| 12/08 r2 | Lo indicado en la copia, 'el caso de derechos de autor de la nota 16 del 10-Q es una sola reclamación de una editorial musical (cerrada)', se volvió a abrir con el texto de R25 y se adoptó | `state.run.unpublished_runs` |\n| 23/11 · 27/11 · 04/12 | Sin nuevas adopciones. La copia no contiene el prototipo de defensa ni la demanda de editoriales. Este verify_list también incluye las 8 casillas de finanzas publicadas de kpi_history | `state.run.unpublished_runs` |\n\n- Presupuesto de datos de la sala de control: no se pudo confirmar el motivo del fallo de la puerta del 12/12 porque no se pudo abrir la rama. Ante la posibilidad de que se repita la causa de las ediciones no publicadas anteriores (presupuesto de datos de la sala de control), se movió el historial de cambios de las ediciones 12 a 26 a `reports/changelog_archive.md` (contenido sin cambios) (fuente: `state.run.notes` ⑦).\n\n---\n"
+ }
+}
