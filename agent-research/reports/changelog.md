@@ -2,6 +2,14 @@
 
 1~26회차(2026-09 ~ 2026-11-24-event) 기록은 `reports/changelog_archive.md` 에 있다(1~11회차는 2026-12-09-event, 12~26회차는 2026-12-13-event 가 옮김, 내용 불변).
 
+## 2026-12-14-event (46회차, 사건·증분 · 애리조나 Cochise County 데이터센터 승인과 법무장관 거부 촉구 · CI 실행)
+
+**사건**: Cochise County 계획·구역위원회가 12/9 SpaceX 데이터센터 캠퍼스(Colossus 3)의 신청을 7-2 로 승인했다. 신청인 Tombstone Resources LLC 는 SpaceX 완전 자회사다. 신청 서류상 전력은 6GW, 사업비는 $500억이다. 신청 면적은 약 747에이커에서 1,300에이커 넘게 늘었다. 주 법무장관 Mayes 는 12/13 SpaceX 가 관여를 늦게 밝혔다며 거부를 촉구했다. 위법은 주장하지 않았고 소송도 내지 않았다. 감독위원회는 12/1 그의 연기 요청을 만장일치로 거부했다. 전력 계약은 협상 중이고 체결 보도는 없다. EDGAR 에 관련 공시는 없다 (출처: [KJZZ 12/13](https://www.kjzz.org/politics/2026-12-13/mayes-says-elon-musks-secretive-involvement-is-cause-to-reject-massive-cochise-county-data-center) · [AZFamily 12/10](https://www.azfamily.com/2026/12/10/cochise-county-commission-votes-7-2-advance-50b-spacex-data-center-project/) · [KTAR 12/3](https://ktar.com/arizona-technology-news/kris-mayes-spacex-cochise-county-nuisance-law) · [EDGAR submissions](https://data.sec.gov/submissions/CIK0001181412.json)).
+
+**판단층**: T22(Cochise County 데이터센터 캠퍼스 — 감독위원회 이의 · 전력 계약 · 주 조치 · 공시 · 컴퓨트 GW) 신설, 대기. 6GW 는 전력 수요라 C-2027-1 입력이 아니다. 11/14 회차가 '월간에서 다룬다'고 미룬 사건을 12월 월간이 놓쳤다. 그래서 미룬 사건은 그 자리에서 트리거로 걸도록 예상 방법을 고쳤다. Skyhorse 헤드라인은 T19 재울림이고 새 원천은 없다. 확률 30/50/20 · $36 · 밴드 $36~$121 · 중심 $68 · 이정표 29개 **변화 없음**. 기준가 $144.76(12/11 종가) 그대로다 — 그 뒤 정규장이 없었다.
+
+**미게시 회차**: 5회차 모두 추가 채택이 없다. 사본에 애리조나 데이터센터 사실이 없다.
+
 ## 2026-12-13-event (45회차, 사건·증분 · 국방부 AVO 시제 경쟁 공동 우승 · Skyhorse 의 Grok 학습 저작권 소송 · CI 실행)
 
 **사건**: 국방부가 12/11 '자율 무인체 지휘(AVO)' 상금 경쟁의 우승사로 Anduril·Palantir·SpaceX 를 발표했다. 응모는 200건 초과, 평가자는 30명 초과였고, 우승사는 시제 개발을 이어 갈 계약을 받는다. 금액은 공개되지 않았다(1월 공고 상금 총액 최대 $1억). 헤드라인의 'SpaceX 선정'은 3사 공동 우승이다. 같은 날 Skyhorse Publishing 이 캘리포니아 북부 연방지법에 SpaceXSI 를 Grok 학습 저작권 침해로 제소했다(금액 미특정). EDGAR 는 12/7 8-K 8.01 뒤 12/11 CFO Form 4(증여)뿐이다 (출처: [국방부 Release 4674249 — DroneXL 전재](https://dronexl.co/2026/12/12/pentagon-avo-challenge-winners-anduril-palantir-spacex/) · [DIU 공고 1/13](https://www.diu.mil/latest/diu-and-dawg-launch-autonomous-vehicle-orchestrator-prize-challenge) · [Wisevoter 12/11](https://wisevoter.com/world/us/2026/12/11/skyhorse-publishing-sues-spacex-grok-training) · [EDGAR submissions](https://data.sec.gov/submissions/CIK0001181412.json)).
