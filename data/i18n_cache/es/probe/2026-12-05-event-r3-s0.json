@@ -4,11 +4,10 @@
  "lang": "es",
  "src_hash": "96ffc920cb3a",
  "model": "claude-sonnet-5-5",
- "at": "2026-12-06 08:44",
+ "at": "2026-12-14 08:42",
  "attempts": 2,
- "status": "failed",
- "fields": {},
- "reasons": [
-  "[0§md] 숫자: 원문에 없는 숫자 4 m"
- ]
+ "status": "ok",
+ "fields": {
+  "md": "\n- **Fecha de referencia**: 2026-12-05 (KST). Id de la edición `2026-12-05-event-r3` · modo **event** (incremental). La edición anterior es `2026-12-05-event-r2` del mismo día (edición n.º 33, acuerdo de suministro de modelos de OpenAI) (fuente: información de edición inyectada por el flujo de trabajo)\n- **Motivo**: el vigilante de noticias detectó 1 titular: «SpaceX firma con una afiliada de Apollo un contrato de arrendamiento de equipos por 51.300 millones de dólares» (crypto briefing, marketscreener.com, streetinsider). La noticia no es base de juicio, sino un objeto de verificación. El resto de la tabla due son eventos ya procesados por las ediciones del 12/02 al 12/05-r2 que volvieron a sonar (fuente: motivo inyectado por el flujo de trabajo · `state.triggers_next_12m`)\n- **Precio de referencia**: $132,01 — cierre del 2026-12-04 (viernes). El 12/5 (KST) es sábado y no hay nueva sesión (fuente: [historial diario de stockanalysis](https://stockanalysis.com/stocks/spcx/history/), consultado el 2026-12-05 KST)\n- **Alcance**: solo se comprueba en la fuente primaria si el titular contiene algún hecho nuevo. Las cifras de los escenarios y las tasas de descuento se toman tal cual del cálculo de la edición mensual `2026-12` (fuente: `prompts/monthly_run.md`)\n\n> **Conclusión primero**: este titular **no es un hecho nuevo**. Es una cobertura secundaria del 8-K (Item 2.03, presentado tras el cierre del 12/4) que ya procesó la edición n.º 32 (`2026-12-05-event`). Se reabrió el 8-K y se contrastaron las cifras. Precio de compra de hasta unos $51.300 millones, unos 5 años, promedio ponderado de aproximadamente 8,28 %, alquiler atribuido al coste financiero de unos $43.600 millones y pago anticipado del 15 % (unos $7.700 millones si se ejerce en su totalidad): todo coincide con el registro. En EDGAR no hay nuevas divulgaciones posteriores. No hay entradas para la capa de juicio. Las probabilidades 30/50/20 · el valor ponderado por probabilidad $36 · la banda $36~$121 · el centro $68 se mantienen **sin cambios**, y tampoco cambian los veredictos de los 29 hitos ni el avance de D-2027-1 ($43.600 millones). El vigilante vinculó este titular a T1 (resultados del 4T26), pero el disparador correcto es T5 (arrendamiento maestro de GPU) (fuente: secciones 0~4 siguientes).\n\n---\n"
+ }
 }

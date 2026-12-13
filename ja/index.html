@@ -3,7 +3,7 @@
 <head>
 <script id="uvx-i18n-v1">
 (function(){
-var L = "ja", M = {"common.presence": "いま{n}人が宇宙を観測中", "idx.sig.empty": "本日受信したシグナルはありません — 観測所で全記録を見られます", "idx.sig.pin": "必読", "idx.vs_date": "{d}比", "idx.vs_prev": "前日比", "idx.vs_top1": "1位比 {p}%", "lens.asof": "為替 {d}時点 · {s}", "lens.asof_usd": "基準通貨(USD) — 元データのまま", "lens.grank": "世界{n}位", "lens.no_region": "この通貨の地域はまだ観測対象外です", "lens.out20": "世界TOP 20圏外", "lens.star": "あなたの惑星でいちばん明るい星 — {name} · {region}1位 · {grank} · {mc}", "obs.wait_data": "データ収集待ちです。", "region.china": "中国", "region.earth": "地球", "region.europe": "欧州", "region.hk": "香港", "region.japan": "日本", "region.korea": "韓国", "region.taiwan": "台湾", "region.us": "米国", "solar.fail": "3Dの読み込みに失敗しました — 再読み込みしてください", "solar.hint_mouse": "🖱 ドラッグで回転 · ホイールで拡大/縮小", "solar.hint_mouse_click": "🖱 ドラッグで回転 · ホイールで拡大/縮小 · 惑星クリックで情報", "solar.hint_touch": "☝️ 1本指で回転 · 2本指で拡大/縮小 · 惑星をタップで情報", "solar.legend3d": "惑星の大きさ = 時価総額 · 太陽 = 現在の王座 · 順位が高いほど内側の軌道 — 惑星の表面は実際の太陽系の順(水星→海王星→準惑星)", "solar.loading": "☀️ 太陽系を整列中…", "solar.redrawn": "毎朝描き直されます({date}観測) · テクスチャ: Solar System Scope(CC BY 4.0)·NASA"}, R = {"EUR": 0.92421, "JPY": 161.2, "KRW": 1325.5, "MXN": 19.9094, "USD": 1}, P = "翻訳準備中 — 韓国語の原文", U = {};
+var L = "ja", M = {"common.presence": "いま{n}人が宇宙を観測中", "idx.sig.empty": "本日受信したシグナルはありません — 観測所で全記録を見られます", "idx.sig.pin": "必読", "idx.vs_date": "{d}比", "idx.vs_prev": "前日比", "idx.vs_top1": "1位比 {p}%", "lens.asof": "為替 {d}時点 · {s}", "lens.asof_usd": "基準通貨(USD) — 元データのまま", "lens.grank": "世界{n}位", "lens.no_region": "この通貨の地域はまだ観測対象外です", "lens.out20": "世界TOP 20圏外", "lens.star": "あなたの惑星でいちばん明るい星 — {name} · {region}1位 · {grank} · {mc}", "obs.wait_data": "データ収集待ちです。", "region.china": "中国", "region.earth": "地球", "region.europe": "欧州", "region.hk": "香港", "region.japan": "日本", "region.korea": "韓国", "region.taiwan": "台湾", "region.us": "米国", "solar.fail": "3Dの読み込みに失敗しました — 再読み込みしてください", "solar.hint_mouse": "🖱 ドラッグで回転 · ホイールで拡大/縮小", "solar.hint_mouse_click": "🖱 ドラッグで回転 · ホイールで拡大/縮小 · 惑星クリックで情報", "solar.hint_touch": "☝️ 1本指で回転 · 2本指で拡大/縮小 · 惑星をタップで情報", "solar.legend3d": "惑星の大きさ = 時価総額 · 太陽 = 現在の王座 · 順位が高いほど内側の軌道 — 惑星の表面は実際の太陽系の順(水星→海王星→準惑星)", "solar.loading": "☀️ 太陽系を整列中…", "solar.redrawn": "毎朝描き直されます({date}観測) · テクスチャ: Solar System Scope(CC BY 4.0)·NASA"}, R = {"EUR": 0.92421, "JPY": 161.32, "KRW": 1325.55, "MXN": 19.9094, "USD": 1}, P = "翻訳準備中 — 韓国語の原文", U = {};
 function pick(v, n){ if (v && typeof v === 'object') return (n === 1 && v.one != null) ? v.one : (v.other != null ? v.other : ''); return v; }
 function T(k, p){ var s = M.hasOwnProperty(k) ? M[k] : null; if (s == null) return '';
   s = pick(s, p ? p.n : undefined);
@@ -1359,13 +1359,13 @@ html[lang="ja"] body{font-family:'Pretendard Variable','Pretendard','Noto Sans J
       <span class="uvx-kr uvx-sub">宇宙の覇者</span>
     </a>
     <div class="header-right">
-      <span class="update-badge">2026.12.13</span>
+      <span class="update-badge">2026.12.14</span>
       <span class="ud-macro" data-band="ud-macro-v1"><a href="https://finance.naver.com/marketindex/exchangeDetail.naver?marketindexCd=FX_USDKRW" 
          target="_blank" rel="noopener" class="rate-badge" data-mk="usd_krw" 
-         title="USD/KRW為替レート · 測定 18:17 · 出典 frankfurter · NAVERでリアルタイム為替を見る">
+         title="USD/KRW為替レート · 測定 08:16 · 出典 exchangerate-api · NAVERでリアルタイム為替を見る">
         KRW <span id="usdKrwDisplay">—</span>
         <span class="rate-badge-arrow" aria-hidden="true">↗</span>
-      </a><a href="https://fred.stlouisfed.org/series/DCOILWTICO" target="_blank" rel="noopener" class="rate-badge ud-mb" data-mk="wti" title="WTI原油スポット · 前日終値 · 測定 18:17 · 出典 FRED API">WTI <span class="ud-mv">$84</span><span class="rate-badge-arrow" aria-hidden="true">↗</span></a><a href="https://fred.stlouisfed.org/series/DGS10" target="_blank" rel="noopener" class="rate-badge ud-mb" data-mk="ust10" title="米国10年国債利回り · 測定 18:17 · 出典 FRED API">10Y <span class="ud-mv">4.93%</span><span class="rate-badge-arrow" aria-hidden="true">↗</span></a><a href="https://fred.stlouisfed.org/series/DGS30" target="_blank" rel="noopener" class="rate-badge ud-mb" data-mk="ust30" title="米国30年国債利回り · 測定 18:17 · 出典 FRED API">30Y <span class="ud-mv">5.30%</span><span class="rate-badge-arrow" aria-hidden="true">↗</span></a><a href="https://finance.naver.com/marketindex/worldExchangeDetail.naver?marketindexCd=FX_USDJPY" target="_blank" rel="noopener" class="rate-badge ud-mb" data-mk="usd_jpy" title="USD/JPY為替レート · 測定 18:17 · 出典 frankfurter">JPY <span class="ud-mv">161.2</span><span class="rate-badge-arrow" aria-hidden="true">↗</span></a></span>
+      </a><a href="https://fred.stlouisfed.org/series/DCOILWTICO" target="_blank" rel="noopener" class="rate-badge ud-mb" data-mk="wti" title="WTI原油スポット · 前日終値 · 測定 08:16 · 出典 FRED API">WTI <span class="ud-mv">$84</span><span class="rate-badge-arrow" aria-hidden="true">↗</span></a><a href="https://fred.stlouisfed.org/series/DGS10" target="_blank" rel="noopener" class="rate-badge ud-mb" data-mk="ust10" title="米国10年国債利回り · 測定 08:16 · 出典 FRED API">10Y <span class="ud-mv">4.93%</span><span class="rate-badge-arrow" aria-hidden="true">↗</span></a><a href="https://fred.stlouisfed.org/series/DGS30" target="_blank" rel="noopener" class="rate-badge ud-mb" data-mk="ust30" title="米国30年国債利回り · 測定 08:16 · 出典 FRED API">30Y <span class="ud-mv">5.30%</span><span class="rate-badge-arrow" aria-hidden="true">↗</span></a><a href="https://finance.naver.com/marketindex/worldExchangeDetail.naver?marketindexCd=FX_USDJPY" target="_blank" rel="noopener" class="rate-badge ud-mb" data-mk="usd_jpy" title="USD/JPY為替レート · 測定 08:16 · 出典 exchangerate-api">JPY <span class="ud-mv">161.3</span><span class="rate-badge-arrow" aria-hidden="true">↗</span></a></span>
       <details class="uvx-lang"><summary aria-label="言語">JA</summary><div class="uvx-lang-menu"><a href="../index.html" hreflang="ko" lang="ko">한국어<small>KO</small></a><a href="../en/index.html" hreflang="en" lang="en">English<small>EN</small></a><a href="../es/index.html" hreflang="es" lang="es">Español<small>ES</small></a><a href="../ja/index.html" hreflang="ja" lang="ja" aria-current="true">日本語<small>JA</small></a></div></details><button class="theme-toggle" onclick="toggleTheme()" aria-label="テーマ切替">
         <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
@@ -1393,7 +1393,7 @@ html[lang="ja"] body{font-family:'Pretendard Variable','Pretendard','Noto Sans J
       <div class="ov-top">
         <div>
           <div class="ov-stage">STAGE 0 · <b>LIFTOFF</b> — 進入</div>
-          <div class="ov-date" style="margin-top:6px">DAY 2026.12.13 · 毎朝描き直されます</div>
+          <div class="ov-date" style="margin-top:6px">DAY 2026.12.14 · 毎朝描き直されます</div>
           <h1>宇宙の覇者</h1>
           <p class="ov-sub">世界の時価総額トップ企業、毎日更新</p>
         </div>
@@ -1505,7 +1505,7 @@ html[lang="ja"] body{font-family:'Pretendard Variable','Pretendard','Noto Sans J
     Source: <a href="https://companiesmarketcap.com" target="_blank" rel="noopener" class="footer-link">companiesmarketcap.com</a> · 毎日08:00 KST自動更新
   </p>
 <div class="uv-policy-links" style="margin-top:10px;font-size:12px;"><a href="about.html" style="color:inherit;margin:0 7px">サイト紹介</a>·<a href="policies.html#terms" style="color:inherit;margin:0 7px">利用規約</a>·<a href="policies.html#privacy" style="color:inherit;margin:0 7px">プライバシーポリシー</a>·<a href="policies.html#community" style="color:inherit;margin:0 7px">コミュニティ運営方針</a>·<a href="policies.html#disclaimer" style="color:inherit;margin:0 7px">投資に関する注意・免責</a>·<a href="policies.html#contact" style="color:inherit;margin:0 7px">お問い合わせ</a></div>
-<div class="uvx-verify">数字検証: 原文と同一 · データ基準 2026-12-13 18:16 KST</div>
+<div class="uvx-verify">数字検証: 原文と同一 · データ基準 2026-12-14 08:16 KST</div>
 </footer>
 
 <script>
@@ -1575,7 +1575,7 @@ const DATA = {
           "name": "Saudi Aramco",
           "ticker": "82222.SR",
           "flag": "🇸🇦",
-          "mc": 1732.0,
+          "mc": 1719.0,
           "desc": ""
         },
         {
@@ -1631,7 +1631,7 @@ const DATA = {
           "name": "Samsung",
           "ticker": "16005930.KS",
           "flag": "🇰🇷",
-          "mc": 864.03,
+          "mc": 864.5,
           "desc": ""
         },
         {
@@ -1818,14 +1818,14 @@ const DATA = {
           "name": "Samsung",
           "ticker": "1005930.KS",
           "flag": "🇰🇷",
-          "mc": 864.03,
+          "mc": 864.5,
           "desc": ""
         },
         {
           "name": "SK Hynix",
           "ticker": "2000660.KS",
           "flag": "🇰🇷",
-          "mc": 619.69,
+          "mc": 620.02,
           "desc": ""
         },
         {
@@ -1964,7 +1964,7 @@ const DATA = {
           "name": "Toyota",
           "ticker": "1TM",
           "flag": "🇯🇵",
-          "mc": 245.79,
+          "mc": 245.73,
           "desc": ""
         },
         {
@@ -2117,7 +2117,7 @@ const DATA = {
           "name": "Roche",
           "ticker": "1RO.SW",
           "flag": "🇨🇭",
-          "mc": 373.43,
+          "mc": 373.42,
           "desc": ""
         },
         {
@@ -2138,28 +2138,28 @@ const DATA = {
           "name": "HSBC",
           "ticker": "2HSBC",
           "flag": "🇺🇸",
-          "mc": 267.88,
+          "mc": 267.84,
           "desc": ""
         },
         {
           "name": "L'Oréal",
           "ticker": "2OR.PA",
           "flag": "🇫🇷",
-          "mc": 265.3,
+          "mc": 265.42,
           "desc": ""
         },
         {
           "name": "Nestlé",
           "ticker": "3NESN.SW",
           "flag": "🇨🇭",
-          "mc": 260.41,
+          "mc": 260.4,
           "desc": ""
         },
         {
           "name": "Shell",
           "ticker": "3SHEL",
           "flag": "🇺🇸",
-          "mc": 259.84,
+          "mc": 259.75,
           "desc": ""
         },
         {
@@ -2180,28 +2180,28 @@ const DATA = {
           "name": "Siemens",
           "ticker": "4SIE.DE",
           "flag": "🇩🇪",
-          "mc": 214.37,
+          "mc": 214.47,
           "desc": ""
         },
         {
           "name": "LVMH",
           "ticker": "5MC.PA",
           "flag": "🇫🇷",
-          "mc": 205.31,
+          "mc": 205.39,
           "desc": ""
         },
         {
           "name": "Inditex",
           "ticker": "6ITX.MC",
           "flag": "🇪🇸",
-          "mc": 197.0,
+          "mc": 197.09,
           "desc": ""
         },
         {
           "name": "Allianz SE",
           "ticker": "7ALV.DE",
           "flag": "🇩🇪",
-          "mc": 182.27,
+          "mc": 182.35,
           "desc": ""
         },
         {
@@ -2409,42 +2409,42 @@ const DATA = {
           "name": "CXMT",
           "ticker": "2688825.SS",
           "flag": "🇨🇳",
-          "mc": 421.58,
+          "mc": 422.09,
           "desc": ""
         },
         {
           "name": "Tencent",
           "ticker": "3TCEHY",
           "flag": "🇨🇳",
-          "mc": 404.76,
+          "mc": 404.4,
           "desc": ""
         },
         {
           "name": "Agricultural Bank of China",
           "ticker": "4601288.SS",
           "flag": "🇨🇳",
-          "mc": 391.35,
+          "mc": 391.82,
           "desc": ""
         },
         {
           "name": "ICBC",
           "ticker": "51398.HK",
           "flag": "🇨🇳",
-          "mc": 342.29,
+          "mc": 342.31,
           "desc": ""
         },
         {
           "name": "Bank of China",
           "ticker": "6601988.SS",
           "flag": "🇨🇳",
-          "mc": 339.56,
+          "mc": 339.96,
           "desc": ""
         },
         {
           "name": "Kweichow Moutai",
           "ticker": "7600519.SS",
           "flag": "🇨🇳",
-          "mc": 288.55,
+          "mc": 288.89,
           "desc": ""
         },
         {
@@ -2465,7 +2465,7 @@ const DATA = {
           "name": "China Mobile",
           "ticker": "100941.HK",
           "flag": "🇨🇳",
-          "mc": 213.65,
+          "mc": 213.66,
           "desc": ""
         },
         {
@@ -3190,9 +3190,9 @@ const DATA = {
     }
   ],
   "meta": {
-    "fetched_at": "2026-12-13T18:16:36.891254+09:00",
-    "fetched_date": "2026-12-13",
-    "usd_krw": 1325.5,
+    "fetched_at": "2026-12-14T08:16:17.409295+09:00",
+    "fetched_date": "2026-12-14",
+    "usd_krw": 1325.55,
     "errors": [],
     "warnings": [
       "global: 소스 [2, 3, 4, 5, 6, 7, 8, 9, 10, 11]위 행 파싱 탈락 의심",
@@ -3422,19 +3422,19 @@ const DATA = {
     ],
     "macro": {
       "usd_krw": {
-        "value": 1325.5,
-        "as_of": "2026-12-11",
-        "source": "frankfurter",
-        "measured_at": "2026-12-13T18:17+09:00",
+        "value": 1325.55,
+        "as_of": "2026-12-13",
+        "source": "exchangerate-api",
+        "measured_at": "2026-12-14T08:16+09:00",
         "outcome": "ok",
         "carried": false,
         "note": null
       },
       "usd_jpy": {
-        "value": 161.2,
-        "as_of": "2026-12-11",
-        "source": "frankfurter",
-        "measured_at": "2026-12-13T18:17+09:00",
+        "value": 161.32,
+        "as_of": "2026-12-13",
+        "source": "exchangerate-api",
+        "measured_at": "2026-12-14T08:16+09:00",
         "outcome": "ok",
         "carried": false,
         "note": null
@@ -3443,7 +3443,7 @@ const DATA = {
         "value": 4.93,
         "as_of": "2026-12-10",
         "source": "FRED API",
-        "measured_at": "2026-12-13T18:17+09:00",
+        "measured_at": "2026-12-14T08:16+09:00",
         "outcome": "ok",
         "carried": false,
         "note": null
@@ -3452,7 +3452,7 @@ const DATA = {
         "value": 5.3,
         "as_of": "2026-12-10",
         "source": "FRED API",
-        "measured_at": "2026-12-13T18:17+09:00",
+        "measured_at": "2026-12-14T08:16+09:00",
         "outcome": "ok",
         "carried": false,
         "note": null
@@ -3461,7 +3461,7 @@ const DATA = {
         "value": 84.21,
         "as_of": "2026-12-08",
         "source": "FRED API",
-        "measured_at": "2026-12-13T18:17+09:00",
+        "measured_at": "2026-12-14T08:16+09:00",
         "outcome": "ok",
         "carried": false,
         "note": null
@@ -3679,7 +3679,7 @@ const DATA = {
 };
 const PREV = {"earth": {"1AAPL": {"r": 1, "mc": 4921.0}, "2MSFT": {"r": 2, "mc": 3266.0}, "3GOOG": {"r": 3, "mc": 3255.0}, "4NVDA": {"r": 4, "mc": 3060.0}, "5AMZN": {"r": 5, "mc": 2729.0}, "6SPCX": {"r": 6, "mc": 1965.0}, "7META": {"r": 7, "mc": 1757.0}, "82222.SR": {"r": 8, "mc": 1732.0}, "9TSM": {"r": 9, "mc": 1716.0}, "10AVGO": {"r": 10, "mc": 1674.0}, "11ANT": {"r": 11, "mc": 1625.0}, "12TSLA": {"r": 12, "mc": 1380.0}, "13LLY": {"r": 13, "mc": 1224.0}, "14BRK-B": {"r": 14, "mc": 1191.0}, "15WMT": {"r": 15, "mc": 983.23}, "16005930.KS": {"r": 16, "mc": 864.03}, "17MU": {"r": 17, "mc": 858.86}, "18JPM": {"r": 18, "mc": 804.38}, "19V": {"r": 19, "mc": 800.53}, "20AMD": {"r": 20, "mc": 695.59}}, "us": {"1AAPL": {"r": 1, "mc": 4921.0}, "2MSFT": {"r": 2, "mc": 3266.0}, "3GOOG": {"r": 3, "mc": 3255.0}, "4NVDA": {"r": 4, "mc": 3060.0}, "5AMZN": {"r": 5, "mc": 2729.0}, "6SPCX": {"r": 6, "mc": 1965.0}, "7META": {"r": 7, "mc": 1757.0}, "8AVGO": {"r": 8, "mc": 1674.0}, "9ANT": {"r": 9, "mc": 1625.0}, "10TSLA": {"r": 10, "mc": 1380.0}, "11LLY": {"r": 11, "mc": 1224.0}, "12BRK-B": {"r": 12, "mc": 1191.0}, "13WMT": {"r": 13, "mc": 983.23}, "14MU": {"r": 14, "mc": 858.86}, "15JPM": {"r": 15, "mc": 804.38}, "16V": {"r": 16, "mc": 800.53}, "17AMD": {"r": 17, "mc": 695.59}, "18XOM": {"r": 18, "mc": 622.24}, "19JNJ": {"r": 19, "mc": 622.24}, "20MA": {"r": 20, "mc": 576.13}}, "korea": {"1005930.KS": {"r": 1, "mc": 864.03}, "2000660.KS": {"r": 2, "mc": 619.69}, "3402340.KS": {"r": 3, "mc": 67.59}, "4373220.KS": {"r": 4, "mc": 58.24}, "5005380.KS": {"r": 5, "mc": 53.81}, "6207940.KS": {"r": 6, "mc": 52.94}, "7KB": {"r": 7, "mc": 37.46}, "8068270.KS": {"r": 8, "mc": 37.32}, "9028260.KS": {"r": 9, "mc": 36.59}, "10032830.KS": {"r": 10, "mc": 35.35}, "11SHG": {"r": 11, "mc": 29.45}, "12000270.KS": {"r": 12, "mc": 28.68}, "13012450.KS": {"r": 13, "mc": 27.04}, "14012330.KS": {"r": 14, "mc": 25.18}, "15034730.KS": {"r": 15, "mc": 23.56}, "16034020.KS": {"r": 16, "mc": 23.02}, "17086790.KS": {"r": 17, "mc": 22.96}, "18329180.KS": {"r": 18, "mc": 20.54}, "19066570.KS": {"r": 19, "mc": 19.7}, "20035420.KS": {"r": 20, "mc": 18.76}}, "japan": {"1TM": {"r": 1, "mc": 245.79}, "2MUFG": {"r": 2, "mc": 213.83}, "3SONY": {"r": 3, "mc": 147.64}, "46501.T": {"r": 4, "mc": 145.78}, "59983.T": {"r": 5, "mc": 143.11}, "66098.T": {"r": 6, "mc": 138.27}, "7SMFG": {"r": 7, "mc": 137.26}, "89984.T": {"r": 8, "mc": 117.16}, "98058.T": {"r": 9, "mc": 116.87}, "106857.T": {"r": 10, "mc": 114.08}, "116861.T": {"r": 11, "mc": 110.75}, "12MFG": {"r": 12, "mc": 109.89}, "138035.T": {"r": 13, "mc": 107.56}, "148766.T": {"r": 14, "mc": 100.98}, "158001.T": {"r": 15, "mc": 95.47}, "169432.T": {"r": 16, "mc": 87.72}, "17285A.T": {"r": 17, "mc": 86.64}, "188031.T": {"r": 18, "mc": 79.42}, "194519.T": {"r": 19, "mc": 73.55}, "209434.T": {"r": 20, "mc": 72.62}}, "europe": {"1ASML": {"r": 1, "mc": 506.09}, "1RO.SW": {"r": 2, "mc": 373.43}, "2NVS": {"r": 3, "mc": 286.52}, "1AZN": {"r": 4, "mc": 286.44}, "2HSBC": {"r": 5, "mc": 267.88}, "2OR.PA": {"r": 6, "mc": 265.3}, "3NESN.SW": {"r": 7, "mc": 260.41}, "3SHEL": {"r": 8, "mc": 259.84}, "4LIN": {"r": 9, "mc": 231.63}, "3SAP": {"r": 10, "mc": 226.72}, "4SIE.DE": {"r": 11, "mc": 214.37}, "5MC.PA": {"r": 12, "mc": 205.31}, "6ITX.MC": {"r": 13, "mc": 197.0}, "7ALV.DE": {"r": 14, "mc": 182.27}, "8NVO": {"r": 15, "mc": 179.11}, "9TTE": {"r": 16, "mc": 178.87}, "10AIR.PA": {"r": 17, "mc": 172.43}, "5ARM": {"r": 18, "mc": 167.93}, "11IBE.MC": {"r": 19, "mc": 164.8}, "12SAN": {"r": 20, "mc": 159.18}}, "taiwan": {"1TSM": {"r": 1, "mc": 1716.0}, "22454.TW": {"r": 2, "mc": 168.42}, "32317.TW": {"r": 3, "mc": 87.73}, "42308.TW": {"r": 4, "mc": 75.06}, "5ASX": {"r": 5, "mc": 68.87}, "61303.TW": {"r": 6, "mc": 53.39}, "72881.TW": {"r": 7, "mc": 49.0}, "82882.TW": {"r": 8, "mc": 41.32}, "9CHT": {"r": 9, "mc": 39.96}, "102891.TW": {"r": 10, "mc": 33.93}, "11UMC": {"r": 11, "mc": 33.02}, "122382.TW": {"r": 12, "mc": 32.43}, "132408.TW": {"r": 13, "mc": 31.63}, "143037.TW": {"r": 14, "mc": 30.02}, "152345.TW": {"r": 15, "mc": 26.06}, "162885.TW": {"r": 16, "mc": 24.92}, "176669.TW": {"r": 17, "mc": 24.74}, "183443.TW": {"r": 18, "mc": 23.98}, "192887.TW": {"r": 19, "mc": 23.44}, "206505.TW": {"r": 20, "mc": 22.33}}, "china": {"1601939.SS": {"r": 1, "mc": 471.48}, "2688825.SS": {"r": 2, "mc": 421.58}, "3TCEHY": {"r": 3, "mc": 404.76}, "4601288.SS": {"r": 4, "mc": 391.35}, "51398.HK": {"r": 5, "mc": 342.29}, "6601988.SS": {"r": 6, "mc": 339.56}, "7600519.SS": {"r": 7, "mc": 288.55}, "8BABA": {"r": 8, "mc": 217.13}, "90857.HK": {"r": 9, "mc": 214.11}, "100941.HK": {"r": 10, "mc": 213.65}, "113968.HK": {"r": 11, "mc": 167.0}, "12601088.SS": {"r": 12, "mc": 165.1}, "13601628.SS": {"r": 13, "mc": 150.2}, "14601318.SS": {"r": 14, "mc": 149.02}, "15300750.SZ": {"r": 15, "mc": 142.92}, "16PDD": {"r": 16, "mc": 130.26}, "170883.HK": {"r": 17, "mc": 127.71}, "18601328.SS": {"r": 18, "mc": 114.28}, "19600900.SS": {"r": 19, "mc": 112.22}, "20601138.SS": {"r": 20, "mc": 109.85}}, "hk": {"11299.HK": {"r": 1, "mc": 94.8}, "22388.HK": {"r": 2, "mc": 59.46}, "30388.HK": {"r": 3, "mc": 57.63}, "40019.HK": {"r": 4, "mc": 49.34}, "5J36.SI": {"r": 5, "mc": 42.27}, "62259.HK": {"r": 6, "mc": 39.99}, "70016.HK": {"r": 7, "mc": 38.78}, "80001.HK": {"r": 8, "mc": 31.91}, "90669.HK": {"r": 9, "mc": 31.15}, "100992.HK": {"r": 10, "mc": 27.63}, "110002.HK": {"r": 11, "mc": 25.84}, "121109.HK": {"r": 12, "mc": 24.57}, "130066.HK": {"r": 13, "mc": 24.52}, "141038.HK": {"r": 14, "mc": 23.16}, "151113.HK": {"r": 15, "mc": 22.12}, "160762.HK": {"r": 16, "mc": 19.44}, "171972.HK": {"r": 17, "mc": 19.29}, "180027.HK": {"r": 18, "mc": 18.43}, "19H78.SI": {"r": 19, "mc": 18.26}, "200006.HK": {"r": 20, "mc": 18.18}}};  // 전일 스냅샷 (build_site 주입)
 const PREV_BASE = "";  // 증감 기준일 — 바로 전날이면 '' (관측 공백 뒤에는 그 날짜)
-const LENS = {"star": {"KRW": {"name": "Samsung", "ticker": "1005930.KS", "mc": 864.03, "region": "korea", "grank": null}, "JPY": {"name": "Toyota", "ticker": "1TM", "mc": 245.79, "region": "japan", "grank": null}, "EUR": {"name": "ASML", "ticker": "1ASML", "mc": 506.09, "region": "europe", "grank": null}, "USD": {"name": "Apple", "ticker": "1AAPL", "mc": 4921.0, "region": "us", "grank": 1}, "MXN": {"region": null}}, "asof": {"KRW": "2026-12-11", "JPY": "2026-12-11", "EUR": "2026-12-11", "MXN": "2026-12-11"}, "src": {"KRW": "ECB (frankfurter)", "JPY": "ECB (frankfurter)", "EUR": "ECB (frankfurter)", "MXN": "ECB (frankfurter)"}};  // 관측 위치 렌즈 — 통화별 가장 밝은 별 · 환율 기준일 (build_site 주입)
+const LENS = {"star": {"KRW": {"name": "Samsung", "ticker": "1005930.KS", "mc": 864.5, "region": "korea", "grank": null}, "JPY": {"name": "Toyota", "ticker": "1TM", "mc": 245.73, "region": "japan", "grank": null}, "EUR": {"name": "ASML", "ticker": "1ASML", "mc": 506.09, "region": "europe", "grank": null}, "USD": {"name": "Apple", "ticker": "1AAPL", "mc": 4921.0, "region": "us", "grank": 1}, "MXN": {"region": null}}, "asof": {"KRW": "2026-12-13", "JPY": "2026-12-13", "EUR": "2026-12-11", "MXN": "2026-12-11"}, "src": {"KRW": "exchangerate-api", "JPY": "exchangerate-api", "EUR": "ECB (frankfurter)", "MXN": "ECB (frankfurter)"}};  // 관측 위치 렌즈 — 통화별 가장 밝은 별 · 환율 기준일 (build_site 주입)
 (function(){
   /* 통화 칩 — 고르면 저장하고 다시 그린다(서버·클라이언트 fetch 없음: 환율은 빌드가 심었다) */
   var ORDER = ['KRW', 'USD', 'JPY', 'EUR', 'MXN'], R = UVX.rates || {}, cur = UVX.ccy;
@@ -3933,7 +3933,7 @@ if (rateEl) {
 
 <script>
 /* ud-aurora-v1 — 오늘의 태양계(천문대 v11 원본) + 왕좌 스윕 + 신호 + 카운트다운 */
-const SIGNALS = [{"title": "The extended Riemann hypothesis", "ko": "The extended Riemann hypothesis", "url": "https://math.mit.edu/~drew/erh/", "pub": "Sat, 12 Dec 2026 22:48:46 +0000", "points": 370, "pin": false, "pub_iso": "2026-12-12"}, {"title": "I found re-used images in Alzheimer's papers", "ko": "I found re-used images in Alzheimer's papers", "url": "https://science.caseyhandmer.com/alzheimers/", "pub": "Sat, 12 Dec 2026 21:44:48 +0000", "points": 351, "pin": false, "pub_iso": "2026-12-12"}, {"title": "The abc conjecture [pdf]", "ko": "The abc conjecture [pdf]", "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf", "pub": "Sat, 12 Dec 2026 18:11:14 +0000", "points": 434, "pin": false, "pub_iso": "2026-12-12"}];
+const SIGNALS = [{"title": "First steps on a new server", "ko": "First steps on a new server", "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/", "pub": "Sun, 13 Dec 2026 14:28:14 +0000", "points": 351, "pin": false, "pub_iso": "2026-12-13"}, {"title": "Disappearing White Christmas", "ko": "Disappearing White Christmas", "url": "https://www.adriankrebs.ch/blog/white-christmas/", "pub": "Sun, 13 Dec 2026 10:33:27 +0000", "points": 371, "pin": false, "pub_iso": "2026-12-13"}, {"title": "Ask HN: What are you optimistic about?", "ko": "Ask HN: What are you optimistic about?", "url": "https://news.ycombinator.com/item?id=50872798", "pub": "Sun, 13 Dec 2026 04:16:47 +0000", "points": 584, "pin": false, "pub_iso": "2026-12-13"}];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let solarRAF = null;
 const FLAG_COLOR = { '🇺🇸': ['#a9bcf0','#5b74c4'], '🇹🇼': ['#7fe0cc','#2e9d87'], '🇰🇷': ['#ffd88a','#c99544'],

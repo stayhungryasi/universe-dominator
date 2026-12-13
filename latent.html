@@ -3,7 +3,7 @@
 <head>
 <script id="uvx-i18n-v1">
 (function(){
-var L = "ko", M = {"common.presence": "지금 {n}명이 우주를 관측 중", "latent.mc": "시가총액", "latent.rank": "Rank {n}", "latent.ret1y": "1년 수익률", "latent.st.miss": "데이터 결측 {a}/{b}", "latent.st.new": "편입 {n}일째", "latent.st.out": "제외 카운트 {a}/{b}", "latent.star": "다음 우주지배자"}, R = {"EUR": 0.92421, "JPY": 161.2, "KRW": 1325.5, "MXN": 19.9094, "USD": 1}, P = "번역 준비 중 — 한국어 원문", U = {"cheonjo_won": "천조원", "jo_won": "조원", "jo_yen": "조 엔", "jo": "조", "eok": "억"};
+var L = "ko", M = {"common.presence": "지금 {n}명이 우주를 관측 중", "latent.mc": "시가총액", "latent.rank": "Rank {n}", "latent.ret1y": "1년 수익률", "latent.st.miss": "데이터 결측 {a}/{b}", "latent.st.new": "편입 {n}일째", "latent.st.out": "제외 카운트 {a}/{b}", "latent.star": "다음 우주지배자"}, R = {"EUR": 0.92421, "JPY": 161.32, "KRW": 1325.55, "MXN": 19.9094, "USD": 1}, P = "번역 준비 중 — 한국어 원문", U = {"cheonjo_won": "천조원", "jo_won": "조원", "jo_yen": "조 엔", "jo": "조", "eok": "억"};
 function pick(v, n){ if (v && typeof v === 'object') return (n === 1 && v.one != null) ? v.one : (v.other != null ? v.other : ''); return v; }
 function T(k, p){ var s = M.hasOwnProperty(k) ? M[k] : null; if (s == null) return '';
   s = pick(s, p ? p.n : undefined);
@@ -547,10 +547,10 @@ html[lang="ja"] body{font-family:'Pretendard Variable','Pretendard','Noto Sans J
     <div class="header-right">
       <span class="update-badge" id="updateDate">—</span>
       <span class="ud-macro" data-band="ud-macro-v1"><a href="https://finance.naver.com/marketindex/exchangeDetail.naver?marketindexCd=FX_USDKRW"
-         target="_blank" rel="noopener" class="rate-badge" data-mk="usd_krw" title="USD/KRW 환율 · 측정 18:17 · 출처 frankfurter · 네이버 실시간 환율 보기">
+         target="_blank" rel="noopener" class="rate-badge" data-mk="usd_krw" title="USD/KRW 환율 · 측정 08:16 · 출처 exchangerate-api · 네이버 실시간 환율 보기">
         KRW <span id="usdKrwDisplay">—</span>
         <span class="rate-badge-arrow" aria-hidden="true">↗</span>
-      </a><a href="https://fred.stlouisfed.org/series/DCOILWTICO" target="_blank" rel="noopener" class="rate-badge ud-mb" data-mk="wti" title="WTI 원유 현물 · 전일 종가 · 측정 18:17 · 출처 FRED API">WTI <span class="ud-mv">$84</span><span class="rate-badge-arrow" aria-hidden="true">↗</span></a><a href="https://fred.stlouisfed.org/series/DGS10" target="_blank" rel="noopener" class="rate-badge ud-mb" data-mk="ust10" title="미국 10년물 국채 금리 · 측정 18:17 · 출처 FRED API">10Y <span class="ud-mv">4.93%</span><span class="rate-badge-arrow" aria-hidden="true">↗</span></a><a href="https://fred.stlouisfed.org/series/DGS30" target="_blank" rel="noopener" class="rate-badge ud-mb" data-mk="ust30" title="미국 30년물 국채 금리 · 측정 18:17 · 출처 FRED API">30Y <span class="ud-mv">5.30%</span><span class="rate-badge-arrow" aria-hidden="true">↗</span></a><a href="https://finance.naver.com/marketindex/worldExchangeDetail.naver?marketindexCd=FX_USDJPY" target="_blank" rel="noopener" class="rate-badge ud-mb" data-mk="usd_jpy" title="USD/JPY 환율 · 측정 18:17 · 출처 frankfurter">JPY <span class="ud-mv">161.2</span><span class="rate-badge-arrow" aria-hidden="true">↗</span></a></span>
+      </a><a href="https://fred.stlouisfed.org/series/DCOILWTICO" target="_blank" rel="noopener" class="rate-badge ud-mb" data-mk="wti" title="WTI 원유 현물 · 전일 종가 · 측정 08:16 · 출처 FRED API">WTI <span class="ud-mv">$84</span><span class="rate-badge-arrow" aria-hidden="true">↗</span></a><a href="https://fred.stlouisfed.org/series/DGS10" target="_blank" rel="noopener" class="rate-badge ud-mb" data-mk="ust10" title="미국 10년물 국채 금리 · 측정 08:16 · 출처 FRED API">10Y <span class="ud-mv">4.93%</span><span class="rate-badge-arrow" aria-hidden="true">↗</span></a><a href="https://fred.stlouisfed.org/series/DGS30" target="_blank" rel="noopener" class="rate-badge ud-mb" data-mk="ust30" title="미국 30년물 국채 금리 · 측정 08:16 · 출처 FRED API">30Y <span class="ud-mv">5.30%</span><span class="rate-badge-arrow" aria-hidden="true">↗</span></a><a href="https://finance.naver.com/marketindex/worldExchangeDetail.naver?marketindexCd=FX_USDJPY" target="_blank" rel="noopener" class="rate-badge ud-mb" data-mk="usd_jpy" title="USD/JPY 환율 · 측정 08:16 · 출처 exchangerate-api">JPY <span class="ud-mv">161.3</span><span class="rate-badge-arrow" aria-hidden="true">↗</span></a></span>
       <details class="uvx-lang"><summary aria-label="언어">KO</summary><div class="uvx-lang-menu"><a href="latent.html" hreflang="ko" lang="ko" aria-current="true">한국어<small>KO</small></a><a href="en/latent.html" hreflang="en" lang="en">English<small>EN</small></a><a href="es/latent.html" hreflang="es" lang="es">Español<small>ES</small></a><a href="ja/latent.html" hreflang="ja" lang="ja">日本語<small>JA</small></a></div></details><button class="theme-toggle" onclick="toggleTheme()" aria-label="테마 전환">
         <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
@@ -658,7 +658,7 @@ const DATA = {
           "name": "Saudi Aramco",
           "ticker": "82222.SR",
           "flag": "🇸🇦",
-          "mc": 1732.0,
+          "mc": 1719.0,
           "desc": ""
         },
         {
@@ -714,7 +714,7 @@ const DATA = {
           "name": "Samsung",
           "ticker": "16005930.KS",
           "flag": "🇰🇷",
-          "mc": 864.03,
+          "mc": 864.5,
           "desc": ""
         },
         {
@@ -901,14 +901,14 @@ const DATA = {
           "name": "Samsung",
           "ticker": "1005930.KS",
           "flag": "🇰🇷",
-          "mc": 864.03,
+          "mc": 864.5,
           "desc": ""
         },
         {
           "name": "SK Hynix",
           "ticker": "2000660.KS",
           "flag": "🇰🇷",
-          "mc": 619.69,
+          "mc": 620.02,
           "desc": ""
         },
         {
@@ -1047,7 +1047,7 @@ const DATA = {
           "name": "Toyota",
           "ticker": "1TM",
           "flag": "🇯🇵",
-          "mc": 245.79,
+          "mc": 245.73,
           "desc": ""
         },
         {
@@ -1200,7 +1200,7 @@ const DATA = {
           "name": "Roche",
           "ticker": "1RO.SW",
           "flag": "🇨🇭",
-          "mc": 373.43,
+          "mc": 373.42,
           "desc": ""
         },
         {
@@ -1221,28 +1221,28 @@ const DATA = {
           "name": "HSBC",
           "ticker": "2HSBC",
           "flag": "🇺🇸",
-          "mc": 267.88,
+          "mc": 267.84,
           "desc": ""
         },
         {
           "name": "L'Oréal",
           "ticker": "2OR.PA",
           "flag": "🇫🇷",
-          "mc": 265.3,
+          "mc": 265.42,
           "desc": ""
         },
         {
           "name": "Nestlé",
           "ticker": "3NESN.SW",
           "flag": "🇨🇭",
-          "mc": 260.41,
+          "mc": 260.4,
           "desc": ""
         },
         {
           "name": "Shell",
           "ticker": "3SHEL",
           "flag": "🇺🇸",
-          "mc": 259.84,
+          "mc": 259.75,
           "desc": ""
         },
         {
@@ -1263,28 +1263,28 @@ const DATA = {
           "name": "Siemens",
           "ticker": "4SIE.DE",
           "flag": "🇩🇪",
-          "mc": 214.37,
+          "mc": 214.47,
           "desc": ""
         },
         {
           "name": "LVMH",
           "ticker": "5MC.PA",
           "flag": "🇫🇷",
-          "mc": 205.31,
+          "mc": 205.39,
           "desc": ""
         },
         {
           "name": "Inditex",
           "ticker": "6ITX.MC",
           "flag": "🇪🇸",
-          "mc": 197.0,
+          "mc": 197.09,
           "desc": ""
         },
         {
           "name": "Allianz SE",
           "ticker": "7ALV.DE",
           "flag": "🇩🇪",
-          "mc": 182.27,
+          "mc": 182.35,
           "desc": ""
         },
         {
@@ -1492,42 +1492,42 @@ const DATA = {
           "name": "CXMT",
           "ticker": "2688825.SS",
           "flag": "🇨🇳",
-          "mc": 421.58,
+          "mc": 422.09,
           "desc": ""
         },
         {
           "name": "Tencent",
           "ticker": "3TCEHY",
           "flag": "🇨🇳",
-          "mc": 404.76,
+          "mc": 404.4,
           "desc": ""
         },
         {
           "name": "Agricultural Bank of China",
           "ticker": "4601288.SS",
           "flag": "🇨🇳",
-          "mc": 391.35,
+          "mc": 391.82,
           "desc": ""
         },
         {
           "name": "ICBC",
           "ticker": "51398.HK",
           "flag": "🇨🇳",
-          "mc": 342.29,
+          "mc": 342.31,
           "desc": ""
         },
         {
           "name": "Bank of China",
           "ticker": "6601988.SS",
           "flag": "🇨🇳",
-          "mc": 339.56,
+          "mc": 339.96,
           "desc": ""
         },
         {
           "name": "Kweichow Moutai",
           "ticker": "7600519.SS",
           "flag": "🇨🇳",
-          "mc": 288.55,
+          "mc": 288.89,
           "desc": ""
         },
         {
@@ -1548,7 +1548,7 @@ const DATA = {
           "name": "China Mobile",
           "ticker": "100941.HK",
           "flag": "🇨🇳",
-          "mc": 213.65,
+          "mc": 213.66,
           "desc": ""
         },
         {
@@ -2273,9 +2273,9 @@ const DATA = {
     }
   ],
   "meta": {
-    "fetched_at": "2026-12-13T18:16:36.891254+09:00",
-    "fetched_date": "2026-12-13",
-    "usd_krw": 1325.5,
+    "fetched_at": "2026-12-14T08:16:17.409295+09:00",
+    "fetched_date": "2026-12-14",
+    "usd_krw": 1325.55,
     "errors": [],
     "warnings": [
       "global: 소스 [2, 3, 4, 5, 6, 7, 8, 9, 10, 11]위 행 파싱 탈락 의심",
@@ -2505,19 +2505,19 @@ const DATA = {
     ],
     "macro": {
       "usd_krw": {
-        "value": 1325.5,
-        "as_of": "2026-12-11",
-        "source": "frankfurter",
-        "measured_at": "2026-12-13T18:17+09:00",
+        "value": 1325.55,
+        "as_of": "2026-12-13",
+        "source": "exchangerate-api",
+        "measured_at": "2026-12-14T08:16+09:00",
         "outcome": "ok",
         "carried": false,
         "note": null
       },
       "usd_jpy": {
-        "value": 161.2,
-        "as_of": "2026-12-11",
-        "source": "frankfurter",
-        "measured_at": "2026-12-13T18:17+09:00",
+        "value": 161.32,
+        "as_of": "2026-12-13",
+        "source": "exchangerate-api",
+        "measured_at": "2026-12-14T08:16+09:00",
         "outcome": "ok",
         "carried": false,
         "note": null
@@ -2526,7 +2526,7 @@ const DATA = {
         "value": 4.93,
         "as_of": "2026-12-10",
         "source": "FRED API",
-        "measured_at": "2026-12-13T18:17+09:00",
+        "measured_at": "2026-12-14T08:16+09:00",
         "outcome": "ok",
         "carried": false,
         "note": null
@@ -2535,7 +2535,7 @@ const DATA = {
         "value": 5.3,
         "as_of": "2026-12-10",
         "source": "FRED API",
-        "measured_at": "2026-12-13T18:17+09:00",
+        "measured_at": "2026-12-14T08:16+09:00",
         "outcome": "ok",
         "carried": false,
         "note": null
@@ -2544,7 +2544,7 @@ const DATA = {
         "value": 84.21,
         "as_of": "2026-12-08",
         "source": "FRED API",
-        "measured_at": "2026-12-13T18:17+09:00",
+        "measured_at": "2026-12-14T08:16+09:00",
         "outcome": "ok",
         "carried": false,
         "note": null

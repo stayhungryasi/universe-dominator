@@ -4,12 +4,11 @@
  "lang": "es",
  "src_hash": "d05899e7ea51",
  "model": "claude-sonnet-5-5",
- "at": "2026-12-06 18:42",
+ "at": "2026-12-14 08:42",
  "attempts": 2,
- "status": "failed",
- "fields": {},
- "reasons": [
-  "[3§md] 숫자: 원문에 없는 숫자 1.793 billion, 1793 billion, 1251 billion",
-  "[3§md] 숫자: 원문의 숫자가 빠짐 1,793, 1,251"
- ]
+ "status": "ok",
+ "fields": {
+  "title": "4. Precio · probabilidad · valor",
+  "md": "\n- **Precio de referencia**: $132,01 (cierre del 4/12) y no ha cambiado (fuente: [stockanalysis](https://stockanalysis.com/stocks/spcx/history/)).\n- **Día de la decisión**: el cierre del 25/11 fue $127,44. No se contrastó la hora de publicación de la decisión con la evolución intradía, por lo que no se atribuye el cambio de precio a este suceso (fuente: [stockanalysis](https://stockanalysis.com/stocks/spcx/history/), fila 2026-11-25 · `state.run.unpublished_runs[2026-11-27-event]`).\n- **Valores aritméticos dependientes del precio (sin cambios)**: capitalización de mercado = 132,01 × 13.581 millones de acciones = $1.793 (miles de millones); valor intrínseco de IA = $1.251 (miles de millones) (fuente: fórmula · `state.valuation`).\n- **Valor ponderado por probabilidad**: 0,30 × 76,6 + 0,50 × 24,2 + 0,20 × 3,3 = 35,75 → **$36** (valor de cálculo mensual, sin cambios). La banda es **$36~$121** y el centro es **$68**. Al comparar el centro con el precio de referencia: 68 ÷ 132,01 − 1 = **−48%** (fuente: fórmula).\n- **Nota sobre la tasa libre de riesgo**: el bono estadounidense a 10 años está en 5,08% (2026-12-03), 14 pb por encima del 4,94% del dato mensual. La nueva estimación de la tasa de descuento corresponde a la próxima edición mensual (fuente: `data/latest.json meta.macro.ust10`, medido el 2026-12-06 12:16 KST).\n\n---\n"
+ }
 }
