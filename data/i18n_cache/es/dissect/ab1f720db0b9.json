@@ -1,0 +1,30 @@
+{
+ "kind": "dissect",
+ "id": "ab1f720db0b9",
+ "lang": "es",
+ "src_hash": "d034bb771a8e",
+ "model": "claude-haiku-4-5",
+ "at": "2026-12-14 18:41",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "sections.0.h": "Google presenta HEIR, herramienta central de la IA privada",
+  "sections.1.h": "El dilema histórico entre cifrado y funcionalidad",
+  "sections.2.h": "El surgimiento y potencial del cifrado homomórfico",
+  "sections.3.h": "Historial de tecnologías de privacidad de Google y posición de HEIR",
+  "sections.4.h": "Diseño y visión del compilador HEIR",
+  "sections.5.h": "Colaboración académica y logros de investigación",
+  "sections.6.h": "Cuatro casos de aplicación práctica",
+  "sections.7.h": "Futuro de la tecnología de privacidad en la era de la IA",
+  "sections.0.ko": "Google ha presentado HEIR, un compilador de código abierto que se añade a su kit de herramientas de computación privada. Esta herramienta permite realizar inferencia de IA segura incluso en estado cifrado. Con el crecimiento de la IA, surgen nuevas ventajas pero también el desafío de equilibrar la privacidad y la seguridad, y HEIR es la respuesta de Google para resolverlo.",
+  "sections.1.ko": "Los métodos de seguridad tradicionales como el cifrado punto a punto protegen los datos del usuario contra filtraciones, pero no pueden proporcionar funcionalidades de servicio que dependen de los datos, como la detección de spam o la inspección de virus. En industrias reguladas como la sanidad o las finanzas, estos riesgos son aún más preocupantes, y el intercambio de datos entre instituciones está legalmente restringido. Las alternativas como el procesamiento local tampoco son soluciones perfectas debido a las limitaciones de rendimiento de los dispositivos y la necesidad de proteger la propiedad intelectual de los proveedores de servicios.",
+  "sections.2.ko": "El cifrado homomórfico es una tecnología que transforma el propio equilibrio, permitiendo realizar cálculos directamente sobre datos cifrados. Los servidores en la nube pueden procesar datos cifrados y devolver resultados cifrados, sin exponer la información real. Por ejemplo, un servicio en la nube puede proporcionar recomendaciones de contenido sin ver la información personal del usuario. Aunque el cifrado homomórfico tiene un coste computacional significativo, transforma un problema de imposibilidad técnica en una cuestión de coste económico, que está disminuyendo rápidamente.",
+  "sections.3.ko": "Google ha desarrollado diversas tecnologías de cifrado como privacidad diferencial, prueba de pertenencia a conjunto privado e búsqueda de información privada, todas convergentes en el objetivo de proteger los datos del usuario. El cifrado homomórfico es otra tecnología potente que se añade a esta caja de herramientas. A diferencia de las soluciones basadas en hardware, el cifrado homomórfico proporciona seguridad y privacidad fuertes únicamente mediante garantías criptográficas puras. Sin embargo, convertir programas existentes de manera eficiente para el cifrado homomórfico requería un equipo de expertos en criptografía, por lo que Google desarrolló HEIR para reducir esta barrera de entrada.",
+  "sections.4.ko": "HEIR es un conjunto de herramientas compilador de código abierto y una plataforma de desarrollo para cifrado homomórfico, capaz de transformar modelos de IA preentrenados que procesan datos sin cifrar para funcionar con valores de entrada cifrados. El objetivo de Google es convertir HEIR en una solución de un solo clic para integrar inferencia cifrada en aplicaciones de producción. Desde su anuncio de intención en 2023, la comunidad criptográfica ha adoptado HEIR, y Google ha establecido asociaciones con empresas como Velfort, Niobium, Cornami y Optalysys que desarrollan aceleradores de hardware para cifrado homomórfico.",
+  "sections.5.ko": "HEIR se ha establecido como una plataforma de investigación productiva donde los criptógrafos pueden concentrarse en su investigación de optimización mientras utilizan la infraestructura existente para pruebas, benchmarking y comparación. Varias instituciones como Georgia Tech, Carnegie Mellon, UC Santa Bárbara, Illinois Institute of Technology, Purdue, University of Edinburgh y Tsinghua University están investigando sobre HEIR, y hasta ahora se han publicado 4 artículos revisados por pares basados en HEIR, con más en preparación.",
+  "sections.6.ko": "Google ha publicado cuatro aplicaciones de inferencia privada compiladas con HEIR para demostrar el nivel de avance del cifrado homomórfico. La primera es un modelo de aprendizaje profundo que proporciona recomendaciones de contenido sin exponer información del usuario, en colaboración con Velfort Labs, LG y la Universidad de Nueva York; la segunda es un detector de fraude en tarjetas de crédito, en colaboración con Niobium y hardshell.ai; la tercera es Kitsune, un sistema de detección de anomalías en tráfico de red cifrado; y la cuarta es un modelo de detección de palabras clave que reconoce comandos de voz mientras protege las grabaciones de audio, en colaboración con Velfort Labs. Todos los casos publican tiempos de latencia basados en CPU de un solo hilo, y el código fuente está disponible en GitHub.",
+  "sections.7.ko": "A medida que la industria del software se adapta a los cambios de seguridad y privacidad causados por la IA, el equipo de investigación de Google se dedica a hacer que el cifrado homomórfico sea fácil de desarrollar, rápido de ejecutar y ampliamente adoptado en toda la industria. Esto forma parte de una estrategia a largo plazo para reducir el riesgo regulatorio y acelerar la adopción de IA generativa empresarial.",
+  "caveat": "Las métricas de rendimiento (tiempos de latencia) de las cuatro aplicaciones presentadas en el artículo no se especifican en el texto, por lo que es necesario verificar directamente los resultados de benchmarking reales en el blog oficial de Google o en el repositorio de GitHub.",
+  "title": "Google hace práctica la IA privada con cifrado homomórfico"
+ }
+}

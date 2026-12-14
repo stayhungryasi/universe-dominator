@@ -1,0 +1,29 @@
+{
+ "kind": "dissect",
+ "id": "ab1f720db0b9",
+ "lang": "en",
+ "src_hash": "6a07ae838e75",
+ "model": "claude-haiku-4-5",
+ "at": "2026-12-14 18:41",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "sections.0.h": "HEIR: A Core Tool for Private AI",
+  "sections.1.h": "The Long Dilemma Between Encryption and Functionality",
+  "sections.2.h": "The Emergence and Potential of Homomorphic Encryption",
+  "sections.3.h": "Google's Privacy Technology History and HEIR's Position",
+  "sections.4.h": "Design and Vision of the HEIR Compiler",
+  "sections.5.h": "Academic Collaboration and Research Outcomes",
+  "sections.6.h": "Four Real-World Application Cases",
+  "sections.7.h": "The Future of Privacy Technology in the AI Era",
+  "sections.0.ko": "Google has announced HEIR, an open-source compiler newly added to its Private Computing Toolkit. This tool enables secure AI inference even in encrypted states. As growth in AI brings new benefits, the challenge of balancing privacy and security has emerged, and HEIR is Google's answer to addressing this.",
+  "sections.1.ko": "Existing security approaches like end-to-end encryption protect user data from exposure, but cannot provide service functions that depend on data, such as spam detection or virus scanning. Industries with strict regulation like healthcare and finance are more averse to these risks, and data sharing between institutions is also legally restricted. Alternatives like local processing are not perfect solutions due to device performance limitations and the service provider's need to protect intellectual property.",
+  "sections.2.ko": "Homomorphic encryption is a technology that transforms this trade-off itself by enabling direct computation on encrypted data. A cloud server can process encrypted data and return encrypted results, so actual information is never exposed. For example, a cloud service can provide content recommendations without seeing the user's personal information. While homomorphic encryption carries significant computational cost, it shifts this from technical impossibility to an economic cost problem, and that cost is declining rapidly.",
+  "sections.3.ko": "Google has developed various encryption technologies including differential privacy, private set membership, and private information retrieval, all converging on the goal of protecting user data. Homomorphic encryption is another powerful technique added to this toolbox. Unlike hardware-based solutions, homomorphic encryption provides strong security and privacy based purely on cryptographic guarantees. However, efficiently converting existing programs to work with homomorphic encryption required a team of cryptography experts, so Google developed HEIR to lower this barrier to entry.",
+  "sections.4.ko": "HEIR is an open-source compiler toolkit and development platform for homomorphic encryption that can transform pre-trained AI models processing unencrypted data to operate on encrypted inputs. Google's goal is to make HEIR a one-click solution for integrating encrypted inference into production applications. Since the intent announcement in 2023, the cryptography community has adopted HEIR, and Google has partnered with companies such as Velfort, Niobium, Cornami, and Optalysis, which develop hardware accelerators for homomorphic encryption.",
+  "sections.5.ko": "HEIR has established itself as a productive research platform where cryptographers can focus on their optimization research while leveraging existing infrastructure for testing, benchmarking, and comparison. Multiple institutions including Georgia Tech, Carnegie Mellon, UC Santa Barbara, Illinois Institute of Technology, Purdue, University of Edinburgh, and Tsinghua University are conducting research on HEIR, and to date four peer-reviewed papers based on HEIR have been published with more in preparation.",
+  "sections.6.ko": "To demonstrate the advancement of homomorphic encryption, Google has released four private inference applications compiled with HEIR. First is a deep learning model for providing content recommendations without exposing user information, developed in collaboration with Velfort Labs, LG, and New York University. Second is a credit card fraud detection system, developed in collaboration with Niobium and hardshell.ai. Third is Kitsune, an encrypted network traffic anomaly detection system. Fourth is a hotword detection model that recognizes voice commands while protecting audio recordings, developed in collaboration with Velfort Labs. All cases disclose latency based on single-threaded CPU and source code is available on GitHub.",
+  "sections.7.ko": "As the software industry adapts to changes in security and privacy caused by AI, Google's research team is focusing on making homomorphic encryption easy to develop, fast to execute, and widely adopted across industries. This is part of a long-term strategy to lower regulatory risk while accelerating enterprise generative AI adoption.",
+  "caveat": "Since the performance figures (latency) for the four applications presented in the article are not explicitly stated in the text, it is necessary to directly check the actual benchmark results from Google's official blog or GitHub repository."
+ }
+}
