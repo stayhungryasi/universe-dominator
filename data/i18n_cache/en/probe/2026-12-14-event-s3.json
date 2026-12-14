@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-14-event-s3",
+ "lang": "en",
+ "src_hash": "45cbbaec0622",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-14 12:40",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "2. Where it touches the judgment layer",
+  "md": "\n| Subject | Handling | Source |\n|---|---|---|\n| T22 (new) | **'Waiting'**. Items to check: ① Board of Supervisors objection and hearing ② power contract and regulatory procedures ③ state attorney general action ④ 10-K commitments and CAPEX ⑤ nameplate compute GW. The expected date is 2026-12-26 (KST) — set as 12/9 + 15-day objection period = 12/24 (US) + 2 days for KST; the counting method is an assumption | `state.triggers_next_12m[T22]` |\n| C-2027-1 | Not an input. This milestone is measured only by nameplate compute GW in the actual AI table. 6GW is the power demand in the application documents | `state.triggers_next_12m[T22].check` |\n| Scenario CAPEX | Not an input. $50 billion is a figure from the applicant's documents, not SpaceX CAPEX guidance. As in the 11/14 record, it is kept as a site candidate within the combined AI CAPEX assumption | `state.valuation.event_run_note` |\n| Probability rules | Not triggered. None of R1–R6 and proposals ①–⑤ is conditioned on local permitting | `state.probability_adjustment_rules` |\n| T19 | Stays 'Waiting'. The Skyhorse headline is an echo and has no new source | `state.triggers_next_12m[T19].note_2026_12_14` |\n| T12 | A local permitting case of the same kind (Starbase). The checkpoint 12/16 (KST) is unchanged | `state.triggers_next_12m[T12]` |\n| Scenarios · value · milestones | Unchanged. No change in the 29 judgments | `state.scenarios` · `state.milestones` |\n\n---\n"
+ }
+}

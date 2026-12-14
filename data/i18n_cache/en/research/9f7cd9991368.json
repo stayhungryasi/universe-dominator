@@ -2,13 +2,16 @@
  "kind": "research",
  "id": "9f7cd9991368",
  "lang": "en",
- "src_hash": "8fcb62319fa5",
+ "src_hash": "086fb64eb893",
  "model": "claude-haiku-4-5",
- "at": "2026-12-14 08:42",
- "attempts": 1,
- "status": "ok",
- "fields": {
-  "summary_ko.0": "JPMorgan Chase & Co. (NYSE:JPM) reaffirmed 2027 net interest income guidance of $107 billion while raising expense guidance to $116–117 billion, with consumer banking and increased cybersecurity investment as key drivers",
-  "summary_ko.1": "Q4 investment banking fees are expected to increase in the low double-digit range year-over-year, and trading revenues are expected to increase in the high single-digit range, supported primarily by strong equity performance"
- }
+ "at": "2026-12-14 12:40",
+ "attempts": 2,
+ "status": "failed",
+ "fields": {},
+ "reasons": [
+  "[8§summary_ko.0] 숫자: 원문에 없는 숫자 117 billion",
+  "[8§summary_ko.0] 숫자: 원문의 숫자가 빠짐 117억",
+  "[8§summary_ko.1] 숫자: 원문에 없는 숫자 107 billion",
+  "[8§summary_ko.1] 숫자: 원문의 숫자가 빠짐 107억"
+ ]
 }

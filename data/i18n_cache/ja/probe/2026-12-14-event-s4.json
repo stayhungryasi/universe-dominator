@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-14-event-s4",
+ "lang": "ja",
+ "src_hash": "46ae8a8f5529",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-14 12:40",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "3. 価格によって変わる値",
+  "md": "\n| 指標 | 直前(12/13) | 今回 | 出典 |\n|---|---|---|---|\n| 基準価格 | $144.76(12/11) | **$144.76**(12/11、その後の通常取引なし) | [stockanalysis](https://stockanalysis.com/stocks/spcx/history/) |\n| 時価総額 | $1,966十億 | **$1,966十億** | 144.76 × 135.81億株([10-Q 表紙](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm)) |\n| 中心比 | −53% | **−53%** | 68 ÷ 144.76 − 1 = −0.530 (`state.valuation`) |\n| AI内在価値 | $1,424十億 | **$1,424十億** | 1,966 − 350 − 141 − 51 (`state.valuation.implied_ai_segment_value_basis`) |\n\n- 12/11の出来高220,583,068株は再照会でも同じである(出典: stockanalysis 2026-12-14 KST)。\n- 米10年債は4.93%(2026-12-10)で、直前の回と同じである。割引率は次の月次の回で再算定する(出典: data/latest.json meta.macro.ust10)。\n\n---\n"
+ }
+}

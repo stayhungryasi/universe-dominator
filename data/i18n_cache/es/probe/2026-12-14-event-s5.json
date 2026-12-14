@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-14-event-s5",
+ "lang": "es",
+ "src_hash": "5d85ef3250d9",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-14 12:40",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "4. Revisión del método de previsión de disparadores",
+  "md": "\n| Objeto | Previsión | Real | Corrección | Fuente |\n|---|---|---|---|---|\n| T22 | No estaba en la tabla de previsiones. La edición del 14/11, a partir de la noticia de KJZZ del 10/11, la aplazó diciendo que 'se tratará en la edición mensual' | La edición mensual de 2026-12 no la trató. Entretanto ocurrieron la solicitud de aplazamiento del fiscal general, el rechazo de la junta de supervisores (1/12) y la aprobación del comité (9/12) | Un caso que una edición de casos aplaza se registra en el acto como disparador de 'espera' | `state.triggers_next_12m[T22].prev` · [KJZZ 11/10](https://www.kjzz.org/fronteras-desk/2026-11-10/spacex-is-behind-proposed-data-center-in-cochise-county) |\n| Vínculo con el supervisor | La línea de motivo vinculó la noticia de Arizona con T19 (demanda por derechos de autor) | Es un caso de permisos locales sin relación con la demanda por derechos de autor | Solo se registra. El lugar correcto es T22 | `state.triggers_next_12m[T22].log_note` |\n\n---\n"
+ }
+}

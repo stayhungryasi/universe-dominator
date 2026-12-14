@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-14-event-s5",
+ "lang": "en",
+ "src_hash": "5d85ef3250d9",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-14 12:40",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "4. Review of trigger forecasting method",
+  "md": "\n| Subject | Expected | Actual | Fixed | Source |\n|---|---|---|---|---|\n| T22 | Not in the forecast table. The 11/14 run saw the KJZZ 11/10 report and deferred it with 'will be covered in the monthly run' | The 2026-12 monthly did not cover it. Meanwhile the attorney general's request for a delay, the Board of Supervisors' refusal (12/1), and the committee approval (12/9) went by | A case that an event run defers is set on the spot as a 'Waiting' trigger | `state.triggers_next_12m[T22].prev` · [KJZZ 11/10](https://www.kjzz.org/fronteras-desk/2026-11-10/spacex-is-behind-proposed-data-center-in-cochise-county) |\n| Watcher link | The reason line tied the Arizona report to T19 (copyright lawsuit) | It is a local permitting case unrelated to the copyright lawsuit | Record only. The right place is T22 | `state.triggers_next_12m[T22].log_note` |\n\n---\n"
+ }
+}

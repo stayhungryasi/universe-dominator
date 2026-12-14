@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-14-event-s3",
+ "lang": "es",
+ "src_hash": "45cbbaec0622",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-14 12:40",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "2. Puntos que tocan la capa de juicio",
+  "md": "\n| Objeto | Tratamiento | Fuente |\n|---|---|---|\n| T22 (nuevo) | **'Espera'**. Los puntos a verificar son ① objeción y audiencia ante la junta de supervisores ② contrato de energía y trámites ante los reguladores ③ medidas del fiscal general estatal ④ compromisos del 10-K y CAPEX ⑤ GW de cómputo de placa. La fecha prevista es 2026-12-26 (KST): 9/12 + plazo de objeción de 15 días = 24/12 (EE. UU.) + 2 días de KST; el método de cómputo es una estimación | `state.triggers_next_12m[T22]` |\n| C-2027-1 | No es entrada. Este hito se mide solo con los GW de cómputo de placa de la tabla de resultados de IA. Los 6 GW son la demanda de energía del expediente de solicitud | `state.triggers_next_12m[T22].check` |\n| CAPEX del escenario | No es entrada. Los $50.000 millones son una cifra del expediente del solicitante, no una guía de CAPEX de SpaceX. Como en el registro del 14/11, se mantiene como candidato de terreno dentro del supuesto de CAPEX agregado de IA | `state.valuation.event_run_note` |\n| Reglas de probabilidad | Sin activación. Entre R1~R6 y las propuestas ①~⑤, ninguna tiene como condición los permisos locales | `state.probability_adjustment_rules` |\n| T19 | Se mantiene en 'espera'. El titular de Skyhorse es un eco y no hay fuente nueva | `state.triggers_next_12m[T19].note_2026_12_14` |\n| T12 | Es un caso de permisos locales del mismo tipo (Starbase). El punto de verificación del 16/12 (KST) no cambia | `state.triggers_next_12m[T12]` |\n| Escenarios · valor · hitos | Sin cambios. Los 29 dictámenes no varían | `state.scenarios` · `state.milestones` |\n\n---\n"
+ }
+}

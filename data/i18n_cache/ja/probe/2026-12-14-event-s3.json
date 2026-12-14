@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-14-event-s3",
+ "lang": "ja",
+ "src_hash": "45cbbaec0622",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-14 12:40",
+ "attempts": 2,
+ "status": "ok",
+ "fields": {
+  "title": "2. 判断層に届く箇所",
+  "md": "\n| 対象 | 処理 | 出所 |\n|---|---|---|\n| T22(新設) | **「待機」**。確認項目は ① 監督委員会の異議・審理 ② 電力契約・規制機関の手続き ③ 州司法長官の措置 ④ 10-Kの約定・CAPEX ⑤ ネームプレート・コンピュートGW である。予想日は2026-12-26(KST)である — 12/9 + 異議期間15日 = 12/24(米国) + KST 2日で設定しており、起算方式は推定である | `state.triggers_next_12m[T22]` |\n| C-2027-1 | 入力ではない。このマイルストーンは実績AI表のネームプレート・コンピュートGWだけで測る。6GWは申請書類上の電力需要である | `state.triggers_next_12m[T22].check` |\n| シナリオCAPEX | 入力ではない。$500億は申請者の書類上の数字であり、SpaceXのCAPEXガイダンスではない。11/14の記録と同様に、AI CAPEX合算の仮定内の用地候補として置く | `state.valuation.event_run_note` |\n| 確率ルール | 発動なし。R1~R6 と提案 ①~⑤ のうち、地方の許認可を条件としているものはない | `state.probability_adjustment_rules` |\n| T19 | 「待機」を維持。Skyhorseの見出しは再燃であり、新しい原典はない | `state.triggers_next_12m[T19].note_2026_12_14` |\n| T12 | 同種の地方許認可の事案である(Starbase)。確認点12/16(KST)はそのままである | `state.triggers_next_12m[T12]` |\n| シナリオ · 価値 · マイルストーン | そのままである。29件の判定に変化なし | `state.scenarios` · `state.milestones` |\n\n---\n"
+ }
+}

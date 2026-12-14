@@ -1,0 +1,13 @@
+{
+ "kind": "probe",
+ "id": "2026-12-14-event-s0",
+ "lang": "en",
+ "src_hash": "96d655063936",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-14 12:40",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "md": "\n- **Reference date**: 2026-12-14 (KST). Run id `2026-12-14-event` · mode **event** (incremental). The previous run was `2026-12-13-event` (Run 45) (Source: run information injected by the workflow)\n- **Reason**: The news monitor detected two reports. ① 'Arizona Attorney General Mayes said the large Cochise County data center should be rejected because of Musk's secretive involvement' (KJZZ and others). ② 'A book publisher sued SpaceXSI over Grok training' (Reuters). ② is a echo of the Skyhorse lawsuit handled in Run 45. The monitor also tied ① to T19 in the reason line, which was wrong — ① is a local permitting matter, not a copyright lawsuit (Source: reason injected by the workflow · [2026-12-13 report](2026-12-13-event.md))\n- **Reference price**: $144.76 — close on 2026-12-11 (Fri). 12/12–13 is a weekend, so there has been no regular session since (Source: [stockanalysis daily history](https://stockanalysis.com/stocks/spcx/history/) 'At close: Dec 11, 2026, 4:00 PM EST', re-queried 2026-12-14 KST)\n- **Scope**: Only new facts since the last published run are checked. Scenario figures and discount rates use the values calculated in the monthly run `2026-12` as they are (Source: `prompts/monthly_run.md`)\n\n> **Conclusion first**: On 12/9 the Cochise County Planning and Zoning Commission approved the application for the SpaceX data center campus (Colossus 3) 7-2. The applicant, Tombstone Resources LLC, is a wholly owned SpaceX subsidiary. According to the application documents, power is 6GW and project cost is $50 billion. State Attorney General Mayes urged rejection on 12/13, saying SpaceX disclosed its involvement late. However, she did not allege illegality, and no lawsuit has been filed. The county approval is a first step. If residents object, the Board of Supervisors will review it again, and the power contract and building permit remain. There is no company filing, and 6GW is power demand, not compute GW. The 11/14 run deferred it by saying 'the monthly will cover it', and the December monthly missed the event, so T22 was newly created. Probabilities 30/50/20 · probability-weighted value $36 · band $36~$121 · center $68 · the verdicts on 29 milestones are **all unchanged** (Source: Sections 0–3 below).\n\n---\n"
+ }
+}
