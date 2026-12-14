@@ -2,7 +2,7 @@
  "form4_30d": 1,
  "launches": {
   "ok": true,
-  "fetched_at": "2026-12-14T18:31+09:00",
+  "fetched_at": "2026-12-15T08:33+09:00",
   "year": 2026,
   "year_count": 137,
   "starship_last": {
@@ -21,9 +21,9 @@
   },
   "starship_next": {
    "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-   "date": "2026-12-31",
-   "status": "To Be Determined",
-   "precision": "Month"
+   "date": "2026-12-20",
+   "status": "To Be Confirmed",
+   "precision": "Minute"
   },
   "source": "Launch Library 2 (2.4.0)",
   "competitor_next": [
@@ -48,7 +48,7 @@
   ]
  },
  "engine": {
-  "checked_at": "2026-12-14T18:31+09:00",
+  "checked_at": "2026-12-15T08:33+09:00",
   "last_run": {
    "conclusion": "success",
    "created_at": "2026-12-13T23:44:19Z",
@@ -1155,32 +1155,8 @@
   "ir:https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Post-Third-Quarter-2026-Results-and-Host-Webcast-on-October-20-2026-2026-QssQGye3im/default.aspx"
  ],
  "cik": "0001181412",
- "generated_at": "2026-12-14T18:30+09:00",
+ "generated_at": "2026-12-15T08:32+09:00",
  "due": [
-  {
-   "key": "T5:date:2026-12-01",
-   "trigger_id": "T5",
-   "name": "$400억 GPU 마스터 금융리스 — 체결 8-K·고정금리 확정(잔여: 금리·콜 조건·종결)",
-   "reason": "예상일 도래",
-   "expected": "2026-12-01(KST, 월간 확인점 — 11/4 신디케이션 협의 보도 이후 가격 결정·체결 8-K 유무) → 2027-01-07(추정: 8-K 10/26 '연말 전 종결 예정' → 체결 8-K Item 1.01 4영업일 → KST 1일. 12/31 까지 체결 8-K 없으면 '종결 지연' 으로 기록하고 제안 ② 심의를 4Q26 10-K(2027-02 추정) 리스 주석으로 미룬다)",
-   "detected_at": "2026-12-01"
-  },
-  {
-   "key": "T7:date:2026-12-01",
-   "trigger_id": "T7",
-   "name": "우크라이나 Starlink 제한 후속 — ① 미국 정부·의회 경로의 공식 응답(paths ⓐ~ⓘ) ② 해외 정부 Starlink 계약 이탈·대체 조달 공식 발표 ③ 분쟁 개입 재발(2건째)",
-   "reason": "예상일 도래",
-   "expected": "2026-12-01(KST — ⓕ 상원 외교위 → SpaceX 답변 기한 11/30 + KST 1일 · 월간 확인점) → 2027-01(ⓗ 하원 정보위 의장 교체 — 보도, 수권 심사 일정 미정) → 2027-1H(ⓑ 공군·우주군 검토 — 기한 없음). ⓒ 11/18·ⓓ 11/5·11/12·ⓓ2 11/5·11/12·ⓔ 11/6·ⓖ 10/31·ⓘ 11/2 는 공개 답변 없이 경과",
-   "detected_at": "2026-12-01"
-  },
-  {
-   "key": "T9:date:2026-12-01",
-   "trigger_id": "T9",
-   "name": "Starlink Mobile 지상망 — ⓐ Boost Mobile/EchoStar 거래(① SpaceX·EchoStar 8-K ② FCC 면허 이전·HSR ③ AT&T·T-Mobile MVNO 계약 동의 ④ 기존 스펙트럼 거래 최종 종결 ⑤ 10-K 약정 주석) + ⓑ 자체 구축(Qualcomm 장비·타워·CAPEX 공시) 확인점",
-   "reason": "예상일 도래",
-   "expected": "2026-12-01(KST, 다음 월간 회차 확인점 — 보도가 '예비 협의'라 거래일은 추정하지 않음 · 자체 구축은 2027 착공 발표라 공시 시점 미정) → 2027-02(4Q26 10-K 추정)",
-   "detected_at": "2026-12-01"
-  },
   {
    "key": "T10:date:2026-12-01",
    "trigger_id": "T10",
@@ -1788,28 +1764,60 @@
    "reason": "예상일 도래",
    "expected": "2026-12-01(KST — 월간 확인점: FAA 사고 조사 지정 여부 · 부스터 중단 사유 공식 기록 · Flight 16 면허). R2 근거 보강은 2026-11-15 r3 에 뉴스 감시관 보도 감지가 먼저 깨워 끝났다",
    "detected_at": "2026-12-01"
+  },
+  {
+   "key": "T4:date:2026-12-01",
+   "trigger_id": "T4",
+   "name": "Amazon Leo 미국 소비자 상용 개시 지역·요금",
+   "reason": "예상일 도래",
+   "expected": "2026-12-01(확인점 유지: Ariane 64 LE-04 11/23 · Vulcan LV-01 11월(LL2 월 단위) 결과 + 요금 게시 — 2차 확인점 2027-01-04 = Amazon '2026년 내 초기 서비스' 공언 만료 12/31 + 미국 영업일 + KST 1일) ~ 2027-1H",
+   "detected_at": "2026-12-01"
+  },
+  {
+   "key": "news:grok-csam-litigation:2026-12-15",
+   "trigger_id": "T18",
+   "name": "로이터에 따르면 SpaceX가 AI가 생성한 아동 성학대 이미지를 둘러싼 대규모 집단 소송에 직면했다.",
+   "reason": "보도 감지(reuters)",
+   "event": "Musk’s SpaceX faces mass litigation over AI-generated child sexual abuse images",
+   "event_date": "2026-12-15",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaWxFbDFNZk1mZzB4eTBqM3Z2TzNtTV8wSjl0dE0wcG5oWEM1Zk1JZGxHbW8wVkl4RzJVRHBmRkJ4QmtxTkI2ZFJZMVF3Y1JzajdSa0kxaDA2TEE0eFYwUWVTX3gyYVBqN2VjVFQ2RTFwejNNLV9UbVZpODlWbUE5ODA1V045dTBoT0NiNm50U2NjMXZLX0s3bGZBaFJCUklZZnFFclNHOEIxTlhEdVN5WUoxZk5RZ08zcFNWc1ZhYUY3U1hnU0RWYU80NA?oc=5",
+   "detected_at": "2026-12-15",
+   "grade": "urgent",
+   "source": "news"
+  },
+  {
+   "key": "news:arizona-ag-datacenter:2026-12-15",
+   "trigger_id": "T22",
+   "name": "애리조나 주 법무장관이 500억 달러 규모 SpaceX 데이터센터에 대해 반대(거부)를 촉구해 지역 반발이 커지고 있다.",
+   "reason": "보도 감지(billionaires.africa·international business times uk)",
+   "event": "Elon Musk's $50 Billion SpaceX Data Centre Faces Arizona Backlash as Attorney General Urges Rejection",
+   "event_date": "2026-12-14",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSnNwRTVNQVdqRnZ6Zm5rSjFvMmlhbjByckptU1pzUjBkRjNfWFZzcUdlT1JjUFJkNE1YTFpIdTk5Sk1mSHA2SEQ1VWZkSHBSQjItQV94QW43LVppOXh6eVZpaXByc1hOT1dXaGhqOGQtalUzaHd1bC1iSk5pazVPSlVlb1JweGQtSGx2TElwdnczbWtSd294UGtZTFJTTnlvWkZ1WVN1N3pXZFo3RVdyeXprc3RmWVBlVy0yakwyT25UWE5vZUNfNFFB?oc=5",
+   "detected_at": "2026-12-15",
+   "grade": "major",
+   "source": "news"
   }
  ],
  "dispatch_queue": [
   {
-   "key": "qn:2026-12-14:0831",
-   "run_id": "49177591286",
-   "queued_at": "2026-12-14T08:31+09:00",
+   "key": "qn:2026-12-15:0833",
+   "run_id": "49417491457",
+   "queued_at": "2026-12-15T08:33+09:00",
    "state": "queued",
-   "trigger_id": "T19",
-   "name": "애리조나 법무장관 Mayes가 머스크의 비밀스러운 관여를 이유로 Cochise County 대형 데이터센터를 거부해야 한다고 말했다. · 한 도서 출판사가 Grok AI 학습과 관련해 SpaceXSI를 상대로 소송을 제기했다.",
+   "trigger_id": "T18,T22",
+   "name": "로이터에 따르면 SpaceX가 AI가 생성한 아동 성학대 이미지를 둘러싼 대규모 집단 소송에 직면했다. · 애리조나 주 법무장관이 500억 달러 규모 SpaceX 데이터센터에 대해 반대(거부)를 촉구해 지역 반발이 커지고 있다.",
    "reason": "보도 감지 2건(확인 대상 — 보도는 판단 근거가 아니다)",
    "urls": [
-    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVG94d08tWDg4SzVhZDh4eGxMdk42TEtJeE1yazlGWXRYZEpOZ0tkSnVUZVZXb1N6M0N1QmsxSGV1WDNsVkpDVldEb3U3cFowVGRUeGdoZzQ1TXZZeUJfQnRYZEU0dnpfeEEzWHNHUlFqb1FzWlA1QUp3d3dGUmdTX2RSV1JsZTdjT3dscllNdURoQnc4T1pTTmhxZjN5VllaMURyR2l2b3Aza0Vfc1NmbkQycWQ0ZjdRaUZOZ29naE9zajVsZjhzWWJoV2tncGdRdW0zVg?oc=5",
-    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNGxydnhFd2FDNnNRMnVLcVlnUXNCVWlwc3hpZi0tWTRNWDdaMFBCNEpscm5LTnE0cHpFZ2dUWkNyQXdEX2RtQWJvX3paYXZ3R0I5MEJlMFZwRXdwZkZTYnFEc0ZlY3htWUdpVlJzMFlJLW5MQkJuRjNLQnFSWnAtVTFHZ19qUkdVb05LanRaYmdSUVhiUHpxWkJyZ2tMdmNSSnBhbHhSVG55NVJVN0VZMU5zVFFCV0ptWTVjMk4xcVl3T2Jwa2V5Xw?oc=5",
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZjJSbWFvNm5NRzFkckRPeERBQjA5cTJYbWlGanVJbklSZEY0cGtIV0h3LXhkRDNNUVNoLTM3Mlhnc1VQUlh5bnhCN0NFdTFoU3dObGRxaXBrOXZ0VlUyR2l1d3ktQnRTUXhyVlU1bHlQY3BVNm9nX05tbHdYM3huRnZzY3d2cU5ZMmdvSzlrYTJ3bE9NUTQ1cjMwOHlpR3ZvU3JnR2tUaU5VUQ?oc=5"
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaWxFbDFNZk1mZzB4eTBqM3Z2TzNtTV8wSjl0dE0wcG5oWEM1Zk1JZGxHbW8wVkl4RzJVRHBmRkJ4QmtxTkI2ZFJZMVF3Y1JzajdSa0kxaDA2TEE0eFYwUWVTX3gyYVBqN2VjVFQ2RTFwejNNLV9UbVZpODlWbUE5ODA1V045dTBoT0NiNm50U2NjMXZLX0s3bGZBaFJCUklZZnFFclNHOEIxTlhEdVN5WUoxZk5RZ08zcFNWc1ZhYUY3U1hnU0RWYU80NA?oc=5",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSnNwRTVNQVdqRnZ6Zm5rSjFvMmlhbjByckptU1pzUjBkRjNfWFZzcUdlT1JjUFJkNE1YTFpIdTk5Sk1mSHA2SEQ1VWZkSHBSQjItQV94QW43LVppOXh6eVZpaXByc1hOT1dXaGhqOGQtalUzaHd1bC1iSk5pazVPSlVlb1JweGQtSGx2TElwdnczbWtSd294UGtZTFJTTnlvWkZ1WVN1N3pXZFo3RVdyeXprc3RmWVBlVy0yakwyT25UWE5vZUNfNFFB?oc=5",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNGxydnhFd2FDNnNRMnVLcVlnUXNCVWlwc3hpZi0tWTRNWDdaMFBCNEpscm5LTnE0cHpFZ2dUWkNyQXdEX2RtQWJvX3paYXZ3R0I5MEJlMFZwRXdwZkZTYnFEc0ZlY3htWUdpVlJzMFlJLW5MQkJuRjNLQnFSWnAtVTFHZ19qUkdVb05LanRaYmdSUVhiUHpxWkJyZ2tMdmNSSnBhbHhSVG55NVJVN0VZMU5zVFFCV0ptWTVjMk4xcVl3T2Jwa2V5Xw?oc=5"
    ]
   }
  ],
  "hourly": {
-  "checked_at": "2026-12-14T18:31+09:00",
-  "last_success_at": "2026-12-14T09:30:49Z",
-  "last_run_at": "2026-12-14T09:30:22Z",
+  "checked_at": "2026-12-15T08:33+09:00",
+  "last_success_at": "2026-12-14T23:30:52Z",
+  "last_run_at": "2026-12-14T23:30:21Z",
   "last_conclusion": "success",
   "runs_24h": 50,
   "ok_24h": 50
