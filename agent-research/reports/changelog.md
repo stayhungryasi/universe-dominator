@@ -2,6 +2,14 @@
 
 1~26회차(2026-09 ~ 2026-11-24-event) 기록은 `reports/changelog_archive.md` 에 있다(1~11회차는 2026-12-09-event, 12~26회차는 2026-12-13-event 가 옮김, 내용 불변).
 
+## 2026-12-15-event (47회차, 사건·증분 · Grok 이미지 생성 피해 소송 연방 병합(MDL 3205) · 애리조나 이의 마감 확인 · CI 실행)
+
+**사건**: JPML 이 12/14 Grok 이미지 생성 피해 개인 소송들을 MDL 3205 로 묶어 아칸소 서부 연방지법 Brooks 판사에게 배정했다. 피고는 SpaceXAI Corp. · SpaceX Super Intelligence LLC · SpaceXAI Holdings LLC 다. SpaceX 도 병합을 지지했다. 묶인 소송 수는 Reuters 20건, 10/2 신청 26건으로 갈린다. 주 법무장관 소송은 병합 밖이다. 10-Q 주석 16 은 10/2 병합 신청을 이미 공시했고, 이 소송들의 손실 범위를 추정할 수 없다고 적었다. Cochise County 승인은 특별사용 승인(SU26-22)이고 이의 마감은 12/24 17시다. 이의는 아직 접수되지 않았다. EDGAR 는 12/11 Form 4 뒤 새 공시가 없다 (출처: [Potts Law Firm 보도자료 12/14](https://www.prnewswire.com/news-releases/federal-panel-of-judges-centralizes-nationwide-grok-ai-sexual-exploitation-lawsuits-in-arkansas-following-potts-law-firms-motion-302966900.html) · [Reuters 12/14(wpnews 전재)](https://wpnews.pro/news/musks-spacex-faces-mass-litigation-over-ai-generated-child-sexual-abuse-images) · [10-Q R25](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/R25.htm) · [ADI 12/11](https://arizonadailyindependent.com/2026/12/11/cochise-county-approves-special-use-permit-for-spacexs-50-billion-supercomputing-campus) · [EDGAR submissions](https://data.sec.gov/submissions/CIK0001181412.json)).
+
+**판단층**: T18 을 주 법무장관 소송 + 개인 소송 MDL 로 넓혔다(대기). 공시된 절차의 진행이라 확률 규칙과 시나리오 입력이 없다. 주석이 공시한 병합 신청을 확인점으로 두지 않았던 것을 예상 방법에서 고쳤다. T22 예상일 12/26 은 그대로이고, 근거가 추정에서 보도 2곳 일치로 바뀌었다. 확률 30/50/20 · $36 · 밴드 $36~$121 · 중심 $68 · 이정표 29개 **변화 없음**. 기준가 $144.76 → $146.95(12/14 종가, +1.51%) → 시가총액 $1,996십억 · 중심 대비 −54% · AI 내재가치 $1,454십억. T2 판정 자: 12/14 거래량은 해제 전 20일 평균의 약 1.21배다.
+
+**미게시 회차**: 5회차 모두 추가 채택이 없다. 사본에 이번 두 사건의 사실이 없다.
+
 ## 2026-12-14-event (46회차, 사건·증분 · 애리조나 Cochise County 데이터센터 승인과 법무장관 거부 촉구 · CI 실행)
 
 **사건**: Cochise County 계획·구역위원회가 12/9 SpaceX 데이터센터 캠퍼스(Colossus 3)의 신청을 7-2 로 승인했다. 신청인 Tombstone Resources LLC 는 SpaceX 완전 자회사다. 신청 서류상 전력은 6GW, 사업비는 $500억이다. 신청 면적은 약 747에이커에서 1,300에이커 넘게 늘었다. 주 법무장관 Mayes 는 12/13 SpaceX 가 관여를 늦게 밝혔다며 거부를 촉구했다. 위법은 주장하지 않았고 소송도 내지 않았다. 감독위원회는 12/1 그의 연기 요청을 만장일치로 거부했다. 전력 계약은 협상 중이고 체결 보도는 없다. EDGAR 에 관련 공시는 없다 (출처: [KJZZ 12/13](https://www.kjzz.org/politics/2026-12-13/mayes-says-elon-musks-secretive-involvement-is-cause-to-reject-massive-cochise-county-data-center) · [AZFamily 12/10](https://www.azfamily.com/2026/12/10/cochise-county-commission-votes-7-2-advance-50b-spacex-data-center-project/) · [KTAR 12/3](https://ktar.com/arizona-technology-news/kris-mayes-spacex-cochise-county-nuisance-law) · [EDGAR submissions](https://data.sec.gov/submissions/CIK0001181412.json)).
