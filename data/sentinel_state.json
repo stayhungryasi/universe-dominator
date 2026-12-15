@@ -24,11 +24,6 @@
  },
  "buffett": [
   {
-   "date": "2026-12-01",
-   "measured": 21,
-   "forward": 21
-  },
-  {
    "date": "2026-12-02",
    "measured": 21,
    "forward": 21
@@ -97,6 +92,11 @@
    "date": "2026-12-15",
    "measured": 21,
    "forward": 21
+  },
+  {
+   "date": "2026-12-16",
+   "measured": 21,
+   "forward": 21
   }
  ],
  "sent": {
@@ -151,14 +151,21 @@
   ],
   "2026-12-15": [
    "sentinel:auto-axis-g_forward-recover:2026-12-15"
+  ],
+  "2026-12-16": [
+   "sentinel:feed-zero:latent:잠재지배자 선정:2026-12-16",
+   "sentinel:probe-fail:2026-12-16"
   ]
  },
  "last_verdict": {
-  "at": "2026-12-15 18:43",
-  "ok": true,
-  "alerts": []
+  "at": "2026-12-16 08:44",
+  "ok": false,
+  "alerts": [
+   "잠재지배자 잠재지배자 선정: 0건 23회 연속 — 미해결, 첫 경보 후 7일",
+   "SpaceX 월간 엔진: 마지막 실행 실패(2026-12-15) — https://github.com/stayhungryasi/universe-dominator/actions/runs/49570215053"
+  ]
  },
- "last_run": "2026-12-15 18:43",
+ "last_run": "2026-12-16 08:44",
  "materials": {
   "streak": 0,
   "alerted": false
@@ -219,7 +226,7 @@
    "zero_alerted": false
   },
   "signals:Hacker News 300+": {
-   "err_streak": 1,
+   "err_streak": 0,
    "zero_streak": 0,
    "err_alerted": false,
    "zero_alerted": false
@@ -951,11 +958,11 @@
   },
   "latent:잠재지배자 선정": {
    "err_streak": 0,
-   "zero_streak": 22,
+   "zero_streak": 23,
    "err_alerted": false,
    "zero_alerted": true,
    "zero_alerted_first": "2026-12-09",
-   "zero_alerted_last": "2026-12-09"
+   "zero_alerted_last": "2026-12-16"
   },
   "scout:scout:GOOG": {
    "err_streak": 103,
@@ -1508,23 +1515,37 @@
    "zero_streak": 0,
    "err_alerted": false,
    "zero_alerted": false
+  },
+  "research:11TSM": {
+   "err_streak": 0,
+   "zero_streak": 0,
+   "err_alerted": false,
+   "zero_alerted": false
+  },
+  "research:7ANT": {
+   "err_streak": 0,
+   "zero_streak": 0,
+   "err_alerted": false,
+   "zero_alerted": false
   }
  },
  "coverage": {
   "roe_us": [
-   21,
+   22,
    25
   ],
-  "at": "2026-12-15"
+  "at": "2026-12-16"
  },
  "probe": {
   "stale": false,
-  "fail_alerted": false
+  "fail_alerted": true,
+  "fail_alerted_first": "2026-12-16",
+  "fail_alerted_last": "2026-12-16"
  },
  "i18n": {
   "streak": 0,
   "alerted": false,
-  "last_ts": "2026-12-15 18:43"
+  "last_ts": "2026-12-16 08:43"
  },
  "auto_axes": {
   "zero_g_forward": false,

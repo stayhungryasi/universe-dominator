@@ -4,11 +4,10 @@
  "lang": "es",
  "src_hash": "9f1661639a51",
  "model": "claude-sonnet-5-5",
- "at": "2026-12-08 08:43",
- "attempts": 2,
- "status": "failed",
- "fields": {},
- "reasons": [
-  "[0§md] 숫자: 원문에 없는 숫자 4 m"
- ]
+ "at": "2026-12-16 08:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "md": "\n- **Fecha de referencia**: 2026-12-08 (KST). Id de la edición `2026-12-08-event` · modo **event** (incremental). La edición anterior es `2026-12-07-event-r2` (edición n.º 38, 8-K sobre la ruptura de las negociaciones de combinación con Tesla) (fuente: información de la edición inyectada por el flujo de trabajo)\n- **Motivo**: la capa de medición leyó el rango previsto de T2 (volumen y precio de las acciones en los 30 días posteriores a la liberación del lock-up del 8/12), '2026-12-08 ~ 2027-01-07', como si su fecha de inicio fuera el inicio del intervalo. Por eso se despertó el motor el 8/12 a las 00:00 KST. En hora de EE. UU. son las 10:00 EST del 7/12, una hora en la que la sesión regular está abierta (fuente: motivo inyectado por el flujo de trabajo · `state.triggers_next_12m[T2]`)\n- **Precio de referencia**: $132,01 — cierre del viernes 2026-12-04. La fila más reciente en el momento de la consulta, la del 7/12, es un valor intradía que la página marca como 'Market open', por lo que no se usa (fuente: [historial diario de stockanalysis](https://stockanalysis.com/stocks/spcx/history/), consultado el 2026-12-08 a las 00:03 KST)\n- **Alcance**: se vuelve a leer el texto original de la cláusula de liberación del 424B4 y se anota la línea base previa a la liberación. Se corrigen el criterio de juicio y la fecha prevista de T2. Las cifras de los escenarios y la tasa de descuento son las calculadas en la edición mensual `2026-12` (fuente: `prompts/monthly_run.md`)\n\n> **Conclusión primero**: según la tabla de liberación del 424B4, el volumen que se libera el 8/12 es de **hasta 797,6 millones de acciones**. Esto equivale al 5,87 % de 13.581 millones de acciones. Sin embargo, la frase del compromiso establece que la restricción dura hasta **inmediatamente después del cierre** de la sesión del día 180. Por ello, se interpreta que el primer día en que las acciones liberadas podrán negociarse en la sesión regular es el **9/12 (EE. UU.)**. Esta edición se ejecutó antes de la liberación y los días de negociación por evaluar son 0. Por eso T2 **se mantiene en «espera»**. La fecha prevista se corrigió al **2027-01-09**, la primera medianoche KST posterior al fin de la ventana. Probabilidades 30/50/20 · valor ponderado por probabilidad $36 · banda $36~$121 · centro $68: **todo sigue igual**. Tampoco cambió el juicio de los 29 hitos (fuente: secciones 0~4 siguientes).\n\n---\n"
+ }
 }

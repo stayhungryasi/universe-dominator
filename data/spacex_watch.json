@@ -2,7 +2,7 @@
  "form4_30d": 1,
  "launches": {
   "ok": true,
-  "fetched_at": "2026-12-15T18:32+09:00",
+  "fetched_at": "2026-12-16T08:31+09:00",
   "year": 2026,
   "year_count": 137,
   "starship_last": {
@@ -22,7 +22,7 @@
   "starship_next": {
    "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
    "date": "2026-12-20",
-   "status": "To Be Confirmed",
+   "status": "Go for Launch",
    "precision": "Minute"
   },
   "source": "Launch Library 2 (2.4.0)",
@@ -40,7 +40,7 @@
     "precision": "Month"
    },
    {
-    "name": "New Glenn | Blue Ring-1",
+    "name": "New Glenn | Raven-1",
     "date": "2027-01-31",
     "status": "To Be Determined",
     "precision": "Month"
@@ -48,13 +48,13 @@
   ]
  },
  "engine": {
-  "checked_at": "2026-12-15T18:32+09:00",
+  "checked_at": "2026-12-16T08:31+09:00",
   "last_run": {
-   "conclusion": "success",
-   "created_at": "2026-12-15T03:40:38Z",
+   "conclusion": "failure",
+   "created_at": "2026-12-15T15:01:01Z",
    "event": "repository_dispatch",
-   "url": "https://github.com/stayhungryasi/universe-dominator/actions/runs/49456904249",
-   "run_id": 49456904249
+   "url": "https://github.com/stayhungryasi/universe-dominator/actions/runs/49570215053",
+   "run_id": 49570215053
   },
   "in_progress": false
  },
@@ -1155,75 +1155,8 @@
   "ir:https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Post-Third-Quarter-2026-Results-and-Host-Webcast-on-October-20-2026-2026-QssQGye3im/default.aspx"
  ],
  "cik": "0001181412",
- "generated_at": "2026-12-15T18:32+09:00",
+ "generated_at": "2026-12-16T08:31+09:00",
  "due": [
-  {
-   "key": "T7:date:2026-11-06",
-   "trigger_id": "T7",
-   "name": "우크라이나 Starlink 제한 후속 — ① 미국 정부 공식 응답(경로별: ⓐ 상원→감찰관 거부 10/27 · ⓑ 공군·우주군 계약 검토 · ⓒ 하원 세출위→국방장관 30일 · ⓓ Blumenthal→국방장관 11/5·11/12 · ⓔ 하원 3인→백악관 14일) ② 해외 정부 Starlink 계약 이탈·대체 조달 공식 발표 ③ 분쟁 개입 재발(2건째)",
-   "reason": "예상일 도래",
-   "expected": "2026-11-06(추정: Blumenthal 답변 기한 11/5 + KST 1일 · 백악관 14일 11/6 전후) → 2026-11-19(하원 세출위 30일 11/18 + KST 1일) → 2027-1H(공군·우주군 검토 — 기한 없음)",
-   "detected_at": "2026-11-06"
-  },
-  {
-   "key": "major:0001628280-26-071689",
-   "trigger_id": null,
-   "name": "수시공시 — 임원·이사 변동",
-   "reason": "중요 사건",
-   "event": "수시공시 — 임원·이사 변동",
-   "event_date": "2026-11-06",
-   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026071689/spcx-20261104.htm",
-   "detected_at": "2026-11-07",
-   "grade": "major"
-  },
-  {
-   "key": "T3:date:2026-11-08",
-   "trigger_id": "T3",
-   "name": "Starship Flight 15 — 부스터+Ship 동시 캡처 시도",
-   "reason": "예상일 도래",
-   "expected": "2026-11-08 ~ 11-30(FAA 내부 계획일 약 11/8 보도 · LL2 NET 2026-11 월 단위, 10/28 갱신) → 확인점 2026-12-01(KST)",
-   "detected_at": "2026-11-08"
-  },
-  {
-   "key": "news:iran-starlink:2026-12-01",
-   "trigger_id": null,
-   "name": "SpaceX는 이란이 Starlink로 미국을 공격했다는 주장을 부인했지만 트럼프는 가능성을 배제하지 않았다.",
-   "reason": "보도 감지(aerotime·cibercuba·daily kos)",
-   "event": "Elon Musk’s SpaceX denied Iran used Starlink to attack the U.S., but Trump won’t rule it out",
-   "event_date": "2026-12-01",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUHU5WjJJMHREd0pxSHN1QmJvUzRET1ZNeHhQZ2pwbFA5N18xZS1xTGgtdEh2aTBBRFotdTcwaElNRC1fdzJhTEU5c2FSMC1XekZUSUFCaldSR3Utb3JMVEwxbnhpOVpaSjBvVUJHWW83SDF3dzVZQ3VZTDJJek5qOWtYdEs4M0YwNkwzRHVPX04?oc=5",
-   "detected_at": "2026-12-01",
-   "grade": "major",
-   "source": "news"
-  },
-  {
-   "key": "news:tesla-spacex-merger-wsj:2026-12-01",
-   "trigger_id": "T6",
-   "name": "SpaceX와 Tesla가 연말까지 합병 합의를 추진 중이라는 보도다.",
-   "reason": "보도 감지(24/7 wall st.·asktraders.com·benzinga)",
-   "event": "SpaceX, Tesla eye merger deal by year-end, says report",
-   "event_date": "2026-11-30",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbUo3b2t1cl9oRXhFdUx2b3VzcjBJTUh1Vi1YOUp2cDhkZlYxT1NFVUpTZXZoU1ZrdTFCQ01oMEdFN0c2QUxDdllTQy1PaG1CcWxfbTVFS0I3TE9OQVhpTzFWREtILWk3dU5WOC0wS084THI1eUJyWXBIMnp5QmhfSDJGSXp5dmVHeXZFSkM4NjRMZGFLU2pVY1Njd1I3ZFcxUGtybFAtQkpTVjhVTVhTdW1neDZUQQ?oc=5",
-   "detected_at": "2026-12-01",
-   "grade": "major",
-   "source": "news"
-  },
-  {
-   "key": "T7:date:2026-11-13",
-   "trigger_id": "T7",
-   "name": "우크라이나 Starlink 제한 후속 — ① 미국 정부 공식 응답(경로별: ⓐ 상원→감찰관 거부 10/27 · ⓑ 공군·우주군 계약 검토 · ⓒ 하원 세출위→국방장관 30일 · ⓓ Blumenthal→국방장관 11/5·11/12 · ⓔ 하원 3인→백악관 14일) ② 해외 정부 Starlink 계약 이탈·대체 조달 공식 발표 ③ 분쟁 개입 재발(2건째)",
-   "reason": "예상일 도래",
-   "expected": "2026-11-13(KST — ⓓ SpaceX 브리핑 요청일 11/12 + 1일) → 2026-11-19(하원 세출위 30일 11/18 + KST 1일) → 2027-1H(공군·우주군 검토 — 기한 없음). ⓓ 답변 11/5·ⓔ 백악관 11/6 은 경과(2026-11-09 확인: 공개 답변 없음)",
-   "detected_at": "2026-11-13"
-  },
-  {
-   "key": "T3:date:2026-11-14",
-   "trigger_id": "T3",
-   "name": "Starship Flight 15 — 부스터+Ship 동시 캡처 시도",
-   "reason": "예상일 도래",
-   "expected": "2026-11-14(KST — NET 11/13 22:45 UTC + 1일; 예비 NOTAM 11/14~19 → 11/20 KST) → 확인점 2026-12-01(KST). 비행 결과는 측정층 LL2 가 자동 감지하므로 이 날짜는 보조",
-   "detected_at": "2026-11-14"
-  },
   {
    "key": "news:new-mexico-grok-suit:2026-12-02",
    "trigger_id": "T18",
@@ -1800,41 +1733,93 @@
    "reason": "예상일 도래",
    "expected": "2026-12-01(KST, 월간 확인점 — S-1/A 조항 원문) → 2027-02(4Q26 10-K 고객 집중 주석, 추정) → 2027-04-02(KST — 보도상 초기 비취소 기간 종료 2027-01·03 이후 90일 통지가 가능해지는 시점을 6/30 종료로 가정하면 통지 시한 약 4/1 + 1일, 추정)",
    "detected_at": "2026-12-01"
+  },
+  {
+   "key": "T15:date:2026-12-01",
+   "trigger_id": "T15",
+   "name": "Starmind 위성 태양전지 공급망 — ① SINGULUS HJT 턴키 라인 첫 인도(2027 상반기) ② 추가 라인·금액 공시 ③ SpaceX 의 SINGULUS 대여금·약정 주석",
+   "reason": "예상일 도래",
+   "expected": "2026-12-01(KST, 월간 확인점) → 2027-02(4Q26 10-K 대여금·구매 약정 주석, 추정) → 2027-07-01(KST — 첫 라인 인도 '2027 상반기' 종료 + 1일)",
+   "detected_at": "2026-12-01"
+  },
+  {
+   "key": "T16:date:2026-12-01",
+   "trigger_id": "T16",
+   "name": "프론티어 AI 개발 중지 청구 소송(SF 상급법원, 2026-11-12) — ① 가처분·금지명령 신청과 판정 ② 피고 대응(이송·기각 신청) ③ SpaceX 10-K 법적 절차 주석 등재",
+   "reason": "예상일 도래",
+   "expected": "2026-12-01(KST, 월간 확인점 — 법원 일정 미공개) → 2027-02(4Q26 10-K 법적 절차 주석, 추정)",
+   "detected_at": "2026-12-01"
+  },
+  {
+   "key": "T17:date:2026-12-01",
+   "trigger_id": "T17",
+   "name": "Starlink 위성 칩 공급망(STM32V8 · Samsung Austin FD-SOI 보도) — ① Samsung·ST·SpaceX 의 공식 확인 ② Austin 18nm FD-SOI 라인 가동 ③ SpaceX 10-K 의 공급 집중·단일 공급원 위험요인",
+   "reason": "예상일 도래",
+   "expected": "2026-12-01(KST, 월간 확인점 — 공식 확인 유무) → 2027-02(4Q26 10-K 위험요인·구매 약정, 추정) → 2030(NIST 'All facilities are expected to be operational by 2030')",
+   "detected_at": "2026-12-01"
+  },
+  {
+   "key": "T18:date:2026-12-01",
+   "trigger_id": "T18",
+   "name": "Grok 이미지 생성 주 법무장관 소송(버지니아·오리건) — ① 법원 접수·사건번호·연방 이송 ② 가처분·금지명령 범위 ③ 4Q26 10-K 법적 절차 주석·충당금",
+   "reason": "예상일 도래",
+   "expected": "2026-12-01(KST — 월간 확인점: 두 순회법원 접수·사건번호·이송·가처분) → 2027-02(추정: 4Q26 10-K 주석)",
+   "detected_at": "2026-12-01"
+  },
+  {
+   "key": "T12:date:2026-12-16",
+   "trigger_id": "T12",
+   "name": "Starbase 가스발전·슈퍼컴퓨트 단지(초기 단계 약 $240억) — ① 12/9 시 위원회 감면(제312장)·경제개발 협정(제380장) 의결(카운티 감면은 11/17 3-2 로 진행 안 됨 — 보도) ② TCEQ 대기 허가 신청 원문 ③ SpaceX 공시(CAPEX·약정) ④ 컴퓨트 규모 공식 수치 ⑤ 텍사스 주 데이터센터 정책",
+   "reason": "예상일 도래",
+   "expected": "2026-12-16(KST — 12/14 19:00 CST 시 특별회의가 12/9 회의록을 처리(의제 D1) + KST 2일: 위원별 표결·협정 조건) → 2027-02-초(추정: 4Q26 실적·10-K)",
+   "detected_at": "2026-12-16"
+  },
+  {
+   "key": "news:syria-starlink-license:2026-12-16",
+   "trigger_id": null,
+   "name": "시리아가 SpaceX에 전국 Starlink 인터넷 서비스 면허를 부여했다.",
+   "reason": "보도 감지(ad hoc news·al-monitor·anadolu ajansı)",
+   "event": "Syria grants Elon Musk's SpaceX license to provide Starlink internet services nationwide",
+   "event_date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vc25Xb1RGQWpPR2o1a2tVSlNCX1hac0RuOVlvVWpmV0NHczJDajJ4M25yWmFNWURCeGs5Z0lHWk5iU0hqc1ZLNTJfTXN1U2NuYkZfUHFMSkhhS3FlRHg3bU1hZk81WnhQOG5aMw?oc=5",
+   "detected_at": "2026-12-16",
+   "grade": "major",
+   "source": "news"
+  },
+  {
+   "key": "news:starship-flight16-dual-catch:2026-12-16",
+   "trigger_id": null,
+   "name": "Starship 16차 비행이 FAA 면허 갱신 이후 12월 20일 부스터와 상단 둘 다 포획하는 것을 목표로 한다.",
+   "reason": "보도 감지(drive tesla canada·flightglobal·gadget review)",
+   "event": "Starship Flight 16 targets catching both stages on December 20 after FAA licence update",
+   "event_date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOHpfYW1WdWJuTXp5SHBkNExiYVcxNnd0b3BpQks0NW50VFlFTFlfTzZ4RmhJNjFkRldMdk5HTXVoSGIzaHRkakdTcXk5WlZ3eEppS2hCNU5vYjNwZjR1NkhDUm4yQWxPRmlnSGc1WDJta1locWVCaDd6Vi1UUkFuMk8tbw?oc=5",
+   "detected_at": "2026-12-16",
+   "grade": "major",
+   "source": "news"
   }
  ],
  "dispatch_queue": [
   {
-   "key": "qn:2026-12-15:0833",
-   "run_id": "49417491457",
-   "queued_at": "2026-12-15T08:33+09:00",
+   "key": "qn:2026-12-16:0831",
+   "run_id": "49671900567",
+   "queued_at": "2026-12-16T08:31+09:00",
    "state": "queued",
-   "trigger_id": "T18,T22",
-   "name": "로이터에 따르면 SpaceX가 AI가 생성한 아동 성학대 이미지를 둘러싼 대규모 집단 소송에 직면했다. · 애리조나 주 법무장관이 500억 달러 규모 SpaceX 데이터센터에 대해 반대(거부)를 촉구해 지역 반발이 커지고 있다.",
+   "trigger_id": "",
+   "name": "시리아가 SpaceX에 전국 Starlink 인터넷 서비스 면허를 부여했다. · Starship 16차 비행이 FAA 면허 갱신 이후 12월 20일 부스터와 상단 둘 다 포획하는 것을 목표로 한다.",
    "reason": "보도 감지 2건(확인 대상 — 보도는 판단 근거가 아니다)",
    "urls": [
-    "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaWxFbDFNZk1mZzB4eTBqM3Z2TzNtTV8wSjl0dE0wcG5oWEM1Zk1JZGxHbW8wVkl4RzJVRHBmRkJ4QmtxTkI2ZFJZMVF3Y1JzajdSa0kxaDA2TEE0eFYwUWVTX3gyYVBqN2VjVFQ2RTFwejNNLV9UbVZpODlWbUE5ODA1V045dTBoT0NiNm50U2NjMXZLX0s3bGZBaFJCUklZZnFFclNHOEIxTlhEdVN5WUoxZk5RZ08zcFNWc1ZhYUY3U1hnU0RWYU80NA?oc=5",
-    "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSnNwRTVNQVdqRnZ6Zm5rSjFvMmlhbjByckptU1pzUjBkRjNfWFZzcUdlT1JjUFJkNE1YTFpIdTk5Sk1mSHA2SEQ1VWZkSHBSQjItQV94QW43LVppOXh6eVZpaXByc1hOT1dXaGhqOGQtalUzaHd1bC1iSk5pazVPSlVlb1JweGQtSGx2TElwdnczbWtSd294UGtZTFJTTnlvWkZ1WVN1N3pXZFo3RVdyeXprc3RmWVBlVy0yakwyT25UWE5vZUNfNFFB?oc=5",
-    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNGxydnhFd2FDNnNRMnVLcVlnUXNCVWlwc3hpZi0tWTRNWDdaMFBCNEpscm5LTnE0cHpFZ2dUWkNyQXdEX2RtQWJvX3paYXZ3R0I5MEJlMFZwRXdwZkZTYnFEc0ZlY3htWUdpVlJzMFlJLW5MQkJuRjNLQnFSWnAtVTFHZ19qUkdVb05LanRaYmdSUVhiUHpxWkJyZ2tMdmNSSnBhbHhSVG55NVJVN0VZMU5zVFFCV0ptWTVjMk4xcVl3T2Jwa2V5Xw?oc=5"
-   ]
-  },
-  {
-   "key": "qn:2026-12-15:1230",
-   "run_id": "49453553127",
-   "queued_at": "2026-12-15T12:30+09:00",
-   "state": "queued",
-   "trigger_id": "T22",
-   "name": "애리조나 법무장관이 SpaceX의 500억 달러 규모 데이터센터를 거부하라고 촉구했고 지역 반발에 직면했다.",
-   "reason": "보도 감지 1건(확인 대상 — 보도는 판단 근거가 아니다)",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSnNwRTVNQVdqRnZ6Zm5rSjFvMmlhbjByckptU1pzUjBkRjNfWFZzcUdlT1JjUFJkNE1YTFpIdTk5Sk1mSHA2SEQ1VWZkSHBSQjItQV94QW43LVppOXh6eVZpaXByc1hOT1dXaGhqOGQtalUzaHd1bC1iSk5pazVPSlVlb1JweGQtSGx2TElwdnczbWtSd294UGtZTFJTTnlvWkZ1WVN1N3pXZFo3RVdyeXprc3RmWVBlVy0yakwyT25UWE5vZUNfNFFB?oc=5",
-    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNGxydnhFd2FDNnNRMnVLcVlnUXNCVWlwc3hpZi0tWTRNWDdaMFBCNEpscm5LTnE0cHpFZ2dUWkNyQXdEX2RtQWJvX3paYXZ3R0I5MEJlMFZwRXdwZkZTYnFEc0ZlY3htWUdpVlJzMFlJLW5MQkJuRjNLQnFSWnAtVTFHZ19qUkdVb05LanRaYmdSUVhiUHpxWkJyZ2tMdmNSSnBhbHhSVG55NVJVN0VZMU5zVFFCV0ptWTVjMk4xcVl3T2Jwa2V5Xw?oc=5"
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vc25Xb1RGQWpPR2o1a2tVSlNCX1hac0RuOVlvVWpmV0NHczJDajJ4M25yWmFNWURCeGs5Z0lHWk5iU0hqc1ZLNTJfTXN1U2NuYkZfUHFMSkhhS3FlRHg3bU1hZk81WnhQOG5aMw?oc=5",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNN3U4b0xWQWIxTTc1b3liZVFSUUFPOWxwclg0Y1J5TjEwdTdXY0hmRUZZZndxTm1TTF9VZExyTS1kNjFOdmhaWDhMRU9NMlhfcUpUTHp4ak1wYmJOeWZoOTFaN2Zvd1kwS3V1dDU1cnZYZjdQeHlFNlItZVNyRzdOMG9UVWplelNyam9SVjNCcl93YndDc2Nhdmdjekt5cWZNVTR4akVNd2tnOGZWdjZhVw?oc=5",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOHpfYW1WdWJuTXp5SHBkNExiYVcxNnd0b3BpQks0NW50VFlFTFlfTzZ4RmhJNjFkRldMdk5HTXVoSGIzaHRkakdTcXk5WlZ3eEppS2hCNU5vYjNwZjR1NkhDUm4yQWxPRmlnSGc1WDJta1locWVCaDd6Vi1UUkFuMk8tbw?oc=5",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTHZPXy1VX2VDZzdJZGJFSFlDcFRpbkxjZENtMXlqdjBja0JTUWtwd3JZOUdPdGlzVnhHajFSQkZEc09MRnB5VlZrMnJOVHFaV2RQd3pxalZYcm9HdHpXZU5IVmh1cWY3QWRqSG1ydklUN1Y5UEZXelQwODRKRFBPUVdZYXNvNnRmanRJR21MU2pGZmN5UWZNamVBSW1NalVzekkyOVpUV3E?oc=5"
    ]
   }
  ],
  "hourly": {
-  "checked_at": "2026-12-15T18:33+09:00",
-  "last_success_at": "2026-12-15T09:30:46Z",
-  "last_run_at": "2026-12-15T09:30:13Z",
+  "checked_at": "2026-12-16T08:31+09:00",
+  "last_success_at": "2026-12-15T23:30:57Z",
+  "last_run_at": "2026-12-15T23:30:12Z",
   "last_conclusion": "success",
   "runs_24h": 50,
   "ok_24h": 50

@@ -1,0 +1,27 @@
+{
+ "kind": "dissect",
+ "id": "f5e94a339d7a",
+ "lang": "en",
+ "src_hash": "bff2d411192b",
+ "model": "claude-haiku-4-5",
+ "at": "2026-12-16 08:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "sections.0.h": "Scope and Technical Nature of the Vulnerability",
+  "sections.1.h": "Principles of Sandbox Extension Mechanism",
+  "sections.2.h": "Missing Security Validation in VoiceShortcuts Service",
+  "sections.3.h": "Impact Expansion Through Multiple Vulnerability Chains",
+  "sections.4.h": "Background of Security Disclosure Decision: Apple's Delayed Response",
+  "sections.5.h": "Structural Contradictions in Bug Bounty System",
+  "sections.6.h": "Signal of Eroding Ecosystem Trust",
+  "sections.0.ko": "The Hotd0g vulnerability disclosed by the researcher is a sandbox bypass vulnerability with broad impact across iOS 15.0 through 27.3. Through this bug, attackers can gain read and write access to most files and folders on a mobile device, excluding Keychain, TCC, and health data. Technically, it exploits in chain the XPC interface design flaw in the siriactionsd process responsible for voice shortcut execution and a path traversal vulnerability in the photos file provider.",
+  "sections.1.ko": "iOS is designed so that processes must obtain sandbox extensions to access specific paths or files. When a data structure called a bookmark is presented to iOS, it identifies the target being referenced and returns a URL containing access permissions. A bookmark is a record table containing a file provider identifier, domain, and target file path, and includes an HMAC-SHA256 checksum for integrity verification.",
+  "sections.2.ko": "siriactionsd operates a VoiceShortcuts XPC service providing approximately 70 methods, among which the resolveBookmarkData method interprets a caller's bookmark without validation. Other methods in the same service first verify through VCAccessSpecifier validation whether the calling app is permitted to access file bookmarks, but this method skips this step. Moreover, according to the researcher's analysis, the blob integrity check of the bookmark is not properly validated either, making it possible to arbitrarily manipulate the provider and target path.",
+  "sections.3.ko": "The researcher initially aimed at iCloud container access, but leveraged a path traversal bug in PhotosFileProvider to demonstrate larger impact. By changing the bookmark's provider to PhotosFileProvider and manipulating the path, complete read and write permissions to other apps' Containers directories can be obtained. Additionally, system paths such as LocalStorage can also be bypassed through inode-based access methods, and the researcher mentioned there may be additional improvement possibilities for this attack.",
+  "sections.4.ko": "The researcher reported this vulnerability to Apple on July 24, 2026, but claims there was no progress for 5 months. The scheduled fall 2026 patch timeline supposedly disappeared suddenly one day. More serious is the fact that at least two other individuals already possess exploits despite the researcher not sharing it with anyone. This situation led the researcher to distrust Apple's system for compensating security researchers.",
+  "sections.5.ko": "The researcher criticizes Apple's bug bounty policy for placing researchers in a paradoxical situation. Because of the rule that if someone discloses the vulnerability first, even the initial reporter receives no compensation, and receives no credit if disclosed before a patch, there is no incentive to take a virtuous response. When response is delayed, attackers already secure exploits, and in this situation the researcher faces the risk of losing both credit and compensation as the first discoverer. The researcher directly attributed responsibility to Apple, stating \"your actions forced me to do this.\"",
+  "sections.6.ko": "This incident reveals the broad risks brought by weakened security response speed at major technology platforms. Rapid response to security vulnerabilities and transparent compensation are fundamentals for maintaining a researcher ecosystem. As entry into the AI era makes software security increasingly complex, if major platforms lack sufficient response capacity, user trust will decline sharply. Such erosion of trust is likely to lead to forced regulatory intervention and intensified industry-wide surveillance.",
+  "caveat": "The original document begins with a GitHub repository access error screen, and the author's claims (5-month response delay, exploit possession by other individuals, etc.) are presented unilaterally without Apple's official position, so fact verification is necessary."
+ }
+}
