@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-15-event-s5",
+ "lang": "en",
+ "src_hash": "954504f3aa34",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-15 12:40",
+ "attempts": 2,
+ "status": "ok",
+ "fields": {
+  "title": "4. Trigger Forecast Method Check",
+  "md": "\n| Item | Expected | Actual | Fixed | Source |\n|---|---|---|---|---|\n| T18 | Only state attorney general lawsuits had been filed. The checkpoint was the 4Q26 10-K | The motion to consolidate private lawsuits (10/2), disclosed in 10-Q Note 16, was decided on 12/14. The judgment layer had not set this procedure as a checkpoint | Consolidation motions and hearing schedules in disclosure notes are recorded as checkpoints for the same trigger | `state.triggers_next_12m[T18].prev_2026_12_15` |\n| T22 | The objection deadline was estimated as 12/9 + 15 days | Two news reports gave 12/24 17:00. This matches the estimate | Nothing to fix. The county's original document is still to be verified | `state.triggers_next_12m[T22].log_expected` |\n\n---\n"
+ }
+}

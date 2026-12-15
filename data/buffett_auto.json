@@ -1,6 +1,6 @@
 {
- "generated_label": "2026-12-15 08:29",
- "generated_at": "2026-12-15T08:29:32.439776+09:00",
+ "generated_label": "2026-12-15 12:27",
+ "generated_at": "2026-12-15T12:27:26.098294+09:00",
  "items": {
   "NVDA": {
    "as_of": "2026-12-15",
@@ -367,7 +367,7 @@
    "period": null,
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
-    "value": 15.43
+    "value": 15.07
    },
    "eps_status": null,
    "roe_tangible": 0.3627,
@@ -429,7 +429,11 @@
     },
     "fcf_ttm": 39403000000.0,
     "display": "C",
-    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정"
+    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
+    "ai_view": {
+     "display": "B",
+     "reason": "AI 칩 수요 급증(245% 성장)으로 수익성 입증되었으나, 커스텀 칩 10년 추정의 ±30% 초과 불확실성이 순이익 계산 신뢰도를 제약"
+    }
    },
    "conversion": {
     "value": 0.9836,
@@ -449,7 +453,7 @@
    "g_forward_source": null,
    "method": "SEC XBRL 조정 · us-gaap_ProfitLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 / us-gaap_ProfitLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 (FY−Q1~Q3) ÷ us-gaap_EarningsPerShareDiluted 역산",
    "source": "Finnhub financials-reported · 분기 36건",
-   "confidence": "중",
+   "confidence": "하",
    "ttm_window": [
     {
      "period": "2026Q3",
@@ -469,7 +473,30 @@
     }
    ],
    "g_forward_status": "전망치 이상(62%) — 취재 필요",
-   "notes": "전망치 이상(62%) — 취재 필요"
+   "notes": "AI 칩 사이클의 지속성 판단 어려움; 현재 주가는 미래 성장에 대한 고평가 신호",
+   "franchise": {
+    "need": "○",
+    "no_substitute": "○",
+    "no_price_reg": "△"
+   },
+   "risk5": {
+    "business_certainty": "△",
+    "mgmt_ability": "○",
+    "price": "✕"
+   },
+   "capalloc": {
+    "cash_positive": 1,
+    "buyback": 1,
+    "no_dilution": 1,
+    "score": 3,
+    "period": "2026H1"
+   },
+   "_evidence": {
+    "franchise": "AI chip sales soar 245%; custom AI chip 수요 증명되었으나 대체불가능성은 경쟁 심화로 감소 추세",
+    "risk5": "10년 추정 범위 ±30% 초과로 사업 확실성 불안정; Hock Tan의 경영 능력 입증(Anthropic 파트너십) 반면 주가 $400 도달 근거 미약",
+    "capalloc": "Broadcom Gets $20 Billion Buyback Authorization; Q4 earnings beat로 현금 창출 확인",
+    "owner_earnings": "Q4 earnings beat and strong guidance; 다만 AI 칩 추정의 광범위한 불확실성이 순이익 가시성 제약"
+   }
   },
   "SPCX": {
    "as_of": "2026-12-15",
@@ -525,12 +552,7 @@
     "asof": "2026-09-30",
     "source": "yfinance 대차대조표·손익계산서"
    },
-   "owner_earnings": {
-    "ai_view": {
-     "display": "C",
-     "reason": "유가 사이클 종속성으로 인한 순이익 예측 불가능성이 실제 주인수익을 모호하게 함."
-    }
-   },
+   "owner_earnings": null,
    "conversion": null,
    "conversion_status": {
     "state": "foreign"
@@ -542,32 +564,7 @@
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "GAAP 미조정 (해외 공시 — 투자손익 조정 없음)",
    "source": "yfinance TTM 희석 EPS",
-   "confidence": "하",
-   "franchise": {
-    "need": "○",
-    "no_substitute": "○",
-    "no_price_reg": "✕"
-   },
-   "risk5": {
-    "business_certainty": "✕",
-    "mgmt_ability": "△",
-    "price": "✕",
-    "tax_inflation": "✕"
-   },
-   "capalloc": {
-    "cash_positive": 1,
-    "buyback": 1,
-    "debt_discipline": 1,
-    "score": 3,
-    "period": "2026H1"
-   },
-   "notes": "Houthi 공격과 지정학적 위험이 2027년 적자 계획을 위협하며 현금흐름 위기가 기록적 이익을 가림.",
-   "_evidence": {
-    "franchise": "Oil is non-substitute commodity with global demand; pricing power determined by geopolitical supply constraints.",
-    "risk5": "Crude Oil Extends Gains as Houthi Attacks on Saudi Refineries Tighten Supply Chain; Why Higher Oil Prices Aren't Solving Saudi Aramco's Biggest Problems; Houthi attacks put Saudi Arabia's 2027 deficit plan at risk.",
-    "capalloc": "Earnings call shows strong cash flow; company engaging in buyback and $3.7bn strategic investments with French companies and lithium extraction projects.",
-    "owner_earnings": "Aramco's Record Profits Hide a Growing Cash Flow Crisis; Profit Beats but stock dips despite strong cash flow—earnings quality concern."
-   }
+   "confidence": "중"
   },
   "META": {
    "as_of": "2026-12-15",
@@ -601,11 +598,7 @@
     },
     "fcf_ttm": 28649000000.0,
     "display": "C",
-    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
-    "ai_view": {
-     "display": "B",
-     "reason": ""
-    }
+    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정"
    },
    "conversion": {
     "value": -0.0677,
@@ -655,22 +648,19 @@
    "risk5": {
     "business_certainty": "△",
     "mgmt_ability": "△",
-    "mgmt_fidelity": "✕",
     "price": "△"
    },
    "capalloc": {
     "cash_positive": 1,
     "buyback": 1,
-    "debt_discipline": 1,
-    "score": 3,
+    "score": 2,
     "period": "2026H1"
    },
-   "notes": "40억 네트워크 효과는 특허 경제이지만, AI 초대형 자본지출의 규율 부재가 프랜차이즈 가치 훼손 중.",
+   "notes": "40억 네트워크 효과 보유하나 AI 인프라 과다 투자로 프랜차이즈 가치 훼손 중; 주가 변동성 높음(연중 ±12%)",
    "_evidence": {
-    "franchise": "40억 네트워크 효과, 대체 불가능한 광고 플랫폼",
-    "risk5": "슈퍼인텔리전스 지출 규율 부재로 경영진 충성도 의문, 주가 하락 후 반등 반복으로 가격 변동성 높음",
-    "capalloc": "Meta's $25 Billion Stock Sale Ended Five Times Oversubscribed—자본 배분 규율 양호, 주식 매입 적극적",
-    "owner_earnings": "earnings 흔들림 반복, 캐펙스 증가로 순이익 압박 중"
+    "franchise": "Meta Onboards Adobe, Hootsuite, HubSpot for Muse SMB Offering; Meta's 3.64B Users",
+    "risk5": "Capex 공포에 싸인 프랜차이즈의 교과서; Meta Shares Down 12% Since Earnings, Up 10% in a Week",
+    "capalloc": "Meta Platforms Earnings Date 관련 주가 변동성 및 쇼바이백 추정; Q3 Earnings Topped Estimates"
    }
   },
   "TSLA": {
@@ -927,7 +917,7 @@
    "g_forward_source": null,
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − 비영업(us-gaap_NonoperatingIncomeExpense)×0.79 / us-gaap_NetIncomeLoss − 비영업(us-gaap_NonoperatingIncomeExpense)×0.79 (FY−Q1~Q3) ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 51건",
-   "confidence": "하",
+   "confidence": "중",
    "ttm_window": [
     {
      "period": "2026Q3",
@@ -947,8 +937,7 @@
     }
    ],
    "g_forward_status": "전망치 이상(45%) — 취재 필요",
-   "notes": "플라이트세이프티형으로서 필요성과 대체불가능성은 우수하나, 임대차 계약 만기(특허 만료)가 명백한 시한부 구조",
-   "_evidence": {}
+   "notes": "전망치 이상(45%) — 취재 필요"
   },
   "JPM": {
    "as_of": "2026-12-15",
@@ -1181,12 +1170,7 @@
     "asof": "2026-09-30",
     "source": "yfinance 대차대조표·손익계산서"
    },
-   "owner_earnings": {
-    "ai_view": {
-     "display": "B",
-     "reason": "Record margins and revenue growth offset by cyclical industry nature and near-term euphoria evident in Nasdaq debut plunge"
-    }
-   },
+   "owner_earnings": null,
    "conversion": null,
    "conversion_status": {
     "state": "foreign"
@@ -1200,31 +1184,17 @@
    "source": "yfinance TTM 희석 EPS",
    "confidence": "하",
    "g_forward_status": "전망치 이상(196%) — 취재 필요",
-   "notes": "20조 캐펙스 투자 없이는 가격 인상 불가능한 구조적 제약; AI 수요 사이클 의존도 높음",
-   "franchise": {
-    "need": "○",
-    "no_substitute": "○",
-    "no_price_reg": "△"
-   },
-   "risk5": {
-    "business_certainty": "△",
-    "mgmt_ability": "○",
-    "mgmt_fidelity": "○",
-    "price": "△"
-   },
+   "notes": "Cyclical franchise showing peak cycle indicators (record margins, buyback timing at stock lows, US listing euphoria followed by plunge); capex addiction undisclosed but implicit in industry structure",
    "capalloc": {
     "cash_positive": 1,
     "buyback": 1,
     "no_dilution": 1,
     "debt_discipline": 1,
     "score": 4,
-    "period": "2026H1"
+    "period": "2026H1-Q3"
    },
    "_evidence": {
-    "franchise": "HBM4 mass production, 80% operating margin, AI demand surge",
-    "risk5": "257% YoY growth but cyclical sector; analyst target cut to ₩2.64M; Nasdaq debut plunge signals euphoria cooling",
-    "capalloc": "$28.6-29B buyback, $100T shareholder return, $26.5B US offering successful",
-    "owner_earnings": "Record 104.6T revenue and 80% margins vs. Nasdaq debut plunge and analyst cuts"
+    "capalloc": "SK Hynix plans $28.6 billion buyback; SK Hynix seeks $28 billion in US IPO listing; Unveils KRW 100 Trillion Shareholder return"
    }
   },
   "ASML": {
@@ -1641,7 +1611,7 @@
    "g_forward_source": null,
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − (us-gaap_EquitySecuritiesFvNiUnrealizedGainLoss)×0.79 / us-gaap_NetIncomeLoss − (us-gaap_EquitySecuritiesFvNiUnrealizedGainLoss)×0.79 (FY−Q1~Q3) / us-gaap_NetIncomeLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 13건",
-   "confidence": "하",
+   "confidence": "중",
    "ttm_window": [
     {
      "period": "2027Q1",
@@ -1661,27 +1631,7 @@
     }
    ],
    "g_forward_status": "전망치 이상(99%) — 취재 필요",
-   "notes": "낸드 가격 사이클의 예측 불가능성과 2027년 가격 하락 전망이 핵심 불확실성.",
-   "franchise": {
-    "need": "○",
-    "no_substitute": "△",
-    "no_price_reg": "✕"
-   },
-   "risk5": {
-    "business_certainty": "✕",
-    "mgmt_ability": "△",
-    "price": "✕"
-   },
-   "capalloc": {
-    "cash_positive": 1,
-    "buyback": 1,
-    "score": 2
-   },
-   "_evidence": {
-    "franchise": "NAND는 필수 부품이나 가격 규제력 없음(TrendForce 가격 하락 예측).",
-    "risk5": "NAND 순수 사이클로 사업 확실성 최하단; CEO 소비자 수요 전망 약세 전환.",
-    "capalloc": "12% 현금 반환 및 8-for-1 스플릿 후 주가 70% 하락 중."
-   }
+   "notes": "전망치 이상(99%) — 취재 필요"
   },
   "STX": {
    "as_of": "2026-12-15",
@@ -1946,7 +1896,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 746.24
+    "value": 731.67
    },
    "eps_status": null,
    "roe_tangible": 1.0681,
@@ -2051,7 +2001,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 33.24
+    "value": 33.09
    },
    "eps_status": null,
    "roe_tangible": 0.3547,
@@ -2140,5 +2090,5 @@
    ]
   }
  ],
- "scout_label": "2026-12-15 08:30"
+ "scout_label": "2026-12-15 12:28"
 }

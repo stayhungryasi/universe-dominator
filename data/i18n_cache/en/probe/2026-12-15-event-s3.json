@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-15-event-s3",
+ "lang": "en",
+ "src_hash": "99abdac9be87",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-15 12:40",
+ "attempts": 2,
+ "status": "ok",
+ "fields": {
+  "title": "2. Where It Touches the Judgment Layer",
+  "md": "\n| Item | Handling | Source |\n|---|---|---|\n| T18 | **Kept 'Pending' · scope expanded**. Private lawsuit MDL 3205 was added to the 3 state attorney general lawsuits. 'MDL order text (number of consolidated suits) · first case management order · consolidated complaint · ruling on motions to dismiss' were added to the checklist. The expected date remains early 2027-02 (4Q26 10-K note) | `state.triggers_next_12m[T18].note_2026_12_15` |\n| Scenarios · probabilities | No input. There is no total claim amount, and the company disclosed that it cannot estimate the range of loss. None of R1–R6 and proposals ①–⑤ is conditioned on lawsuit consolidation | `state.valuation.event_run_note` · `state.probability_adjustment_rules` |\n| T22 | Kept 'Pending'. The expected date 2026-12-26 (KST) is also unchanged. Only the basis changed, from 'estimate (12/9 + 15 days)' to 'two reports agree (deadline 12/24 17:00)' | `state.triggers_next_12m[T22].note_2026_12_15` |\n| C-2027-1 | Not an input. 6GW is the power demand in the application documents, not nameplate compute GW (judgment from round 46 maintained) | `state.triggers_next_12m[T22].check` |\n| Scenarios · value · milestones | Unchanged. No change in the 29 determinations | `state.scenarios` · `state.milestones` |\n\n---\n"
+ }
+}

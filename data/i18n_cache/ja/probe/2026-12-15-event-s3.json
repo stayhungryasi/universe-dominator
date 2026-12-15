@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-15-event-s3",
+ "lang": "ja",
+ "src_hash": "99abdac9be87",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-15 12:40",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "2. 判断層に関わる箇所",
+  "md": "\n| 対象 | 処理 | 出典 |\n|---|---|---|\n| T18 | **「待機」維持・範囲拡大**。州司法長官の訴訟3件に、個人訴訟MDL 3205を加えた。確認項目に「MDL命令原文(併合された訴訟数) · 最初の事件管理命令 · 統合訴状 · 却下申立ての判断」を入れた。予想日は2027-02-初(4Q26 10-K注記)のままである | `state.triggers_next_12m[T18].note_2026_12_15` |\n| シナリオ · 確率 | 入力なし。請求総額がなく、会社が損失範囲を見積もれないと開示した。R1~R6と提案①~⑤のうち、訴訟併合を条件にしたものはない | `state.valuation.event_run_note` · `state.probability_adjustment_rules` |\n| T22 | 「待機」維持。予想日2026-12-26(KST)もそのままである。根拠のみ「推定(12/9 + 15日)」から「報道2件一致(12/24 17時締切)」に変わった | `state.triggers_next_12m[T22].note_2026_12_15` |\n| C-2027-1 | 入力ではない。6GWは申請書類上の電力需要であり、銘板コンピュートGWではない(46回の判断を維持) | `state.triggers_next_12m[T22].check` |\n| シナリオ · 価値 · マイルストーン | そのままである。29件の判定に変化なし | `state.scenarios` · `state.milestones` |\n\n---\n"
+ }
+}

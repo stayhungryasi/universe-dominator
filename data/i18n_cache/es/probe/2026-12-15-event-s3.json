@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-15-event-s3",
+ "lang": "es",
+ "src_hash": "99abdac9be87",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-15 12:40",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "2. Puntos que afectan a la capa de juicio",
+  "md": "\n| Objeto | Tratamiento | Fuente |\n|---|---|---|\n| T18 | **Se mantiene «en espera» · ampliación del alcance**. A las 3 demandas de fiscales generales estatales se añadió la demanda individual MDL 3205. En los puntos a verificar se incluyó «texto original de la orden MDL (número de demandas acumuladas) · primera orden de gestión del caso · demanda consolidada · decisión sobre la solicitud de desestimación». La fecha prevista sigue siendo principios de 2027-02 (nota del 10-K del 4T26) | `state.triggers_next_12m[T18].note_2026_12_15` |\n| Escenarios · probabilidades | Sin entrada. No hay monto total reclamado y la empresa divulgó que no puede estimar el rango de pérdidas. Entre R1~R6 y las propuestas ①~⑤, ninguna condiciona a la acumulación de demandas | `state.valuation.event_run_note` · `state.probability_adjustment_rules` |\n| T22 | Se mantiene «en espera». La fecha prevista, 2026-12-26 (KST), también sigue igual. Solo cambió el sustento, de «estimación (9/12 + 15 días)» a «coincidencia de 2 medios (cierre el 24/12 a las 17:00)» | `state.triggers_next_12m[T22].note_2026_12_15` |\n| C-2027-1 | No es entrada. Los 6 GW son la demanda de energía del expediente de solicitud, no GW de cómputo de placa (se mantiene el juicio de la entrega 46) | `state.triggers_next_12m[T22].check` |\n| Escenarios · valor · hitos | Sin cambios. Los 29 juicios no cambian | `state.scenarios` · `state.milestones` |\n\n---\n"
+ }
+}

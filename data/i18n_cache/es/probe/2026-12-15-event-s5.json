@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-15-event-s5",
+ "lang": "es",
+ "src_hash": "954504f3aa34",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-15 12:40",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "4. Revisión del método de previsión de disparadores",
+  "md": "\n| Objeto | Previsto | Real | Corregido | Fuente |\n|---|---|---|---|---|\n| T18 | Solo presentaron demanda los fiscales generales estatales. El punto de verificación era el 10-K del 4T26 | La solicitud de acumulación de demandas individuales (2/10) divulgada en la nota 16 del 10-Q se resolvió el 14/12. La capa de juicio no había puesto este procedimiento como punto de verificación | La solicitud de acumulación y el calendario de audiencias de las notas de divulgación se anotan como puntos de verificación del mismo disparador | `state.triggers_next_12m[T18].prev_2026_12_15` |\n| T22 | Se estimó el cierre de objeciones como 9/12 + 15 días | Dos medios lo fijaron el 24/12 a las 17:00. Coincide con la estimación | Nada que corregir. El texto original del condado sigue pendiente de verificación | `state.triggers_next_12m[T22].log_expected` |\n\n---\n"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "kind": "dissect",
+ "id": "fbdfaa10f2aa",
+ "lang": "en",
+ "src_hash": "5271dafed3a0",
+ "model": "claude-haiku-4-5",
+ "at": "2026-12-15 12:40",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "sections.0.h": "Model Identity and Official Launch",
+  "sections.1.h": "Actual User Cost and Pricing",
+  "sections.2.h": "Performance Metrics: Speed and Response Time",
+  "sections.3.h": "Availability and Service Stability",
+  "sections.4.h": "Benchmark Performance Evaluation",
+  "sections.5.h": "Real-World Operations and Usage Patterns",
+  "sections.6.h": "Developer Integration and API Compatibility",
+  "sections.7.h": "Tool Calling and Structured Output Support",
+  "sections.0.ko": "DeepSeek has officially launched the V4 Pro model based on a large-scale Mixture of Experts (MoE) architecture. Rather than a proprietary model of a single company, it is served through multiple hosting providers. Users can access the same model via routing platforms like OpenRouter, and by selecting priorities among cost, speed, and accuracy, they can be automatically connected to the optimal provider.",
+  "sections.1.ko": "A gap exists between disclosed pricing and the actual average price customers pay. Factors such as token caching and volume discounts can significantly lower actual costs compared to official rates—information transparently communicated to users. This helps organizations planning long-term or repeated use estimate budgets more accurately.",
+  "sections.2.ko": "The model's actual operational performance is measured across three dimensions. Throughput (tokens per second) is better when higher; latency (round-trip time) is better when lower; and time to first token (wait time before results appear on screen) is also better when shorter. These three metrics are core indicators directly tied to practical decision-making when selecting a model.",
+  "sections.3.ko": "Uptime is tracked as the proportion of requests answered by at least one provider over the past 3 days, while availability is tracked separately as the proportion of inference requests successfully completed. Through continuous monitoring, OpenRouter automatically switches to a secondary provider if one encounters errors, raising service reliability. This forms the foundation of stable operations required in enterprise environments.",
+  "sections.4.ko": "Model scores based on standardized evaluation criteria are made public, and percentile rankings allow users to verify the model's relative position against all models on the OpenRouter platform. Higher figures indicate superior performance, enabling users to select models suited to their task characteristics based on objective data.",
+  "sections.5.ko": "A list of public applications sending the most traffic to this model is provided. This allows market signals to reveal what real production workloads look like and which use cases this model suits best. This is empirical evidence showing 'field confidence' that technical documentation alone cannot convey.",
+  "sections.6.ko": "Ready-to-use code samples for model invocation are provided, and since OpenRouter's API follows an OpenAI-compatible design, most existing SDKs work with only a base URL change. When switching between models, only the model identifier (slug) needs to be modified, so integration costs are very low. This design significantly lowers the barrier to entry for developers to experimentally compare diverse models.",
+  "sections.7.ko": "Whether DeepSeek V4 Pro 0813 supports tool calling and structured outputs is an important functional requirement for agent-type applications, data processing pipelines, and API integration tasks. The source document presents this as a separate item, but detailed information requires checking the FAQ section on that page.",
+  "caveat": "This dissection is a restatement of the model introduction page on the OpenRouter platform; performance evaluations and pricing information are based on data tracked by the platform, and verification through comparison with neutral third-party benchmarks is necessary."
+ }
+}
