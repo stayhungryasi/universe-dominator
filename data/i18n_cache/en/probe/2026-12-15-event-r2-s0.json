@@ -1,0 +1,13 @@
+{
+ "kind": "probe",
+ "id": "2026-12-15-event-r2-s0",
+ "lang": "en",
+ "src_hash": "fc5dfb77cae7",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-15 18:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "md": "\n- **Reference date**: 2026-12-15 (KST). Run id `2026-12-15-event-r2` · mode **event** (incremental). The previous run was `2026-12-15-event` (run 47) on the same day (source: run information injected by the workflow)\n- **Reason**: The news monitor detected one report: IBTimes UK, 'Arizona attorney general urges rejection of SpaceX data center' (T22). The monitor's trigger link is correct. Run 47 had already processed this headline — this is a re-echo (source: reason injected by the workflow · [2026-12-15 report](2026-12-15-event.md))\n- **Reference price**: $146.95 — close on 2026-12-14 (Mon) (source: [stockanalysis daily history](https://stockanalysis.com/stocks/spcx/history/) 'At close: Dec 14, 2026, 4:00 PM EST', re-queried 2026-12-15 KST). At the time of execution (12:00 hour KST), the 12/15 US regular session had not opened\n- **Scope**: Only new facts since run 47 are checked. Scenario numbers and discount rates use the values calculated in the monthly run `2026-12` as they are (source: `prompts/monthly_run.md`)\n\n> **Conclusion first**: There are no new facts on T22 since run 47. The KNAU 12/14 article newly opened is a re-publication of the same wire story (Capitol Media Services) as KJZZ 12/13. The only new element is the attorney general's statement — the claim that this project's power use is two-thirds of the utility APS's statewide output. As a statement, it is not used as a basis for judgment. No reports cover resident objection filings or a oversight committee hearing schedule. The objection deadline is 12/24 17:00. The latest EDGAR filing is still the 12/11 Form 4. The probabilities 30/50/20 · probability-weighted value $36 · band $36~$121 · center $68 · the verdicts on all 29 milestones are **all unchanged** (source: sections 0~3 below).\n\n---\n"
+ }
+}

@@ -1,6 +1,6 @@
 {
- "generated_label": "2026-12-15 12:27",
- "generated_at": "2026-12-15T12:27:26.098294+09:00",
+ "generated_label": "2026-12-15 18:29",
+ "generated_at": "2026-12-15T18:29:19.707454+09:00",
  "items": {
   "NVDA": {
    "as_of": "2026-12-15",
@@ -150,41 +150,40 @@
   },
   "GOOG": {
    "as_of": "2026-12-15",
-   "period": "2026Q1",
+   "period": "2026Q3",
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
-    "value": 9.7623
+    "value": 10.8492
    },
    "eps_status": null,
-   "roe_tangible": 0.3131,
+   "roe_tangible": 0.219,
    "roe_basis": {
     "kind": "xbrl",
     "basis": "SEC XBRL 조정",
     "status": "ok",
-    "equity": 415265000000.0,
-    "goodwill_intangibles": 33380000000.0,
-    "net_income_ttm": 119551440000.0,
-    "asof": "2025-12-31",
-    "equity_source": "reported",
-    "equity_lag_q": 1
+    "equity": 677549000000.0,
+    "goodwill_intangibles": 66934000000.0,
+    "net_income_ttm": 133697890000.0,
+    "asof": "2026-09-30",
+    "equity_source": "reported"
    },
    "owner_earnings": {
     "variants": {
      "A": {
-      "value": 119551440000.0,
+      "value": 133697890000.0,
       "basis": "조정순이익(참고 — 표시·전환율 미사용)"
      },
      "C": {
-      "value": 32758440000.0,
+      "value": 1888890000.0,
       "basis": "유지캐펙스 = 캐펙스 전액"
      }
     },
-    "fcf_ttm": 64429000000.0,
+    "fcf_ttm": 19747000000.0,
     "display": "C",
     "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정"
    },
    "conversion": {
-    "value": 0.274,
+    "value": 0.0141,
     "variant": "C",
     "basis": "C(캐펙스 전액 기준) ÷ 조정순이익"
    },
@@ -192,17 +191,25 @@
    "conversion_check": null,
    "eps_divergence": {
     "state": "ok",
-    "ratio": 1.0956,
-    "core_ni": 109121910000.0,
-    "adj_ni": 119551440000.0
+    "ratio": 1.0781,
+    "core_ni": 124011040000.0,
+    "adj_ni": 133697890000.0
    },
-   "g_cagr3y": 0.2464,
+   "g_cagr3y": 0.2463,
    "g_forward": 0.1938,
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
-   "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − (us-gaap_DebtAndEquitySecuritiesGainLoss)×0.79 / us-gaap_NetIncomeLoss − (us-gaap_DebtAndEquitySecuritiesGainLoss)×0.79 (FY−Q1~Q3) ÷ us-gaap_EarningsPerShareDiluted 역산 · GOOGL 조회",
-   "source": "Finnhub financials-reported · 분기 32건 · GOOGL 조회",
-   "confidence": "중",
+   "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − (us-gaap_DebtAndEquitySecuritiesGainLoss)×0.79 / us-gaap_NetIncomeLoss − (us-gaap_DebtAndEquitySecuritiesGainLoss)×0.79 (FY−Q1~Q3) ÷ us-gaap_EarningsPerShareDiluted 역산 · CIK 1652044 조회",
+   "source": "Finnhub financials-reported · 분기 34건 · CIK 1652044 조회",
+   "confidence": "하",
    "ttm_window": [
+    {
+     "period": "2026Q3",
+     "end": "2026-09-30"
+    },
+    {
+     "period": "2026Q2",
+     "end": "2026-06-30"
+    },
     {
      "period": "2026Q1",
      "end": "2026-03-31"
@@ -210,16 +217,34 @@
     {
      "period": "2025Q4",
      "end": "2025-12-31"
-    },
-    {
-     "period": "2025Q3",
-     "end": "2025-09-30"
-    },
-    {
-     "period": "2025Q2",
-     "end": "2025-06-30"
     }
-   ]
+   ],
+   "franchise": {
+    "need": "○",
+    "no_substitute": "○",
+    "no_price_reg": "△"
+   },
+   "risk5": {
+    "business_certainty": "△",
+    "mgmt_ability": "○",
+    "mgmt_fidelity": "○",
+    "price": "△",
+    "tax_inflation": "○"
+   },
+   "capalloc": {
+    "cash_positive": 1,
+    "buyback": 1,
+    "no_dilution": 1,
+    "debt_discipline": 1,
+    "score": 4,
+    "period": "2024H2"
+   },
+   "notes": "검색 해자는 검증 가능하나 반독점 규제 리스크와 TPU 풀스택 경쟁격화가 중기 불확실성 요인",
+   "_evidence": {
+    "franchise": "검색 광고 시장 지배적 위치, AI 의도 검색 플랫폼으로 전환 가능성",
+    "risk5": "반독점 소송 진행 중, 생성형 AI 경쟁 심화로 검색 모델 체인지 리스크",
+    "capalloc": "지속적 자사주 매입, 순현금 증가 추세, 부채 최소화 정책"
+   }
   },
   "MSFT": {
    "as_of": "2026-12-15",
@@ -367,7 +392,7 @@
    "period": null,
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
-    "value": 15.07
+    "value": 15.43
    },
    "eps_status": null,
    "roe_tangible": 0.3627,
@@ -429,11 +454,7 @@
     },
     "fcf_ttm": 39403000000.0,
     "display": "C",
-    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
-    "ai_view": {
-     "display": "B",
-     "reason": "AI 칩 수요 급증(245% 성장)으로 수익성 입증되었으나, 커스텀 칩 10년 추정의 ±30% 초과 불확실성이 순이익 계산 신뢰도를 제약"
-    }
+    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정"
    },
    "conversion": {
     "value": 0.9836,
@@ -453,7 +474,7 @@
    "g_forward_source": null,
    "method": "SEC XBRL 조정 · us-gaap_ProfitLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 / us-gaap_ProfitLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 (FY−Q1~Q3) ÷ us-gaap_EarningsPerShareDiluted 역산",
    "source": "Finnhub financials-reported · 분기 36건",
-   "confidence": "하",
+   "confidence": "중",
    "ttm_window": [
     {
      "period": "2026Q3",
@@ -473,30 +494,7 @@
     }
    ],
    "g_forward_status": "전망치 이상(62%) — 취재 필요",
-   "notes": "AI 칩 사이클의 지속성 판단 어려움; 현재 주가는 미래 성장에 대한 고평가 신호",
-   "franchise": {
-    "need": "○",
-    "no_substitute": "○",
-    "no_price_reg": "△"
-   },
-   "risk5": {
-    "business_certainty": "△",
-    "mgmt_ability": "○",
-    "price": "✕"
-   },
-   "capalloc": {
-    "cash_positive": 1,
-    "buyback": 1,
-    "no_dilution": 1,
-    "score": 3,
-    "period": "2026H1"
-   },
-   "_evidence": {
-    "franchise": "AI chip sales soar 245%; custom AI chip 수요 증명되었으나 대체불가능성은 경쟁 심화로 감소 추세",
-    "risk5": "10년 추정 범위 ±30% 초과로 사업 확실성 불안정; Hock Tan의 경영 능력 입증(Anthropic 파트너십) 반면 주가 $400 도달 근거 미약",
-    "capalloc": "Broadcom Gets $20 Billion Buyback Authorization; Q4 earnings beat로 현금 창출 확인",
-    "owner_earnings": "Q4 earnings beat and strong guidance; 다만 AI 칩 추정의 광범위한 불확실성이 순이익 가시성 제약"
-   }
+   "notes": "전망치 이상(62%) — 취재 필요"
   },
   "SPCX": {
    "as_of": "2026-12-15",
@@ -538,7 +536,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 1.86
+    "value": 1.88
    },
    "eps_status": null,
    "roe_tangible": 0.3005,
@@ -621,7 +619,7 @@
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − 비영업(us-gaap_NonoperatingIncomeExpense)×0.79 / us-gaap_NetIncomeLoss − 비영업(us-gaap_NonoperatingIncomeExpense)×0.79 (FY−Q1~Q3) ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 42건",
-   "confidence": "하",
+   "confidence": "중",
    "ttm_window": [
     {
      "period": "2026Q3",
@@ -639,29 +637,7 @@
      "period": "2025Q4",
      "end": "2025-12-31"
     }
-   ],
-   "franchise": {
-    "need": "○",
-    "no_substitute": "○",
-    "no_price_reg": "△"
-   },
-   "risk5": {
-    "business_certainty": "△",
-    "mgmt_ability": "△",
-    "price": "△"
-   },
-   "capalloc": {
-    "cash_positive": 1,
-    "buyback": 1,
-    "score": 2,
-    "period": "2026H1"
-   },
-   "notes": "40억 네트워크 효과 보유하나 AI 인프라 과다 투자로 프랜차이즈 가치 훼손 중; 주가 변동성 높음(연중 ±12%)",
-   "_evidence": {
-    "franchise": "Meta Onboards Adobe, Hootsuite, HubSpot for Muse SMB Offering; Meta's 3.64B Users",
-    "risk5": "Capex 공포에 싸인 프랜차이즈의 교과서; Meta Shares Down 12% Since Earnings, Up 10% in a Week",
-    "capalloc": "Meta Platforms Earnings Date 관련 주가 변동성 및 쇼바이백 추정; Q3 Earnings Topped Estimates"
-   }
+   ]
   },
   "TSLA": {
    "as_of": "2026-12-15",
@@ -941,69 +917,34 @@
   },
   "JPM": {
    "as_of": "2026-12-15",
-   "period": "2026Q1",
+   "period": null,
    "cyclical_peak_guard": true,
-   "eps_adj_ttm": {
-    "value": 21.6525
+   "eps_adj_ttm": null,
+   "eps_status": {
+    "state": "stale",
+    "period": "2024Q4",
+    "end": "2024-12-31",
+    "age_days": 714
    },
-   "eps_status": null,
-   "roe_tangible": 0.1625,
+   "roe_tangible": null,
    "roe_basis": {
     "kind": "xbrl",
-    "basis": "SEC XBRL 조정",
-    "status": "ok",
-    "equity": 362438000000.0,
-    "goodwill_intangibles": null,
-    "net_income_ttm": 58899000000.0,
-    "asof": "2025-12-31",
-    "equity_source": "reported",
-    "equity_lag_q": 1
+    "status": "income_missing"
    },
-   "owner_earnings": {
-    "variants": {
-     "A": {
-      "value": 58899000000.0,
-      "basis": "조정순이익(참고 — 표시·전환율 미사용)"
-     }
-    },
-    "display": null,
-    "display_reason": "자동 — 캐펙스 전액 기준 산출 불가"
-   },
+   "owner_earnings": null,
    "conversion": null,
    "conversion_status": {
-    "state": "c_missing",
-    "missing": [
-     "capex"
-    ]
+    "state": "income_missing"
    },
    "conversion_check": null,
-   "eps_divergence": {
-    "state": "no_operating_income"
-   },
-   "g_cagr3y": 0.1192,
+   "eps_divergence": null,
+   "g_cagr3y": 0.0655,
    "g_forward": 0.1407,
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
-   "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss (투자손익·비영업 태그 없음 — 무조정) / us-gaap_NetIncomeLoss (투자손익·비영업 태그 없음 — 무조정) (FY−Q1~Q3) ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
+   "method": "산출 불가 — XBRL 신선도 미달: 최신 2024Q4",
    "source": "Finnhub financials-reported · 분기 43건",
-   "confidence": "중",
-   "ttm_window": [
-    {
-     "period": "2026Q1",
-     "end": "2026-03-31"
-    },
-    {
-     "period": "2025Q4",
-     "end": "2025-12-31"
-    },
-    {
-     "period": "2025Q3",
-     "end": "2025-09-30"
-    },
-    {
-     "period": "2025Q2",
-     "end": "2025-06-30"
-    }
-   ]
+   "confidence": null,
+   "notes": "XBRL 신선도 미달: 최신 2024Q4"
   },
   "WMT": {
    "as_of": "2026-12-15",
@@ -1170,7 +1111,12 @@
     "asof": "2026-09-30",
     "source": "yfinance 대차대조표·손익계산서"
    },
-   "owner_earnings": null,
+   "owner_earnings": {
+    "ai_view": {
+     "display": "B",
+     "reason": "Record profitability and cash generation offset by cyclical uncertainty and heavy capex requirements constraining sustainable owner earnings"
+    }
+   },
    "conversion": null,
    "conversion_status": {
     "state": "foreign"
@@ -1184,17 +1130,28 @@
    "source": "yfinance TTM 희석 EPS",
    "confidence": "하",
    "g_forward_status": "전망치 이상(196%) — 취재 필요",
-   "notes": "Cyclical franchise showing peak cycle indicators (record margins, buyback timing at stock lows, US listing euphoria followed by plunge); capex addiction undisclosed but implicit in industry structure",
+   "notes": "시클리컬 반도체 기업으로서 현재 사이클 호황기이나, 20조 캐펙스 의존성과 가격 규제 부재는 하강기 위험 신호",
+   "franchise": {
+    "need": "○",
+    "no_substitute": "○",
+    "no_price_reg": "△"
+   },
+   "risk5": {
+    "business_certainty": "△",
+    "price": "△"
+   },
    "capalloc": {
     "cash_positive": 1,
     "buyback": 1,
     "no_dilution": 1,
-    "debt_discipline": 1,
-    "score": 4,
-    "period": "2026H1-Q3"
+    "score": 3,
+    "period": "2026H1"
    },
    "_evidence": {
-    "capalloc": "SK Hynix plans $28.6 billion buyback; SK Hynix seeks $28 billion in US IPO listing; Unveils KRW 100 Trillion Shareholder return"
+    "franchise": "HBM4 mass production, 80% operating margin, record KRW 104.6T revenue",
+    "risk5": "Memory chip demand euphoria/cooling cycles; Nasdaq debut plunge then 13% rally shows volatility",
+    "capalloc": "KRW 100T shareholder return, $28.6B buyback, $26.5B US offering; cash positive with active capital returns",
+    "owner_earnings": "Record quarterly profit but cyclical nature and capex intensity limit sustainable earnings visibility"
    }
   },
   "ASML": {
@@ -1896,7 +1853,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 731.67
+    "value": 746.24
    },
    "eps_status": null,
    "roe_tangible": 1.0681,
@@ -1931,7 +1888,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 181.16
+    "value": 178.17
    },
    "eps_status": null,
    "roe_tangible": 0.3295,
@@ -2001,7 +1958,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 33.09
+    "value": 33.24
    },
    "eps_status": null,
    "roe_tangible": 0.3547,
@@ -2042,7 +1999,7 @@
    33
   ],
   "eps": [
-   31,
+   30,
    33
   ]
  },
@@ -2056,10 +2013,29 @@
    ]
   },
   {
+   "ticker": "GOOG",
+   "n": 3,
+   "sample": [
+    "2025Q3→2026Q3(종료 2025-09-30)",
+    "2025Q2→2026Q2(종료 2025-06-30)",
+    "2025Q1→2026Q1(종료 2025-03-31)"
+   ]
+  },
+  {
    "ticker": "AVGO",
    "n": 1,
    "sample": [
     "2012Q1→2012Q2(종료 2012-04-29)"
+   ]
+  },
+  {
+   "ticker": "JPM",
+   "n": 4,
+   "sample": [
+    "2026Q1→2027Q1(종료 2026-03-31)",
+    "2025Q3→2026Q3(종료 2025-09-30)",
+    "2025Q2→2026Q2(종료 2025-06-30)",
+    "2025Q1→2026Q1(종료 2025-03-31)"
    ]
   },
   {
@@ -2090,5 +2066,24 @@
    ]
   }
  ],
- "scout_label": "2026-12-15 12:28"
+ "stale_discarded": [
+  {
+   "ticker": "JPM",
+   "period": "2024Q4",
+   "end": "2024-12-31",
+   "age_days": 714,
+   "fallback": false,
+   "assembled": [
+    "2027Q1",
+    "2026Q3",
+    "2026Q2",
+    "2026Q1",
+    "2024Q4",
+    "2024Q3",
+    "2024Q2",
+    "2024Q1"
+   ]
+  }
+ ],
+ "scout_label": "2026-12-15 18:30"
 }

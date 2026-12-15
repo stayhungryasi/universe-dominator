@@ -1,0 +1,30 @@
+{
+ "kind": "dissect",
+ "id": "fbdfaa10f2aa",
+ "lang": "es",
+ "src_hash": "3b3c6d7f755c",
+ "model": "claude-haiku-4-5",
+ "at": "2026-12-15 18:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "sections.0.h": "Identidad del modelo y lanzamiento oficial",
+  "sections.1.h": "Coste real del usuario y fijación de precios",
+  "sections.2.h": "Indicadores de rendimiento: velocidad y tiempo de respuesta",
+  "sections.3.h": "Disponibilidad y estabilidad del servicio",
+  "sections.4.h": "Evaluación de rendimiento de referencia",
+  "sections.5.h": "Casos de operación real y patrones de uso",
+  "sections.6.h": "Integración para desarrolladores y compatibilidad de API",
+  "sections.7.h": "Llamadas a herramientas y soporte de salida estructurada",
+  "sections.0.ko": "DeepSeek ha lanzado oficialmente el modelo V4 Pro basado en una arquitectura de Mezcla de Expertos (MoE) a gran escala. No se trata de un modelo monopólico de una única empresa, sino que está estructurado para ser servido a través de múltiples proveedores de alojamiento. Los usuarios pueden acceder al mismo modelo a través de plataformas de enrutamiento como OpenRouter, seleccionando prioridades entre coste, velocidad y precisión para conectarse automáticamente al proveedor óptimo.",
+  "sections.1.ko": "Existe una diferencia entre los precios publicados y el precio promedio real que pagan los clientes. Factores como el almacenamiento en caché de tokens y los descuentos por volumen pueden reducir significativamente el coste real por debajo de las tarifas oficiales, información que se comunica de manera transparente a los usuarios. Esto ayuda a las organizaciones que consideran uso a largo plazo y repetido a estimar presupuestos con mayor precisión.",
+  "sections.2.ko": "El rendimiento operativo real del modelo se mide en tres dimensiones. El rendimiento (tokens por segundo) es mejor cuanto mayor sea; la latencia (tiempo de ida y vuelta) es mejor cuanto menor sea; y el tiempo del primer token (tiempo de espera hasta que aparece el resultado en pantalla) también es mejor cuanto más corto sea. Estos tres indicadores son métricas clave que inciden directamente en la toma de decisiones práctica al seleccionar un modelo.",
+  "sections.3.ko": "Se registra por separado la tasa de operación (porcentaje en el que al menos un proveedor respondió a las solicitudes en los últimos 3 días) y la disponibilidad (porcentaje en que las solicitudes de inferencia se completaron exitosamente). OpenRouter aumenta la confiabilidad del servicio mediante monitoreo continuo, cambiando automáticamente a un proveedor alternativo si uno experimenta errores. Esta es la base de la operación estable requerida en entornos empresariales.",
+  "sections.4.ko": "Se publican las puntuaciones del modelo según criterios de evaluación estandarizados, y el rango de percentil permite verificar la posición relativa frente a todos los modelos en la plataforma OpenRouter. Cuanto más altas sean estas cifras, mejor será el rendimiento, y los usuarios pueden seleccionar modelos basados en datos objetivos acordes con las características de su trabajo.",
+  "sections.5.ko": "Se proporciona un listado de las aplicaciones públicas que envían la mayor cantidad de tráfico a este modelo. Las señales del mercado permiten leer cómo son las cargas de trabajo reales en producción y en qué casos de uso este modelo es más adecuado. Esta es evidencia empírica que muestra la 'confianza del campo', algo que no es posible conocer solo a través de documentación técnica.",
+  "sections.6.ko": "Se proporcionan muestras de código listas para usar para invocar el modelo, y dado que la API de OpenRouter sigue un diseño compatible con OpenAI, la mayoría de los SDK existentes funcionan solo con un cambio de URL base. Al cambiar entre modelos, solo es necesario modificar la parte del identificador del modelo (slug), por lo que el coste de integración es muy bajo. Este diseño reduce significativamente las barreras de entrada para que los desarrolladores experimenten y comparen modelos diversos.",
+  "sections.7.ko": "Si DeepSeek V4 Pro 0813 admite llamadas a herramientas (tool calling) y salidas estructuradas (structured outputs) es un requisito de funcionalidad importante en aplicaciones de tipo agente, canalizaciones de procesamiento de datos y tareas de integración de API. Aunque el texto original presenta esto como un elemento separado, es necesario consultar la sección de preguntas frecuentes de la página correspondiente para obtener detalles específicos.",
+  "caveat": "Esta disección es una reformulación de la página de presentación del modelo en la plataforma OpenRouter. La evaluación de rendimiento e información de precios se basan en datos registrados por la plataforma, siendo necesaria la verificación comparativa con puntos de referencia de terceros independientes y neutrales.",
+  "title": "DeepSeek V4 Pro 0813"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-15-event-r2-s3",
+ "lang": "ja",
+ "src_hash": "2acab59eeb25",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-15 18:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "2. 判断層に関わる箇所",
+  "md": "\n| 対象 | 処理 | 出典 |\n|---|---|---|\n| T22 | **「待機」維持**。予想日2026-12-26(KST)もそのままである。新たな一次情報源がない | `state.triggers_next_12m[T22].note_2026_12_15_r2` |\n| C-2027-1 | 入力ではない。司法長官の電力に関する発言は発言にすぎず、6GWは申請書類上の電力需要であって、銘板コンピュートGWではない(46回の判断を維持) | `state.triggers_next_12m[T22].check` |\n| シナリオ · 確率 | 入力なし。R1~R6と提案①~⑤のうち、地方の許認可を条件としたものはない | `state.valuation.event_run_note` · `state.probability_adjustment_rules` |\n| マイルストーン | 29件の判定に変化なし | `state.milestones` |\n\n---\n"
+ }
+}
