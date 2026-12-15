@@ -2,6 +2,14 @@
 
 1~26회차(2026-09 ~ 2026-11-24-event) 기록은 `reports/changelog_archive.md` 에 있다(1~11회차는 2026-12-09-event, 12~26회차는 2026-12-13-event 가 옮김, 내용 불변).
 
+## 2026-12-15-event-r2 (48회차, 사건·증분 · 애리조나 데이터센터 보도 재울림 · CI 실행)
+
+**사건**: 새 사실 없음. 47회차가 처리한 IBTimes UK 12/14 헤드라인(T22)이 다시 울렸다. 새로 연 KNAU 12/14 는 KJZZ 12/13 과 같은 통신 기사의 재게재다. 새 내용은 법무장관 발언(전력 사용이 APS 주 전체 출력의 3분의 2)뿐이고 판단 근거로 쓰지 않는다. 주민 이의 접수·감독위원회 심리 일정 보도는 없다(마감 12/24 17시). 감독위원회가 11/26 법무장관실 상대 공공기록 소송을 승인했다는 보도는 인허가 절차가 아니라 배경으로만 적었다. EDGAR 최신 공시는 여전히 12/11 Form 4 다 (출처: [KNAU 12/14](https://www.knau.org/knau-and-arizona-news/2026-12-14/mayes-spacex-data-center-proposal-should-be-rejected-after-company-obscured-its-identity) · [Herald/Review 11/26](https://www.myheraldreview.com/news/cochise_county/cochise-county-authorizes-litigation-against-mayes-pushes-back-on-spacex-delay/article_9cb7c27c-aa75-40c9-ab27-76c95361ef26.html) · [EDGAR submissions](https://data.sec.gov/submissions/CIK0001181412.json)).
+
+**판단층**: T22 '대기' · 예상일 12/26 유지. 확률 30/50/20 · $36 · 밴드 $36~$121 · 중심 $68 · 이정표 29개 **변화 없음**. 기준가 $146.95(12/14 종가) 유지 — 12/15 정규장 전이다. 12/14 거래량은 109,380,244 로 사후 수정됐다(종가 불변).
+
+**미게시 회차**: 5회차 모두 추가 채택이 없다. 사본에 애리조나 데이터센터 사실이 없다.
+
 ## 2026-12-15-event (47회차, 사건·증분 · Grok 이미지 생성 피해 소송 연방 병합(MDL 3205) · 애리조나 이의 마감 확인 · CI 실행)
 
 **사건**: JPML 이 12/14 Grok 이미지 생성 피해 개인 소송들을 MDL 3205 로 묶어 아칸소 서부 연방지법 Brooks 판사에게 배정했다. 피고는 SpaceXAI Corp. · SpaceX Super Intelligence LLC · SpaceXAI Holdings LLC 다. SpaceX 도 병합을 지지했다. 묶인 소송 수는 Reuters 20건, 10/2 신청 26건으로 갈린다. 주 법무장관 소송은 병합 밖이다. 10-Q 주석 16 은 10/2 병합 신청을 이미 공시했고, 이 소송들의 손실 범위를 추정할 수 없다고 적었다. Cochise County 승인은 특별사용 승인(SU26-22)이고 이의 마감은 12/24 17시다. 이의는 아직 접수되지 않았다. EDGAR 는 12/11 Form 4 뒤 새 공시가 없다 (출처: [Potts Law Firm 보도자료 12/14](https://www.prnewswire.com/news-releases/federal-panel-of-judges-centralizes-nationwide-grok-ai-sexual-exploitation-lawsuits-in-arkansas-following-potts-law-firms-motion-302966900.html) · [Reuters 12/14(wpnews 전재)](https://wpnews.pro/news/musks-spacex-faces-mass-litigation-over-ai-generated-child-sexual-abuse-images) · [10-Q R25](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/R25.htm) · [ADI 12/11](https://arizonadailyindependent.com/2026/12/11/cochise-county-approves-special-use-permit-for-spacexs-50-billion-supercomputing-campus) · [EDGAR submissions](https://data.sec.gov/submissions/CIK0001181412.json)).
