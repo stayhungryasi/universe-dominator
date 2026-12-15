@@ -2,6 +2,14 @@
 
 1~26회차(2026-09 ~ 2026-11-24-event) 기록은 `reports/changelog_archive.md` 에 있다(1~11회차는 2026-12-09-event, 12~26회차는 2026-12-13-event 가 옮김, 내용 불변).
 
+## 2026-12-16-event (49회차, 사건·증분 · T12 Starbase 시 협정 표결·조건 확인 · CI 실행)
+
+**사건**: T12 확인점(12/16)이 왔다. 12/14 회의 자료에 실린 12/9 회의록 초안을 보면, 시위원회는 SpaceX 와의 세금 감면·380 경제개발 협정(결의 2026-33)을 2-0 으로 가결했다. Buss 위원은 불참했다. 협정 원문(서명 전)의 조건: 시 재산세 100% 감면 2027~2036년 · 시행일 지급 $1,500만 · 2027 대납금 $2,500만 · 26회 총 $556,397,054 · 2030년 말까지 최소 $50억 투자·정규직 100명(90% 미만이면 불이행) · 회사는 6개월 통지로 해지할 수 있다. 회의에서 회사 세무팀이 밝힌 $240억·최대 과세가치 약 $180억·정규직 500명·3Q27 완공은 발표다. 회의록 승인본과 서명본은 아직 게시되지 않았다. EDGAR 최신 공시는 여전히 12/11 Form 4 다 (출처: [12/9 회의 자료](https://cdn.prod.website-files.com/67fcab04e05680343de9ea4e/6b19b0d79c165c214f12b4f2_Starbase%20City%20Commission-Packet-2026-12-09.pdf) · [12/14 회의 자료](https://cdn.prod.website-files.com/67fcab04e05680343de9ea4e/6b2073c235d7fea3e3063e64_Starbase%20City%20Commission-Packet-2026-12-14.pdf) · [EDGAR submissions](https://data.sec.gov/submissions/CIK0001181412.json)).
+
+**판단층**: T12 '부분 확인' 유지 — ①은 확인됐고 ② TCEQ 원문, ③ SpaceX 공시, ④ 연산 GW, ⑤ 주 정책이 남았다. 예상일은 12/16 → 2027-02 초(4Q26 실적·10-K, 추정)다. 예상 방법은 맞았다. 다만 협정 조건은 12/9 회의 자료에 이미 있었는데 12/11 회차가 열지 않았다. 시에 내는 돈은 연평균 약 $2,100만이라 손익에 작고, $240억·$50억은 SpaceX 공시가 아니라 자본지출 입력이 아니다. 확률 30/50/20 · $36 · 밴드 $36~$121 · 중심 $68 · 이정표 29개 **변화 없음**. 기준가 $146.95(12/14 종가) 유지 — 12/15 정규장이 진행 중이었다. 12/14 거래량은 109,517,628 로 다시 사후 수정됐다(종가 불변).
+
+**미게시 회차**: 5회차 모두 추가 채택이 없다. 사본의 T12 항목은 확인 안내뿐이다.
+
 ## 2026-12-15-event-r2 (48회차, 사건·증분 · 애리조나 데이터센터 보도 재울림 · CI 실행)
 
 **사건**: 새 사실 없음. 47회차가 처리한 IBTimes UK 12/14 헤드라인(T22)이 다시 울렸다. 새로 연 KNAU 12/14 는 KJZZ 12/13 과 같은 통신 기사의 재게재다. 새 내용은 법무장관 발언(전력 사용이 APS 주 전체 출력의 3분의 2)뿐이고 판단 근거로 쓰지 않는다. 주민 이의 접수·감독위원회 심리 일정 보도는 없다(마감 12/24 17시). 감독위원회가 11/26 법무장관실 상대 공공기록 소송을 승인했다는 보도는 인허가 절차가 아니라 배경으로만 적었다. EDGAR 최신 공시는 여전히 12/11 Form 4 다 (출처: [KNAU 12/14](https://www.knau.org/knau-and-arizona-news/2026-12-14/mayes-spacex-data-center-proposal-should-be-rejected-after-company-obscured-its-identity) · [Herald/Review 11/26](https://www.myheraldreview.com/news/cochise_county/cochise-county-authorizes-litigation-against-mayes-pushes-back-on-spacex-delay/article_9cb7c27c-aa75-40c9-ab27-76c95361ef26.html) · [EDGAR submissions](https://data.sec.gov/submissions/CIK0001181412.json)).
