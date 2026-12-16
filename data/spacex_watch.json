@@ -2,7 +2,7 @@
  "form4_30d": 1,
  "launches": {
   "ok": true,
-  "fetched_at": "2026-12-16T08:31+09:00",
+  "fetched_at": "2026-12-16T18:31+09:00",
   "year": 2026,
   "year_count": 137,
   "starship_last": {
@@ -48,7 +48,7 @@
   ]
  },
  "engine": {
-  "checked_at": "2026-12-16T12:31+09:00",
+  "checked_at": "2026-12-16T18:31+09:00",
   "last_run": {
    "conclusion": "success",
    "created_at": "2026-12-15T23:45:03Z",
@@ -1155,16 +1155,8 @@
   "ir:https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Post-Third-Quarter-2026-Results-and-Host-Webcast-on-October-20-2026-2026-QssQGye3im/default.aspx"
  ],
  "cik": "0001181412",
- "generated_at": "2026-12-16T12:31+09:00",
+ "generated_at": "2026-12-16T18:30+09:00",
  "due": [
-  {
-   "key": "T3:date:2026-11-15",
-   "trigger_id": "T3",
-   "name": "Starship Flight 15 — Ship 귀환·타워 캐치 결과(부스터 캐치는 비행 중 취소됨)",
-   "reason": "예상일 도래",
-   "expected": "2026-11-15(KST — Ship 귀환 예정 11/14 21:20 UTC 전후 = 11/15 06:20 KST, KST 당일 회차가 결과를 보는 첫날) → 확인점 2026-12-01(KST). 비행 결과는 측정층 LL2 결과 확정이 1차, 이 날짜는 보조",
-   "detected_at": "2026-11-15"
-  },
   {
    "key": "major:0f867f0c-5422-4d44-93b8-d7faaae7019b",
    "trigger_id": null,
@@ -1780,6 +1772,18 @@
    "reason": "예상일 도래",
    "expected": "2026-11-14(KST — NET 11/13 22:45 UTC + 1일; 예비 NOTAM 11/14~19 → 11/20 KST) → 확인점 2026-12-01(KST). 비행 결과는 측정층 LL2 가 자동 감지하므로 이 날짜는 보조",
    "detected_at": "2026-11-14"
+  },
+  {
+   "key": "news:starbase-fire:2026-12-16",
+   "trigger_id": null,
+   "name": "Starbase Starship 시험장에서 화재가 발생했으나 SpaceX는 대중에 위험이 없고 Ship 45는 안전하다고 밝혔다.",
+   "reason": "보도 감지(business standard·starlust.org·the times of india)",
+   "event": "'No danger to public': SpaceX after fire breaks out at Starship test site in Starbase; Ship 45 is safe",
+   "event_date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONXUtYlpRWWdLb3ZsVzU5ZDJENkJFdGtIZDdqWjhWWnVEa1lKRXYzVk5iM2xxRG91Rm5yZEtZM01RRlItdTA4NUg5OXI5MXNLWmZBaE4zY2l2Y1lNbGFfRTFpaHRDdXdoNjNDanlIZjZsZjktZXFZck55SXVHaFV0ZDRXYmdvNGJLRWpxYmpxdGU1Zw?oc=5",
+   "detected_at": "2026-12-16",
+   "grade": "urgent",
+   "source": "news"
   }
  ],
  "dispatch_queue": [
@@ -1797,12 +1801,25 @@
     "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOHpfYW1WdWJuTXp5SHBkNExiYVcxNnd0b3BpQks0NW50VFlFTFlfTzZ4RmhJNjFkRldMdk5HTXVoSGIzaHRkakdTcXk5WlZ3eEppS2hCNU5vYjNwZjR1NkhDUm4yQWxPRmlnSGc1WDJta1locWVCaDd6Vi1UUkFuMk8tbw?oc=5",
     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTHZPXy1VX2VDZzdJZGJFSFlDcFRpbkxjZENtMXlqdjBja0JTUWtwd3JZOUdPdGlzVnhHajFSQkZEc09MRnB5VlZrMnJOVHFaV2RQd3pxalZYcm9HdHpXZU5IVmh1cWY3QWRqSG1ydklUN1Y5UEZXelQwODRKRFBPUVdZYXNvNnRmanRJR21MU2pGZmN5UWZNamVBSW1NalVzekkyOVpUV3E?oc=5"
    ]
+  },
+  {
+   "key": "qn:2026-12-16:1831",
+   "run_id": "49761839039",
+   "queued_at": "2026-12-16T18:31+09:00",
+   "state": "queued",
+   "trigger_id": "",
+   "name": "Starbase Starship 시험장에서 화재가 발생했으나 SpaceX는 대중에 위험이 없고 Ship 45는 안전하다고 밝혔다.",
+   "reason": "보도 감지 1건(확인 대상 — 보도는 판단 근거가 아니다)",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxONXUtYlpRWWdLb3ZsVzU5ZDJENkJFdGtIZDdqWjhWWnVEa1lKRXYzVk5iM2xxRG91Rm5yZEtZM01RRlItdTA4NUg5OXI5MXNLWmZBaE4zY2l2Y1lNbGFfRTFpaHRDdXdoNjNDanlIZjZsZjktZXFZck55SXVHaFV0ZDRXYmdvNGJLRWpxYmpxdGU1Zw?oc=5",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbThOWTZQbi1BVzQ0V0p6Zmp1eDBVUlhia3p5SjVoZk83d2xuTlRTMDF3bFJab0Q1Rk5zbFRTaTJoUHNXVHRQT3BtT1RFQUlGdGdFS3hsUXJ0N29rREJ4T2JNOXZ6TE14S3FlYzF1SVNoZnhKbVZyVmV6T0JXQ1Q2NW9RVXRlZ1hucmJPdWlKLVdzTF92VlhWcnRKWmtmZGl5ZXc2aWlob1hKMEtwOURDNXNjX3BSd0h6X0Y5NF80ZktqcHVnMjRPanpR0gHPAUFVX3lxTE9IRThNazktYmVSdkZjaDhILXlrRFUwZFJ0OGg5dUdBVU0wc1lkcmkxU1M2dEdGOHItdkUwUFdQclNpaUswUXREemk1THFDUmZycEZFMmJCRVl1ejJZNXdQaEs1QzlJUjNBWWtTc3h3VlpWdi01U0wtWWVEc3hYakY1aGRwaWNiUEpaTlNMVDAwUWJobjVVNjg2czJOb09jN0lqRm5yOFlWZTYzOEl2S2xGS09XQ01oNlQ4UWxYdU9PNmlNUUE5UVZlQnI0bVpxZw?oc=5"
+   ]
   }
  ],
  "hourly": {
-  "checked_at": "2026-12-16T12:31+09:00",
-  "last_success_at": "2026-12-16T03:30:53Z",
-  "last_run_at": "2026-12-16T03:30:14Z",
+  "checked_at": "2026-12-16T18:31+09:00",
+  "last_success_at": "2026-12-16T09:30:47Z",
+  "last_run_at": "2026-12-16T09:30:13Z",
   "last_conclusion": "success",
   "runs_24h": 50,
   "ok_24h": 50
