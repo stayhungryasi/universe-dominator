@@ -2,6 +2,14 @@
 
 1~39회차(2026-09 ~ 2026-12-08-event) 기록은 `reports/changelog_archive.md` 에 있다(1~11회차는 2026-12-09-event, 12~26회차는 2026-12-13-event, 27~39회차는 2026-12-16-event 가 옮김, 내용 불변).
 
+## 2026-12-16-event-r2 (50회차, 사건·증분 · Starbase Massey 시험장 화재 · CI 실행)
+
+**사건**: 12/15(화, 현지) 저녁 Starbase Massey 시험장에서 화재가 났다. SpaceX 는 X 에 '작은 화재'였고 기체·시험과 관련이 없으며, 다친 사람과 대중 위험이 없었다고 밝혔다(보도 2곳 인용 — x.com 원문 미열람). Starbase·Brownsville 소방대가 껐다. 극저온 시험 중이던 Ship 45 는 시험대에 남아 있고, 원인은 발표되지 않았다. Flight 16(Ship 43)은 LL2 상 12/20 21:00 UTC 'Go for Launch' 그대로다. 마지막 갱신은 화재 전이다. EDGAR 최신 공시는 여전히 12/11 Form 4 다 (출처: [Starlust](https://starlust.org/fire-at-spacexs-starbase-no-injuries-or-damage-to-ship-45-reported/) · [MAMUL.am 12/16](https://mamul.am/en/news/379157) · [LL2 Flight 16](https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/)).
+
+**판단층**: 지상 시험장 사고이고 Flight 16 기체가 아니다. B 축·확률 규칙 입력이 없어 T3 에 배경 메모만 남겼다(확인점 12/23 유지). 확률 30/50/20 · $36 · 밴드 $36~$121 · 중심 $68 · 이정표 29개 **변화 없음**. 기준가 $149.25(12/15 종가 — 12/16 정규장 전) · 중심 대비 −54%. 12/15 거래량은 105,891,093 으로 사후 수정됐다(종가 불변).
+
+**미게시 회차**: 5회차 모두 추가 채택이 없다. 사본에 화재 사실이 없다.
+
 ## 2026-12-16-event (49회차, 사건·증분 · 시리아 Starlink 면허 · Starship Flight 16 일정 · CI 실행)
 
 **사건**: 시리아 통신·우편 규제청이 12/15 SpaceX 에 Starlink 전국 면허를 줬다. 범위는 영토·영해·영공이고 조건은 신원 확인·아랍어 요금 게시·기존 사용자 등록 등이다. 개시일·기간·요금은 없다. Flight 16 은 LL2 상 12/20 21:00 UTC 'Go for Launch' 이고 두 단 모두 캐치를 시도한다. FAA 면허 갱신은 보도로만 확인했다 (출처: [SANA 12/15](https://sana.sy/en/syria/2368649/) · [LL2 Flight 16](https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/)).
