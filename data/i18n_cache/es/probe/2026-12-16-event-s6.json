@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-16-event-s6",
+ "lang": "es",
+ "src_hash": "6855c30a59a1",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-16 12:40",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "5. Revisión del método de previsión de los disparadores",
+  "md": "\n| Objeto | Previsto | Real | Corrección | Fuente |\n|---|---|---|---|---|\n| T3 | Principios de feb. de 2027 (10-K) · el Flight 16 lo recoge primero LL2 | La prensa (renovación de la licencia) activó el motor antes | Si un vuelo programado figura como \"Go\" en LL2, la fecha prevista pasa a la primera medianoche KST posterior al regreso de ese vuelo | `state.triggers_next_12m[T3].prev_2026_12_16` |\n| T12 | Reunión del 14/12 + 2 días KST → acta del 16/12 | Llegó la fecha, pero no se publicó el acta aprobada | La fecha de publicación de documentos del gobierno local no se usa como fecha prevista | `state.triggers_next_12m[T12].log_expected_2026_12_16` |\n| T11·T13~T18 | Fecha prevista de cada uno | Es el eco de puntos de verificación tratados por ediciones anteriores. No hay nuevos documentos en EDGAR | Nada que corregir | [EDGAR submissions](https://data.sec.gov/submissions/CIK0001181412.json) |\n\n---\n"
+ }
+}

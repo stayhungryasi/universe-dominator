@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-16-event-s6",
+ "lang": "ja",
+ "src_hash": "6855c30a59a1",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-16 12:40",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "5. トリガー予想方法の点検",
+  "md": "\n| 対象 | 予想 | 実際 | 修正点 | 出典 |\n|---|---|---|---|---|\n| T3 | 2027-02-初(10-K) · Flight 16 は LL2 が一次 | 報道(免許更新)が先にエンジンを起こした | 予定フライトがLL2で「Go」になったら、予想日をそのフライトの帰還後最初のKST深夜0時に移す | `state.triggers_next_12m[T3].prev_2026_12_16` |\n| T12 | 12/14 会議 + KST 2日 → 12/16 議事録 | 日付は来たが議事録承認版が掲載されなかった | 地方政府文書の掲載時点は予想日に使わない | `state.triggers_next_12m[T12].log_expected_2026_12_16` |\n| T11·T13~T18 | それぞれの予想日 | 直前の回が処理した確認点の余韻である。EDGARに新しい開示はない | 修正なし | [EDGAR submissions](https://data.sec.gov/submissions/CIK0001181412.json) |\n\n---\n"
+ }
+}

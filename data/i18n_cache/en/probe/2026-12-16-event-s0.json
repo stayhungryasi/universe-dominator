@@ -1,0 +1,13 @@
+{
+ "kind": "probe",
+ "id": "2026-12-16-event-s0",
+ "lang": "en",
+ "src_hash": "f9b86927018f",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-16 12:40",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "md": "\n- **Reference date**: 2026-12-16 (KST). Run id `2026-12-16-event` · mode **event** (incremental). The previous run was `2026-12-15-event-r2` (run 48) (Source: workflow-injected run information)\n- **Reason**: The news monitor detected 2 reports. ① Syria granted SpaceX a nationwide Starlink service license ② Starship Flight 16 is aiming for a two-stage catch on 12/20 after the FAA license renewal. Reports are items to verify, not a basis for judgment. The T12 checkpoint (12/16) also came due at the same time (Source: workflow-injected reason)\n- **Reference price**: $149.25 — close on 2026-12-15 (Tue) (Source: [stockanalysis daily history](https://stockanalysis.com/stocks/spcx/history/), retrieved 2026-12-16 KST, 'At close: Dec 15, 2026, 4:00 PM EST')\n- **Scope**: Only new facts since run 48 are verified. Scenario figures and discount rates use the values calculated in the monthly run `2026-12` as they are (Source: `prompts/monthly_run.md`)\n\n> **Conclusion first**: The Syria license was confirmed from the original text of state-run SANA. The scope is territory, territorial waters and airspace; the start date, license term and fees were not given. This market is outside the list of overseas markets the milestones track, so it is not an input to the judgment layer. Flight 16 is listed in the launch record (LL2) as 'Go for Launch' at 12/20 21:00 UTC, and both the booster and the Ship will attempt a launch-tower catch. The original FAA license document could not be opened (reports only). Since the result is not yet out, there is no B-axis input. The probabilities 30/50/20 · probability-weighted $36 · band $36~$121 · center $68 · all 29 milestone verdicts are **all unchanged** (Source: Sections 0–3 below).\n\n---\n"
+ }
+}

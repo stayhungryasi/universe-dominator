@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-16-event-s6",
+ "lang": "en",
+ "src_hash": "6855c30a59a1",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-16 12:40",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "5. Review of trigger forecasting methods",
+  "md": "\n| Target | Expected | Actual | Fixed | Source |\n|---|---|---|---|---|\n| T3 | Early 2027-02 (10-K) · Flight 16 primarily via LL2 | News (license renewal) woke the engine first | When a scheduled flight is listed as 'Go' on LL2, the expected date moves to the first KST midnight after that flight's return | `state.triggers_next_12m[T3].prev_2026_12_16` |\n| T12 | 12/14 meeting + 2 KST days → 12/16 minutes | The date arrived, but the approved minutes were not published | The publication timing of local government documents is not used as the expected date | `state.triggers_next_12m[T12].log_expected_2026_12_16` |\n| T11·T13~T18 | Each one's expected date | An echo of checkpoints handled by the preceding runs. There are no new filings on EDGAR | Nothing to fix | [EDGAR submissions](https://data.sec.gov/submissions/CIK0001181412.json) |\n\n---\n"
+ }
+}

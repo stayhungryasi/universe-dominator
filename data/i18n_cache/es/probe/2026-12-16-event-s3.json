@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-16-event-s3",
+ "lang": "es",
+ "src_hash": "d51d818d5796",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-16 12:40",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "2. Flight 16: dónde toca la capa de juicio",
+  "md": "\n| Objeto | Tratamiento | Fuente |\n|---|---|---|\n| T3 | Se mantiene \"confirmado\" (Flight 15). Al resto se añadió el resultado de la doble captura del Flight 16. El punto de verificación es el **2026-12-23 (KST)**: la primera medianoche KST tras el regreso, sumando al lanzamiento del 20/12 a las 21:00 UTC unas 22 horas de vuelo real medidas en el Flight 15. Lo activa antes la detección de resultado confirmado de LL2 en la capa de medición | `state.triggers_next_12m[T3]` |\n| R2 | Ya agotada (captura de la Ship del Flight 15). No hay regla que condicione la captura del propulsor | `state.probability_adjustment_rules` |\n| B-2027-1 · B-2027-2 | Al ser antes del resultado, no hay datos de avance | `state.milestones` |\n| Texto de la licencia | Sin cotejar con el original de la FAA. 2 medios (1 de ellos citando una copia de la licencia) informaron lo mismo | Sección 0 |\n\n---\n"
+ }
+}
