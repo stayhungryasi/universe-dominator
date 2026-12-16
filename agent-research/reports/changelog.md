@@ -2,6 +2,14 @@
 
 1~39회차(2026-09 ~ 2026-12-08-event) 기록은 `reports/changelog_archive.md` 에 있다(1~11회차는 2026-12-09-event, 12~26회차는 2026-12-13-event, 27~39회차는 2026-12-16-event 가 옮김, 내용 불변).
 
+## 2026-12-17-event (51회차, 사건·증분 · 4개 주 법무장관의 프론티어 AI 소송 · CI 실행)
+
+**사건**: 로드아일랜드·켄터키·뉴멕시코·뉴햄프셔 법무장관이 12/16 로드아일랜드 연방지법에 Anthropic·OpenAI·Meta·Google·SpaceX 와 중국 AI 4개사를 제소했다. 청구 근거는 공공 방해·과실·이상 위험 활동·COPPA 위반이다. 소장과 함께 예비금지명령(독립 검증 전 고위험 모델 학습·공개 중지)을 신청했고, 금전 벌칙은 청구하지 않았다. 사건번호·심리 일정은 미확인이다. 재무부는 12/14 Shotwell 부부가 기증한 기존 SpaceX 주식의 첫 입금(약 200만 계좌)을 발표했다. EDGAR 최신 공시는 여전히 12/11 Form 4 다 (출처: [CNBC 12/16](https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html) · [UPI 12/16](https://www.upi.com/Top_News/US/2026/12/16/4-state-attorneys-general-sue-ai-companies/4111797445362) · [미 재무부 12/14](https://content.govdelivery.com/accounts/USTREAS/bulletins/436461b)).
+
+**판단층**: 법원 판단 전이라 입력이 없다. T16 을 주 법무장관 소송까지 넓혔다(대기). 감시관의 T14 연결은 틀렸다. 주식수 135.81억주는 그대로다. 확률 30/50/20 · $36 · 밴드 $36~$121 · 중심 $68 · 이정표 29개 **변화 없음**. 기준가 $147.21(12/16 종가, −1.37%) · 중심 대비 −54%. 12/15 거래량은 105,890,738 로 사후 수정됐다(종가 불변).
+
+**미게시 회차**: 11/27 사본의 Trump Account 몫은 재무부 발표로 후속을 확인했다. 나머지 4회차는 추가 채택이 없다.
+
 ## 2026-12-16-event-r2 (50회차, 사건·증분 · Starbase Massey 시험장 화재 · CI 실행)
 
 **사건**: 12/15(화, 현지) 저녁 Starbase Massey 시험장에서 화재가 났다. SpaceX 는 X 에 '작은 화재'였고 기체·시험과 관련이 없으며, 다친 사람과 대중 위험이 없었다고 밝혔다(보도 2곳 인용 — x.com 원문 미열람). Starbase·Brownsville 소방대가 껐다. 극저온 시험 중이던 Ship 45 는 시험대에 남아 있고, 원인은 발표되지 않았다. Flight 16(Ship 43)은 LL2 상 12/20 21:00 UTC 'Go for Launch' 그대로다. 마지막 갱신은 화재 전이다. EDGAR 최신 공시는 여전히 12/11 Form 4 다 (출처: [Starlust](https://starlust.org/fire-at-spacexs-starbase-no-injuries-or-damage-to-ship-45-reported/) · [MAMUL.am 12/16](https://mamul.am/en/news/379157) · [LL2 Flight 16](https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/)).
