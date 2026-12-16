@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-16-event-r2-s5",
+ "lang": "en",
+ "src_hash": "bd485aeaba45",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-17 08:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "4. Checking how triggers were anticipated",
+  "md": "\n| Target | Expected | Actual | What was fixed | Source |\n|---|---|---|---|---|\n| (no trigger) | Ground test site accidents were not a monitored target | Press reports woke the engine. There was no input to the judgment layer | Nothing to fix. A test site accident reaches the judgment layer only when the flight schedule changes, and the measurement layer LL2 catches that change first | `state.triggers_next_12m[T3]` |\n| T3·T7·T12·T18 · Syria · executive changes | Each one's expected date | An echo of check points and events handled by earlier runs. There is no new filing on EDGAR | Nothing to fix | [EDGAR submissions](https://data.sec.gov/submissions/CIK0001181412.json) |\n\n---\n"
+ }
+}

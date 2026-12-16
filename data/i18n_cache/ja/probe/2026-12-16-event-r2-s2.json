@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-16-event-r2-s2",
+ "lang": "ja",
+ "src_hash": "615c7449622e",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-17 08:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. 判断層に届く箇所",
+  "md": "\n| 対象 | 処理 | 出典 |\n|---|---|---|\n| T3(Flight 16 二重キャッチ) | 背景メモのみ残した。火災現場の機体はShip 45で、Flight 16の機体はShip 43である。LL2の日程に変化がないため、確認点**2026-12-23(KST)**はそのままである | `state.triggers_next_12m[T3].note` |\n| B-2027-1 · B-2027-2 | 飛行ではなく地上試験場の事故である。機体損傷の報告もなく、進捗入力はない | `state.milestones` |\n| 確率ルール R1~R6 · 提案 ①~⑤ | 地上施設の事故を条件とするルールはない | `state.probability_adjustment_rules` · `state.rule_proposals_not_applied` |\n| 次に見るもの | 原因発表 · Massey試験台の損傷有無 · Flight 16 日程の変動(測定層のLL2が一次で起こす) | `state.triggers_next_12m[T3].log_note_2026_12_16_r2` |\n\n- 比較記録: 2025-06に同じMassey試験場で、Ship 36が静的燃焼の準備中に爆発した。そのときは機体を失った。今回の火災は、会社が機体・試験とは無関係と述べている点が異なる (出典: [Spaceflight Now 2025-06-19](https://spaceflightnow.com/2025/06/19/next-starship-explodes-on-test-stand/))。\n\n---\n"
+ }
+}

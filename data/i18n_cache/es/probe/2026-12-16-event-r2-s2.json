@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-16-event-r2-s2",
+ "lang": "es",
+ "src_hash": "615c7449622e",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-17 08:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. Puntos que llegan a la capa de juicio",
+  "md": "\n| Objeto | Tratamiento | Fuente |\n|---|---|---|\n| T3 (doble captura del Flight 16) | Solo se dejó una nota de contexto. El vehículo en el lugar del incendio es la Ship 45 y el del Flight 16 es la Ship 43. Como el calendario de LL2 no cambió, el punto de verificación **2026-12-23 (KST)** se mantiene | `state.triggers_next_12m[T3].note` |\n| B-2027-1 · B-2027-2 | No es un vuelo sino un accidente en el campo de pruebas terrestre. Tampoco hay informes de daños en el vehículo, por lo que no hay entrada de avance | `state.milestones` |\n| Reglas de probabilidad R1~R6 · propuestas ①~⑤ | Ninguna regla tiene como condición un accidente en instalaciones terrestres | `state.probability_adjustment_rules` · `state.rule_proposals_not_applied` |\n| Qué observar a continuación | Anuncio de la causa · si hubo daños en el banco de pruebas Massey · cambios en el calendario del Flight 16 (la capa de medición LL2 lo detecta primero) | `state.triggers_next_12m[T3].log_note_2026_12_16_r2` |\n\n- Registro comparativo: en junio de 2025, en el mismo campo de pruebas Massey, la Ship 36 explotó durante los preparativos de una ignición estática. En aquel caso se perdió el vehículo. La diferencia en este incendio es que la empresa indicó que no guardaba relación con el vehículo ni con la prueba (fuente: [Spaceflight Now 2025-06-19](https://spaceflightnow.com/2025/06/19/next-starship-explodes-on-test-stand/)).\n\n---\n"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-16-event-r2-s2",
+ "lang": "en",
+ "src_hash": "615c7449622e",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-17 08:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. Where it reaches the judgment layer",
+  "md": "\n| Target | Handling | Source |\n|---|---|---|\n| T3 (Flight 16 double catch) | Only a background note was left. The vehicle at the fire site is Ship 45, and the Flight 16 vehicle is Ship 43. The LL2 schedule has not changed, so the check date **2026-12-23 (KST)** stays the same | `state.triggers_next_12m[T3].note` |\n| B-2027-1 · B-2027-2 | This is a ground test site accident, not a flight. No vehicle damage was reported either, so there is no progress input | `state.milestones` |\n| Probability rules R1~R6 · proposals ①~⑤ | No rule is conditioned on a ground facility accident | `state.probability_adjustment_rules` · `state.rule_proposals_not_applied` |\n| What to watch next | Cause announcement · whether the Massey test stand was damaged · changes to the Flight 16 schedule (the measurement layer LL2 wakes first) | `state.triggers_next_12m[T3].log_note_2026_12_16_r2` |\n\n- Comparison record: In 2025-06, Ship 36 exploded at the same Massey test site while preparing for a static fire. The vehicle was lost then. This time the difference is that the company said the fire was unrelated to the vehicle or the test (source: [Spaceflight Now 2025-06-19](https://spaceflightnow.com/2025/06/19/next-starship-explodes-on-test-stand/)).\n\n---\n"
+ }
+}
