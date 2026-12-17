@@ -2,6 +2,14 @@
 
 1~39회차(2026-09 ~ 2026-12-08-event) 기록은 `reports/changelog_archive.md` 에 있다(1~11회차는 2026-12-09-event, 12~26회차는 2026-12-13-event, 27~39회차는 2026-12-16-event 가 옮김, 내용 불변).
 
+## 2026-12-17-event-r2 (52회차, 사건·증분 · 4개 주 AI 소송 재울림 · CI 실행)
+
+**사건**: 새 사실 없음. 51회차가 처리한 4개 주 법무장관 AI 소송(12/16, 로드아일랜드 연방지법)의 보도 3건이 다시 울렸다. UPI 를 다시 열어 법원·피고 목록·예비금지명령 신청을 재확인했다. 사건번호·판사·심리 일정과 SpaceX 쪽 피고 법인 이름은 여전히 미확인이다. EDGAR 최신 공시는 여전히 12/11 Form 4 다 (출처: [UPI(Yahoo 게재) 12/16](https://www.yahoo.com/news/us/articles/4-state-attorneys-general-sue-183706425.html) · [EDGAR submissions](https://data.sec.gov/submissions/CIK0001181412.json)).
+
+**판단층**: T16 '대기' · 예상일 불변. 확률 30/50/20 · $36 · 밴드 $36~$121 · 중심 $68 · 이정표 29개 **변화 없음**. 기준가 $147.21(12/16 종가 — 12/17 정규장 전) · 중심 대비 −54%. 12/16 거래량은 122,330,960 으로 사후 수정됐다(종가 불변).
+
+**미게시 회차**: 5회차 모두 추가 채택이 없다.
+
 ## 2026-12-17-event (51회차, 사건·증분 · 4개 주 법무장관의 프론티어 AI 소송 · CI 실행)
 
 **사건**: 로드아일랜드·켄터키·뉴멕시코·뉴햄프셔 법무장관이 12/16 로드아일랜드 연방지법에 Anthropic·OpenAI·Meta·Google·SpaceX 와 중국 AI 4개사를 제소했다. 청구 근거는 공공 방해·과실·이상 위험 활동·COPPA 위반이다. 소장과 함께 예비금지명령(독립 검증 전 고위험 모델 학습·공개 중지)을 신청했고, 금전 벌칙은 청구하지 않았다. 사건번호·심리 일정은 미확인이다. 재무부는 12/14 Shotwell 부부가 기증한 기존 SpaceX 주식의 첫 입금(약 200만 계좌)을 발표했다. EDGAR 최신 공시는 여전히 12/11 Form 4 다 (출처: [CNBC 12/16](https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html) · [UPI 12/16](https://www.upi.com/Top_News/US/2026/12/16/4-state-attorneys-general-sue-ai-companies/4111797445362) · [미 재무부 12/14](https://content.govdelivery.com/accounts/USTREAS/bulletins/436461b)).

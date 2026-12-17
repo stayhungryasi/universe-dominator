@@ -1,25 +1,33 @@
 {
- "run_id": "2026-12-17-event",
- "checked": 23,
+ "run_id": "2026-12-17-event-r2",
+ "checked": 22,
  "match": 22,
- "rounding": 1,
- "rounding_items": [
-  {"claim": "SPCX 2026-12-16 거래량", "value": 122349517, "source_value": 122356381, "diff_pct": 0.006, "note": "stockanalysis 일별 이력 재조회 값이 6,864주 많다(사후 수정으로 보임). ±0.5% 이내. 보고서 3절 '약 1.36배'(122.35 ÷ 90.20)와 종가 147.21 은 영향 없음"}
- ],
+ "rounding": 0,
  "mismatch": [],
  "unverifiable": [],
- "notes": [
-  "제소일 12/16·4개 주·중국 AI 4개사(Alibaba·DeepSeek·Moonshot AI·Z.ai)·게재 시각 07:25 EST — CNBC 원문 일치. 4개 주·법무장관 4명 — UPI 일치",
-  "SpaceXAI 안전 인력 'two or three'(2025년 내내) — TechCrunch(Yahoo) 일치, 상한 3",
-  "컴퓨트 최소 10% 안전 연구 — Common Dreams 일치",
-  "재무부 12/14 발표: 약 200만 계좌 · 생성 계좌 7,000만 — 원문 일치",
-  "EDGAR 최신 공시 0001104659-26-136663(Form 4, 2026-12-11) — submissions 일치",
-  "12/16 종가 147.21 · 12/15 거래량 105,890,738 — stockanalysis 일치",
-  "발행주식수 13,581,063,709주(A 8,246,541,218 + B 5,334,522,491, 2026-10-15) — 10-Q 표지 일치. 3절 시가총액 147.21 × 135.81억 = 1,999.3십억 재현",
-  "DGS10 2026-12-15 4.84% — FRED 일치",
-  "kpi_history 4Q25: FWP FY2025(매출 18,674 · 영업손실 (2,589) · 순손실 (4,937) · 영업현금흐름 6,785) − 3Q26 10-Q 9M2025 비교 칸(13,714 · (1,216) · (2,590) · 4,120) = 4,960 · −1,373 · −2,347 · 2,665 — state 칸과 일치",
-  "kpi_history 1Q26 1,047 · 1Q25 727 — FWP 현금흐름표 일치",
-  "kpi_history 2Q26: 2Q26 10-Q 6M2026 3,466 − 1,047 = 2,419 일치 · 2Q25: 6M2025 351 − 727 = −376 일치"
+ "details": [
+  {"claim": "4개 주 법무장관 AI 소송 제소일", "value": "2026-12-16", "result": "일치", "note": "Yahoo(UPI) 날짜줄 Dec. 16 · 보고서 0절 표 12/16"},
+  {"claim": "소송을 낸 주의 수", "value": 4, "result": "일치", "note": "Rhode Island·New Mexico·Kentucky·New Hampshire"},
+  {"claim": "UPI 기사 Yahoo 게재 시각(UTC)", "value": "2026-12-16 18:37", "result": "일치", "note": "원문 6:37 PM UTC · 보고서 16행 같은 값"},
+  {"claim": "피고 중 중국 AI 회사 수", "value": 4, "result": "일치", "note": "CNBC: Alibaba·DeepSeek·Moonshot AI·Z.ai"},
+  {"claim": "CNBC 소송 기사 게재 시각(EST)", "value": "2026-12-16 07:25", "result": "일치", "note": "원문 7:25 AM EST(2:15 PM EST 수정본) · 보고서 1절 표 같은 값"},
+  {"claim": "Form 4 접수번호(2026-12-11)", "value": "0001104659-26-136663", "result": "일치", "note": "submissions 최신 1번째, form 4, 2026-12-11"},
+  {"claim": "8-K 접수번호(2026-12-07)", "value": "0001628280-26-077534", "result": "일치"},
+  {"claim": "8-K 접수번호(2026-12-04)", "value": "0001628280-26-077444", "result": "일치"},
+  {"claim": "SPCX 2026-12-16 종가", "value": 147.21, "result": "일치", "note": "머리말·3절 표 같은 값"},
+  {"claim": "SPCX 2026-12-16 거래량", "value": 122330960, "result": "일치", "note": "보고서 18행·59행 같은 값. 수정 전 값 122,349,517 은 목록 밖이라 대조하지 않음"},
+  {"claim": "SPCX 2026-12-16 장중 고가", "value": 151.00, "result": "일치"},
+  {"claim": "SPCX 2026-12-16 장중 저가", "value": 144.33, "result": "일치"},
+  {"claim": "발행주식수(십억 주)", "value": 13.581, "result": "일치", "note": "10-Q 표지 2026-10-15 기준 A 8,246,541,218 + B 5,334,522,491 = 13,581,063,709. 3절 산식 147.21 × 135.81억 = 1,999.3십억 재계산 일치"},
+  {"claim": "미국 10년물 국채금리(%)", "value": 4.84, "result": "일치", "note": "FRED DGS10 2026-12-15 관측값 4.84 · data/latest.json meta.macro.ust10 4.84"},
+  {"claim": "4Q25 매출(백만 달러)", "value": 4960, "result": "일치", "note": "state 칸 4960. 산식: FWP FY2025 18,674 − 3Q26 10-Q 9M2025 13,714 = 4,960 (둘 다 원문 확인)"},
+  {"claim": "4Q25 영업손익(백만 달러)", "value": -1373, "result": "일치", "note": "state 칸 −1373. 산식: −2,589 − (−1,216) = −1,373"},
+  {"claim": "4Q25 순손익(백만 달러)", "value": -2347, "result": "일치", "note": "state 칸 −2347. 산식: −4,937 − (−2,590) = −2,347 (10-Q 9M2025 지배주주 귀속 순손실도 −2,590)"},
+  {"claim": "4Q25 영업현금흐름(백만 달러)", "value": 2665, "result": "일치", "note": "state 칸 2665. 산식: 6,785 − 4,120 = 2,665"},
+  {"claim": "2Q26 영업현금흐름(백만 달러)", "value": 2419, "result": "일치", "note": "state 칸 2419. 산식: 2Q26 10-Q(accn 0001628280-26-052535) 6M2026 3,466 − FWP 1Q26 1,047 = 2,419"},
+  {"claim": "1Q26 영업현금흐름(백만 달러)", "value": 1047, "result": "일치", "note": "state 칸 1047 · FWP 현금흐름표 three months ended March 31, 2026"},
+  {"claim": "1Q25 영업현금흐름(백만 달러)", "value": 727, "result": "일치", "note": "state 칸 727 · FWP 현금흐름표 three months ended March 31, 2025"},
+  {"claim": "2Q25 영업현금흐름(백만 달러)", "value": -376, "result": "일치", "note": "state 칸 −376. 산식: 2Q26 10-Q 6M2025 351 − FWP 1Q25 727 = −376"}
  ],
- "verified_at": "2026-12-17T08:58+09:00"
+ "verified_at": "2026-12-17T12:58+09:00"
 }
