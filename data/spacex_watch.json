@@ -2,7 +2,7 @@
  "form4_30d": 1,
  "launches": {
   "ok": true,
-  "fetched_at": "2026-12-17T18:29+09:00",
+  "fetched_at": "2026-12-18T08:35+09:00",
   "year": 2026,
   "year_count": 138,
   "starship_last": {
@@ -41,14 +41,14 @@
    },
    {
     "name": "New Glenn | Raven-1",
-    "date": "2027-01-31",
+    "date": "2027-02-28",
     "status": "To Be Determined",
     "precision": "Month"
    }
   ]
  },
  "engine": {
-  "checked_at": "2026-12-17T18:30+09:00",
+  "checked_at": "2026-12-18T08:35+09:00",
   "last_run": {
    "conclusion": "failure",
    "created_at": "2026-12-17T03:42:34Z",
@@ -1155,27 +1155,8 @@
   "ir:https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Post-Third-Quarter-2026-Results-and-Host-Webcast-on-October-20-2026-2026-QssQGye3im/default.aspx"
  ],
  "cik": "0001181412",
- "generated_at": "2026-12-17T18:29+09:00",
+ "generated_at": "2026-12-18T08:34+09:00",
  "due": [
-  {
-   "key": "T7:date:2026-11-19",
-   "trigger_id": "T7",
-   "name": "우크라이나 Starlink 제한 후속 — ① 미국 정부 공식 응답(경로별: ⓐ 상원→감찰관 거부 10/27 · ⓑ 공군·우주군 계약 검토 · ⓒ 하원 세출위→국방장관 30일 · ⓓ Blumenthal→국방장관 11/5·11/12 · ⓔ 하원 3인→백악관 14일) ② 해외 정부 Starlink 계약 이탈·대체 조달 공식 발표 ③ 분쟁 개입 재발(2건째)",
-   "reason": "예상일 도래",
-   "expected": "2026-11-19(KST — ⓒ 하원 세출위 30일 11/18 + KST 1일) → 2027-1H(공군·우주군 검토 — 기한 없음). ⓓ 답변 11/5·ⓔ 백악관 11/6·ⓓ SpaceX 브리핑 11/12 는 경과(2026-11-14 확인: 공개 자료 없음)",
-   "detected_at": "2026-11-19"
-  },
-  {
-   "key": "contract:0001628280-26-077534",
-   "trigger_id": null,
-   "name": "대형 계약 공시",
-   "reason": "대형 계약 공시",
-   "event": "수시공시 — 기타 중요 사건",
-   "event_date": "2026-12-07",
-   "detected_at": "2026-12-07",
-   "grade": "major",
-   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm"
-  },
   {
    "key": "T2:date:2026-12-08",
    "trigger_id": "T2",
@@ -1780,46 +1761,53 @@
    "detected_at": "2026-12-17",
    "grade": "urgent",
    "source": "news"
+  },
+  {
+   "key": "news:grok-suicide-gambling-suit:2026-12-18",
+   "trigger_id": null,
+   "name": "머스크와 SpaceX가 Grok의 조언이 한 남성을 도박 빚과 자살로 몰았다는 주장으로 피소됐다.",
+   "reason": "보도 감지(biggo finance·marketscreener.com·newser)",
+   "event": "Musk, SpaceX sued over claims Grok's advice pushed a man into gambling debt, suicide",
+   "event_date": "2026-12-18",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZzdLeno0cTJNNEthQThNZE1DYWszYjVSLVlxNHN5NE1NcTVUS2J3bzhjUy1YLXJONzJmY1AxQ0h1eXIyNExRNUYzbC1iNVNLUndaMzNJckREZTVvQ2I1NHVZbjZhM2JsWDhTcFNYRWJjMTFDd2V6cE5PS2haY21jN25pUmg5dk1kWFhoU1NMQ3JzMzVwLXpYcmQyV3Y1NnozMGY0dE5KVTRsb2hMbm9BZUtrZEZEM3BRanpIRjVHaGk1ZXNXRUg2NWpja0s?oc=5",
+   "detected_at": "2026-12-18",
+   "grade": "major",
+   "source": "news"
+  },
+  {
+   "key": "news:musk-lockup-waiver:2026-12-18",
+   "trigger_id": "T2",
+   "name": "SpaceX가 머스크가 Trump Accounts 어린이 계좌에 자금을 대도록 락업 제한을 완화했다.",
+   "reason": "보도 감지(businessline·moomoo·pluang)",
+   "event": "SpaceX eases Musk lock-up restrictions so he can fund child Trump Accounts",
+   "event_date": "2026-12-17",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbEF6TVk0dlBHTXB6UmhGR202WHE0a3NpWjF2TXRtX1BybEJKMy04bmxTZjlkWUJNSVRLVnBWSXlJSW5HaEVJS1NvcV92NWE1a3VucjVZTExtRnhVbmtUTTFGNmhyNU5kbjgzZWRya0lIcGlNRllYclI2bTBCMDM4S2xaSmhFT3poTVVGdk1hZ05SR1haU0l5Y3hsdnJuNENJY2c?oc=5",
+   "detected_at": "2026-12-18",
+   "grade": "major",
+   "source": "news"
   }
  ],
  "dispatch_queue": [
   {
-   "key": "qn:2026-12-17:0832",
-   "run_id": "49929599204",
-   "queued_at": "2026-12-17T08:32+09:00",
+   "key": "qn:2026-12-18:0835",
+   "run_id": "50181277490",
+   "queued_at": "2026-12-18T08:35+09:00",
    "state": "queued",
-   "trigger_id": "T14,T16",
-   "name": "주(州)들이 AI 기업들을 '초위험 활동'을 이유로 고소했다. · 미국 4개 주가 AI 안전 위험을 이유로 Anthropic, OpenAI, Meta, SpaceX 및 중국 기업을 상대로 소송을 제기했다. · 시리아가 2025년 단말기 금지 이후 Starlink에 문을 열었다. · 머스크가 Trump Accounts용 SpaceX 주식에 대한 최신 상황을 ",
-   "reason": "보도 감지 4건(확인 대상 — 보도는 판단 근거가 아니다)",
+   "trigger_id": "T2",
+   "name": "머스크와 SpaceX가 Grok의 조언이 한 남성을 도박 빚과 자살로 몰았다는 주장으로 피소됐다. · SpaceX가 머스크가 Trump Accounts 어린이 계좌에 자금을 대도록 락업 제한을 완화했다.",
+   "reason": "보도 감지 2건(확인 대상 — 보도는 판단 근거가 아니다)",
    "urls": [
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcUtvcEswNWthWFdZWFVwVGloT2VLMHVsc3QtVGZOOThDd2loMDlQb2R1Tl9Jd2JnODZVVE9fMTN1TFVZX21UZ1dKTG4wSTV4STFpeDAySDFuanl5RHF5a1pkenJkWFE3THZMZVR4Wi14MUpNNDhmOU1vVWNSVWxxVWYzNkh5Zw?oc=5",
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTE51UkxPTHlUWnNYc3hQd2g3SllRZ0gyZTNhcHVKX0s1VG1pTnZfVWtuNnhabHMtOWphWVhLcWozX01abklwSUNrM0dCcy1rLUkwVHBHVk5HNVlBUi1NRF9iVHpMcnI1dmxzUWczbE1BUE1zVU5V?oc=5",
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQmVCSzdoZDZuREF4ZDV2Q3JvUHpEUWJHbGViZnNObUtaTDlEMGNTdncyMUxiYlVQUVloaHVaREhyT3dCeF9VMHBTWFpTSnhGMWRzVG04V1hWa2o3MzJ0b0FBNEtMT1RUc1ZoSUp5RDBzTkU5WmNORDNTYlYyODF5U0Z6VHFaNWE4NmFvY3d6WjFPYWE0aW9OcDZrSTM2bjJaWnJobXdaSFdldw?oc=5",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fYWpYTldFN3hJUVZJTHIzcTNmaDIxNnRGb0luUjVBRFVhQkthMEdfbHZBeVJqNm1IRTNWelNJcC1OOWpBZ3I1V0piaW10UlIwVmZWb0pJd1IwUU81YldweTFjUXl0UzRzMlduTTFGWlY0RWNaeXNJODVQSi1NMDQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jSGtMRnU5dldBc1hEd01mUG9oOWVqbm5NdG5HdjlmNktVbUNHVEh5MjgxQlp6azJha2oxV1psTEZIY2NmbmNGYXVoUWxMeU5EX0Nxc01R?oc=5"
-   ]
-  },
-  {
-   "key": "qn:2026-12-17:1232",
-   "run_id": "49966108819",
-   "queued_at": "2026-12-17T12:32+09:00",
-   "state": "queued",
-   "trigger_id": "T16",
-   "name": "여러 주가 AI 기업들을 '초위험 활동' 혐의로 고소했다. · 4개 주가 Anthropic, OpenAI, Meta, SpaceX, Alphabet을 안전 우려로 고소했다. · 4개 주가 AI 기업들이 '고위험' 기술 출시 전 더 많은 안전조치를 취하도록 소송을 제기했다.",
-   "reason": "보도 감지 3건(확인 대상 — 보도는 판단 근거가 아니다)",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcUtvcEswNWthWFdZWFVwVGloT2VLMHVsc3QtVGZOOThDd2loMDlQb2R1Tl9Jd2JnODZVVE9fMTN1TFVZX21UZ1dKTG4wSTV4STFpeDAySDFuanl5RHF5a1pkenJkWFE3THZMZVR4Wi14MUpNNDhmOU1vVWNSVWxxVWYzNkh5Zw?oc=5",
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTE51UkxPTHlUWnNYc3hQd2g3SllRZ0gyZTNhcHVKX0s1VG1pTnZfVWtuNnhabHMtOWphWVhLcWozX01abklwSUNrM0dCcy1rLUkwVHBHVk5HNVlBUi1NRF9iVHpMcnI1dmxzUWczbE1BUE1zVU5V?oc=5",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcnhpS2VGdDFJbTRmY2pmTUtBQmZGVnYtUEZWZWNyZUJ4MGxxQTVLUGt3RXdxa0JIOEJTUS1IRFBteFZnck1yQ2lnbHZpa01oTmZmTU9zVkdqOFVYRnJnWTdKTjRxSFdyMk9NZlhKQnY5dWdPX1ZkNUEyUzVkaEQ1R0pkLUN4LUU3ZFVXMEpkcFhqUTNYODRJT1F4N2U1STJ5cmM1M9IBqgFBVV95cUxNMVNwTm9Lb0MwcXlsYVdyVjlIemladzMzMHhHd3doLUJwX2ZyV3JrdUQ5V3NObVJ5dWhpZ3VfbjJSY1JEXzVmTjRLd3NWVDFuLWtZZWNnRExEUnl5VEJLekp0a05jYVVjdEtFemNkWkZOcE5SNWVUZjc0QlJ1Vm8wWFVwTnpTbkRmVHNGYVN1NkJPejJ5RWdZYUVzQmRhTGRodXJPZmVVdGJaZw?oc=5",
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQmVCSzdoZDZuREF4ZDV2Q3JvUHpEUWJHbGViZnNObUtaTDlEMGNTdncyMUxiYlVQUVloaHVaREhyT3dCeF9VMHBTWFpTSnhGMWRzVG04V1hWa2o3MzJ0b0FBNEtMT1RUc1ZoSUp5RDBzTkU5WmNORDNTYlYyODF5U0Z6VHFaNWE4NmFvY3d6WjFPYWE0aW9OcDZrSTM2bjJaWnJobXdaSFdldw?oc=5",
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNUZvdGRsRUtnNzVYUy1wOFRXVTBkZFRQRGRVYnhFZVBhaVVLU2loQXRncVBTdi1sMlNlUkpfUUFHWTRUYmJfUWR0VW1BYVBLdGpQdll3QktkTXc5bEZkZndDNTVYUUVtVFBLdk94LXZ1eDBzdUI1c3E1UjRFcnMzeENvc2h5VEVSNHBjWFBaUVppNzdiTGRQNzdBdlk0bzE5VnVXVEhaak9aMXlWdGg2OW56VXlBTnhhREtTUHphNFhjMEU1?oc=5"
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZzdLeno0cTJNNEthQThNZE1DYWszYjVSLVlxNHN5NE1NcTVUS2J3bzhjUy1YLXJONzJmY1AxQ0h1eXIyNExRNUYzbC1iNVNLUndaMzNJckREZTVvQ2I1NHVZbjZhM2JsWDhTcFNYRWJjMTFDd2V6cE5PS2haY21jN25pUmg5dk1kWFhoU1NMQ3JzMzVwLXpYcmQyV3Y1NnozMGY0dE5KVTRsb2hMbm9BZUtrZEZEM3BRanpIRjVHaGk1ZXNXRUg2NWpja0s?oc=5",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBMFNsdk95MzdrZ0dRalJKVVJQVnJKWmQxZVBJOGJlNG1KRVNVVHl5OV9kMVZsaE9TVHVKUlVpY3hrSm9FNjlSZWItNGVCaFZsRUVLR2dfZWFjbHdaTUJ6TVhMVDNTOGxyT1RjUXktQUNhMzE5U2c?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbEF6TVk0dlBHTXB6UmhGR202WHE0a3NpWjF2TXRtX1BybEJKMy04bmxTZjlkWUJNSVRLVnBWSXlJSW5HaEVJS1NvcV92NWE1a3VucjVZTExtRnhVbmtUTTFGNmhyNU5kbjgzZWRya0lIcGlNRllYclI2bTBCMDM4S2xaSmhFT3poTVVGdk1hZ05SR1haU0l5Y3hsdnJuNENJY2c?oc=5",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxONDZnM0NHb1JONHdJMU91aHdYODN4TXM2dW13YWR3eTNtcjZNbjNIc0EtRE9zbUxNVVAzeXh3NEpocG1tVUNPa2xKWEVRWTJZT3NsWDJRUzFfamUwTHIyTjNCMzlBMVhoRk1ZVVNzVE8wNFB3NzFHb2Q3WThtZUlqWlp5SnpCUWRTS2RWZG00UzREcVZFVDBkV3NGZkhUUzRCbmM5RVlPdFVUUUJKWXc?oc=5"
    ]
   }
  ],
  "hourly": {
-  "checked_at": "2026-12-17T18:30+09:00",
-  "last_success_at": "2026-12-17T09:15:39Z",
-  "last_run_at": "2026-12-17T09:15:08Z",
+  "checked_at": "2026-12-18T08:35+09:00",
+  "last_success_at": "2026-12-17T23:30:49Z",
+  "last_run_at": "2026-12-17T23:30:14Z",
   "last_conclusion": "success",
   "runs_24h": 50,
   "ok_24h": 50

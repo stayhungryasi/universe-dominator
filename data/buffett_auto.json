@@ -1,9 +1,9 @@
 {
- "generated_label": "2026-12-17 18:26",
- "generated_at": "2026-12-17T18:26:50.686507+09:00",
+ "generated_label": "2026-12-18 08:31",
+ "generated_at": "2026-12-18T08:31:52.520839+09:00",
  "items": {
   "NVDA": {
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "period": "2027Q3",
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
@@ -77,7 +77,7 @@
    "notes": "전망치 이상(87%) — 취재 필요"
   },
   "AAPL": {
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "period": "2026Q4",
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
@@ -149,7 +149,7 @@
    ]
   },
   "GOOG": {
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "period": "2026Q3",
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
@@ -221,7 +221,7 @@
    ]
   },
   "MSFT": {
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "period": "2027Q1",
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
@@ -290,7 +290,7 @@
    ]
   },
   "AMZN": {
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "period": "2026Q3",
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
@@ -321,7 +321,11 @@
     },
     "fcf_ttm": -46892000000.0,
     "display": "C",
-    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정"
+    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
+    "ai_view": {
+     "display": "C",
+     "reason": "AI 자본지출 급증으로 단기 현금흐름 악화, 수익성 회복 불확실성 높음"
+    }
    },
    "conversion": {
     "value": -0.7013,
@@ -341,7 +345,7 @@
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 / us-gaap_NetIncomeLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 (FY−Q1~Q3) ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 44건",
-   "confidence": "중",
+   "confidence": "하",
    "ttm_window": [
     {
      "period": "2026Q3",
@@ -359,10 +363,35 @@
      "period": "2025Q4",
      "end": "2025-12-31"
     }
-   ]
+   ],
+   "franchise": {
+    "need": "○",
+    "no_substitute": "○",
+    "no_price_reg": "△"
+   },
+   "risk5": {
+    "business_certainty": "△",
+    "mgmt_ability": "○",
+    "price": "△"
+   },
+   "capalloc": {
+    "cash_positive": 0,
+    "buyback": 0,
+    "no_dilution": 0,
+    "debt_discipline": 0,
+    "score": 0,
+    "period": "2026"
+   },
+   "notes": "씨즈형·고자본 혼합체로서 AWS 통행료 사업과 리테일 저마진 구조의 불일치, 2027년 수익성 기회 대비 현재 자본배분 규율 미흡",
+   "_evidence": {
+    "franchise": "AWS는 통행료 모델, 소비자 선택지 제한적(Amazon prices $13B convertible notes offering - 차입 의존)",
+    "risk5": "Amazon posts negative free cash flow of $42.4 billion - 현금 불확실성; Amazon hikes 2026 capex to $220 billion due to higher memory costs - 비용 통제 약화",
+    "capalloc": "negative free cash flow of $42.4 billion, holds 2026 capex unchanged then hiked to $220 billion, $13B convertible notes offering - 차입 증가, 배당·자사주 없음",
+    "owner_earnings": "Amazon Stock Has a Profitability Opportunity That Could Surprise Investors in 2027, Cloud Demand Improves, but Cash Recovery Is Further Away"
+   }
   },
   "TSM": {
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "period": null,
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
@@ -397,11 +426,11 @@
    "notes": "전망치 이상(48%) — 취재 필요"
   },
   "AVGO": {
-   "as_of": "2026-12-17",
-   "period": "2026Q3",
+   "as_of": "2026-12-18",
+   "period": "2026Q4",
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
-    "value": 7.7092
+    "value": 9.2243
    },
    "eps_status": null,
    "roe_tangible": null,
@@ -409,29 +438,29 @@
     "kind": "xbrl",
     "basis": "SEC XBRL 조정",
     "status": "tangible_negative",
-    "equity": 99690000000.0,
-    "goodwill_intangibles": 124126000000.0,
-    "net_income_ttm": 37655910000.0,
-    "asof": "2026-08-02",
+    "equity": 112488000000.0,
+    "goodwill_intangibles": 122527000000.0,
+    "net_income_ttm": 45056780000.0,
+    "asof": "2026-11-01",
     "equity_source": "reported"
    },
    "owner_earnings": {
     "variants": {
      "A": {
-      "value": 37655910000.0,
+      "value": 45056780000.0,
       "basis": "조정순이익(참고 — 표시·전환율 미사용)"
      },
      "C": {
-      "value": 37037910000.0,
+      "value": 43767780000.0,
       "basis": "유지캐펙스 = 캐펙스 전액"
      }
     },
-    "fcf_ttm": 39403000000.0,
+    "fcf_ttm": 45281000000.0,
     "display": "C",
     "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정"
    },
    "conversion": {
-    "value": 0.9836,
+    "value": 0.9714,
     "variant": "C",
     "basis": "C(캐펙스 전액 기준) ÷ 조정순이익"
    },
@@ -439,17 +468,21 @@
    "conversion_check": null,
    "eps_divergence": {
     "state": "ok",
-    "ratio": 1.1133,
-    "core_ni": 33823060000.0,
-    "adj_ni": 37655910000.0
+    "ratio": 1.0419,
+    "core_ni": 43246180000.0,
+    "adj_ni": 45056780000.0
    },
-   "g_cagr3y": 0.4076,
+   "g_cagr3y": 0.4879,
    "g_forward": null,
    "g_forward_source": null,
-   "method": "SEC XBRL 조정 · us-gaap_ProfitLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 / us-gaap_ProfitLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 (FY−Q1~Q3) ÷ us-gaap_EarningsPerShareDiluted 역산",
+   "method": "SEC XBRL 조정 · us-gaap_ProfitLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 (FY−Q1~Q3) / us-gaap_ProfitLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 ÷ us-gaap_EarningsPerShareDiluted 역산",
    "source": "Finnhub financials-reported · 분기 36건",
-   "confidence": "중",
+   "confidence": "하",
    "ttm_window": [
+    {
+     "period": "2026Q4",
+     "end": "2026-11-01"
+    },
     {
      "period": "2026Q3",
      "end": "2026-08-02"
@@ -461,17 +494,35 @@
     {
      "period": "2026Q1",
      "end": "2026-02-01"
-    },
-    {
-     "period": "2025Q4",
-     "end": "2025-11-02"
     }
    ],
    "g_forward_status": "전망치 이상(62%) — 취재 필요",
-   "notes": "전망치 이상(62%) — 취재 필요"
+   "notes": "AI 칩 수요 의존도 높으나 광범위 반도체·인프라 포트폴리오로 분산.",
+   "franchise": {
+    "need": "○",
+    "no_substitute": "○",
+    "no_price_reg": "△"
+   },
+   "risk5": {
+    "business_certainty": "△",
+    "mgmt_ability": "○",
+    "price": "✕"
+   },
+   "capalloc": {
+    "cash_positive": 1,
+    "buyback": 1,
+    "debt_discipline": 1,
+    "score": 3,
+    "period": "2026H1"
+   },
+   "_evidence": {
+    "franchise": "통신·데이터센터 반도체에서 높은 기술진입장벽과 고객 switching cost",
+    "risk5": "커스텀 AI 칩 추정의 ±30% 초과 불확실성이 근본 위험",
+    "capalloc": "반도체 선도업체로서 강한 현금흐름과 주가수익환원 관행"
+   }
   },
   "SPCX": {
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "period": null,
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
@@ -506,11 +557,11 @@
    "notes": "전망치 이상(1294%) — 취재 필요"
   },
   "2222.SR": {
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 1.87
+    "value": 1.86
    },
    "eps_status": null,
    "roe_tangible": 0.3005,
@@ -539,7 +590,7 @@
    "confidence": "중"
   },
   "META": {
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "period": "2026Q3",
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
@@ -614,7 +665,7 @@
    ]
   },
   "TSLA": {
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "period": "2026Q3",
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
@@ -683,7 +734,7 @@
    ]
   },
   "005930.KS": {
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": null,
@@ -714,11 +765,11 @@
    "method": "GAAP 미조정 (해외 공시 — 투자손익 조정 없음)",
    "source": "yfinance TTM 희석 EPS",
    "confidence": null,
-   "g_forward_status": "전망치 이상(238%) — 취재 필요",
-   "notes": "전망치 이상(238%) — 취재 필요"
+   "g_forward_status": "전망치 이상(237%) — 취재 필요",
+   "notes": "전망치 이상(237%) — 취재 필요"
   },
   "MU": {
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "period": "2026Q4",
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
@@ -792,7 +843,7 @@
    "notes": "전망치 이상(64%) — 취재 필요"
   },
   "BRK-B": {
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "period": null,
    "cyclical_peak_guard": false,
    "eps_adj_ttm": null,
@@ -804,7 +855,12 @@
     "kind": "xbrl",
     "status": "income_missing"
    },
-   "owner_earnings": null,
+   "owner_earnings": {
+    "ai_view": {
+     "display": "B",
+     "reason": "플로트 복리가 주요 가치 동인이며 P/E 평가는 적용 불가"
+    }
+   },
    "conversion": null,
    "conversion_status": {
     "state": "float_skip"
@@ -816,10 +872,37 @@
    "g_forward_source": null,
    "method": "플로트형 — 투자평가손익 지배, 자동 조정 생략(사람 취재 전용)",
    "source": null,
-   "confidence": null
+   "confidence": "하",
+   "franchise": {
+    "need": "○",
+    "no_substitute": "○",
+    "no_price_reg": "○"
+   },
+   "risk5": {
+    "business_certainty": "○",
+    "mgmt_ability": "○",
+    "mgmt_fidelity": "○",
+    "price": "△",
+    "tax_inflation": "○"
+   },
+   "capalloc": {
+    "cash_positive": 0,
+    "buyback": 1,
+    "no_dilution": 1,
+    "debt_discipline": 1,
+    "score": 3,
+    "period": "2024Q3"
+   },
+   "notes": "Q3 현금 배치 가속화(buyback 2배 이상 증가)에도 불구하고 현금 잔고 감소, 평가의 적정성 논쟁 지속",
+   "_evidence": {
+    "franchise": "보험 플로트를 통한 복리 성장, 대체 불가능한 사업 모음(Chubb와 별도 평가 바구니)",
+    "risk5": "다각화된 사업 포트폴리오, 버핏 경영진, 현금 배치 규율 입증; 가격은 'At $500 Would Be A Christmas Gift' 평가 하향으로 양극화",
+    "capalloc": "Berkshire Hathaway more than doubles buybacks in third quarter; Increased investments and share buybacks in Q3",
+    "owner_earnings": "플로트 운용 수익 중심 평가, 보고 순이익은 평가 도구로 부적절"
+   }
   },
   "LLY": {
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "period": "2026Q3",
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
@@ -890,7 +973,7 @@
    "notes": "전망치 이상(45%) — 취재 필요"
   },
   "JPM": {
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "period": "2026Q3",
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
@@ -955,7 +1038,7 @@
    ]
   },
   "WMT": {
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "period": "2027Q3",
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
@@ -986,7 +1069,11 @@
     },
     "fcf_ttm": 12913000000.0,
     "display": "C",
-    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정"
+    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
+    "ai_view": {
+     "display": "B",
+     "reason": "디지털 성장과 마진 개선으로 실적 상향 조정했으나 현재 평가액(51배 earnings)에서 과평가 신호"
+    }
    },
    "conversion": {
     "value": 0.3579,
@@ -1006,7 +1093,7 @@
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − (us-gaap_GainLossOnInvestments)×0.79 / us-gaap_NetIncomeLoss − (us-gaap_GainLossOnInvestments)×0.79 (FY−Q1~Q3) ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 51건",
-   "confidence": "중",
+   "confidence": "하",
    "ttm_window": [
     {
      "period": "2027Q3",
@@ -1024,10 +1111,26 @@
      "period": "2026Q4",
      "end": "2026-01-31"
     }
-   ]
+   ],
+   "franchise": {
+    "need": "○",
+    "no_substitute": "○",
+    "no_price_reg": "○"
+   },
+   "risk5": {
+    "business_certainty": "○",
+    "mgmt_ability": "○",
+    "price": "✕"
+   },
+   "notes": "통행료형 모델로 예측 가능성 최상이나, 저마진 구조와 현재 고평가로 인해 Costco 대비 열등.",
+   "_evidence": {
+    "franchise": "Walmart's Digital Sales Are Now Driving Its Growth, Not Stores; Grocery Share Gains and E-Commerce Drive Solid Quarter",
+    "risk5": "CEO tells CNBC retailer aims to keep prices low despite soaring fuel costs; $188.8B Revenue and Raises 2027 Forecast",
+    "owner_earnings": "Walmart Tops Q3 Forecasts; Why The Stock Is Lower; stock may be fully valued after earnings"
+   }
   },
   "AMD": {
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "period": "2026Q3",
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
@@ -1101,7 +1204,7 @@
    "notes": "전망치 이상(106%) — 취재 필요"
   },
   "000660.KS": {
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": null,
@@ -1136,7 +1239,7 @@
    "notes": "전망치 이상(197%) — 취재 필요"
   },
   "ASML": {
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
@@ -1171,7 +1274,7 @@
    "notes": "전망치 이상(52%) — 취재 필요"
   },
   "LRCX": {
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "period": "2027Q1",
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
@@ -1245,7 +1348,7 @@
    "notes": "전망치 이상(45%) — 취재 필요"
   },
   "AMAT": {
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "period": "2026Q4",
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
@@ -1292,7 +1395,7 @@
     "adj_ni": 9873120000.0
    },
    "g_cagr3y": 0.1426,
-   "g_forward": 0.3897,
+   "g_forward": 0.3869,
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − (us-gaap_GainLossOnInvestments)×0.79 (FY−Q1~Q3) / us-gaap_NetIncomeLoss − (us-gaap_GainLossOnInvestments)×0.79 ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 50건",
@@ -1317,7 +1420,7 @@
    ]
   },
   "DELL": {
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "period": "2027Q3",
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
@@ -1391,7 +1494,7 @@
    "notes": "전망치 이상(72%) — 취재 필요"
   },
   "PANW": {
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "period": "2027Q1",
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
@@ -1465,7 +1568,7 @@
    "notes": "전망치 이상(-27%) — 취재 필요"
   },
   "ARM": {
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "period": null,
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
@@ -1498,7 +1601,7 @@
    "confidence": "중"
   },
   "SNDK": {
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "period": "2027Q1",
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
@@ -1568,11 +1671,11 @@
      "end": "2026-01-02"
     }
    ],
-   "g_forward_status": "전망치 이상(99%) — 취재 필요",
-   "notes": "전망치 이상(99%) — 취재 필요"
+   "g_forward_status": "전망치 이상(100%) — 취재 필요",
+   "notes": "전망치 이상(100%) — 취재 필요"
   },
   "STX": {
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "period": "2027Q1",
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
@@ -1646,7 +1749,7 @@
    "notes": "전망치 이상(103%) — 취재 필요"
   },
   "CRWD": {
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "period": "2027Q3",
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
@@ -1721,7 +1824,7 @@
    ]
   },
   "2454.TW": {
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
@@ -1756,7 +1859,7 @@
    "notes": "전망치 이상(53%) — 취재 필요"
   },
   "MRVL": {
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "period": "2027Q3",
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
@@ -1830,7 +1933,7 @@
    "notes": "전망치 이상(75%) — 취재 필요"
   },
   "285A.T": {
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
@@ -1861,15 +1964,15 @@
    "method": "GAAP 미조정 (해외 공시 — 투자손익 조정 없음)",
    "source": "yfinance TTM 희석 EPS",
    "confidence": "중",
-   "g_forward_status": "전망치 이상(283%) — 취재 필요",
-   "notes": "전망치 이상(283%) — 취재 필요"
+   "g_forward_status": "전망치 이상(284%) — 취재 필요",
+   "notes": "전망치 이상(284%) — 취재 필요"
   },
   "8035.T": {
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 178.17
+    "value": 188.64
    },
    "eps_status": null,
    "roe_tangible": 0.3295,
@@ -1900,7 +2003,7 @@
    "notes": "전망치 이상(47%) — 취재 필요"
   },
   "6857.T": {
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
@@ -1935,7 +2038,7 @@
    "notes": "전망치 이상(67%) — 취재 필요"
   },
   "2308.TW": {
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
@@ -2028,5 +2131,5 @@
    ]
   }
  ],
- "scout_label": "2026-12-17 18:27"
+ "scout_label": "2026-12-18 08:33"
 }
