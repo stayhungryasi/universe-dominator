@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-17-event-s3",
+ "lang": "es",
+ "src_hash": "94e0468eeb26",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-17 12:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "2. Dónde llega a la capa de juicio",
+  "md": "\n| Objeto | Tratamiento | Fuente |\n|---|---|---|\n| T16 (demanda para detener el desarrollo de IA de frontera) | Se amplió el alcance añadiendo la demanda de 4 estados. El estado es «en espera». El primer punto de verificación es la audiencia y la decisión sobre la medida cautelar preliminar. Cuando se publique el calendario, la fecha prevista se moverá a ese día + 1 día KST. La fecha prevista actual es la nota de procedimientos legales del 10-K del 4T26 (principios de 2027-02, estimada) | `state.triggers_next_12m[T16]` |\n| T14 (compromiso de cómputo de Anthropic) | El vínculo con el vigilante era erróneo. Anthropic es solo codemandada en esta demanda y no guarda relación con la prórroga o rescisión del compromiso con SpaceX. Tampoco hay un 8-K de notificación de rescisión | `state.triggers_next_12m[T14].log_check_2026_12_17` |\n| Hitos del eje C | Hasta que no haya una medida cautelar, no cambia el entrenamiento ni la publicación de modelos de SpaceXAI. No hay datos de avance | `state.milestones` |\n| Reglas de probabilidad R1~R6 · propuestas ①~⑤ | Ninguna regla tiene la presentación de una demanda como condición | `state.probability_adjustment_rules` · `state.rule_proposals_not_applied` |\n| Número de acciones | El primer depósito del Tesoro son acciones ya existentes del matrimonio Shotwell. Siguen siendo 13.581 millones de acciones. El número de acciones nuevas emitidas por la empresa sigue sin divulgarse | `state.valuation.share_count_basis` · `state.open_questions_for_next_run` |\n\n---\n"
+ }
+}

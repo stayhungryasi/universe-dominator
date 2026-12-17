@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-17-event-s3",
+ "lang": "ja",
+ "src_hash": "94e0468eeb26",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-17 12:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "2. 判断層に及ぶ箇所",
+  "md": "\n| 対象 | 処理 | 出典 |\n|---|---|---|\n| T16(フロンティア AI 開発停止訴訟) | 4州訴訟を加えて範囲を広げた。状態は「待機」である。最初の確認点は予備的差止命令の審理・判断である。日程が公開されたら、予想日をその日 + KST 1日に移す。現在の予想日は4Q26 10-K の法的手続注記(2027-02-初、推定)である | `state.triggers_next_12m[T16]` |\n| T14(Anthropic コンピュート契約) | 監視役の紐付けが誤っていた。Anthropic はこの訴訟の共同被告にすぎず、SpaceX との契約の延長・解除とは無関係である。解除通知の 8-K もない | `state.triggers_next_12m[T14].log_check_2026_12_17` |\n| C 軸マイルストーン | 差止命令が出る前は、SpaceXAI のモデル学習・公開は変わらない。進捗の入力はない | `state.milestones` |\n| 確率ルール R1~R6 · 提案 ①~⑤ | 訴訟提起を条件とするルールはない | `state.probability_adjustment_rules` · `state.rule_proposals_not_applied` |\n| 株式数 | 財務省の最初の入金は Shotwell 夫妻の既存株である。135.81億株のままである。会社の新株発行数は依然として開示されていない | `state.valuation.share_count_basis` · `state.open_questions_for_next_run` |\n\n---\n"
+ }
+}

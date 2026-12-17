@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-17-event-s5",
+ "lang": "en",
+ "src_hash": "449fb3c3cc1d",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-17 12:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "4. Review of trigger forecasting methods",
+  "md": "\n| Target | Expected | Actual | Fixed | Source |\n|---|---|---|---|---|\n| T16 | 11/12 nonprofit lawsuit's injunction and defendant response → 4Q26 10-K | A lawsuit with the same aim (halting development) was filed by different plaintiffs (state governments). The judgment layer did not place this path among its checkpoints | Lawsuits seeking the same relief are tied to the same trigger even if the plaintiffs differ. Once the injunction hearing date is made public, it is used as the expected date | `state.triggers_next_12m[T16].prev_2026_12_17` |\n| T3 · T7 · executive changes · Starbase fire | Each one's expected date | An echo of checkpoints and events handled in previous runs. There is no new filing on EDGAR | Nothing to fix | [EDGAR submissions](https://data.sec.gov/submissions/CIK0001181412.json) |\n\n---\n"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-17-event-s3",
+ "lang": "en",
+ "src_hash": "94e0468eeb26",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-17 12:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "2. Where it reaches the judgment layer",
+  "md": "\n| Target | Handling | Source |\n|---|---|---|\n| T16 (frontier AI development halt lawsuit) | The scope was widened by adding the four-state lawsuit. Status is 'pending'. The first checkpoint is the hearing and ruling on the preliminary injunction. Once the schedule is made public, the expected date moves to that day + 1 day KST. The current expected date is the legal proceedings note of the 4Q26 10-K (early 2027-02, estimated) | `state.triggers_next_12m[T16]` |\n| T14 (Anthropic compute commitment) | The monitor link was wrong. Anthropic is merely a co-defendant in this lawsuit and has nothing to do with extending or terminating the commitment with SpaceX. There is also no termination-notice 8-K | `state.triggers_next_12m[T14].log_check_2026_12_17` |\n| Axis C milestones | Until an injunction is issued, SpaceXAI's model training and release do not change. There is no progress input | `state.milestones` |\n| Probability rules R1–R6 · proposals ①–⑤ | No rule is conditioned on a lawsuit being filed | `state.probability_adjustment_rules` · `state.rule_proposals_not_applied` |\n| Share count | The Treasury's first deposit is existing shares from the Shotwells. It stays at 13.581 billion shares. The number of new shares issued by the company is still undisclosed | `state.valuation.share_count_basis` · `state.open_questions_for_next_run` |\n\n---\n"
+ }
+}
