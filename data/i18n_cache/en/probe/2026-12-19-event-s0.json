@@ -1,0 +1,13 @@
+{
+ "kind": "probe",
+ "id": "2026-12-19-event-s0",
+ "lang": "en",
+ "src_hash": "5fc1e57bf867",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-19 08:47",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "md": "\n- **Reference date**: 2026-12-19 (KST). Run id `2026-12-19-event` · mode **event** (incremental). The previous run is `2026-12-17-event` (run 51) (Source: workflow-injected run info)\n- **Reason**: The measurement layer triggered the T20 checkpoint (2026-12-19 KST). Three things are being watched. ① The vote and text of the FCC 12/17 open meeting ② Target countries and actions ③ Approval of Starlink's commercial launch in India (Source: workflow-injected reason · `state.triggers_next_12m[T20]`)\n- **Reference price**: $152.41 — close of 2026-12-17 (Thu) (Source: [stockanalysis daily history](https://stockanalysis.com/stocks/spcx/history/), retrieved 2026-12-19 KST. The 12/18 row is an intraday 'Market open' value and is not used)\n- **Scope**: New facts since run 51, plus the share of the unposted 12/17 r2 and 12/18 runs. Scenario figures and the discount rate use the values calculated in the monthly run `2026-12` as they are (Source: `prompts/monthly_run.md`)\n\n> **Conclusion first**: At its 12/17 open meeting, the FCC adopted a Notice of Proposed Rulemaking (NPRM, GN Docket No. 26-48) on reciprocity in satellite market access. According to reports, the document number is FCC 26-89 and all 3 commissioners voted in favor. The adopted version is not yet in the FCC document repository. The content was therefore checked against the draft made public on 11/24. The draft asks for comment on whether to impose the same restrictions on satellite operators from countries that block U.S. operators, and whether to keep, repeal, or modify the reciprocity presumption in use since 1997. The countries named are mainly the EU and Canada; China and India appear once, as market barriers the USTR pointed out. Starlink's commercial launch in India has not yet been approved. Commercial spectrum allocation is on hold, and Starlink applied for test spectrum on 12/17 (PTI report). A proposal is not a rule, so T20 became 'partially confirmed' and there is no input to the judgment layer. The two events of the unposted 12/18 run (partial waiver of the CEO lockup · Grok wrongful death lawsuit) were rechecked against the originals and carried over. The probabilities 30/50/20 · probability-weighted $36 · band $36~$121 · center $68 · the 29 milestone judgments are **all unchanged** (Source: sections 0~3 below).\n\n---\n"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-19-event-s5",
+ "lang": "es",
+ "src_hash": "87e651671cc8",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-19 08:47",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "4. Revisión del método de previsión de los disparadores",
+  "md": "\n| Objeto | Previsto | Real | Corrección | Fuente |\n|---|---|---|---|---|\n| T20 | 12/19 = votación del 12/17 + margen para publicar el texto original | La votación se produjo como se esperaba. La versión adoptada no salió en dos días | En los disparadores de agenda de reuniones de la FCC, el punto de verificación se divide en dos: la fecha de votación (+1 día KST) y la publicación de la versión adoptada (estimado +3 semanas) | `state.triggers_next_12m[T20].note_2026_12_19` |\n| T2 | Volumen de negociación y precio a 30 días de las acciones liberadas el 12/8 | El lock-up personal del CEO quedó parcialmente exento con fines de donación. Llegó mediante un comunicado de la empresa, no mediante un 8-K | Se añade el comunicado de la empresa a la vigilancia de exenciones | `state.triggers_next_12m[T2].note_2026_12_19` |\n| T23 | No existía casilla | Llegó una demanda que alega que la salida de una conversación dañó al propio usuario. CNBC informó de que los factores de riesgo del folleto de la oferta ya recogían este tipo | Los tipos de demanda recogidos en los factores de riesgo tendrán casilla previa en la tabla de disparadores | `state.triggers_next_12m[T23].prev` |\n\n---\n"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-19-event-s6",
+ "lang": "ja",
+ "src_hash": "2338f73199a5",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-19 08:47",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "5. 未掲載回の引き継ぎ",
+  "md": "\n| 回次 | 今回の処理 | 出典 |\n|---|---|---|\n| 12/18 | CEOのロックアップ免除とWebb遺族の訴訟を、会社プレスリリース・CNBC原文で再度開いて採択した(T2記録・T23新設)。写しのReuters記述は再度開いていないため掲載しない | `state.run.unpublished_runs` |\n| 12/17 r2 | 「訴訟の8-Kなし」をEDGAR再照会で再確認した。写しにある12/16の出来高は再照会の値に置き換える | `state.run.unpublished_runs` |\n| 12/12 | 写しが次の確認点として記したT20の表決を、今回確認した | `state.run.unpublished_runs` |\n| 12/04 · 12/08 r2 | 追加採択なし。各回の分は先行する回が採択した。今回のverify_listもkpi_historyの開示財務8項目をすべて掲載する | `state.run.unpublished_runs` |\n\n- 12/17 r2・12/18がこの関門で止まった理由は、作成環境では確認できなかった。先行する未掲載回の原因は管制センターのデータ予算であった。同じ原因に備え、変更履歴の40~48回次を `changelog_archive.md` に移した(内容は不変) (出典: `state.run.unpublished_runs[2026-12-08-event-r2].outcome`)。\n\n---\n"
+ }
+}

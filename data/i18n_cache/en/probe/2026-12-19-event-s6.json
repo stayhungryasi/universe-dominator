@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-19-event-s6",
+ "lang": "en",
+ "src_hash": "2338f73199a5",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-19 08:47",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "5. Picking up unpublished runs",
+  "md": "\n| Run | Handling in this run | Source |\n|---|---|---|\n| 12/18 | Reopened the CEO lock-up waiver and the Webb family lawsuit against the company press release and the original CNBC article, and adopted them (T2 record · T23 newly added). The copy's Reuters account was not reopened, so it is not included | `state.run.unpublished_runs` |\n| 12/17 r2 | Re-confirmed 'no lawsuit 8-K' by re-querying EDGAR. The copy's 12/16 trading volume is replaced with the re-queried value | `state.run.unpublished_runs` |\n| 12/12 | This run confirmed the T20 vote that the copy listed as the next checkpoint | `state.run.unpublished_runs` |\n| 12/04 · 12/08 r2 | No additional adoption. Each run's share was adopted by earlier runs. This verify_list also includes all 8 reported-financials cells of kpi_history | `state.run.unpublished_runs` |\n\n- The reason 12/17 r2 and 12/18 were blocked at this gate could not be confirmed in the authoring environment. The cause of the earlier unpublished runs was the Mission Control data budget. To prepare for the same cause, change-history runs 40–48 were moved to `changelog_archive.md` (content unchanged) (source: `state.run.unpublished_runs[2026-12-08-event-r2].outcome`).\n\n---\n"
+ }
+}

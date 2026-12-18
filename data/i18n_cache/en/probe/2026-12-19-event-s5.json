@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-19-event-s5",
+ "lang": "en",
+ "src_hash": "87e651671cc8",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-19 08:47",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "4. Review of trigger forecasting methods",
+  "md": "\n| Item | Expected | Actual | What was fixed | Source |\n|---|---|---|---|---|\n| T20 | 12/19 = 12/17 vote + margin for publishing the original text | The vote happened as expected. The adopted text did not come out within two days | For FCC meeting-agenda triggers, the checkpoint is split in two: the vote date (+1 day KST) and publication of the adopted text (estimated +3 weeks) | `state.triggers_next_12m[T20].note_2026_12_19` |\n| T2 | 30-day volume and share price for the shares released 12/8 | The CEO's personal lock-up was partly waived for gifting purposes. It came via a company press release, not an 8-K | Add company press releases to waiver monitoring | `state.triggers_next_12m[T2].note_2026_12_19` |\n| T23 | There was no cell | A lawsuit arrived alleging that chat output harmed the user themselves. CNBC reported that the risk factors in the offering documents already described this type | Lawsuit types listed in risk factors get a cell in the trigger table in advance | `state.triggers_next_12m[T23].prev` |\n\n---\n"
+ }
+}

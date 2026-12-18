@@ -1,0 +1,29 @@
+{
+ "kind": "dissect",
+ "id": "5b08f1191efa",
+ "lang": "en",
+ "src_hash": "b4046e261039",
+ "model": "claude-haiku-4-5",
+ "at": "2026-12-19 08:47",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "sections.0.h": "Basic Role and Usage of the Tool",
+  "sections.1.h": "Data Updates and Community Contribution Structure",
+  "sections.2.h": "Risk-Based Torrent Classification System",
+  "sections.3.h": "Various Sorting and Recommendation Algorithms",
+  "sections.4.h": "User-Customized Selection and Bulk Export",
+  "sections.5.h": "Transparent Metrics and Performance Tracking",
+  "sections.6.h": "Anna's Seeding Valuation Formula and Calculation Principles",
+  "sections.7.h": "Platform's Declarative Mission and Technical Foundation",
+  "sections.0.ko": "This platform monitors a large-scale torrent catalog operated by Anna's Archive, presenting to users content currently at risk of loss due to insufficient seeders. Users can input their available disk capacity and receive recommendations for the most urgently protected torrents tailored to that capacity. The platform is designed so that users can immediately begin seeding by pasting the magnet links of recommended torrents into clients such as qBittorrent, Transmission, or Deluge.",
+  "sections.1.ko": "The platform extends beyond a simple information tool and incorporates an open-source collaborative framework. Users can clone the GitHub repository, run Python scripts to update torrent data to the latest version, and submit improved JSON files via pull requests. This structure enables decentralized, community-driven data maintenance rather than centralized management.",
+  "sections.2.ko": "The system classifies torrents into four tiers based on current seeder counts: Dead (0), Critical (1–2), Endangered (3–5), and Healthy (5+), allowing users to understand crisis situations at a glance and intervene. Additionally, filters distinguish between torrents containing only content and those containing only metadata, helping users make choices aligned with their purposes.",
+  "sections.3.ko": "The platform presents multiple sorting criteria users can select. It can display torrents that have experienced the greatest seeder decline first, prioritize items with many files that more people can seed, or sort by file size. Applying the proprietary valuation formula developed by Anna's Archive yields an optimized recommendation order that comprehensively reflects risk level, seeder count, and content scale.",
+  "sections.4.ko": "Users can combine multiple options—mixed structure (most endangered items first), size-based filtering, exclusion of dead torrents—to construct their own preservation strategy. The selected torrent list can be exported as magnet links or CSV format, enabling use in personal preservation plans or community sharing.",
+  "sections.5.ko": "Each torrent entry displays detailed metrics: current seeder count, leecher count, seeder change, total swarm size, change relative to baseline, file size, and Anna's rating score. This transparency enables users to objectively assess the urgency of each preservation target and track how effectively their contributions are working.",
+  "sections.6.ko": "The formula uses a method that weight-calculates 「seeders + 0.1 leechers by content proportion」 with an added random variable. This formula reflects not merely seeder count but the total volume of active users and content scale, scientifically establishing preservation priorities. By explicitly publishing the formula, users can understand and trust the recommendation logic.",
+  "sections.7.ko": "The platform defines its role with the clear declaration 「preserving humanity's library one torrent at a time」. To implement this, it uses the combined torrent catalog compiled by Anna's Archive as of December 10, 2026, and maintains data in current condition through continuous updates. The open-source tools published on GitHub and the decentralized data update system provide technical backing for this mission.",
+  "caveat": "This tool does not distinguish between legally compliant open-access content and copyright-infringing material, so users must individually verify the legal status of each torrent and comply with local regulations when using it."
+ }
+}

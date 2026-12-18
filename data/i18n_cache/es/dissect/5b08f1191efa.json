@@ -1,0 +1,30 @@
+{
+ "kind": "dissect",
+ "id": "5b08f1191efa",
+ "lang": "es",
+ "src_hash": "e85bc1463fa2",
+ "model": "claude-haiku-4-5",
+ "at": "2026-12-19 08:47",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "sections.0.h": "Función básica de la herramienta y modo de uso",
+  "sections.1.h": "Estructura de actualización de datos y contribución comunitaria",
+  "sections.2.h": "Sistema de clasificación de torrentes basado en riesgo",
+  "sections.3.h": "Diversos algoritmos de ordenamiento y recomendación",
+  "sections.4.h": "Selección personalizada del usuario y exportación masiva",
+  "sections.5.h": "Métricas transparentes y seguimiento del desempeño",
+  "sections.6.h": "Fórmula de evaluación de semillas de Anna y principios de cálculo",
+  "sections.7.h": "Misión declarativa de la plataforma y base tecnológica",
+  "sections.0.ko": "Esta plataforma monitorea un amplio catálogo de torrentes operado por Anna's Archive, presentando a los usuarios contenido en riesgo de pérdida por escasez actual de semilladores. El usuario puede introducir la capacidad de disco de que dispone y recibir recomendaciones de torrentes que requieren protección más urgente según esa capacidad. Se ha diseñado para que, pegando los enlaces magnéticos de los torrentes recomendados en clientes como qBittorrent, Transmission o Deluge, pueda comenzar a sembrar de inmediato.",
+  "sections.1.ko": "La plataforma va más allá de una mera herramienta informativa, incorporando un sistema de cooperación de tipo código abierto. Los usuarios pueden clonar el repositorio de GitHub, ejecutar scripts de Python para actualizar datos de torrentes y enviar archivos JSON mejorados mediante solicitudes de extracción. Esta estructura permite el mantenimiento de datos descentralizado y liderado por la comunidad, en lugar de gestión centralizada.",
+  "sections.2.ko": "El sistema clasifica los torrentes en cuatro niveles según el número actual de semilladores: Muerto (0), Crisis (1–2), Riesgo (3–5) y Saludable (5 o más), permitiendo que los usuarios identifiquen situaciones críticas de un vistazo e intervengan. También ofrece filtros que distinguen entre torrentes que contienen solo contenido y los que contienen solo metadatos, facilitando la selección según el propósito del usuario.",
+  "sections.3.ko": "La plataforma presenta varios criterios de ordenamiento que el usuario puede elegir: mostrar primero torrentes que han experimentado la mayor reducción de semilladores, priorizar elementos con más archivos para que más personas puedan sembrar, u ordenar por tamaño de archivo. En particular, aplicar la fórmula de evaluación exclusiva desarrollada por Anna's Archive proporciona un orden de recomendación optimizado que refleja de manera integral el nivel de crisis, el número de semilladores y la escala del contenido.",
+  "sections.4.ko": "El usuario puede combinar múltiples opciones—estructura mixta (priorizar elementos más arriesgados), filtrado por tamaño, exclusión de torrentes muertos—para configurar su propia estrategia de preservación. La lista de torrentes seleccionada puede exportarse en formato de enlace magnético o CSV, para ser utilizada en planes de preservación personal o para compartir con la comunidad.",
+  "sections.5.ko": "Cada elemento de torrent muestra métricas detalladas: número actual de semilladores, número de descargadores, cambio en semilladores, tamaño total del enjambre, cambio respecto a la línea de base, tamaño del archivo, puntuación de evaluación de Anna y más. Esta transparencia permite que los usuarios juzguen objetivamente la urgencia de cada objetivo de preservación y rastreen qué tan efectiva es su contribución.",
+  "sections.6.ko": "Se utiliza un método que calcula ponderadamente «semilladores + 0,1 descargadores» por proporción de contenido, agregando una variable aleatoria. Esta fórmula refleja no solo el número simple de semilladores, sino el volumen total de usuarios activos y la escala del contenido, calculando científicamente las prioridades de preservación. Al hacer pública la fórmula de manera explícita, los usuarios pueden comprender y confiar en la lógica de recomendación.",
+  "sections.7.ko": "La plataforma se define a sí misma con una declaración clara: «preservar la biblioteca de la humanidad, un torrent a la vez». Para implementar esto, utiliza el catálogo de torrentes combinado recopilado por Anna's Archive a partir del 10 de diciembre de 2026, manteniendo los datos actualizados mediante actualizaciones continuas. La herramienta de código abierto publicada en GitHub y el sistema descentralizado de actualización de datos respaldan técnicamente esta misión.",
+  "caveat": "Esta herramienta no distingue entre contenido de acceso abierto legítimo y material sujeto a derechos de autor, por lo que los usuarios deben verificar individualmente el estado legal de cada torrent y cumplir con la legislación local al utilizarlo.",
+  "title": "Triaje del Enjambre de Torrentes de Anna's Archive"
+ }
+}

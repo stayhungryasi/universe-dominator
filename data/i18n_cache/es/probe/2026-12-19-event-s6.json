@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-19-event-s6",
+ "lang": "es",
+ "src_hash": "2338f73199a5",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-19 08:47",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "5. Retomar las ediciones no publicadas",
+  "md": "\n| Edición | Tratamiento en esta edición | Fuente |\n|---|---|---|\n| 12/18 | Se reabrieron y adoptaron la exención del lock-up del CEO y la demanda de los familiares de Webb a partir del comunicado de la empresa y del texto original de CNBC (registro de T2 · alta de T23). La redacción de Reuters de la copia no se reabrió, por lo que no se incluye | `state.run.unpublished_runs` |\n| 12/17 r2 | Se volvió a confirmar «sin 8-K de demanda» con una nueva consulta en EDGAR. El volumen del 12/16 de la copia se sustituye por el valor de la nueva consulta | `state.run.unpublished_runs` |\n| 12/12 | Esta edición confirmó la votación de T20, que la copia señalaba como siguiente punto de verificación | `state.run.unpublished_runs` |\n| 12/04 · 12/08 r2 | Sin nuevas adopciones. La parte de cada edición ya la adoptaron las ediciones anteriores. Este verify_list también incluye las 8 casillas financieras publicadas de kpi_history | `state.run.unpublished_runs` |\n\n- No se pudo confirmar en el entorno de redacción el motivo por el que 12/17 r2 y 12/18 quedaron bloqueadas en esta puerta. La causa de las ediciones no publicadas anteriores fue el presupuesto de datos de la sala de control. Para prevenir la misma causa, se trasladaron las ediciones 40 a 48 del historial de cambios a `changelog_archive.md` (contenido sin cambios) (fuente: `state.run.unpublished_runs[2026-12-08-event-r2].outcome`).\n\n---\n"
+ }
+}

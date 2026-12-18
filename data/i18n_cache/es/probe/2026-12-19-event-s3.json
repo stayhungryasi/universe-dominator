@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-19-event-s3",
+ "lang": "es",
+ "src_hash": "4c0fc43018a1",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-19 08:47",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "2. Puntos que tocan la capa de juicio",
+  "md": "\n| Objeto | Tratamiento | Fuente |\n|---|---|---|\n| T20 (reciprocidad de la FCC) | «En espera» → **«Confirmación parcial»**. ① La votación se confirmó por prensa y el texto original, por el borrador. ③ India no está aprobada. Los próximos puntos de verificación son la publicación de la versión adoptada y la fecha de cierre de comentarios. La fecha prevista es 2027-01-08 (estimada) | `state.triggers_next_12m[T20].note_2026_12_19` |\n| E-2028-1 (inicio comercial en 5 mercados, incl. India) | Valor medido sin cambios. India sigue sin iniciar | `state.milestones` |\n| T2 (30 días tras la liberación del lock-up del 12/8) | La exención del lock-up del CEO no corresponde a las acciones liberadas el 12/8 que son objeto de resolución. Es una parte de las acciones del CEO que se liberarán en 2027-06 y que se mueven antes por donación. El comunicado no menciona permiso de venta. Solo se deja constancia y sigue «en espera». La fecha de resolución es el 1/9 | `state.triggers_next_12m[T2].note_2026_12_19` |\n| T23 (nuevo) | Demanda por daños causados por la salida de conversación de Grok (responsabilidad por productos y muerte injusta). Se separa porque su naturaleza difiere de la de daños por imágenes (T18), derechos de autor (T19) y suspensión del desarrollo (T16). La fecha prevista es el 10-K del 4T26 (principios de 2027-02, estimada) | `state.triggers_next_12m[T23]` |\n| Número de acciones | Las acciones aportadas por la exención del lock-up son existentes. Siguen siendo 13.581 millones de acciones | `state.valuation.share_count_basis` |\n| Reglas de probabilidad R1~R6 · propuestas ①~⑤ | No hay reglas condicionadas a propuestas regulatorias, presentación de demandas ni exenciones de lock-up | `state.probability_adjustment_rules` |\n\n- Cuando salga la regla final, será contexto del eje E (aprobación regulatoria en el exterior). Si el país contrario toma represalias, supone una carga para los mercados exteriores de Starlink; si cede, ayuda. Cuál de los dos casos ocurra se juzgará viendo la regla final y la reacción del país contrario. No hay base para incorporarlo a las cifras actuales (fuente: sección 1 anterior · pregunta sobre «posibilidad de represalias» de la tabla de hechos del borrador).\n\n---\n"
+ }
+}
