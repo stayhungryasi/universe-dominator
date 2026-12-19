@@ -1,0 +1,13 @@
+{
+ "kind": "probe",
+ "id": "2026-12-19-event-r2-s0",
+ "lang": "en",
+ "src_hash": "ea46411000e6",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-19 12:44",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "md": "\n- **Reference date**: 2026-12-19 (KST). Run id `2026-12-19-event-r2` · mode **event** (incremental). The previous run is the same day's `2026-12-19-event` (Run 52) (source: workflow-injected run information)\n- **Reason**: The news monitor detected two reports. ① A report (Reuters, tikr) that the CEO said 'SpaceX and I will donate incremental shares every month' ② A report that SpaceX disclosed its Starship Flight 16 target and the expected launch date is 12/20. Reports are things to verify, not grounds for judgment (source: workflow-injected reason)\n- **Reference price**: $154.00 — close on 2026-12-18 (Fri) (source: [stockanalysis daily history](https://stockanalysis.com/stocks/spcx/history/), checked 2026-12-19 KST, 'At close: Dec 18, 2026, 4:00 PM EST')\n- **Scope**: New facts since Run 52 and the share of 5 unpublished runs. Scenario numbers and the discount rate use the figures calculated in the monthly run `2026-12` as they are (source: `prompts/monthly_run.md`)\n\n> **Conclusion first**: Neither report is an input to the judgment layer. The first is the CEO's X post. On 12/17 he wrote that 'SpaceX and I will donate incremental shares every month as accounts are activated' (quoting Yahoo Finance 12/18). Because it is a statement, it was placed only in the candidates table. The company's portion is new shares, so the share count could increase. However, there is no issuance filing yet, so the share count of 13.581 billion is kept as is. The second is a re-flag of the Flight 16 schedule recorded in the 12/16 run. LL2 still shows 'Go for Launch' · 12/20 21:00 UTC, and the result will be reviewed at the 12/23 (KST) checkpoint. Trading volume on 12/18 was 383,840,493 shares, about 4.26 times the 20-day average before the lock-up release. No cause was attributed. The probabilities 30/50/20 · probability-weighted $36 · band $36~$121 · center $68 · all 29 milestone judgments are **unchanged** (source: sections 0~3 below).\n\n---\n"
+ }
+}

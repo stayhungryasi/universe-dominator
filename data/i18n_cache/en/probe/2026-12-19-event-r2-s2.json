@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-19-event-r2-s2",
+ "lang": "en",
+ "src_hash": "f9bf2eb72a35",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-19 12:44",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. Where do the two reports land?",
+  "md": "\n| Report | Monitor link | Correct place | Handling |\n|---|---|---|---|\n| CEO 'additional monthly contribution' | T2 | **Wrong.** T2's decision target is the shares released on 12/8. This report concerns the Trump Account contribution | Added to the statement candidate table. Added 'measure the monthly number of new shares issued' to the open share-count question (open_questions) |\n| Flight 16 target · 12/20 | — | T3 (Flight 16 result) | Same as the 12/16 run record. Checkpoint stays at 12/23 |\n\n- The company's share is 'one new share per active account', promised by the 11/25 IR. If monthly contributions actually happen, the number of shares outstanding could grow a little each month. The issuance count is measured only from 8-Ks, registration filings and the 10-K cover (source: `state.open_questions_for_next_run` 'Trump Account new shares').\n- The CEO's share is existing stock released by the 12/16 lockup waiver. So the share count does not change. If a contribution actually happens, a Form 4 (code G) will appear. None existed at the 12/19 KST query (source: [EDGAR submissions](https://data.sec.gov/submissions/CIK0001181412.json)).\n- In Flight 16, the Ship attempts a catch after orbiting 14 times at about 275 km, about 22 hours. The booster returns to the launch site and attempts a catch. With no result yet, there is no input to B-2027-1, B-2027-2 and R2 (source: [LL2 Flight 16](https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/)).\n\n---\n"
+ }
+}

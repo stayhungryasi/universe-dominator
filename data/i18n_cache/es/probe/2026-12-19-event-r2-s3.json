@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-19-event-r2-s3",
+ "lang": "es",
+ "src_hash": "b0ad4913fc81",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-19 12:44",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "2. Dónde afecta a la capa de juicio",
+  "md": "\n| Objeto | Tratamiento | Fuente |\n|---|---|---|\n| Tabla de candidatos de declaraciones | Se añadió una línea de la publicación del CEO del 12/17 (`used_in_judgment: false`) | `state.musk_statements_as_milestone_candidates_only` |\n| T2 (30 días tras la liberación del 12/8) | Se registró el error de vinculación del vigilante y se anotó la regla de dictamen del 12/18. Se mantiene «en espera»; la fecha de dictamen es el 1/9 | `state.triggers_next_12m[T2].note_2026_12_19_r2` |\n| T3 (resultado del Flight 16) | Se registró la nueva consulta a LL2. Se mantiene el punto de verificación del 12/23 | `state.triggers_next_12m[T3].note_2026_12_19_r2` |\n| Número de acciones | Sigue en 13.581 millones de acciones. No hay comunicación de emisión de nuevas acciones | `state.valuation.event_run_note` |\n| Reglas de probabilidad R1~R6 · propuestas ①~⑤ | Ninguna regla condiciona declaraciones ni calendarios previos al lanzamiento | `state.probability_adjustment_rules` |\n\n---\n"
+ }
+}

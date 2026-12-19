@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-19-event-r2-s5",
+ "lang": "en",
+ "src_hash": "9854d8457dfe",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-19 12:44",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "4. Check of trigger forecasting methods",
+  "md": "\n| Item | Expected | Actual | What was fixed | Source |\n|---|---|---|---|---|\n| T3 | 12/23 = first KST midnight after the Flight 16 return. The result is picked up first by the measurement-layer LL2 | A re-report of the schedule before launch woke the engine again. There were no new facts | There is no judgment-layer rule to fix. A rule to filter re-reports of the same trigger on the same date is already registered as the measurement layer's task | `state.open_questions_for_next_run` 'Starship Flight 15(T3)' |\n| T2 | Decision date 1/9 | The monitor linked the Trump Account contribution report to T2 again (the same link also occurred on 12/07) | The judgment layer records only the linking error. Contribution and new-share reports are handled under the open share-count question | `state.triggers_next_12m[T2].log_check` · `note_2026_12_19_r2` |\n\n---\n"
+ }
+}

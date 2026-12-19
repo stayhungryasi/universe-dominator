@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-19-event-r2-s2",
+ "lang": "ja",
+ "src_hash": "f9bf2eb72a35",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-19 12:44",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. 二つの報道はどこに関わるか",
+  "md": "\n| 報道 | 監視官の結び付け | 適切な箇所 | 処理 |\n|---|---|---|---|\n| CEO「毎月追加拠出」 | T2 | **誤り。** T2の判定対象は12/8に解除された分である。この報道はTrump Accountの拠出である | 発言候補表に載せた。株式数の未決(open_questions)に「月別の新株発行数を測る」を加えた |\n| Flight 16目標・12/20 | — | T3(Flight 16の結果) | 12/16回の記録と同じ。確認点12/23を維持 |\n\n- 会社の分は、11/25のIRが約束した「アクティブ口座ごとに新株1株」である。毎月の拠出が実際に行われれば、発行済株式数が月ごとに少しずつ増えうる。発行数は8-K・登録書類・10-K表紙でのみ測る(出典: `state.open_questions_for_next_run` 'Trump Account 新株')。\n- CEOの分は、12/16のロックアップ免除で解除された既存株式である。そのため株式数は変わらない。拠出が実際に行われればForm 4(コードG)が出る。12/19 KST照会時点ではまだなかった(出典: [EDGAR submissions](https://data.sec.gov/submissions/CIK0001181412.json))。\n- Flight 16は、Shipが約275kmで14周、約22時間周回した後にキャッチを試みる。ブースターは発射場に戻ってキャッチを試みる。結果が出る前なので、B-2027-1・B-2027-2とR2に入力はない(出典: [LL2 Flight 16](https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/))。\n\n---\n"
+ }
+}

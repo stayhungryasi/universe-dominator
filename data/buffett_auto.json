@@ -1,6 +1,6 @@
 {
- "generated_label": "2026-12-19 08:30",
- "generated_at": "2026-12-19T08:30:28.464781+09:00",
+ "generated_label": "2026-12-19 12:28",
+ "generated_at": "2026-12-19T12:28:49.811789+09:00",
  "items": {
   "NVDA": {
    "as_of": "2026-12-19",
@@ -321,7 +321,11 @@
     },
     "fcf_ttm": -46892000000.0,
     "display": "C",
-    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정"
+    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
+    "ai_view": {
+     "display": "C",
+     "reason": "음의 자유현금흐름 $42.4B와 사상 최고 자본지출 $220B로 소유자수익 가시성 상실"
+    }
    },
    "conversion": {
     "value": -0.7013,
@@ -360,14 +364,29 @@
      "end": "2025-12-31"
     }
    ],
+   "franchise": {
+    "need": "○",
+    "no_substitute": "○",
+    "no_price_reg": "△"
+   },
+   "risk5": {
+    "business_certainty": "△",
+    "mgmt_ability": "○",
+    "price": "△"
+   },
    "capalloc": {
     "cash_positive": 0,
+    "buyback": 0,
+    "debt_discipline": 0,
     "score": 0,
     "period": "2026"
    },
-   "notes": "기록 수익과 주가 하락의 괴리('Earnings Just Hit a Record. So Why Is the Stock Down 11%')는 FCF 악화와 Capex 급증에 대한 시장의 현금화 우려를 반영",
+   "notes": "AI 인프라 과다투자 사이클 진입으로 현금 회복이 먼 상태; 하이브리드 사업 구조의 자본효율성 악화",
    "_evidence": {
-    "capalloc": "Amazon posts negative free cash flow of $42.4 billion / Amazon hikes 2026 capex to $220 billion due to higher memory costs"
+    "franchise": "AWS 통행료 사업과 리테일 저마진 고자본의 혼합 구조가 경제적 해자 형성",
+    "risk5": "Amazon posts negative free cash flow of $42.4 billion, holds 2026 capex unchanged / Amazon hikes 2026 capex to $220 billion due to higher memory costs / Cloud Demand Improves, but Cash Recovery Is Further Away",
+    "capalloc": "Amazon posts negative free cash flow of $42.4 billion / Amazon prices $13B convertible notes offering / Amazon hikes 2026 capex to $220 billion",
+    "owner_earnings": "Amazon posts negative free cash flow of $42.4 billion, holds 2026 capex unchanged"
    }
   },
   "TSM": {
@@ -375,7 +394,7 @@
    "period": null,
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
-    "value": 15.43
+    "value": 15.34
    },
    "eps_status": null,
    "roe_tangible": 0.3627,
@@ -667,7 +686,7 @@
     "adj_ni": 2537810000.0
    },
    "g_cagr3y": -0.3823,
-   "g_forward": 0.1429,
+   "g_forward": 0.1392,
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − (us-gaap_UnrealizedGainLossOnInvestments)×0.79 / us-gaap_NetIncomeLoss − (us-gaap_UnrealizedGainLossOnInvestments)×0.79 (FY−Q1~Q3) ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 45건",
@@ -813,12 +832,7 @@
     "kind": "xbrl",
     "status": "income_missing"
    },
-   "owner_earnings": {
-    "ai_view": {
-     "display": "B",
-     "reason": "플로트 복리가치는 회계이익으로 측정 불가능하며 현금배치 활동(대규모 자사주매입)으로만 추론 가능"
-    }
-   },
+   "owner_earnings": null,
    "conversion": null,
    "conversion_status": {
     "state": "float_skip"
@@ -830,34 +844,7 @@
    "g_forward_source": null,
    "method": "플로트형 — 투자평가손익 지배, 자동 조정 생략(사람 취재 전용)",
    "source": null,
-   "confidence": "하",
-   "franchise": {
-    "need": "○",
-    "no_substitute": "○",
-    "no_price_reg": "○"
-   },
-   "risk5": {
-    "business_certainty": "○",
-    "mgmt_ability": "○",
-    "mgmt_fidelity": "○",
-    "price": "△",
-    "tax_inflation": "○"
-   },
-   "capalloc": {
-    "cash_positive": 0,
-    "buyback": 1,
-    "no_dilution": 1,
-    "debt_discipline": 1,
-    "score": 3,
-    "period": "2024Q3"
-   },
-   "notes": "현금 취약(연속 감소)에도 자사주매입 2배 증가로 적극적 자본배치 중, 금리 인상 환경에서 플로트 복리 가치 상승 기대",
-   "_evidence": {
-    "franchise": "Berkshire Hathaway의 보험 플로트는 대체 불가능한 저원가 자금원으로 작동하며 복리 가치의 핵심 원천",
-    "risk5": "Warren Buffett의 경영능력과 충실성은 평생 기록으로 증명되었으며 사업 확실성은 다각화된 사업 구성으로 확보",
-    "capalloc": "Berkshire Hathaway more than doubles buybacks in third quarter as earnings decline, Cash Levels Retreat Again as Acquisitions and Share Buybacks Pick Up",
-    "owner_earnings": "플로트형 기업은 P/E 배수로 측정 불가능하며 자본배치 의사결정과 현금 활용 패턴만이 경영진의 가치창출 의도를 반영"
-   }
+   "confidence": null
   },
   "LLY": {
    "as_of": "2026-12-19",
@@ -1570,7 +1557,11 @@
     },
     "fcf_ttm": 17365000000.0,
     "display": "C",
-    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정"
+    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
+    "ai_view": {
+     "display": "C",
+     "reason": "NAND 사이클 초기 단계로 예측 불가능성 높음"
+    }
    },
    "conversion": {
     "value": 0.9986,
@@ -1590,7 +1581,7 @@
    "g_forward_source": null,
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − (us-gaap_EquitySecuritiesFvNiUnrealizedGainLoss)×0.79 / us-gaap_NetIncomeLoss − (us-gaap_EquitySecuritiesFvNiUnrealizedGainLoss)×0.79 (FY−Q1~Q3) / us-gaap_NetIncomeLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 13건",
-   "confidence": "중",
+   "confidence": "하",
    "ttm_window": [
     {
      "period": "2027Q1",
@@ -1610,7 +1601,29 @@
     }
    ],
    "g_forward_status": "전망치 이상(100%) — 취재 필요",
-   "notes": "전망치 이상(100%) — 취재 필요"
+   "notes": "AI 메모리 수요 주기 진입 중이나 순환 산업의 근본적 가격 변동성 상존",
+   "franchise": {
+    "need": "○",
+    "no_substitute": "✕",
+    "no_price_reg": "✕"
+   },
+   "risk5": {
+    "business_certainty": "✕",
+    "mgmt_ability": "△",
+    "price": "△"
+   },
+   "capalloc": {
+    "buyback": 1,
+    "cash_positive": 1,
+    "score": 2,
+    "period": "2027H1"
+   },
+   "_evidence": {
+    "franchise": "SanDisk's 2027 Setup: Why a $15.5B Buyback Could Send This $90 Stock Past $200",
+    "risk5": "NAND Party Ending Earlier Than I Expected; Priced As If Every Big Customer Walks Away",
+    "capalloc": "SanDisk's 2027 Setup: Why a $15.5B Buyback Could Send This $90 Stock Past $200; Google News; Banking On $94 Billion Of Supply Contracts",
+    "owner_earnings": "NAND 순수 사이클 — 메모리 중 예측 가능성 최하단"
+   }
   },
   "STX": {
    "as_of": "2026-12-19",
@@ -1875,7 +1888,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 746.24
+    "value": 731.67
    },
    "eps_status": null,
    "roe_tangible": 1.0681,
@@ -1945,7 +1958,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 787.93
+    "value": 787.92
    },
    "eps_status": null,
    "roe_tangible": 0.5398,
@@ -2069,5 +2082,5 @@
    ]
   }
  ],
- "scout_label": "2026-12-19 08:31"
+ "scout_label": "2026-12-19 12:29"
 }

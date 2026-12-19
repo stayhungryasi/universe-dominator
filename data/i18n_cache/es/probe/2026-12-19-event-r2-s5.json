@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-19-event-r2-s5",
+ "lang": "es",
+ "src_hash": "9854d8457dfe",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-19 12:44",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "4. Revisión del método de previsión de disparadores",
+  "md": "\n| Objeto | Previsión | Real | Corrección | Fuente |\n|---|---|---|---|---|\n| T3 | 12/23 = primera medianoche KST tras el regreso del Flight 16. El resultado lo activa primero LL2 en la capa de medición | Antes del lanzamiento, una nueva noticia sobre el calendario volvió a activar el motor. No hubo hechos nuevos | No hay regla de la capa de juicio que corregir. La regla para filtrar nuevas noticias del mismo disparador y la misma fecha ya está registrada como tarea de la capa de medición | `state.open_questions_for_next_run` 'Starship Flight 15(T3)' |\n| T2 | Fecha de dictamen 1/9 | El vigilante volvió a vincular a T2 la noticia de la aportación de Trump Account (el 12/07 ya hubo el mismo vínculo) | La capa de juicio solo registra el error de vinculación. Las noticias de aportación y nuevas acciones se tratan en la cuestión pendiente del número de acciones | `state.triggers_next_12m[T2].log_check` · `note_2026_12_19_r2` |\n\n---\n"
+ }
+}

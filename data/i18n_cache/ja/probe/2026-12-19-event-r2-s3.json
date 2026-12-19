@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-19-event-r2-s3",
+ "lang": "ja",
+ "src_hash": "b0ad4913fc81",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-19 12:44",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "2. 判断層に関わる箇所",
+  "md": "\n| 対象 | 処理 | 出典 |\n|---|---|---|\n| 発言候補表 | CEOの12/17投稿1行を追加(`used_in_judgment: false`) | `state.musk_statements_as_milestone_candidates_only` |\n| T2(12/8解除後30日) | 監視官の結び付けの誤りを記録し、12/18の判定尺を記した。「待機」を維持、判定日は1/9である | `state.triggers_next_12m[T2].note_2026_12_19_r2` |\n| T3(Flight 16の結果) | LL2の再照会を記録した。確認点12/23を維持 | `state.triggers_next_12m[T3].note_2026_12_19_r2` |\n| 株式数 | 135.81億株のままである。新株発行の開示がない | `state.valuation.event_run_note` |\n| 確率ルールR1~R6 · 提案①~⑤ | 発言・打ち上げ前の日程を条件とするルールはない | `state.probability_adjustment_rules` |\n\n---\n"
+ }
+}
