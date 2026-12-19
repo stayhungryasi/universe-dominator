@@ -1,6 +1,6 @@
 {
- "generated_label": "2026-12-19 12:28",
- "generated_at": "2026-12-19T12:28:49.811789+09:00",
+ "generated_label": "2026-12-19 18:29",
+ "generated_at": "2026-12-19T18:29:23.514390+09:00",
  "items": {
   "NVDA": {
    "as_of": "2026-12-19",
@@ -196,7 +196,7 @@
     "adj_ni": 133697890000.0
    },
    "g_cagr3y": 0.2463,
-   "g_forward": 0.1939,
+   "g_forward": 0.1935,
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − (us-gaap_DebtAndEquitySecuritiesGainLoss)×0.79 / us-gaap_NetIncomeLoss − (us-gaap_DebtAndEquitySecuritiesGainLoss)×0.79 (FY−Q1~Q3) ÷ us-gaap_EarningsPerShareDiluted 역산 · GOOGL 조회",
    "source": "Finnhub financials-reported · 분기 34건 · GOOGL 조회",
@@ -265,7 +265,7 @@
     "adj_ni": 131258950000.0
    },
    "g_cagr3y": 0.2474,
-   "g_forward": 0.185,
+   "g_forward": 0.1853,
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − 비영업(us-gaap_NonoperatingIncomeExpense)×0.79 / us-gaap_NetIncomeLoss − 비영업(us-gaap_NonoperatingIncomeExpense)×0.79 (FY−Q1~Q3) ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 47건",
@@ -321,11 +321,7 @@
     },
     "fcf_ttm": -46892000000.0,
     "display": "C",
-    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
-    "ai_view": {
-     "display": "C",
-     "reason": "음의 자유현금흐름 $42.4B와 사상 최고 자본지출 $220B로 소유자수익 가시성 상실"
-    }
+    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정"
    },
    "conversion": {
     "value": -0.7013,
@@ -341,11 +337,11 @@
     "adj_ni": 79845560000.0
    },
    "g_cagr3y": 0.9275,
-   "g_forward": 0.2211,
+   "g_forward": 0.2214,
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 / us-gaap_NetIncomeLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 (FY−Q1~Q3) ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 44건",
-   "confidence": "하",
+   "confidence": "중",
    "ttm_window": [
     {
      "period": "2026Q3",
@@ -363,31 +359,7 @@
      "period": "2025Q4",
      "end": "2025-12-31"
     }
-   ],
-   "franchise": {
-    "need": "○",
-    "no_substitute": "○",
-    "no_price_reg": "△"
-   },
-   "risk5": {
-    "business_certainty": "△",
-    "mgmt_ability": "○",
-    "price": "△"
-   },
-   "capalloc": {
-    "cash_positive": 0,
-    "buyback": 0,
-    "debt_discipline": 0,
-    "score": 0,
-    "period": "2026"
-   },
-   "notes": "AI 인프라 과다투자 사이클 진입으로 현금 회복이 먼 상태; 하이브리드 사업 구조의 자본효율성 악화",
-   "_evidence": {
-    "franchise": "AWS 통행료 사업과 리테일 저마진 고자본의 혼합 구조가 경제적 해자 형성",
-    "risk5": "Amazon posts negative free cash flow of $42.4 billion, holds 2026 capex unchanged / Amazon hikes 2026 capex to $220 billion due to higher memory costs / Cloud Demand Improves, but Cash Recovery Is Further Away",
-    "capalloc": "Amazon posts negative free cash flow of $42.4 billion / Amazon prices $13B convertible notes offering / Amazon hikes 2026 capex to $220 billion",
-    "owner_earnings": "Amazon posts negative free cash flow of $42.4 billion, holds 2026 capex unchanged"
-   }
+   ]
   },
   "TSM": {
    "as_of": "2026-12-19",
@@ -552,7 +524,12 @@
     "asof": "2026-09-30",
     "source": "yfinance 대차대조표·손익계산서"
    },
-   "owner_earnings": null,
+   "owner_earnings": {
+    "ai_view": {
+     "display": "C",
+     "reason": "유가 사이클 종속성으로 인한 순이익 예측불가능성"
+    }
+   },
    "conversion": null,
    "conversion_status": {
     "state": "foreign"
@@ -564,7 +541,25 @@
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "GAAP 미조정 (해외 공시 — 투자손익 조정 없음)",
    "source": "yfinance TTM 희석 EPS",
-   "confidence": "중"
+   "confidence": "하",
+   "franchise": {
+    "need": "○",
+    "no_substitute": "○",
+    "no_price_reg": "✕"
+   },
+   "capalloc": {
+    "cash_positive": 1,
+    "buyback": 1,
+    "debt_discipline": 1,
+    "score": 3,
+    "period": "2026H1"
+   },
+   "notes": "지정학적 공급 충격(후티 공격)이 단기 수익성을 부양하나 구조적 가시성 부족",
+   "_evidence": {
+    "franchise": "Crude Oil Extends Gains as Houthi Attacks on Saudi Refineries Tighten Supply Chain",
+    "capalloc": "Aramco posts drop in annual profit, announces first buyback",
+    "owner_earnings": "Saudi Aramco Profit Beats Expectations as Oil Prices Soar; Aramco posts drop in annual profit"
+   }
   },
   "META": {
    "as_of": "2026-12-19",
@@ -816,8 +811,8 @@
      "end": "2025-11-27"
     }
    ],
-   "g_forward_status": "전망치 이상(64%) — 취재 필요",
-   "notes": "전망치 이상(64%) — 취재 필요"
+   "g_forward_status": "전망치 이상(65%) — 취재 필요",
+   "notes": "전망치 이상(65%) — 취재 필요"
   },
   "BRK-B": {
    "as_of": "2026-12-19",
@@ -958,7 +953,7 @@
     "state": "no_operating_income"
    },
    "g_cagr3y": 0.0878,
-   "g_forward": 0.14,
+   "g_forward": 0.1396,
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss (투자손익·비영업 태그 없음 — 무조정) / us-gaap_NetIncomeLoss (투자손익·비영업 태그 없음 — 무조정) (FY−Q1~Q3) ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 45건",
@@ -1489,8 +1484,8 @@
      "end": "2026-01-31"
     }
    ],
-   "g_forward_status": "전망치 이상(-27%) — 취재 필요",
-   "notes": "전망치 이상(-27%) — 취재 필요"
+   "g_forward_status": "전망치 이상(-25%) — 취재 필요",
+   "notes": "전망치 이상(-25%) — 취재 필요"
   },
   "ARM": {
    "as_of": "2026-12-19",
@@ -1519,7 +1514,7 @@
    "conversion_check": null,
    "eps_divergence": null,
    "g_cagr3y": null,
-   "g_forward": 0.3216,
+   "g_forward": 0.3219,
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "GAAP 미조정 (해외 공시 — 투자손익 조정 없음)",
    "source": "yfinance TTM 희석 EPS",
@@ -1557,11 +1552,7 @@
     },
     "fcf_ttm": 17365000000.0,
     "display": "C",
-    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
-    "ai_view": {
-     "display": "C",
-     "reason": "NAND 사이클 초기 단계로 예측 불가능성 높음"
-    }
+    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정"
    },
    "conversion": {
     "value": 0.9986,
@@ -1581,7 +1572,7 @@
    "g_forward_source": null,
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − (us-gaap_EquitySecuritiesFvNiUnrealizedGainLoss)×0.79 / us-gaap_NetIncomeLoss − (us-gaap_EquitySecuritiesFvNiUnrealizedGainLoss)×0.79 (FY−Q1~Q3) / us-gaap_NetIncomeLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 13건",
-   "confidence": "하",
+   "confidence": "중",
    "ttm_window": [
     {
      "period": "2027Q1",
@@ -1601,29 +1592,7 @@
     }
    ],
    "g_forward_status": "전망치 이상(100%) — 취재 필요",
-   "notes": "AI 메모리 수요 주기 진입 중이나 순환 산업의 근본적 가격 변동성 상존",
-   "franchise": {
-    "need": "○",
-    "no_substitute": "✕",
-    "no_price_reg": "✕"
-   },
-   "risk5": {
-    "business_certainty": "✕",
-    "mgmt_ability": "△",
-    "price": "△"
-   },
-   "capalloc": {
-    "buyback": 1,
-    "cash_positive": 1,
-    "score": 2,
-    "period": "2027H1"
-   },
-   "_evidence": {
-    "franchise": "SanDisk's 2027 Setup: Why a $15.5B Buyback Could Send This $90 Stock Past $200",
-    "risk5": "NAND Party Ending Earlier Than I Expected; Priced As If Every Big Customer Walks Away",
-    "capalloc": "SanDisk's 2027 Setup: Why a $15.5B Buyback Could Send This $90 Stock Past $200; Google News; Banking On $94 Billion Of Supply Contracts",
-    "owner_earnings": "NAND 순수 사이클 — 메모리 중 예측 가능성 최하단"
-   }
+   "notes": "전망치 이상(100%) — 취재 필요"
   },
   "STX": {
    "as_of": "2026-12-19",
@@ -1696,8 +1665,8 @@
      "end": "2026-01-02"
     }
    ],
-   "g_forward_status": "전망치 이상(103%) — 취재 필요",
-   "notes": "전망치 이상(103%) — 취재 필요"
+   "g_forward_status": "전망치 이상(104%) — 취재 필요",
+   "notes": "전망치 이상(104%) — 취재 필요"
   },
   "CRWD": {
    "as_of": "2026-12-19",
@@ -1750,7 +1719,7 @@
     "adj_ni": 85968960.0
    },
    "g_cagr3y": null,
-   "g_forward": 0.3343,
+   "g_forward": 0.3341,
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − (us-gaap_GainLossOnInvestments+us-gaap_EquitySecuritiesFvNiGainLoss)×0.79 / us-gaap_NetIncomeLoss − (us-gaap_GainLossOnInvestments+us-gaap_EquitySecuritiesFvNiGainLoss)×0.79 (FY−Q1~Q3) ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 24건",
@@ -1923,7 +1892,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 178.44
+    "value": 178.17
    },
    "eps_status": null,
    "roe_tangible": 0.3295,
@@ -1950,8 +1919,8 @@
    "method": "GAAP 미조정 (해외 공시 — 투자손익 조정 없음)",
    "source": "yfinance TTM 희석 EPS",
    "confidence": "중",
-   "g_forward_status": "전망치 이상(47%) — 취재 필요",
-   "notes": "전망치 이상(47%) — 취재 필요"
+   "g_forward_status": "전망치 이상(48%) — 취재 필요",
+   "notes": "전망치 이상(48%) — 취재 필요"
   },
   "6857.T": {
    "as_of": "2026-12-19",
@@ -2082,5 +2051,5 @@
    ]
   }
  ],
- "scout_label": "2026-12-19 12:29"
+ "scout_label": "2026-12-19 18:30"
 }
