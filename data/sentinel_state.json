@@ -119,14 +119,19 @@
   ],
   "2026-12-20": [
    "sentinel:probe-fail:2026-12-20"
+  ],
+  "2026-12-21": [
+   "sentinel:probe-fail-recover:2026-12-21"
   ]
  },
  "last_verdict": {
-  "at": "2026-12-21 12:44",
-  "ok": true,
-  "alerts": []
+  "at": "2026-12-21 18:42",
+  "ok": false,
+  "alerts": [
+   "SpaceX 월간 엔진: 실행 성공 ✅"
+  ]
  },
- "last_run": "2026-12-21 12:44",
+ "last_run": "2026-12-21 18:42",
  "materials": {
   "streak": 0,
   "alerted": false
@@ -919,7 +924,7 @@
   },
   "latent:잠재지배자 선정": {
    "err_streak": 0,
-   "zero_streak": 39,
+   "zero_streak": 40,
    "err_alerted": false,
    "zero_alerted": true,
    "zero_alerted_first": "2026-12-09",
@@ -1571,14 +1576,12 @@
  },
  "probe": {
   "stale": false,
-  "fail_alerted": true,
-  "fail_alerted_first": "2026-12-20",
-  "fail_alerted_last": "2026-12-20"
+  "fail_alerted": false
  },
  "i18n": {
   "streak": 0,
   "alerted": false,
-  "last_ts": "2026-12-21 12:44"
+  "last_ts": "2026-12-21 18:42"
  },
  "auto_axes": {
   "zero_g_forward": false,

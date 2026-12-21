@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-21-event-s6",
+ "lang": "es",
+ "src_hash": "c4211dc9ac30",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-21 18:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "5. Continuación de ediciones no publicadas",
+  "md": "\n| Edición | Tratamiento en esta edición | Fuente |\n|---|---|---|\n| 20/12 | Se reabrió el aviso de la NTIA y se adoptó el contrato del modelo BEAD sin subsidio. La carta de 13 senadores se volvió a confirmar mediante la prensa del sector → se crea T24. No se incluyen el número de preguntas ni el plazo de respuesta del texto original de la carta, la frase de la respuesta de SpaceX, ni el número de sitios y la velocidad de la cobertura secundaria, porque no se pudieron reabrir | `state.run.unpublished_runs` |\n| 18/12 | Se adoptó la corrección posterior del volumen de negociación (383.641.749) con fecha de vigencia 18/12. Aún no hay Form 4 de aportación del CEO ni comunicado de nuevas acciones de la empresa | `state.run.unpublished_runs` |\n| 17/12 r2 · 12/12 · 08/12 r2 | Sin adopciones adicionales: la parte de cada edición ya fue publicada por las ediciones anteriores | `state.run.unpublished_runs` |\n\n- La edición del 20/12 pasó la verificación de contenido, pero quedó bloqueada por el selftest del repositorio (test_cockpit). Se supone que la causa es una ruta en la que el presupuesto de datos de la sala de control se desbordó incluso tras recortarlo hasta el fondo. En esta edición se movió el historial de cambios de las ediciones 49 a 52 a `changelog_archive.md`. También se acortaron 4 campos largos de activadores que aparecen en pantalla (la revisión prevista de T6 y las notas de T21, T22 y T23), y el texto original se trasladó a un campo que no aparece en pantalla (fuente: `reports/changelog_archive.md`).\n\n---\n"
+ }
+}

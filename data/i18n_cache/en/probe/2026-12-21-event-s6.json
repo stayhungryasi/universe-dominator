@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-21-event-s6",
+ "lang": "en",
+ "src_hash": "c4211dc9ac30",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-21 18:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "5. Picking up unpublished runs",
+  "md": "\n| Run | Handling in this run | Source |\n|---|---|---|\n| 12/20 | Reopened the NTIA notice and adopted the BEAD unsubsidized-model contract. Re-confirmed the 13-senator letter through trade press reports → T24 created. The letter's number of questions and response deadline, the wording of SpaceX's reply, and the site count and speed in the secondary report could not be reopened and are not included | `state.run.unpublished_runs` |\n| 12/18 | Adopted the post-hoc revision of the trading volume for effective date 12/18 (383,641,749). There is still no CEO-contribution Form 4 or company new-share disclosure | `state.run.unpublished_runs` |\n| 12/17 r2 · 12/12 · 12/08 r2 | No additional adoption — the share of each run was published by earlier runs | `state.run.unpublished_runs` |\n\n- The 12/20 run passed content verification but was blocked by the repository selftest (test_cockpit). We presume the Mission Control data budget overflowed even after being trimmed to the floor. In this run, the change history of runs 49–52 was moved to `changelog_archive.md`. Four long trigger fields shown on screen (T6 expected check · T21·T22·T23 notes) were also shortened, and the original text was moved to fields not shown on screen (source: `reports/changelog_archive.md`).\n\n---\n"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-21-event-s5",
+ "lang": "es",
+ "src_hash": "8c3c86ea7997",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-21 18:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "4. Revisión del método de previsión de activadores",
+  "md": "\n| Objeto | Previsto | Real | Qué se corrigió | Fuente |\n|---|---|---|---|---|\n| T3 | 23/12 = NET 20/12 21:00 UTC + unas 22 horas hasta la primera medianoche KST | Tras esperar a T-20 min el 20/12, se canceló; NET 21/12 21:00 UTC | El método de previsión sigue igual: se volvió a contar desde el nuevo NET con la misma fórmula (primera medianoche KST tras el regreso previsto, corregida el 15/11 y el 16/12) (24/12). Aunque el lanzamiento se retrase otra vez, la confirmación del resultado en LL2 de la capa de medición despierta primero el activador | [LL2 Flight 16](https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/) |\n| T5 | «Confirmado» (5/12): lo que queda es la nota de arrendamiento del 10-K y el inicio de los tramos | La prensa sobre tipos de interés volvió a despertar el motor. No había hechos nuevos | La capa de juicio no tiene nada que corregir. Filtrar los artículos explicativos sobre financiación ya confirmada corresponde a la capa de medición | `state.triggers_next_12m[T5]` |\n| T24 | No estaba en la tabla de previsión | El contrato de la NTIA (23/11) no despertó entonces el motor | También se establece como activador «en espera» el cambio de reglas relacionado con SpaceX en programas federales de subsidios | `state.triggers_next_12m[T24].prev` |\n\n---\n"
+ }
+}

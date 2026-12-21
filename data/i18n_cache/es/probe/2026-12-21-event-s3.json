@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-21-event-s3",
+ "lang": "es",
+ "src_hash": "9bd53c4d4f3a",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-21 18:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "2. Dónde toca a la capa de juicio",
+  "md": "\n| Objeto | Tratamiento | Fuente |\n|---|---|---|\n| T5 (arrendamiento de GPU) | Se registró el eco de la prensa y el contraste con el valor razonable del 10-Q. Se mantiene «confirmado» | `state.triggers_next_12m[T5].note_2026_12_21` |\n| Propuesta ② (coste de financiación superior al 8 %) | Sin nuevos datos: sigue «condición cumplida, no adoptada»; solo se añade el material de deliberación a open_questions | `state.rule_proposals_not_applied` |\n| T3 (resultado del Flight 16) | Se registraron la cancelación del 20/12 y la nueva fecha del 21/12. Punto de verificación del 23/12 → 24/12 (KST) | `state.triggers_next_12m[T3]` |\n| T24 (contrato del modelo BEAD sin subsidio) | Nuevo · «en espera» · punto de verificación 2027-01-06 (estimado) | `state.triggers_next_12m[T24]` |\n| T2 (30 días tras el fin del bloqueo del 8/12) | Se registró la corrección posterior del volumen del 18/12. Se mantiene «en espera», fecha de decisión 9/1 | `state.triggers_next_12m[T2].note_2026_12_21` |\n| Reglas de probabilidad R1~R6 · propuestas ①~⑤ | No hay reglas condicionadas al rendimiento en el mercado secundario, a la cancelación previa al lanzamiento ni a la promesa de servicio sin subsidios | `state.probability_adjustment_rules` |\n| Número de acciones | Se mantiene en 13.581 millones: no hay comunicado de emisión de nuevas acciones | `state.valuation.event_run_note` |\n\n---\n"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-21-event-s5",
+ "lang": "en",
+ "src_hash": "8c3c86ea7997",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-21 18:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "4. Review of trigger forecasting methods",
+  "md": "\n| Target | Expected | Actual | What was fixed | Source |\n|---|---|---|---|---|\n| T3 | 12/23 = NET 12/20 21:00 UTC + about 22 hours, the first KST midnight after | Scrubbed after a T-20 minute hold on 12/20, NET 12/21 21:00 UTC | The forecasting method is unchanged — counted again from the new NET with the same formula (first KST midnight after the scheduled return, revised 11/15 and 12/16) (12/24). Even if the launch slips again, LL2 result confirmation in the measurement layer wakes the result first | [LL2 Flight 16](https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/) |\n| T5 | 'Confirmed' (12/5) — what remains is the 10-K lease note and tranche start | Interest-rate reports woke the engine again. There were no new facts | Nothing to fix in the judgment layer. Filtering out explainer articles about already-confirmed financing is the measurement layer's job | `state.triggers_next_12m[T5]` |\n| T24 | Not in the forecast table | The NTIA contract (11/23) did not wake the engine at the time | Rule changes in federal subsidy programs that concern SpaceX are also set as 'waiting' triggers | `state.triggers_next_12m[T24].prev` |\n\n---\n"
+ }
+}

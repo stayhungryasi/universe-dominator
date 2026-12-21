@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-21-event-s4",
+ "lang": "ja",
+ "src_hash": "d8d80202a265",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-21 18:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "3. 価格で変わる値",
+  "md": "\n| 指標 | 53回 | 今回 | 出典 |\n|---|---|---|---|\n| 基準価格 | $154.00(12/18) | **$154.00**(12/18 — その後は週末) | [stockanalysis](https://stockanalysis.com/stocks/spcx/history/) |\n| 時価総額 | $2,091十億 | **$2,091十億** | 154.00 × 135.81億株 = 2,091.5 ([10-Q表紙](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm)) |\n| 中心との比較 | −56% | **−56%** | 68 ÷ 154.00 − 1 = −0.558 (`state.valuation`) |\n| AI内在価値 | $1,549十億 | **$1,549十億** | 2,091 − 350 − 141 − 51 = 1,549 (`state.valuation.implied_ai_segment_value_basis`) |\n\n- 12/18の出来高は383,840,493から**383,641,749**へ事後修正された。終値は変わらない。T2判定の基準は、解除前20日平均90,196,860の約4.25倍である(算式 383.64 ÷ 90.20) (出典: [stockanalysis](https://stockanalysis.com/stocks/spcx/history/) 2026-12-21 KST閲覧)。\n- 記事は12/18の相場を引用し、12/19に掲載された。その後は通常取引がまだなく、価格に帰属させるものはない (出典: [Motley Fool 12/19](https://www.fool.com/investing/2026/12/19/spacex-32-billion-in-new-debt-comes-with-a-costly-surprise/))。\n- 米10年債は4.99%(2026-12-17)で、前回と同じである。割引率は次回の月次回が再度測る (出典: data/latest.json meta.macro.ust10、2026-12-21 12:17 KST測定)。\n\n---\n"
+ }
+}

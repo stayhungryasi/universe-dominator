@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-21-event-s2",
+ "lang": "en",
+ "src_hash": "67f1b4e57ace",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-21 18:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. Where the interest-rate reports land",
+  "md": "\n| Reported figure | Existing record | Handling this run | Source |\n|---|---|---|---|\n| $32 billion · 8.259% · trust lease about 5 years | 11/21 run (lessor bond pricing) · 12/5 run (executed 8-K lease weighted about 8.28%) | No new facts — T5 'Confirmed' as is | `state.triggers_next_12m[T5]` |\n| June unsecured notes secondary-market yield 7.5–8.5% | None | A reported figure, so not used in judgment. Primary-source cross-check was done with the 10-Q fair value | [10-Q R18](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/R18.htm) |\n| Premium 2.9 percentage points · about $730 million per year | None | The reporter's calculation — not used | [Motley Fool 12/19](https://www.fool.com/investing/2026/12/19/spacex-32-billion-in-new-debt-comes-with-a-costly-surprise/) |\n\n- The fair value of $22,932M is about 92.3% of the book value of $24,855M (formula 22,932 ÷ 24,855 = 0.923). Fair value below book means market rates were already higher than the coupon on 9/30. The direction matches the reports, but the secondary-market yield level is not in the primary text (source: [10-Q R18](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/R18.htm)).\n- Fair value does not change book debt. The scenario's net debt input remains the monthly calculated value (source: `state.valuation.event_run_note`).\n- Proposal ② (financing rate above 8% — a non-adopted proposal not reflected in the numbers) already has its 'condition met' status from the 8.28% in the 12/5 lease 8-K. The secondary-market yield is not a new issuance rate, so it is not a new input. The next monthly run will deliberate (source: `state.rule_proposals_not_applied`).\n\n---\n"
+ }
+}

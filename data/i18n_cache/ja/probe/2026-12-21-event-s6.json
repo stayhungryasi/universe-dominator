@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-21-event-s6",
+ "lang": "ja",
+ "src_hash": "c4211dc9ac30",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-21 18:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "5. 未掲載回の引き継ぎ",
+  "md": "\n| 回 | 今回の処理 | 出典 |\n|---|---|---|\n| 12/20 | NTIAの告知を再度開き、BEADの無補助モデル契約を採用した。上院議員13名の書簡は業界紙の報道で再確認した → T24を新設。書簡原文の質問数・回答期限、SpaceXの返信文、二次報道の拠点数・速度は再度開けなかったため掲載しない | `state.run.unpublished_runs` |\n| 12/18 | 効力日12/18の出来高の事後修正(383,641,749)を採用した。CEO出演のForm 4・会社の新株公示はまだない | `state.run.unpublished_runs` |\n| 12/17 r2 · 12/12 · 12/08 r2 | 追加採用なし — 各回の分は先行する回が掲載した | `state.run.unpublished_runs` |\n\n- 12/20回は内容検証を通過したが、リポジトリのselftest(test_cockpit)に阻まれた。管制センターのデータ予算が底まで削っても溢れた経路と推定する。今回は49~52回の変更履歴を`changelog_archive.md`へ移した。画面に載る長いトリガー欄4か所(T6の予想点検・T21・T22・T23のメモ)も短く縮め、原文は画面に載らない欄へ移した (出典: `reports/changelog_archive.md`)。\n\n---\n"
+ }
+}

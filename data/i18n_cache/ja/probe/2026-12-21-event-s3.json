@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-21-event-s3",
+ "lang": "ja",
+ "src_hash": "9bd53c4d4f3a",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-21 18:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "2. 判断層に触れる箇所",
+  "md": "\n| 対象 | 処理 | 出典 |\n|---|---|---|\n| T5(GPUリース) | 報道の再燃と10-Q公正価値の照合を記録した。'確認'を維持 | `state.triggers_next_12m[T5].note_2026_12_21` |\n| 提案②(調達金利8%超) | 新しい入力なし — '条件充足・未採用'のまま、審議資料のみopen_questionsへ | `state.rule_proposals_not_applied` |\n| T3(Flight 16の結果) | 12/20中止・12/21再指定を記録した。確認日12/23 → 12/24(KST) | `state.triggers_next_12m[T3]` |\n| T24(BEAD無補助モデル契約) | 新設 · '待機' · 確認日2027-01-06(推定) | `state.triggers_next_12m[T24]` |\n| T2(12/8解除後30日) | 12/18の出来高の事後修正を記録した。'待機'を維持、判定日1/9 | `state.triggers_next_12m[T2].note_2026_12_21` |\n| 確率ルールR1~R6 · 提案①~⑤ | 流通利回り・打ち上げ前の中止・補助金なしのサービス約束を条件とするルールはない | `state.probability_adjustment_rules` |\n| 株式数 | 135.81億株のまま — 新株発行の公示がない | `state.valuation.event_run_note` |\n\n---\n"
+ }
+}
