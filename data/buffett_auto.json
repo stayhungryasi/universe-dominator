@@ -1,6 +1,6 @@
 {
- "generated_label": "2026-12-21 08:28",
- "generated_at": "2026-12-21T08:28:29.280010+09:00",
+ "generated_label": "2026-12-21 12:28",
+ "generated_at": "2026-12-21T12:28:58.618671+09:00",
  "items": {
   "NVDA": {
    "as_of": "2026-12-21",
@@ -527,7 +527,7 @@
    "owner_earnings": {
     "ai_view": {
      "display": "C",
-     "reason": "유가 사이클 종속성으로 인한 순이익 예측 불가능성과 현금흐름 위기 병존"
+     "reason": "유가 사이클 종속성으로 인한 현금흐름 예측 불가능"
     }
    },
    "conversion": null,
@@ -550,21 +550,22 @@
    "risk5": {
     "business_certainty": "✕",
     "mgmt_ability": "△",
-    "price": "✕"
+    "price": "✕",
+    "tax_inflation": "✕"
    },
    "capalloc": {
     "cash_positive": 1,
     "buyback": 1,
-    "debt_discipline": 1,
+    "no_dilution": 1,
     "score": 3,
     "period": "2026H1"
    },
-   "notes": "지정학적 공급망 위험(후티 공격)이 구조적 불확실성을 심화",
+   "notes": "기록적 수익 뒤 현금흐름 위기 신호와 지정학적 공급망 위협이 장기 가치평가를 불명확하게 함",
    "_evidence": {
-    "franchise": "Higher oil prices boost Saudi Aramco profits despite disruption from attacks; 유가가 쿠폰을 결정하는 구조",
-    "risk5": "Aramco's Record Profits Hide a Growing Cash Flow Crisis; Aramco posts drop in annual profit despite profits jump 35%",
-    "capalloc": "announces first buyback",
-    "owner_earnings": "Crude Oil Extends Gains as Houthi Attacks on Saudi Refineries Tighten Supply Chain; IMF warns attacks on Saudi Arabia could hurt global economy"
+    "franchise": "Higher oil prices boost Saudi Aramco profits; 에너지 수요의 구조적 필연성",
+    "risk5": "Aramco's Record Profits Hide a Growing Cash Flow Crisis; Houthi Attacks on Saudi Refineries Tighten Supply Chain; 유가 사이클이 쿠폰을 결정",
+    "capalloc": "Aramco announces first buyback; profits jump 35%",
+    "owner_earnings": "Aramco posts drop in annual profit despite higher oil prices"
    }
   },
   "META": {
@@ -778,7 +779,11 @@
     },
     "fcf_ttm": 90979000000.0,
     "display": "C",
-    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정"
+    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
+    "ai_view": {
+     "display": "C",
+     "reason": "기록적 실적에도 불구하고 주가 급락, 사이클 피크 우려로 인한 가시성 상실"
+    }
    },
    "conversion": {
     "value": 0.7729,
@@ -798,7 +803,7 @@
    "g_forward_source": null,
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − (us-gaap_UnrealizedGainLossOnInvestments)×0.79 / us-gaap_NetIncomeLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 (FY−Q1~Q3) / us-gaap_NetIncomeLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 49건",
-   "confidence": "중",
+   "confidence": "하",
    "ttm_window": [
     {
      "period": "2027Q1",
@@ -818,7 +823,29 @@
     }
    ],
    "g_forward_status": "전망치 이상(65%) — 취재 필요",
-   "notes": "전망치 이상(65%) — 취재 필요"
+   "notes": "메모리 가격 주기에 종속된 순환산업으로, 증축 공사(자본지출)의 타이밍이 수익성을 결정하는 구조적 약점",
+   "franchise": {
+    "need": "○",
+    "no_substitute": "○",
+    "no_price_reg": "✕"
+   },
+   "risk5": {
+    "business_certainty": "✕",
+    "price": "✕"
+   },
+   "capalloc": {
+    "cash_positive": 1,
+    "buyback": 1,
+    "no_dilution": 1,
+    "score": 3,
+    "period": "2026Q1"
+   },
+   "_evidence": {
+    "franchise": "AI 수요 주도 record Q1 earnings, revenue quadruples - 필수적 메모리 칩 수요 입증",
+    "risk5": "Wells Fargo downgrade, cycle peak fears, nasty surprise for AI investors - 경기 사이클 불확실성과 가격 규제 불가능",
+    "capalloc": "$36 billion buyback authorization boosted, record results - 현금 창출 능력 및 적극적 자본배분",
+    "owner_earnings": "Stock drops despite record earnings, memory prices hold the key - 실적과 주가 괴리, 메모리 가격 사이클 의존도 높음"
+   }
   },
   "BRK-B": {
    "as_of": "2026-12-21",
@@ -1863,7 +1890,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 746.24
+    "value": 731.67
    },
    "eps_status": null,
    "roe_tangible": 1.0681,
@@ -1933,7 +1960,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 787.93
+    "value": 787.92
    },
    "eps_status": null,
    "roe_tangible": 0.5398,
@@ -2057,5 +2084,5 @@
    ]
   }
  ],
- "scout_label": "2026-12-21 08:29"
+ "scout_label": "2026-12-21 12:30"
 }
