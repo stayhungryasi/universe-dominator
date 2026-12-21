@@ -46,7 +46,7 @@
    "equity_usd_m": "ok:StockholdersEquity",
    "cash_usd_m": "ok:CashAndCashEquivalentsAtCarryingValue"
   },
-  "measured_at": "2026-12-21T18:33+09:00"
+  "measured_at": "2026-12-22T08:38+09:00"
  },
  "due": [],
  "due_fired": [
@@ -54,7 +54,7 @@
   "T1@2026-11-16",
   "T6@2026-11-03"
  ],
- "probe_age_days": 13,
+ "probe_age_days": 14,
  "engine": {
   "last": {
    "id": 47947428716,
@@ -63,22 +63,22 @@
    "event": "repository_dispatch",
    "created_at": "2026-12-07T23:45:30Z"
   },
-  "checked_at": "2026-12-21T18:33+09:00"
+  "checked_at": "2026-12-22T08:38+09:00"
  },
  "schema": 1,
- "generated_at": "2026-12-21T18:33+09:00",
+ "generated_at": "2026-12-22T08:38+09:00",
  "cik": "0001067983",
  "sources": {
   "sec_submissions": {
    "outcome": "ok",
    "streak": 0,
-   "at": "2026-12-21T18:33+09:00",
-   "n": 1000
+   "at": "2026-12-22T08:38+09:00",
+   "n": 1002
   },
   "sec_facts": {
    "outcome": "ok",
    "streak": 0,
-   "at": "2026-12-21T18:33+09:00",
+   "at": "2026-12-22T08:38+09:00",
    "zero_keys": [
     "cash_usd_m"
    ]
@@ -923,6 +923,8 @@
   "0001193125-26-468887",
   "0001193125-26-503583",
   "0001193125-26-503585",
+  "0001193125-26-505717",
+  "0001193125-26-505727",
   "0001209191-17-022770",
   "0001209191-17-026722",
   "0001209191-17-028040",
@@ -1107,6 +1109,28 @@
   "9999999997-17-000759"
  ],
  "events": [
+  {
+   "accn": "0001193125-26-505727",
+   "date": "2026-12-21",
+   "form": "3",
+   "items": "",
+   "grade": "record",
+   "kind": "insider",
+   "title": "내부자·대량 보유자 거래 보고 (3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526505727/xslF345X06/ownership.xml",
+   "baseline": false
+  },
+  {
+   "accn": "0001193125-26-505717",
+   "date": "2026-12-21",
+   "form": "SCHEDULE 13D/A",
+   "items": "",
+   "grade": "major",
+   "kind": "stake",
+   "title": "5% 이상 대량 보유 보고 (SCHEDULE 13D/A)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526505717/xslSCHEDULE_13D_X02/primary_doc.xml",
+   "baseline": false
+  },
   {
    "accn": "0001193125-26-503585",
    "date": "2026-12-18",
@@ -1964,32 +1988,15 @@
    "title": "내부자·대량 보유자 거래 보고 (4)",
    "url": "https://www.sec.gov/Archives/edgar/data/1067983/000172845126000001/xslF345X06/primary_doc.xml",
    "baseline": true
-  },
-  {
-   "accn": "0000102909-26-000775",
-   "date": "2026-03-26",
-   "form": "SCHEDULE 13G/A",
-   "items": "",
-   "grade": "record",
-   "kind": "stake",
-   "title": "5% 이상 대량 보유 보고 (SCHEDULE 13G/A)",
-   "url": "https://www.sec.gov/Archives/edgar/data/1067983/000010290926000775/xslSCHEDULE_13G_X02/primary_doc.xml",
-   "baseline": true
-  },
-  {
-   "accn": "0001193125-26-116315",
-   "date": "2026-03-19",
-   "form": "4",
-   "items": "",
-   "grade": "record",
-   "kind": "insider",
-   "title": "내부자·대량 보유자 거래 보고 (4)",
-   "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526116315/xslF345X06/ownership.xml",
-   "baseline": true
   }
  ],
  "alerts": {},
  "dm_log": [
+  {
+   "at": "2026-12-22T08:38+09:00",
+   "ok": true,
+   "head": "🏛 버크셔 측정층"
+  },
   {
    "at": "2026-12-19T12:34+09:00",
    "ok": true,
@@ -2049,13 +2056,13 @@
  "dispatch_queue": [
   {
    "mode": "event",
-   "reason": "트리거 T10 예상일 2026-12-08",
+   "reason": "5% 이상 대량 보유 보고 (SCHEDULE 13D/A) · 원문: https://www.sec.gov/Archives/edgar/data/1067983/000119312526505717/xslSCHEDULE_13D_X02/primary_doc.xml",
    "keys": [
-    "trigger"
+    "0001193125-26-505717"
    ],
    "state": "queued",
-   "run_id": "47942622082",
-   "queued_at": "2026-12-08T08:37+09:00"
+   "run_id": "50923113751",
+   "queued_at": "2026-12-22T08:38+09:00"
   }
  ]
 }
