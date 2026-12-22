@@ -105,7 +105,9 @@ class CockpitRealTest(unittest.TestCase):
     def test_search_index_covers_all_kinds(self):
         kinds = {s["kind"] for s in self.data["search"]}
         for k in ("이정표", "사건", "보고서", "변화 이력", "출처"):
-            self.assertIn(k, kinds)
+            self.assertIn(k, kinds, json.dumps(self.data.get("budget"), ensure_ascii=False)
+                          + f" · 출처 행 {len(self.data.get('sources') or [])}"
+                          + f" · 주장 있는 행 {sum(1 for s in self.data.get('sources') or [] if s.get('claims'))}")
         self.assertTrue(all(re.match(r"^(milestones|events|report|changelog|sources|triggers)/", s["anchor"])
                             for s in self.data["search"]))
 
@@ -275,6 +277,32 @@ class BudgetTest(unittest.TestCase):
         self.assertLessEqual(d["budget"]["bytes"], 27_000)
         self.assertFalse(d["budget"]["over"])
         self.assertLess(sum(not e["anchor"].startswith("report/") for e in d["search"]), 5 * pc.SEARCH_FLOOR)
+
+    def test_no_kind_emptied_while_cheaper_cuts_remain(self):
+        """2026-12-22: 바닥 3 바퀴로 모자라자 바닥 없는 바퀴가 우선순위 맨 앞 '출처' 검색 입구를 통째로 지웠다
+        (최신 보고서 검색 본문 수 KB 가 남아 있었는데도) → selftest 실패로 데일리 정지. 더 싼 덜기(바닥 1 ·
+        검색 본문 · 검색이 가리키지 않는 옛 출처 행)가 남아 있으면 종류를 비우지 않는다."""
+        ids = ["2026-12", "2026-12-19-event", "2026-12-22-event"]
+
+        def mk(floor_only=False):
+            search = [{"anchor": f"report/{r}:s0", "title": r, "text": "가" * 150}
+                      if floor_only else
+                      {"anchor": f"report/{r}:s0", "title": r, "text": "가" * 150, "full": "나" * 3000} for r in ids]
+            for pref, n in (("sources/", 50), ("events/", 10), ("milestones/", 10), ("triggers/", 10), ("changelog/", 10)):
+                search += [{"anchor": f"{pref}s{k}", "title": "t", "text": "다" * 80} for k in range(1 if floor_only else n)]
+            sources = [{"id": f"s{k}", "date": f"2026-{1 + k % 12:02d}-01", "url": f"https://x/{k}", "n": 1,
+                        "claims": [{"where": "", "text": "라" * 90}]} for k in range(100)]
+            return {"search": search, "sources": sources}
+
+        budget = len(json.dumps(mk(floor_only=True), ensure_ascii=False).encode()) + 2000
+        d = mk()
+        pc.fit_budget(d, ids, budget=budget)
+        self.assertFalse(d["budget"]["over"])
+        self.assertLessEqual(d["budget"]["bytes"], budget)
+        kinds = {e["anchor"].split("/")[0] for e in d["search"]}
+        self.assertEqual(kinds, {"report", "sources", "events", "milestones", "triggers", "changelog"}, d["budget"])
+        self.assertEqual(len(d["sources"]), 100)                         # 본문 덜기로 충분하면 출처 행은 그대로
+        self.assertIn("sources/s0", {e["anchor"] for e in d["search"]})
 
     def test_render_wired(self):
         """render() 가 예산 맞추기를 실제로 거친다(배선) — 예산을 낮추면 덜어낸 기록이 데이터에 남고 상한 안이다."""

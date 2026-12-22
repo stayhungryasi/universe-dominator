@@ -970,42 +970,70 @@ def fit_budget(data, report_ids, budget=None):
     # '검색 색인은 모든 종류를 덮는다'는 저장소 selftest 가 실패해 관문을 통과한 보고서가 main 에 못 들어갔다.
     # 종류 하나를 통째로 비우는 것과 몇 건 남기는 것의 차이는 1KB 안팎이다 — 먼저 종류마다 SEARCH_FLOOR 건을
     # 남기며 덜고(낮은 우선순위부터), 그래도 넘을 때만 바닥 없이 다시 던다(예산 보장은 그대로).
+    # 2026-12-22: 12/22 사건 회차에서 바닥 3 바퀴로도 모자라자 바닥 없는 바퀴가 **우선순위 맨 앞의 출처를 통째로**
+    # 지웠다(검색 305건 삭제, 출처 행 188 은 화면에 그대로) → 같은 selftest 가 다시 실패해 데일리가 섰다.
+    # 바닥 없는 바퀴로 가기 전에 ① 바닥 1 바퀴 ② 검색 본문(full) 전부 덜기 ③ 검색 입구가 가리키지 않는
+    # 옛 출처 행 덜기 를 먼저 밟는다 — 종류를 비우는 것은 정말 예산이 그것밖에 없을 때뿐이다.
     prio = ("sources/", "events/", "milestones/", "triggers/", "changelog/", "report/")
     dropped = 0
+
+    def _search_pass(floor):
+        nonlocal dropped
+        srch = data.get("search") or []
+        for pref in prio:
+            idx = [i for i, e in enumerate(srch) if e.get("anchor", "").startswith(pref)]
+            if pref == "report/":           # 보고서는 절마다 첫 절을 남기고 뒤쪽 절부터
+                firsts, rest = set(), []
+                for i in idx:
+                    rid = srch[i]["anchor"][7:].split(":")[0]
+                    (rest.append(i) if rid in firsts else firsts.add(rid))
+                idx = rest
+            else:
+                idx = idx[floor:]           # 종류마다 앞쪽 floor 건은 남긴다(바닥 없는 마지막 바퀴는 0)
+            for i in reversed(idx):
+                srch[i] = None
+                dropped += 1
+                if dropped % 10 == 0:
+                    data["search"] = [e for e in srch if e is not None]
+                    if _size(data) <= budget:
+                        break
+            data["search"] = [e for e in srch if e is not None]
+            srch = data["search"]
+            if _size(data) <= budget:
+                return
+
+    def _drop_source_rows(protect):
+        rows = sorted(data.get("sources") or [], key=lambda x: str(x.get("date") or ""))
+        keep_ids = ({e["anchor"][8:] for e in data.get("search") or [] if e.get("anchor", "").startswith("sources/")}
+                    if protect else set())
+        n0 = len(rows)
+        while _size(data) > budget:
+            cand = [x for x in rows if x.get("id") not in keep_ids]
+            if not cand:
+                break
+            gone = {id(x) for x in cand[:max(1, len(cand) // 10)]}
+            rows = [x for x in rows if id(x) not in gone]
+            data["sources"] = rows
+        return n0 - len(rows)
+
     if _size(data) > budget:
-        for floor in (SEARCH_FLOOR, 0):
-            srch = data.get("search") or []
-            for pref in prio:
-                idx = [i for i, e in enumerate(srch) if e.get("anchor", "").startswith(pref)]
-                if pref == "report/":           # 보고서는 절마다 첫 절을 남기고 뒤쪽 절부터
-                    firsts, rest = set(), []
-                    for i in idx:
-                        rid = srch[i]["anchor"][7:].split(":")[0]
-                        (rest.append(i) if rid in firsts else firsts.add(rid))
-                    idx = rest
-                else:
-                    idx = idx[floor:]           # 종류마다 앞쪽 floor 건은 남긴다(바닥 없는 둘째 바퀴는 0)
-                for i in reversed(idx):
-                    srch[i] = None
-                    dropped += 1
-                    if dropped % 10 == 0:
-                        data["search"] = [e for e in srch if e is not None]
-                        if _size(data) <= budget:
-                            break
-                data["search"] = [e for e in srch if e is not None]
-                srch = data["search"]
-                if _size(data) <= budget:
-                    break
+        for floor in (SEARCH_FLOOR, 1):
+            _search_pass(floor)
             if _size(data) <= budget:
                 break
         trimmed.append(f"search:drop{dropped}")
+    if _size(data) > budget:                # 검색 본문 전부 덜기(제목·앞 요약은 남아 검색 입구는 산다)
+        for e in data.get("search") or []:
+            e.pop("full", None)
+        trimmed.append("full:all")
+    if _size(data) > budget:                # 검색 입구가 가리키지 않는 옛 출처 행부터
+        trimmed.append(f"sources:old{_drop_source_rows(True)}")
+    if _size(data) > budget:                # 그래도 넘을 때만 바닥 없이 — 예산 보장
+        d0 = dropped
+        _search_pass(0)
+        trimmed.append(f"search:nofloor{dropped - d0}")
     if _size(data) > budget:                # 그래도 넘으면 출처 행을 오래된 날짜부터(최근 출처는 남긴다)
-        rows = sorted(data.get("sources") or [], key=lambda x: str(x.get("date") or ""))
-        n0 = len(rows)
-        while rows and _size(data) > budget:
-            rows = rows[max(1, len(rows) // 10):]
-            data["sources"] = rows
-        trimmed.append(f"sources:drop{n0 - len(rows)}")
+        trimmed.append(f"sources:drop{_drop_source_rows(False)}")
     over = _size(data) > budget
     data["budget"] = {"bytes": _size(data), "limit": budget, "trimmed": trimmed, "over": over}
     return trimmed
