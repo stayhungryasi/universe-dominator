@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-22-event-s2",
+ "lang": "en",
+ "src_hash": "7ea079ecd1e4",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-22 12:39",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. Where this touches the judgment layer",
+  "md": "\n| Item | Handling | Source |\n|---|---|---|\n| Share count | Stays at 13.581 billion shares. The CEO's gift is a transfer of existing shares. The source of the company's portion (new or treasury shares) is not in the IR original → the quantity cap (about 9.2 million shares) was entered in open_questions 'Trump Account new shares' | `state.open_questions_for_next_run` |\n| T2 (30 days after the 12/8 release) | The gift falls within the range allowed by the partial lock-up waiver in the 12/16 press release (effective 12/18). It is not the judged subject (the shares released on 12/8) — recorded only, 'Pending' kept (judgment date 1/9) | `state.triggers_next_12m[T2].note_2026_12_22` |\n| T3 (Flight 16 result) | Recorded the launch, booster capture and satellite deployment. Before the Ship 43 result — checkpoint 12/24 (KST) kept | `state.triggers_next_12m[T3].note_2026_12_22` |\n| B-2027-1 (orbital insertion + Ship recovery) | Orbital insertions 2 → 3. Ship recoveries unchanged at 1. Boosters are not counted. 'In progress' kept | [LL2](https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/) |\n| B-2027-2 · B-2030-1 (annual flights) | 2026 reference value 4 → 5. Before the judgment year — 'In progress' kept | [LL2](https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/) |\n| Probability rules R1–R6 · proposals ①–⑤ | No rule is conditioned on insider gifts, share allocations or booster recovery. The Ship recovery rule R2 was used up in the 2026-11-15 r3 run | `state.probability_adjustment_rules` |\n\n- Even if all 9.2 million new shares are added, the share count rises by about 0.07% (formula 9.2 ÷ 13,581 = 0.068%). This is smaller than the rounding unit of the probability-weighted $36. So it will be corrected when the filing appears (source: `state.valuation.event_run_note`).\n- If Ship 43 is caught, Ship recoveries under B-2027-1 become 2. Even so, it is already at least 1, so the judgment does not change. The first run of 2027 makes the judgment (source: `state.definitions.count_milestone_early`).\n\n---\n"
+ }
+}

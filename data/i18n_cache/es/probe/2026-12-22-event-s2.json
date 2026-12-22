@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-22-event-s2",
+ "lang": "es",
+ "src_hash": "7ea079ecd1e4",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-22 12:39",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. Puntos que tocan la capa de juicio",
+  "md": "\n| Objeto | Tratamiento | Fuente |\n|---|---|---|\n| Número de acciones | Se mantienen 13.581 millones de acciones. La donación del CEO es una transferencia de acciones existentes. El origen de la parte de la empresa (acciones nuevas o autocartera) no figura en el texto de IR → en open_questions 'Trump Account acciones nuevas' se anotó un límite de cantidad (unos 9,2 millones de acciones) | `state.open_questions_for_next_run` |\n| T2 (30 días tras la liberación del 8/12) | La donación está dentro del alcance permitido por la exención parcial del lock-up del comunicado del 16/12 (efectiva el 18/12). No es el objeto de la determinación (volumen liberado el 8/12): solo se registra y se mantiene 'en espera' (fecha de determinación 9/1) | `state.triggers_next_12m[T2].note_2026_12_22` |\n| T3 (resultado de Flight 16) | Se registraron el lanzamiento, la captura del propulsor y el despliegue de satélites. Antes del resultado de Ship 43, se mantiene el punto de verificación del 24/12 (KST) | `state.triggers_next_12m[T3].note_2026_12_22` |\n| B-2027-1 (inserción orbital + recuperación de Ship) | Inserciones orbitales de 2 → 3. Recuperación de Ship se mantiene en 1. El propulsor no se cuenta. Se mantiene 'en curso' | [LL2](https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/) |\n| B-2027-2 · B-2030-1 (vuelos anuales) | Valor de referencia de 2026: de 4 → 5. Antes del año de determinación: se mantiene 'en curso' | [LL2](https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/) |\n| Reglas de probabilidad R1~R6 · propuestas ①~⑤ | No hay reglas que tengan como condición la donación de insiders, la distribución de acciones o la recuperación del propulsor. La regla R2 de recuperación de Ship se agotó en 2026-11-15 r3 | `state.probability_adjustment_rules` |\n\n- Aunque se sumaran las 9,2 millones de acciones nuevas, el número de acciones aumentaría aproximadamente un 0,07 % (fórmula 9,2 ÷ 13.581 = 0,068 %). Es menos que la unidad de redondeo de $36 ponderado por probabilidad. Por eso se corregirá cuando salga la divulgación (fuente: `state.valuation.event_run_note`).\n- Si se captura Ship 43, la recuperación de Ship de B-2027-1 pasaría a 2. Aun así ya era 1 o más, por lo que la determinación no cambia. La determinación la hará la primera edición de 2027 (fuente: `state.definitions.count_milestone_early`).\n\n---\n"
+ }
+}

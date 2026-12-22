@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-22-event-s5",
+ "lang": "en",
+ "src_hash": "83c356f4f5f9",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-22 12:39",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "4. Picking up unpublished runs",
+  "md": "\n| Run | Handling in this run | Source |\n|---|---|---|\n| 12/22 (same id, earlier execution) | Adopted the launch, booster capture and 12/21 close after reopening the primary sources. For 12/21 volume, uses the value revised after the copy (97,149,626). The cause of the block (8 kpi_history cells missing from the validation list) was fixed by adding the 8 cells | `state.run.unpublished_runs` |\n| 12/21 r2 | Adopted the cause of the scrub (ground propellant system leak) from the original CNBC 12/20 article | `state.run.unpublished_runs` |\n| 12/18 | Adopted, from the Form 4 and IR originals, that the lock-up waiver covered by the copy was actually carried out | `state.run.unpublished_runs` |\n| 12/20 · 12/17 r2 | No additional adoption — the earlier runs published each run's share | `state.run.unpublished_runs` |\n\n- 12/21 r2 was blocked by the repository selftest (test_cockpit). We presume it exceeded the Mission Control data budget. In this run, the change history of run 53 was moved to the archive. The 7 trigger cells and 3 milestone-reason cells shown on screen were also trimmed. The originals were kept in off-screen cells (source: `reports/changelog_archive.md`).\n\n---\n"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-22-event-s2",
+ "lang": "ja",
+ "src_hash": "7ea079ecd1e4",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-22 12:39",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. 判断層に触れる箇所",
+  "md": "\n| 対象 | 処理 | 出典 |\n|---|---|---|\n| 株式数 | 135.81億株のまま。CEO の贈与は既存株式の移転だ。会社分の出どころ(新株・自己株式)は IR 原文にない → open_questions 'Trump Account 新株' に数量の上限(約920万株)を記した | `state.open_questions_for_next_run` |\n| T2(12/8 解除後30日) | 贈与は 12/16 のプレスリリースにあるロックアップ一部免除(効力 12/18)が認めた範囲だ。判定対象(12/8 解除分)ではない — 記録のみで '待機' を維持(判定日 1/9) | `state.triggers_next_12m[T2].note_2026_12_22` |\n| T3(Flight 16 の結果) | 打ち上げ・ブースター捕獲・衛星配備を記録した。Ship 43 の結果が出る前 — 確認点 12/24(KST)を維持 | `state.triggers_next_12m[T3].note_2026_12_22` |\n| B-2027-1(軌道投入 + Ship 回収) | 軌道投入 2 → 3回。Ship 回収は1回のまま。ブースターは数えない。'進行' を維持 | [LL2](https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/) |\n| B-2027-2 · B-2030-1(年間飛行) | 2026 の参考値 4 → 5回。判定年の前 — '進行' を維持 | [LL2](https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/) |\n| 確率ルール R1~R6 · 提案 ①~⑤ | 内部者の贈与・株式配分・ブースター回収を条件にしたルールはない。Ship 回収ルール R2 は 2026-11-15 r3 で使い切られた | `state.probability_adjustment_rules` |\n\n- 新株920万株がすべて加わっても、株式数は約0.07%増える(算式 9.2 ÷ 13,581 = 0.068%)。確率加重 $36 の丸め単位より小さい。そのため開示が出た時点で直す (出典: `state.valuation.event_run_note`)。\n- Ship 43 が捕獲されれば、B-2027-1 の Ship 回収は2回になる。それでもすでに1回以上なので判定は変わらない。判定は2027年最初の回が行う (出典: `state.definitions.count_milestone_early`)。\n\n---\n"
+ }
+}

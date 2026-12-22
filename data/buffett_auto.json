@@ -1,6 +1,6 @@
 {
- "generated_label": "2026-12-22 08:30",
- "generated_at": "2026-12-22T08:30:22.056503+09:00",
+ "generated_label": "2026-12-22 12:28",
+ "generated_at": "2026-12-22T12:28:42.220044+09:00",
  "items": {
   "NVDA": {
    "as_of": "2026-12-22",
@@ -196,7 +196,7 @@
     "adj_ni": 133697890000.0
    },
    "g_cagr3y": 0.2463,
-   "g_forward": 0.1935,
+   "g_forward": 0.1961,
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − (us-gaap_DebtAndEquitySecuritiesGainLoss)×0.79 / us-gaap_NetIncomeLoss − (us-gaap_DebtAndEquitySecuritiesGainLoss)×0.79 (FY−Q1~Q3) ÷ us-gaap_EarningsPerShareDiluted 역산 · GOOGL 조회",
    "source": "Finnhub financials-reported · 분기 34건 · GOOGL 조회",
@@ -366,7 +366,7 @@
    "period": null,
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
-    "value": 15.34
+    "value": 15.47
    },
    "eps_status": null,
    "roe_tangible": 0.3627,
@@ -428,7 +428,11 @@
     },
     "fcf_ttm": 45281000000.0,
     "display": "C",
-    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정"
+    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
+    "ai_view": {
+     "display": "B",
+     "reason": "AI 칩 수요 급증(245% YoY)으로 단기 성장 가시화되나, 10년 추정 불확실성 ±30% 초과로 정상화된 주주이익 가시성 부족"
+    }
    },
    "conversion": {
     "value": 0.9714,
@@ -448,7 +452,7 @@
    "g_forward_source": null,
    "method": "SEC XBRL 조정 · us-gaap_ProfitLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 (FY−Q1~Q3) / us-gaap_ProfitLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 ÷ us-gaap_EarningsPerShareDiluted 역산",
    "source": "Finnhub financials-reported · 분기 36건",
-   "confidence": "중",
+   "confidence": "하",
    "ttm_window": [
     {
      "period": "2026Q4",
@@ -468,7 +472,29 @@
     }
    ],
    "g_forward_status": "전망치 이상(62%) — 취재 필요",
-   "notes": "전망치 이상(62%) — 취재 필요"
+   "notes": "AI 커스텀칩 판매 폭증으로 단기 가이던스 상향하나, 장기 사업 모델 지속성에 대한 근거 부재; 현재 주가는 낙관적 AI 수요 시나리오 선반영된 상태",
+   "franchise": {
+    "need": "○",
+    "no_substitute": "○",
+    "no_price_reg": "△"
+   },
+   "risk5": {
+    "business_certainty": "△",
+    "mgmt_ability": "○",
+    "price": "✕"
+   },
+   "capalloc": {
+    "cash_positive": 1,
+    "buyback": 1,
+    "score": 2,
+    "period": "2026H1"
+   },
+   "_evidence": {
+    "franchise": "AI chip sales soar 245%, strong guidance issued; Google, OpenAI 등 주요 고객과의 관계 유지",
+    "risk5": "AI jitters pressure shares, valuation multiple 확대에 따른 가격 리스크 명시; Q4 earnings 결과에 따른 ±double digit 주가 변동성 가능",
+    "capalloc": "Earnings beat 및 shareholder initiatives 진행 중으로 현금 창출 및 환원 활동 시사",
+    "owner_earnings": "AI 칩 수요 불확실성으로 인해 정상화된 주주이익 추정 범위가 ±30% 초과, CEO의 AI labs 성장 토론 있으나 장기 지속성 증명 부족"
+   }
   },
   "SPCX": {
    "as_of": "2026-12-22",
@@ -502,8 +528,8 @@
    "method": "GAAP 미조정 (해외 공시 — 투자손익 조정 없음)",
    "source": "yfinance TTM 희석 EPS",
    "confidence": "중",
-   "g_forward_status": "전망치 이상(1294%) — 취재 필요",
-   "notes": "전망치 이상(1294%) — 취재 필요"
+   "g_forward_status": "전망치 이상(1275%) — 취재 필요",
+   "notes": "전망치 이상(1275%) — 취재 필요"
   },
   "2222.SR": {
    "as_of": "2026-12-22",
@@ -749,11 +775,7 @@
     },
     "fcf_ttm": 90979000000.0,
     "display": "C",
-    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
-    "ai_view": {
-     "display": "C",
-     "reason": "사이클 정점 불확실성과 마진 지속성 의문으로 현재이익의 정상성 의심"
-    }
+    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정"
    },
    "conversion": {
     "value": 0.7729,
@@ -773,7 +795,7 @@
    "g_forward_source": null,
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − (us-gaap_UnrealizedGainLossOnInvestments)×0.79 / us-gaap_NetIncomeLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 (FY−Q1~Q3) / us-gaap_NetIncomeLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 49건",
-   "confidence": "하",
+   "confidence": "중",
    "ttm_window": [
     {
      "period": "2027Q1",
@@ -793,28 +815,7 @@
     }
    ],
    "g_forward_status": "전망치 이상(65%) — 취재 필요",
-   "notes": "메모리 반도체 순환 사이클 중 수익은 급등하나 주가 반응 약함—투자자들이 마진 하락과 과잉설비 우려로 미래 수익성 할인",
-   "franchise": {
-    "need": "○",
-    "no_substitute": "○",
-    "no_price_reg": "✕"
-   },
-   "risk5": {
-    "business_certainty": "✕",
-    "price": "✕"
-   },
-   "capalloc": {
-    "cash_positive": 1,
-    "buyback": 1,
-    "score": 2,
-    "period": "2026Q1"
-   },
-   "_evidence": {
-    "franchise": "AI 고객 확보(Apple 거래), 대체불가 메모리 칩 필수재",
-    "risk5": "Micron Trades Below 5x Despite 735% Earnings Jump—80%+ 마진 지속 불가능 시장 평가; Flat Margins Don't Mean Peak Earnings—사이클 정점 미달성 신호",
-    "capalloc": "Stock Buyback Plan 발표; Q1 기록적 현금 창출(Revenue 대폭 증가)",
-    "owner_earnings": "Investors Doubt 80%+ Margins Can Last—정상이익 추정 곤란; The Cycle Isn't Over Yet—사이클 중기에 머물러 있음"
-   }
+   "notes": "전망치 이상(65%) — 취재 필요"
   },
   "BRK-B": {
    "as_of": "2026-12-22",
@@ -955,7 +956,7 @@
     "state": "no_operating_income"
    },
    "g_cagr3y": 0.0878,
-   "g_forward": 0.1396,
+   "g_forward": 0.1391,
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss (투자손익·비영업 태그 없음 — 무조정) / us-gaap_NetIncomeLoss (투자손익·비영업 태그 없음 — 무조정) (FY−Q1~Q3) ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 45건",
@@ -1554,11 +1555,7 @@
     },
     "fcf_ttm": 17365000000.0,
     "display": "C",
-    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
-    "ai_view": {
-     "display": "C",
-     "reason": "낸드 사이클의 예측 불가능성과 최근 급등 후 하락의 반복은 소유자 수익의 가시성을 심각하게 훼손함"
-    }
+    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정"
    },
    "conversion": {
     "value": 0.9986,
@@ -1578,7 +1575,7 @@
    "g_forward_source": null,
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − (us-gaap_EquitySecuritiesFvNiUnrealizedGainLoss)×0.79 / us-gaap_NetIncomeLoss − (us-gaap_EquitySecuritiesFvNiUnrealizedGainLoss)×0.79 (FY−Q1~Q3) / us-gaap_NetIncomeLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 13건",
-   "confidence": "하",
+   "confidence": "중",
    "ttm_window": [
     {
      "period": "2027Q1",
@@ -1598,29 +1595,7 @@
     }
    ],
    "g_forward_status": "전망치 이상(100%) — 취재 필요",
-   "notes": "AI 메모리 수요 사이클에 베팅 중이나, 낸드 순환의 본질적 불확실성이 가치 평가를 복잡하게 함",
-   "franchise": {
-    "need": "○",
-    "no_substitute": "△",
-    "no_price_reg": "✕"
-   },
-   "risk5": {
-    "business_certainty": "✕",
-    "price": "△"
-   },
-   "capalloc": {
-    "cash_positive": 1,
-    "buyback": 1,
-    "no_dilution": 1,
-    "score": 3,
-    "period": "2026H1"
-   },
-   "_evidence": {
-    "franchise": "AI Memory Boom 및 $94B 공급계약으로 수요 확실성 증가, 그러나 메모리 산업의 가격 주기 제어 불가능",
-    "risk5": "Earnings 후 40% 하락과 252% 상승의 반복은 사이클 리스크 극대화; 경영진 능력 및 충실성 근거 부재",
-    "capalloc": "$15.5B 자사주 매입 계획 및 긍정적 현금흐름 신호, 그러나 사이클 정점에서의 자본배분 시점 위험",
-    "owner_earnings": "Fair Value 하향 조정 뉴스와 'Decelerating Price Growth' 경고는 수익 성장의 지속성 의문 제기"
-   }
+   "notes": "전망치 이상(100%) — 취재 필요"
   },
   "STX": {
    "as_of": "2026-12-22",
@@ -2079,5 +2054,5 @@
    ]
   }
  ],
- "scout_label": "2026-12-22 08:31"
+ "scout_label": "2026-12-22 12:29"
 }

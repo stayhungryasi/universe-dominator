@@ -2,22 +2,22 @@
  "kind": "probe_ms",
  "id": "B-2027-1",
  "lang": "en",
- "src_hash": "ae9d6d4b07de",
+ "src_hash": "8591b4ee9b3a",
  "model": "claude-haiku-4-5",
- "at": "2026-11-20 18:40",
+ "at": "2026-12-22 12:39",
  "attempts": 1,
  "status": "ok",
  "fields": {
-  "text": "Orbital insertion + upper stage (Ship) recovery success 1 or more times",
-  "cur": "Orbital insertion 2 times (Flight 14 · Flight 15) / Ship recovery 1 time (Flight 15 Ship 42 catch, 2026-11-15 r3 recognized) — 1 quarter before determination year reached, so 'in progress'",
-  "tgt": "Both 1 or more times",
-  "unit": "times",
-  "hit": "Full reusability necessary condition passed",
+  "text": "Orbital insertion + upper stage (Ship) recovery success ≥1 time",
+  "cur": "Orbital insertion 3 times (Flight 14, 15, 16) / Ship recovery 1 time (Flight 15 Ship 42 catch, 2026-11-15 r3 recognized) — 1 quarter before judgment year threshold met so 'in progress'",
+  "tgt": "Both ≥1 time",
+  "unit": "count",
+  "hit": "Prerequisite for full reusability passed",
   "miss": "If failed, Starlink V3 mass deployment delayed",
-  "method": "FAA license · flight results",
+  "method": "FAA license, flight results",
   "parts.0.label": "Orbital insertion",
   "parts.1.label": "Ship recovery",
-  "parts.0.unit": "times",
-  "parts.1.unit": "times"
+  "parts.0.unit": "count",
+  "parts.1.unit": "count"
  }
 }

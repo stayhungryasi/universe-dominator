@@ -46,39 +46,47 @@
    "equity_usd_m": "ok:StockholdersEquity",
    "cash_usd_m": "ok:CashAndCashEquivalentsAtCarryingValue"
   },
-  "measured_at": "2026-12-22T08:38+09:00"
+  "measured_at": "2026-12-22T12:34+09:00"
  },
- "due": [],
+ "due": [
+  {
+   "id": "T11",
+   "name": "유산 블록(A주 182,140 · 의결권 29.6%)의 B주 전환·재단 이전·처분 — 공동 대표 명의 13D/A Item 4 개정 또는 Form 4",
+   "expected": "2026-12-08",
+   "days_over": 14
+  }
+ ],
  "due_fired": [
   "T10@2026-12-08",
+  "T11@2026-12-08",
   "T1@2026-11-16",
   "T6@2026-11-03"
  ],
- "probe_age_days": 14,
+ "probe_age_days": 0,
  "engine": {
   "last": {
-   "id": 47947428716,
+   "id": 50928923169,
    "status": "completed",
    "conclusion": "success",
    "event": "repository_dispatch",
-   "created_at": "2026-12-07T23:45:30Z"
+   "created_at": "2026-12-21T23:49:28Z"
   },
-  "checked_at": "2026-12-22T08:38+09:00"
+  "checked_at": "2026-12-22T12:34+09:00"
  },
  "schema": 1,
- "generated_at": "2026-12-22T08:38+09:00",
+ "generated_at": "2026-12-22T12:34+09:00",
  "cik": "0001067983",
  "sources": {
   "sec_submissions": {
    "outcome": "ok",
    "streak": 0,
-   "at": "2026-12-22T08:38+09:00",
+   "at": "2026-12-22T12:34+09:00",
    "n": 1002
   },
   "sec_facts": {
    "outcome": "ok",
    "streak": 0,
-   "at": "2026-12-22T08:38+09:00",
+   "at": "2026-12-22T12:34+09:00",
    "zero_keys": [
     "cash_usd_m"
    ]
@@ -1993,6 +2001,11 @@
  "alerts": {},
  "dm_log": [
   {
+   "at": "2026-12-22T12:34+09:00",
+   "ok": true,
+   "head": "🏛 버크셔 측정층"
+  },
+  {
    "at": "2026-12-22T08:38+09:00",
    "ok": true,
    "head": "🏛 버크셔 측정층"
@@ -2063,6 +2076,16 @@
    "state": "queued",
    "run_id": "50923113751",
    "queued_at": "2026-12-22T08:38+09:00"
+  },
+  {
+   "mode": "event",
+   "reason": "트리거 T11 예상일 2026-12-08",
+   "keys": [
+    "trigger"
+   ],
+   "state": "queued",
+   "run_id": "50961448851",
+   "queued_at": "2026-12-22T12:34+09:00"
   }
  ]
 }

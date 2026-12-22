@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-22-event-s5",
+ "lang": "ja",
+ "src_hash": "83c356f4f5f9",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-22 12:39",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "4. 未掲載回の引き継ぎ",
+  "md": "\n| 回次 | 今回の処理 | 出典 |\n|---|---|---|\n| 12/22(同じ id、先行実行) | 打ち上げ・ブースター捕獲・12/21 終値を、原典を開き直して採用した。12/21 の出来高はコピーの後に事後修正された値(97,149,626)を使う。止まっていた理由(kpi_history 8欄の検証リスト漏れ)は、8欄を追加して直した | `state.run.unpublished_runs` |\n| 12/21 r2 | 中止の原因(地上推進剤系統の漏えい)を CNBC 12/20 の原文で採用した | `state.run.unpublished_runs` |\n| 12/18 | コピーが扱ったロックアップ免除が実際に実行されたことを、Form 4・IR の原文で採用した | `state.run.unpublished_runs` |\n| 12/20 · 12/17 r2 | 追加採用なし — 各回の分は先行する回が掲載した | `state.run.unpublished_runs` |\n\n- 12/21 r2 はリポジトリの selftest(test_cockpit)に阻まれた。管制センターのデータ予算を超えたためと推定する。今回は53回分の変更履歴を保管版へ移した。画面に載るトリガー欄7か所とマイルストーン理由3か所も減らした。原文は画面外の欄に残した (出典: `reports/changelog_archive.md`)。\n\n---\n"
+ }
+}
