@@ -1,22 +1,24 @@
 {
- "run_id": "2026-12-22-event",
- "checked": 21,
- "match": 21,
+ "run_id": "2026-12-22-event-r2",
+ "checked": 13,
+ "match": 13,
  "rounding": 0,
  "mismatch": [],
  "unverifiable": [],
- "notes": [
-  "13D/A 83차 표지: 단독 의결권 182,140 · A주 38.4% · B주 1,162 · 합산 의결권 29.6% · 경제적 지분 12.9% · 사건일 12/14/2026 — 전부 일치",
-  "유산 Form 3: 파생 표(Class A) 182140 간접 보유 · 비파생 표 B주 1162 간접 — 일치",
-  "델타 13G/A: 64,450,000주 · 9.8%(사건일 09/30/2026) — 일치",
-  "델타 Form 3: 65791238(사건일 12/16/2026) — 일치",
-  "델타 Form 4: 6건 합 740,290+288,396+377,258+174,381+1,961,061+274,376 = 3,815,762 — 일치(69,607,000 − 65,791,238 과도 같음) · 마지막 건 가중평균가 $81.97 · 거래 후 69607000 — 일치",
-  "DAL 10-Q R1 표지 발행 주식 657,912,380 — 일치",
-  "stockanalysis 종가 B주 12-21 577.74 · 12-18 576.17 · 12-15 554.25(12월 창 최저) · A주 12-21 868,527.00 — 일치. 보고서 4절의 나머지 B주 종가(12-08~12-17)도 같은 표와 일치",
-  "B주 BPS 357.73: 10-Q 지배주주 자기자본 761,368 백만 ÷ A주 환산 1,418,900주(R27, 9/30) ÷ 1,500 = 357.727 — 일치(산식, 같은 10-Q 원문 값)",
-  "주식 공정가치 335,515 백만(10-Q 대차대조표 Investments in equity securities) — 일치, 보고서 '$3,355.15억'과 같다",
-  "FRED DGS10 2026-12-18 4.98 — 일치",
-  "where_in_report 위치의 숫자는 모두 verify_list 값과 같다(kpi_history 항목 없음)"
+ "details": [
+  {"claim": "버핏 블록 A주 수량", "value": 182140, "result": "일치", "source_value": 182140, "where": "13D/A 83차 표지 행 7·9·11 (서명 2026-12-21)", "report_check": "보고서 0절 표·2절·결론 182,140 일치"},
+  {"claim": "버핏 블록 A주 안의 비율(%)", "value": 38.4, "result": "일치", "source_value": 38.4, "where": "13D/A 83차 표지 행 13", "report_check": "state.definitions.buffett_stake.check_2026_12_22 38.4% 일치"},
+  {"claim": "버핏 블록 의결권(%)", "value": 29.6, "result": "일치", "source_value": 29.6, "where": "13D/A 83차 Item 5(a)", "report_check": "보고서 0절·2절·결론 29.6% 일치"},
+  {"claim": "버핏 블록 경제적 지분(%)", "value": 12.9, "result": "일치", "source_value": 12.9, "where": "13D/A 83차 Item 5(a)", "report_check": "보고서 0절·2절 12.9% 일치"},
+  {"claim": "버핏 블록 B주 수량", "value": 1162, "result": "일치", "source_value": 1162, "where": "13D/A 83차 표지 주석", "report_check": "state check_2026_12_22 1,162 일치"},
+  {"claim": "델타 보유 주식(12-18 거래 후)", "value": 69607000, "result": "일치", "source_value": 69607000, "where": "Form 4 표 I 마지막 행(12/18 코드 P 274,376주 후 보유)", "report_check": "보고서 0절 표·결론 69,607,000 일치 · 10.58%(÷657,912,380) 산식 재현"},
+  {"claim": "델타 Form 3 보유 주식", "value": 65791238, "result": "일치", "source_value": 65791238, "where": "Form 3 표 I(사건일 2026-12-16)", "report_check": "state T3 65,791,238 일치"},
+  {"claim": "EDGAR 최신 공시일", "value": "2026-12-21", "result": "일치", "source_value": "2026-12-21", "where": "EDGAR 목록 1·2행 Form 3·SCHEDULE 13D/A 2026-12-21, 그 뒤 공시 없음(2026-12-22 조회)", "report_check": "보고서 0절·2절·결론 일치"},
+  {"claim": "B주 2026-12-21 종가", "value": 577.74, "result": "일치", "source_value": 577.74, "where": "stockanalysis BRK.B 2026-12-21 행 종가", "report_check": "보고서 0절 표·3절·state.market.price_usd 577.74 일치 · P/B 1.62(577.74÷357.73=1.615) 재현"},
+  {"claim": "A주 2026-12-21 종가", "value": 868527, "result": "일치", "source_value": 868527.00, "where": "stockanalysis BRK.A 2026-12-21 행 종가", "report_check": "state.market.brk_a_price_usd 868527 일치"},
+  {"claim": "B주 BPS 3Q26", "value": 357.73, "result": "일치(산식)", "source_value": 357.73, "where": "10-Q 3Q26 버크셔 주주지분 761,368(백만 달러, 대차대조표) ÷ 9/30 A주 환산 주식 1,418,900(보통주 주석 R27) = 536,590.3 ÷ 1,500 = 357.727", "report_check": "보고서 3절 P/B 산식 357.73 일치"},
+  {"claim": "미국 10년물 국채금리", "value": 4.98, "result": "일치", "source_value": 4.98, "where": "FRED DGS10 2026-12-18 관측값", "report_check": "보고서 3절 4.98% 일치"},
+  {"claim": "델타 9/30 보유 주식(13G/A)", "value": 64450000, "result": "일치", "source_value": 64450000, "where": "13G/A 행 9(사건일 2026-09-30, 9.8%)", "report_check": "state D5 '9/30 대비 +5,157,000주' = 69,607,000 − 64,450,000 재현 · 12-16 이전 1,341,238주 = 65,791,238 − 64,450,000 재현"}
  ],
- "verified_at": "2026-12-22T08:55+09:00"
+ "verified_at": "2026-12-22T12:58+09:00"
 }
