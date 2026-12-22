@@ -2,7 +2,7 @@
  "form4_30d": 2,
  "launches": {
   "ok": true,
-  "fetched_at": "2026-12-22T18:32+09:00",
+  "fetched_at": "2026-12-23T08:33+09:00",
   "year": 2026,
   "year_count": 140,
   "starship_last": {
@@ -10,8 +10,8 @@
    "date": "2026-12-21",
    "form": "발사",
    "items": "",
-   "title": "Starship | Starlink Group 31-3 (Starship Flight 16) — 결과 미확정",
-   "result": "Deployed",
+   "title": "Starship | Starlink Group 31-3 (Starship Flight 16) — 발사 성공",
+   "result": "Success",
    "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
    "kind": "starship",
    "grade": "major",
@@ -48,17 +48,31 @@
   ]
  },
  "engine": {
-  "checked_at": "2026-12-22T18:32+09:00",
+  "checked_at": "2026-12-23T08:33+09:00",
   "last_run": {
-   "conclusion": "success",
-   "created_at": "2026-12-22T03:00:50Z",
+   "conclusion": "failure",
+   "created_at": "2026-12-22T20:00:55Z",
    "event": "repository_dispatch",
-   "url": "https://github.com/stayhungryasi/universe-dominator/actions/runs/50959169463",
-   "run_id": 50959169463
+   "url": "https://github.com/stayhungryasi/universe-dominator/actions/runs/51156076606",
+   "run_id": 51156076606
   },
   "in_progress": false
  },
  "events": [
+  {
+   "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+   "date": "2026-12-21",
+   "form": "발사",
+   "items": "",
+   "title": "Starship | Starlink Group 31-3 (Starship Flight 16) — 발사 성공",
+   "result": "Success",
+   "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
+   "kind": "starship",
+   "grade": "major",
+   "url": "https://ll.thespacedevs.com/2.4.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/",
+   "source": "Launch Library 2",
+   "label": "Starship"
+  },
   {
    "date": "2026-12-21",
    "form": "4",
@@ -1060,17 +1074,6 @@
    "source": "SEC EDGAR",
    "kind": "filing",
    "grade": "record"
-  },
-  {
-   "date": "2026-05-07",
-   "form": "DRS/A",
-   "items": "",
-   "title": "DRS 정정",
-   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162827926000583/filename1.htm",
-   "accn": "0001628279-26-000583",
-   "source": "SEC EDGAR",
-   "kind": "filing",
-   "grade": "record"
   }
  ],
  "seen": [
@@ -1168,6 +1171,7 @@
   "0f867f0c-5422-4d44-93b8-d7faaae7019b",
   "7bdc412b-c965-4517-a131-f57a01189803",
   "7d1afb26-6f9c-429b-9ccf-29012fd1e519",
+  "82873f6f-dc68-46bd-a3cb-456a3871ed27",
   "9999999995-26-001968",
   "9999999997-02-047442",
   "9999999997-02-062386",
@@ -1195,40 +1199,8 @@
   "ir:https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Post-Third-Quarter-2026-Results-and-Host-Webcast-on-October-20-2026-2026-QssQGye3im/default.aspx"
  ],
  "cik": "0001181412",
- "generated_at": "2026-12-22T18:32+09:00",
+ "generated_at": "2026-12-23T08:33+09:00",
  "due": [
-  {
-   "key": "T12:date:2026-12-11",
-   "trigger_id": "T12",
-   "name": "Starbase 가스발전·슈퍼컴퓨트 단지(초기 단계 약 $240억) — ① 12/9 시 위원회 감면(제312장)·경제개발 협정(제380장) 의결(카운티 감면은 11/17 3-2 로 진행 안 됨 — 보도) ② TCEQ 대기 허가 신청 원문 ③ SpaceX 공시(CAPEX·약정) ④ 컴퓨트 규모 공식 수치 ⑤ 텍사스 주 데이터센터 정책",
-   "reason": "예상일 도래",
-   "expected": "2026-12-11(KST — 시 위원회 2026-12-09 19:00 CST = 12/10 10:00 KST, KST 오전 회차가 결과를 보는 첫날 + 1일) → 2027-02(4Q26 실적·10-K 추정)",
-   "detected_at": "2026-12-11"
-  },
-  {
-   "key": "news:amazon-relativity-leo:2026-12-11",
-   "trigger_id": null,
-   "name": "Amazon Leo가 Relativity Space와의 발사 계약을 70회 이상 임무로 확대했다.",
-   "reason": "보도 감지(biggo finance·cnbc·latest news from azerbaijan)",
-   "event": "Amazon Leo expands launch deal with Relativity Space to 70+ missions",
-   "event_date": "2026-12-11",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWHo5Q1EwNlJZNHRzalRGc0tpX2Y0V1dPVWRvT2hydGpLamowck1xdU5pTUg2UGJCXzdpVWhzNEhxamVaRlpsbm9JeTRGRkdzRTBpUEtfZFc5UE9uTlVSTmsxdGhMYmkyTFQydlNnYnRiNFVrR0pZN3ZJR19ybTJXQmszTS1RanJzbnM2amo5LWc1UXYxcjd3UmMwajVZRXdPNUFyX19WTGhlUVZNaVR6UGtIUkVqM3VXYlR3U0trYk1NdGxZRklPVA?oc=5",
-   "detected_at": "2026-12-11",
-   "grade": "major",
-   "source": "news"
-  },
-  {
-   "key": "news:relativity-amazon-leo:2026-12-11",
-   "trigger_id": null,
-   "name": "Relativity Space가 Amazon 임무 70회 이상을 발사하고 케이프커내버럴에 두 번째 발사대를 짓는다.",
-   "reason": "보도 감지(about amazon·florida today·light reading)",
-   "event": "Relativity Space to launch 70+ Amazon missions, build 2nd pad at Cape Canaveral",
-   "event_date": "2026-12-11",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQSXVNY1NKQU13WnhjUWxpU0dwZE9LTk9yQUF2V3plQWdlaGxuVU42UllaM254UGgzUjBHbmtXdFN6UlZUbFYtTlh1WVJ0ZEZhdkZ6aTkybFk3RDZMbVZrQk4zQXRiM0hnOVZJR0poazE1STdZT1BoUFlyaVI5Z0hVTGwwRnZzYzktc3FsS3JuMTdwVXF6dkhyRmRmZmNmai1wcmc1UXZWYUhRck5JN3lnUTNzYzIyel9OSjJvZzNTd1lXR29vQTFSMHl6NEhta1lHNEpITGhuU0V5TWlYNkhvT0FDbVRHUnB4czNQQTI5ckloOW1NSldNcWo4clZjVDF5cVJr?oc=5",
-   "detected_at": "2026-12-11",
-   "grade": "major",
-   "source": "news"
-  },
   {
    "key": "news:publisher-grok-suit:2026-12-12",
    "trigger_id": null,
@@ -1815,42 +1787,64 @@
    "detected_at": "2026-12-22",
    "grade": "urgent",
    "source": "news"
+  },
+  {
+   "key": "major:82873f6f-dc68-46bd-a3cb-456a3871ed27",
+   "trigger_id": null,
+   "name": "Starship | Starlink Group 31-3 (Starship Flight 16) — 발사 성공",
+   "reason": "중요 사건",
+   "event": "Starship | Starlink Group 31-3 (Starship Flight 16) — 발사 성공",
+   "event_date": "2026-12-21",
+   "url": "https://ll.thespacedevs.com/2.4.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/",
+   "detected_at": "2026-12-23",
+   "grade": "major"
+  },
+  {
+   "key": "news:starship-f16-double-catch:2026-12-23",
+   "trigger_id": null,
+   "name": "SpaceX가 Starship 16차 비행에서 포획에 성공했다는 영상 제목이다.",
+   "reason": "보도 감지(abc news & headlines – australian broadcasting corporation·abc7 los angeles·accuweather)",
+   "event": "WATCH: SpaceX catches Starship Flight 16",
+   "event_date": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdHpscTF1NXVnVWIzSmxOY3pld05RMUQwcVd4UjQxWHNnSzBRc0VwNW1ZeTlES2pRMmY0V2dzTkZ3NjIwQUpaZHN1a2txY2NZQUVVM0tzZXh5MFpFQ0lVSmVDQWQ4U3hNWWp4X3Q3azhOS1djeXloQi1feXcxNm5icDNpaWwybTdrTnRMcUk5dFI5X1RNQzlr0gGcAUFVX3lxTE9sN3hsTXdBTktJdkxxU1YzWjhpeDRoeUhtU3pOaW1xMHNUS0didlFmOU1PeV9RYnE5M2FNcWNsN0lCMWxxemZ2Mkhaa3l3NUc4UmszN3dQZER4a2dyMHlJQWdZVUNLVU1FeFdicWhqYXRZWC00bWpQZUdPR2lLRzFkclBMcTBIaTF3SlA3aXROZW9TZGpXTmlHYjFnOA?oc=5",
+   "detected_at": "2026-12-23",
+   "grade": "major",
+   "source": "news"
+  },
+  {
+   "key": "news:starship-flight16-double-catch:2026-12-23",
+   "trigger_id": null,
+   "name": "SpaceX가 Starship과 Super Heavy 부스터를 모두 포획하는 첫 더블 캐치에 성공했다.",
+   "reason": "보도 감지(abc news - breaking news, latest news and videos·around prague·asianet newsable)",
+   "event": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher",
+   "event_date": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbW5qbWdxS1E0c0lvLW9wQWRlZlhUbDlPT19HZy1ZM1FSb2tORnhUakhOU3pXRk1YTmRVcFdSN1NjMWN5cldEWWdXYTE1TUpxQ3c5SGtRb2U2d3hQRjlVSWlDSjZOV29IYi1qRTkyYWZ0ZzdZSHE4VTY5elJTUkt0Y1R1WWNRamF2T0oxWE1NbkRUYkNxQTNxNUd5TlJiMGlSdmExQ1RtelRhZmNlNFRxanY5VlM?oc=5",
+   "detected_at": "2026-12-23",
+   "grade": "major",
+   "source": "news"
   }
  ],
  "dispatch_queue": [
   {
-   "key": "qn:2026-12-22:0834",
-   "run_id": "50923113751",
-   "queued_at": "2026-12-22T08:34+09:00",
+   "key": "qn:2026-12-23:0833",
+   "run_id": "51195492854",
+   "queued_at": "2026-12-23T08:33+09:00",
    "state": "queued",
    "trigger_id": "",
-   "name": "Starship 16차 비행에서 Super Heavy 부스터 포획이 이뤄졌다는 제목이다. · SpaceX의 Starship 16차 비행이 텍사스에서 발사됐다.",
+   "name": "SpaceX가 Starship 16차 비행에서 포획에 성공했다는 영상 제목이다. · SpaceX가 Starship과 Super Heavy 부스터를 모두 포획하는 첫 더블 캐치에 성공했다.",
    "reason": "보도 감지 2건(확인 대상 — 보도는 판단 근거가 아니다)",
    "urls": [
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRDhXaTI4akJ1aDBTemY4VGVIVlZWakZ6VlY4SnJlS1N5M3dKd1I2QzhNcEJwQlE2Sl9pM1FTXzRTbllZTXk1d3lpT2tfNFdjNWNCdnY2VjdJSDZ5QWY1UTcwTUdTajJjQVJIajFBQXZZYUExWXZXRjB2VjF6WGdJVWZ6ZlNmd0lZbzk1ZW1kWQ?oc=5",
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWkpTTHZKTUx3aGVJQmgwLWphSVpWOEJuUHJwYm1hS3NWS3V4NHB1NDlZN3ZZeTdEMkFUWG1WT1lLa1Z0N2w1Q0dNZDRZeTJSX2dBV2FudkNaQjR5Q0JDX0NpZFZERmxJSDFSTm55NFF2cXlsVzFWQnJJZmlBTE5UWHJBSnFTRkJYNmJyOVFQeXpyMTdqdVRIcEpvRWZ6c1BJZVpMcFNBU21nYkpXN1JtWUZ3WEh2QQ?oc=5",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMmtQUHF2Y3l3aDd5MVg0aWprZlBrNm1tS3V6a29GV2tUWU1rZjgwVm1BUFpBeUNmNElpMDBsUFZqOERNQ2lnek5WZTVlbU9vMER1c1g0SFI4SFh5QTZPeHQtSF9sLUE2UmVYdldtS3ZXRWItN1BON0Z6TVRyemROcXd4VnJTSWpSX1NDc0ZRVHBFdTZDdEHSAZsBQVVfeXFMUDBqUTY4bldlbGlKcUVBcGM1NnROTzAwN0IyOVJiOWtZemZDRzZwRVNWN2lTLWxiWnllYzNtbHc5Z0VWY2p5b2pRenVMcmlXaWxuYjVnS21RYWNTbWhpeDNNanY5Qlp6OXo1NVE2RkRkaGdLQ2lhLXNob3lRX05HLWJzZFNhdFVSUk8zUnluMmdBWDdGOXk4TzNSdkU?oc=5",
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTXhoMTBsNFd2N1VURndZSVJxU2FISEhtNUEtZlBUay05TS1QajNNd0pRWk8zMXVLWWZpZEM0MnVJYjJPV1RmRTZtZ3hvR1l4WE1TNjZQSFJrLVZtTUp3ZFVhbkZ5VDJhVlhpWTUtX0VJVTh4RXhrV25xNjQxeFZueUgyZG0zcEVfRkx3UlRqWTNscFZfV0djWXU2NGlNYWZFcjBiMFBFZ1B6Y1ZtUjVF?oc=5"
-   ]
-  },
-  {
-   "key": "qn:2026-12-22:1832",
-   "run_id": "51019863340",
-   "queued_at": "2026-12-22T18:32+09:00",
-   "state": "queued",
-   "trigger_id": "T23",
-   "name": "Grok AI가 도박과 자살을 부추겼다는 주장으로 머스크와 SpaceX가 소송을 당했다.",
-   "reason": "보도 감지 1건(확인 대상 — 보도는 판단 근거가 아니다)",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbTVTUVlsYnNoWG5zWUVSeG1BeWF5bzhIZWg5dHVVX0RDVVRLaGszeVRkLWVvMlRGX1FuQVk3a2VUd3Rfc1JfU1NDZlJSeUoyOTZfbk5rYXBaZkJ3OTg1NWphZ2poUzVtRVFyNWxtaXJjMmRQaXk2Sno5Y3hRQjlVdUdKVlJHQkg2bGV4aVh4VjVvc0xGNmJ4Q3lTU3FCVkJkQi1tNFFDQXp1NkFxcF8zaFhHaDRjUFV4em04TDlnQ3dfb2JUdlE?oc=5",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYUh6TXZabGlrYmlCTWFJckNiLWJzNjRQOF9ObkxhZmc1M0dlLW03WjNISWRQSTd2cWowX21RaXJpc2ZiNDdfZjh0Z1VoMnRjclhKZjR2a0YxSWk2WFdzcXBFbmpDU2V4aDBZdnRyZm1FMUE1c3NFUXlxTW4wUlJGWGs2QQ?oc=5"
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdHpscTF1NXVnVWIzSmxOY3pld05RMUQwcVd4UjQxWHNnSzBRc0VwNW1ZeTlES2pRMmY0V2dzTkZ3NjIwQUpaZHN1a2txY2NZQUVVM0tzZXh5MFpFQ0lVSmVDQWQ4U3hNWWp4X3Q3azhOS1djeXloQi1feXcxNm5icDNpaWwybTdrTnRMcUk5dFI5X1RNQzlr0gGcAUFVX3lxTE9sN3hsTXdBTktJdkxxU1YzWjhpeDRoeUhtU3pOaW1xMHNUS0didlFmOU1PeV9RYnE5M2FNcWNsN0lCMWxxemZ2Mkhaa3l3NUc4UmszN3dQZER4a2dyMHlJQWdZVUNLVU1FeFdicWhqYXRZWC00bWpQZUdPR2lLRzFkclBMcTBIaTF3SlA3aXROZW9TZGpXTmlHYjFnOA?oc=5",
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5VZEdFXzlLWF9abXpSenBZRUxMelM1UVMzQ3RDMEZnOExVbTk0c0pHSWtBeUVUOU9CaUNuMUZ4Zng5WmFmWnJ0SkVBSFRUR1JKLV9QOGVzYld3R1hrdm5J?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbW5qbWdxS1E0c0lvLW9wQWRlZlhUbDlPT19HZy1ZM1FSb2tORnhUakhOU3pXRk1YTmRVcFdSN1NjMWN5cldEWWdXYTE1TUpxQ3c5SGtRb2U2d3hQRjlVSWlDSjZOV29IYi1qRTkyYWZ0ZzdZSHE4VTY5elJTUkt0Y1R1WWNRamF2T0oxWE1NbkRUYkNxQTNxNUd5TlJiMGlSdmExQ1RtelRhZmNlNFRxanY5VlM?oc=5",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMFliTk52TXhOLTJiMkVBM3ZQT0FOZDJSX1ZyaEJ5eTJBdXc0RFVBT2pLdG1zOVdUWFRwNnpPaDh5cFFJZG84dmpsbnVUaVVHYmJZaHYxZWtpdVBsN0U1UnhhUzZRMDBTby0wUno4bEdJTk5GTThFclJaYVY4QWRYVHV6VGJIYUFONmExVTZVa1ZaWDA0MDJfS1NzU2wxM1o2VzJ3Y21JT3JLM2M?oc=5"
    ]
   }
  ],
  "hourly": {
-  "checked_at": "2026-12-22T18:32+09:00",
-  "last_success_at": "2026-12-22T09:31:02Z",
-  "last_run_at": "2026-12-22T09:30:13Z",
+  "checked_at": "2026-12-23T08:33+09:00",
+  "last_success_at": "2026-12-22T23:30:47Z",
+  "last_run_at": "2026-12-22T23:30:12Z",
   "last_conclusion": "success",
   "runs_24h": 50,
   "ok_24h": 50
