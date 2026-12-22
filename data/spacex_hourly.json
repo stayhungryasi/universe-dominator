@@ -9,6 +9,7 @@
   "0001628280-26-077534",
   "0001950047-26-012541",
   "0f867f0c-5422-4d44-93b8-d7faaae7019b",
+  "82873f6f-dc68-46bd-a3cb-456a3871ed27",
   "ir:https://ir.spacex.com/updates/releases-details/2026/SpaceX-Discontinues-Evaluation-of-Potential-Tesla-Combination-2026-kr83nkXnmc/default.aspx",
   "ir:https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/default.aspx",
   "ir:https://ir.spacex.com/updates/releases-details/2026/SpaceX-Thanks-Don-Harrison-for-His-Service-on-the-Board--2026-Si4CNaX_y_/default.aspx",
@@ -28,11 +29,6 @@
  },
  "heartbeat_date": "2026-12-22",
  "dm_log": [
-  {
-   "at": "2026-12-10T08:01+09:00",
-   "ok": true,
-   "head": "🫀 SpaceX 관제 일일 점검 — 12/10(목)"
-  },
   {
    "at": "2026-12-11T00:01+09:00",
    "ok": true,
@@ -125,6 +121,11 @@
   },
   {
    "at": "2026-12-22T12:00+09:00",
+   "ok": true,
+   "head": "🛰 SpaceX 감시 — 엔진 깨움 1건(긴급 0 · 중요 1) · 기록 0건"
+  },
+  {
+   "at": "2026-12-23T05:00+09:00",
    "ok": true,
    "head": "🛰 SpaceX 감시 — 엔진 깨움 1건(긴급 0 · 중요 1) · 기록 0건"
   }
@@ -376,6 +377,17 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926139807/xslF345X06/tm2632362-1_4seq1.xml",
    "detected_at": "2026-12-22",
    "grade": "major"
+  },
+  {
+   "key": "major:82873f6f-dc68-46bd-a3cb-456a3871ed27",
+   "trigger_id": null,
+   "name": "Starship | Starlink Group 31-3 (Starship Flight 16) — 발사 성공",
+   "reason": "중요 사건",
+   "event": "Starship | Starlink Group 31-3 (Starship Flight 16) — 발사 성공",
+   "event_date": "2026-12-21",
+   "url": "https://ll.thespacedevs.com/2.4.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/",
+   "detected_at": "2026-12-23",
+   "grade": "major"
   }
  ],
  "dispatches": [
@@ -575,9 +587,36 @@
     "https://www.sec.gov/Archives/edgar/data/1181412/000110465926139807/xslF345X06/tm2632362-1_4seq1.xml"
    ],
    "http": 204
+  },
+  {
+   "key": "q:2026-12-23:0500:1",
+   "run_id": "51155926864",
+   "queued_at": "2026-12-23T05:00+09:00",
+   "state": "sent",
+   "trigger_id": "",
+   "name": "Starship | Starlink Group 31-3 (Starship Flight 16) — 발사 성공",
+   "reason": "트리거·중요 사건 1건",
+   "urls": [
+    "https://ll.thespacedevs.com/2.4.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/"
+   ],
+   "http": 204
   }
  ],
  "events": [
+  {
+   "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+   "date": "2026-12-21",
+   "form": "발사",
+   "items": "",
+   "title": "Starship | Starlink Group 31-3 (Starship Flight 16) — 발사 성공",
+   "result": "Success",
+   "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
+   "kind": "starship",
+   "grade": "major",
+   "url": "https://ll.thespacedevs.com/2.4.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/",
+   "source": "Launch Library 2",
+   "label": "Starship"
+  },
   {
    "date": "2026-12-21",
    "form": "4",
