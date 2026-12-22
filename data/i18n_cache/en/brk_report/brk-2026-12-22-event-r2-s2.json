@@ -1,0 +1,14 @@
+{
+ "kind": "brk_report",
+ "id": "brk-2026-12-22-event-r2-s2",
+ "lang": "en",
+ "src_hash": "8d4faffb2914",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-22 18:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. False Trigger — What Woke It and What Was Fixed",
+  "md": "- What woke it: the measurement layer looks for an ISO date (YYYY-MM-DD) in the expected-date cell of 'pending' triggers. If the first date is before today, it fires an event round. It does not read free-text status, but it does read parenthetical descriptions in the expected-date cell (source: scripts/brk_watch.py `trigger_due`·`iso_dates`).\n- Relation to rules kept in past rounds: 2026-11-10-event-r2 fixed it so that 'the expected-date cell of a ruling trigger holds only one ruling checkpoint'. 2026-12-08-event fixed it so that 'no date is attached to filings whose obligation is unconfirmed' (source: [changelog](changelog.md)). This mistake came from a gap between the two rules. A **date with a different meaning** went into a cell where no date was meant to be placed.\n- What was fixed (judgment-layer side): the ISO date was removed from the T11 expected-date cell. ISO dates are not written in the expected-date cell of triggers that carry no date (T5 'schedule TBD' · T7·T11 'as needed'). The supporting date is written in the expected_vs_actual cell. The first dates of the other pending triggers are all real checkpoints — T10·T2 2027-02-27 · T3 2027-02-17 · T4 2027-05-01 · T6 2027-05-03 · T9 2027-06-30 (source: state.triggers_next_12m).\n- What was not fixed: the judgment layer does not write measurement-layer code (source: agent-research/berkshire/CLAUDE.md rule). Whether to have the measurement layer learn that 'a date in parentheses in the expected-date cell is not an expected date' is for operator review. It has been added to open_questions.\n- Re-firing: the measurement layer fires due only once per trigger and expected date (source: CLAUDE.md Berkshire probe section 'trigger due … once'). Since the date was removed, T11 will no longer fire on a date from the next round. It wakes only on detection of a 13D/A (material) or Form 4.\n"
+ }
+}

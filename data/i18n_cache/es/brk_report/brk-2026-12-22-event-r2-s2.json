@@ -1,0 +1,14 @@
+{
+ "kind": "brk_report",
+ "id": "brk-2026-12-22-event-r2-s2",
+ "lang": "es",
+ "src_hash": "8d4faffb2914",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-22 18:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. Falso disparo — qué lo activó y qué se corrigió",
+  "md": "- Lo que se activó: la capa de medición busca fechas ISO (YYYY-MM-DD) en la casilla de fecha prevista de los disparadores \"en espera\". Si la primera fecha es anterior a hoy, lanza una entrega por evento. No lee el estado en texto libre, pero sí la descripción entre paréntesis de la casilla de fecha prevista (fuente: scripts/brk_watch.py `trigger_due` · `iso_dates`).\n- Relación con las reglas de entregas pasadas: 2026-11-10-event-r2 corrigió que \"en la casilla de fecha prevista de un disparador de sentencia solo se anota un punto de verificación de la sentencia\". 2026-12-08-event corrigió que \"no se asigna fecha a presentaciones cuya obligación no está confirmada\" (fuente: [changelog](changelog.md)). Este error surgió de una laguna entre ambas reglas: en una casilla en la que se había decidido no poner fecha se introdujo una **fecha con otro significado**.\n- Lo corregido (lado de la capa de juicio): se borró la fecha ISO de la casilla de fecha prevista de T11. En la casilla de fecha prevista de los disparadores sin fecha (T5 \"calendario sin definir\" · T7·T11 \"eventual\") no se escribe fecha ISO. La fecha de respaldo se anota en la casilla expected_vs_actual. La primera fecha de los demás disparadores en espera es siempre un punto de verificación real — T10·T2 2027-02-27 · T3 2027-02-17 · T4 2027-05-01 · T6 2027-05-03 · T9 2027-06-30 (fuente: state.triggers_next_12m).\n- Lo que no se corrigió: la capa de juicio no escribe el código de la capa de medición (fuente: regla de agent-research/berkshire/CLAUDE.md). Decidir si se hace que la capa de medición sepa que \"una fecha entre paréntesis en la casilla de fecha prevista no es una fecha prevista\" es un asunto de revisión del operador. Se registró en open_questions.\n- Repetición: la capa de medición hace sonar due solo una vez por disparador y fecha prevista (fuente: CLAUDE.md, sección de la sonda de Berkshire, \"trigger due … 1 vez\"). Como se borró la fecha, T11 no volverá a sonar por fecha a partir de la próxima entrega. Solo se activará con la detección de un 13D/A (relevante) o de un Form 4.\n"
+ }
+}

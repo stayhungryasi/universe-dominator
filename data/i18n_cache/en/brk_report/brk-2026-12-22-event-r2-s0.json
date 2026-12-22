@@ -1,0 +1,13 @@
+{
+ "kind": "brk_report",
+ "id": "brk-2026-12-22-event-r2-s0",
+ "lang": "en",
+ "src_hash": "ad1eb19ce4b9",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-22 18:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "md": "\nRun date 2026-12-22 (KST) · Mode: event (incremental) · Previous round: 2026-12-22-event (round 10)\nReason: The measurement layer judged 'T11 expected date 2026-12-08' to be a past expected date and woke the engine (source: data/brk_watch.json trigger due). **T11 has no expected date.** When the previous round (same day) created T11, it entered 'as needed (no date set, following the 2026-12-08 revision of the expected method)' in the expected-date field. The measurement layer's `trigger_due` reads the first ISO date in the expected-date field as the expected date (source: scripts/brk_watch.py `trigger_due`). As a result, the date on which the expected method was revised was read as the expected date. The forecast was not wrong; this probe's notation was wrong.\n"
+ }
+}

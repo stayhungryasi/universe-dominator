@@ -1,0 +1,14 @@
+{
+ "kind": "brk_report",
+ "id": "brk-2026-12-22-event-r2-s6",
+ "lang": "es",
+ "src_hash": "e493a1bc4b32",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-22 18:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "Conclusión",
+  "md": "1. Conclusión en una frase: esta entrega es un falso disparo que la capa de medición activó al leer como fecha prevista una fecha incluida en la descripción de la casilla de fecha prevista de T11 (fuente: sección 1). Desde la entrega anterior hay 0 nuevas presentaciones, por lo que el veredicto, las probabilidades 25/50/25 y el valor ponderado por probabilidad de $470,4 se mantienen (fuente: [EDGAR](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001067983&type=&dateb=&owner=include&count=20)).\n2. Resumen en 5 líneas\n   - Lo que se activó: la capa de medición leyó como fecha prevista una fecha ISO incluida en la descripción de la casilla de fecha prevista de T11. T11 es un disparador \"eventual\" sin fecha (fuente: scripts/brk_watch.py `trigger_due`).\n   - Lo corregido: en la casilla de fecha prevista de los disparadores sin fecha no se escribe ninguna fecha ISO. La fecha de respaldo se coloca en la casilla expected_vs_actual (fuente: state.triggers_next_12m T11).\n   - 0 nuevas presentaciones: lo más reciente en EDGAR es del 2026-12-21 (Form 3 y 13D/A n.º 83) ([SEC](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001067983&type=&dateb=&owner=include&count=20)).\n   - Bloque de Buffett: 182.140 acciones A · 29,6 % de los derechos de voto · 69.607.000 acciones de Delta — sin cambios (fuente: tabla de la sección 0).\n   - Sin cumplimiento de R1~R6 — 25/50/25 · banda $265,4~$685,7 · cierre de la acción B del 21/12 de $577,74, sin cambios ([stockanalysis](https://stockanalysis.com/stocks/brk.b/history/)).\n3. Tres datos que conviene comprobar directamente antes de la próxima entrega\n   - Enmienda del Item 4 del 13D/A o Form 4 a nombre de los copresentantes: inicio de la conversión del bloque o de su traspaso a la fundación (T11, fuente: [SEC EDGAR](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001067983&type=&dateb=&owner=include&count=20)).\n   - Form 4 adicionales de Delta a nombre de Berkshire y el 13F del 4T26 (T3, estimado el 2027-02-17).\n   - Forma en que la capa de medición lee la fecha prevista en `trigger_due` (revisión del operador): con solo la regla de notación de la capa de juicio, hay una única barrera contra el próximo error (juicio)."
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "kind": "brk_report",
+ "id": "brk-2026-12-22-event-r2-s6",
+ "lang": "ja",
+ "src_hash": "e493a1bc4b32",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-22 18:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "結論",
+  "md": "1. 一文の結論: 今回の回次は、この探査がT11の予想日欄に記した説明中の日付(出典: 第1節)に測定層が反応して起こした誤作動である。前回の回次以降、新規開示が0件のため、判定・確率25/50/25・確率加重$470.4はそのままである(出典: [EDGAR](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001067983&type=&dateb=&owner=include&count=20))。\n2. ブリーフィング5行\n   - 起こしたもの: 測定層がT11予想日欄の説明中にあるISO日付を予想日として読み取った。T11は日付のない「随時」トリガーである(出典: scripts/brk_watch.py `trigger_due`)。\n   - 直したもの: 日付のないトリガーの予想日欄にはISO日付を書かない。根拠となる日付はexpected_vs_actual欄に置く(出典: state.triggers_next_12m T11)。\n   - 新規開示0件: EDGAR最新は2026-12-21(Form 3・13D/A 第83次)([SEC](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001067983&type=&dateb=&owner=include&count=20))。\n   - バフェット・ブロックA株182,140 · 議決権29.6% · デルタ69,607,000株 — 変化なし(出典: 第0節の表)。\n   - R1~R6の充足なし — 25/50/25・バンド$265.4~$685.7 · B株12/21終値$577.74のまま([stockanalysis](https://stockanalysis.com/stocks/brk.b/history/))。\n3. 次回の回次前に直接確認すべきデータ3点\n   - 共同代表名義の13D/A Item 4の改訂またはForm 4 — ブロック転換・財団移転の始まり(T11、出典: [SEC EDGAR](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001067983&type=&dateb=&owner=include&count=20))。\n   - バークシャー名義のデルタForm 4の追加分と4Q26 13F(T3、2027-02-17推定)。\n   - 測定層 `trigger_due` の予想日の読み取り方式(運営者レビュー) — 判断層の表記ルールだけでは、次の誤りを防ぐ防止線が1本しかない(判断)。"
+ }
+}

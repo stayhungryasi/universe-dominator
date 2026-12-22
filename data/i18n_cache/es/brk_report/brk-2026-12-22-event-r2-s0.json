@@ -1,0 +1,13 @@
+{
+ "kind": "brk_report",
+ "id": "brk-2026-12-22-event-r2-s0",
+ "lang": "es",
+ "src_hash": "ad1eb19ce4b9",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-22 18:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "md": "\nEjecución 2026-12-22 (KST) · modo evento (incremental) · ronda anterior 2026-12-22-event (ronda 10)\nMotivo: la capa de medición consideró 'T11 fecha prevista 2026-12-08' como una fecha prevista ya vencida y despertó el motor (fuente: data/brk_watch.json, trigger due). **T11 no tiene fecha prevista.** Al crear T11, la ronda anterior (del mismo día) escribió en la casilla de fecha prevista 'a demanda (no se fija fecha según la corrección del método de previsión de 2026-12-08)'. El `trigger_due` de la capa de medición lee como fecha prevista la primera fecha ISO de la casilla de fecha prevista (fuente: scripts/brk_watch.py `trigger_due`). Por eso la fecha en que se corrigió el método de previsión se leyó como fecha prevista. No fue la previsión la que falló, sino la notación de esta exploración.\n"
+ }
+}

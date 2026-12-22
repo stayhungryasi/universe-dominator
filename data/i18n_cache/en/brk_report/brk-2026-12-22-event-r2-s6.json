@@ -1,0 +1,14 @@
+{
+ "kind": "brk_report",
+ "id": "brk-2026-12-22-event-r2-s6",
+ "lang": "en",
+ "src_hash": "e493a1bc4b32",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-22 18:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "Conclusion",
+  "md": "1. One-sentence conclusion: This round is a false trigger, set off when the measurement layer reacted to a date in the description written in this probe's T11 expected-date cell (source: Section 1). Since the previous round there have been 0 new filings, so the verdict, the 25/50/25 probabilities and the probability-weighted $470.4 are unchanged (source: [EDGAR](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001067983&type=&dateb=&owner=include&count=20)).\n2. Five-line briefing\n   - What woke it: the measurement layer read the ISO date inside the description in the T11 expected-date cell as the expected date. T11 is an undated 'as needed' trigger (source: scripts/brk_watch.py `trigger_due`).\n   - What was fixed: ISO dates are not written in the expected-date cell of undated triggers. The supporting date goes in the expected_vs_actual cell (source: state.triggers_next_12m T11).\n   - 0 new filings: latest on EDGAR is 2026-12-21 (Form 3 · 13D/A No. 83) ([SEC](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001067983&type=&dateb=&owner=include&count=20)).\n   - Buffett block: 182,140 Class A shares · 29.6% voting power · delta 69,607,000 shares — unchanged (source: table in Section 0).\n   - R1~R6 not met — 25/50/25 · band $265.4~$685.7 · Class B 12/21 close $577.74 unchanged ([stockanalysis](https://stockanalysis.com/stocks/brk.b/history/)).\n3. Three data points to check directly before the next round\n   - A 13D/A Item 4 amendment or Form 4 under the joint-representative name — the start of a block conversion or foundation transfer (T11, source: [SEC EDGAR](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001067983&type=&dateb=&owner=include&count=20)).\n   - Additional delta Form 4 filings under Berkshire's name and the 4Q26 13F (T3, estimated 2027-02-17).\n   - How the measurement layer's `trigger_due` reads expected dates (operator review) — the judgment-layer notation rule alone leaves only one safeguard against the next error (judgment)."
+ }
+}

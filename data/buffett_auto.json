@@ -1,6 +1,6 @@
 {
- "generated_label": "2026-12-22 12:28",
- "generated_at": "2026-12-22T12:28:42.220044+09:00",
+ "generated_label": "2026-12-22 18:28",
+ "generated_at": "2026-12-22T18:28:36.907957+09:00",
  "items": {
   "NVDA": {
    "as_of": "2026-12-22",
@@ -321,7 +321,11 @@
     },
     "fcf_ttm": -46892000000.0,
     "display": "C",
-    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정"
+    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
+    "ai_view": {
+     "display": "C",
+     "reason": "음의 자유현금흐름과 분기당 $77B 대규모 자본지출로 실질 주주귀속이익 가시화 어려움"
+    }
    },
    "conversion": {
     "value": -0.7013,
@@ -341,7 +345,7 @@
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 / us-gaap_NetIncomeLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 (FY−Q1~Q3) ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 44건",
-   "confidence": "중",
+   "confidence": "하",
    "ttm_window": [
     {
      "period": "2026Q3",
@@ -359,14 +363,38 @@
      "period": "2025Q4",
      "end": "2025-12-31"
     }
-   ]
+   ],
+   "franchise": {
+    "need": "○",
+    "no_substitute": "○",
+    "no_price_reg": "△"
+   },
+   "risk5": {
+    "business_certainty": "△",
+    "mgmt_ability": "○",
+    "price": "△"
+   },
+   "capalloc": {
+    "cash_positive": 0,
+    "buyback": 0,
+    "debt_discipline": 1,
+    "score": 1,
+    "period": "2026"
+   },
+   "notes": "AWS 통행료 사업과 리테일 저마진 고자본의 혼합체로 순수 경제적해자보다 평가 할인 필요; AI 버블 우려와 메모리 비용 상승에 따른 자본지출 압력 동시 존재",
+   "_evidence": {
+    "franchise": "AWS는 클라우드 시장의 구조적 수요; 리테일은 대체불가능한 물류·인프라 보유",
+    "risk5": "Jeff Bezos calls AI a bubble 발언 vs 분기 $77B 지출 모순; Q3 earnings miss 반영된 이익 재조정 신호",
+    "capalloc": "Amazon posts negative free cash flow of $42.4 billion; Amazon hikes 2026 capex to $220 billion due to higher memory costs",
+    "owner_earnings": "negative free cash flow of $42.4 billion and $220 billion 2026 capex guidance indicate earnings display reliability issue"
+   }
   },
   "TSM": {
    "as_of": "2026-12-22",
    "period": null,
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
-    "value": 15.47
+    "value": 15.43
    },
    "eps_status": null,
    "roe_tangible": 0.3627,
@@ -428,11 +456,7 @@
     },
     "fcf_ttm": 45281000000.0,
     "display": "C",
-    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
-    "ai_view": {
-     "display": "B",
-     "reason": "AI 칩 수요 급증(245% YoY)으로 단기 성장 가시화되나, 10년 추정 불확실성 ±30% 초과로 정상화된 주주이익 가시성 부족"
-    }
+    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정"
    },
    "conversion": {
     "value": 0.9714,
@@ -452,7 +476,7 @@
    "g_forward_source": null,
    "method": "SEC XBRL 조정 · us-gaap_ProfitLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 (FY−Q1~Q3) / us-gaap_ProfitLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 ÷ us-gaap_EarningsPerShareDiluted 역산",
    "source": "Finnhub financials-reported · 분기 36건",
-   "confidence": "하",
+   "confidence": "중",
    "ttm_window": [
     {
      "period": "2026Q4",
@@ -472,36 +496,14 @@
     }
    ],
    "g_forward_status": "전망치 이상(62%) — 취재 필요",
-   "notes": "AI 커스텀칩 판매 폭증으로 단기 가이던스 상향하나, 장기 사업 모델 지속성에 대한 근거 부재; 현재 주가는 낙관적 AI 수요 시나리오 선반영된 상태",
-   "franchise": {
-    "need": "○",
-    "no_substitute": "○",
-    "no_price_reg": "△"
-   },
-   "risk5": {
-    "business_certainty": "△",
-    "mgmt_ability": "○",
-    "price": "✕"
-   },
-   "capalloc": {
-    "cash_positive": 1,
-    "buyback": 1,
-    "score": 2,
-    "period": "2026H1"
-   },
-   "_evidence": {
-    "franchise": "AI chip sales soar 245%, strong guidance issued; Google, OpenAI 등 주요 고객과의 관계 유지",
-    "risk5": "AI jitters pressure shares, valuation multiple 확대에 따른 가격 리스크 명시; Q4 earnings 결과에 따른 ±double digit 주가 변동성 가능",
-    "capalloc": "Earnings beat 및 shareholder initiatives 진행 중으로 현금 창출 및 환원 활동 시사",
-    "owner_earnings": "AI 칩 수요 불확실성으로 인해 정상화된 주주이익 추정 범위가 ±30% 초과, CEO의 AI labs 성장 토론 있으나 장기 지속성 증명 부족"
-   }
+   "notes": "전망치 이상(62%) — 취재 필요"
   },
   "SPCX": {
    "as_of": "2026-12-22",
    "period": null,
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
-    "value": 0.24
+    "value": 0.23
    },
    "eps_status": null,
    "roe_tangible": -0.0238,
@@ -536,7 +538,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 1.86
+    "value": 1.85
    },
    "eps_status": null,
    "roe_tangible": 0.3005,
@@ -1145,7 +1147,12 @@
     "asof": "2026-09-30",
     "source": "yfinance 대차대조표·손익계산서"
    },
-   "owner_earnings": null,
+   "owner_earnings": {
+    "ai_view": {
+     "display": "B",
+     "reason": "High cyclical volatility masks underlying capex requirements; 20조 won capex baseline limits margin sustainability"
+    }
+   },
    "conversion": null,
    "conversion_status": {
     "state": "foreign"
@@ -1157,9 +1164,31 @@
    "g_forward_source": null,
    "method": "GAAP 미조정 (해외 공시 — 투자손익 조정 없음)",
    "source": "yfinance TTM 희석 EPS",
-   "confidence": null,
+   "confidence": "하",
    "g_forward_status": "전망치 이상(197%) — 취재 필요",
-   "notes": "전망치 이상(197%) — 취재 필요"
+   "notes": "Buyback program signals management confidence but cannot offset cyclical earnings swings and structural capex demands inherent to semiconductor manufacturing",
+   "franchise": {
+    "need": "○",
+    "no_substitute": "○",
+    "no_price_reg": "△"
+   },
+   "risk5": {
+    "business_certainty": "△",
+    "price": "✕"
+   },
+   "capalloc": {
+    "cash_positive": 1,
+    "buyback": 1,
+    "no_dilution": 1,
+    "score": 3,
+    "period": "2026H1"
+   },
+   "_evidence": {
+    "franchise": "HBM4 mass production entry with 76% operating margin indicates competitive moat in advanced chips",
+    "risk5": "Chinese competitor tech claims and U.S. AI spending concerns create demand uncertainty; cyclical earnings volatility evident in headlines",
+    "capalloc": "SK Hynix plans $28.6 billion buyback; doubles pace of share buybacks; Q2 revenue 79.3T won with 76% operating margin",
+    "owner_earnings": "Cyclical production cycles without 20조 won capex cannot sustain margins; buyback activity masks structural capex constraints"
+   }
   },
   "ASML": {
    "as_of": "2026-12-22",
@@ -1860,7 +1889,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 731.67
+    "value": 746.24
    },
    "eps_status": null,
    "roe_tangible": 1.0681,
@@ -1895,7 +1924,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 176.91
+    "value": 178.17
    },
    "eps_status": null,
    "roe_tangible": 0.3295,
@@ -1930,7 +1959,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 787.92
+    "value": 787.93
    },
    "eps_status": null,
    "roe_tangible": 0.5398,
@@ -1965,7 +1994,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 33.24
+    "value": 35.14
    },
    "eps_status": null,
    "roe_tangible": 0.3547,
@@ -2054,5 +2083,5 @@
    ]
   }
  ],
- "scout_label": "2026-12-22 12:29"
+ "scout_label": "2026-12-22 18:29"
 }
