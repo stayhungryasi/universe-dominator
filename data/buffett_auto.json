@@ -1,6 +1,6 @@
 {
- "generated_label": "2026-12-23 12:28",
- "generated_at": "2026-12-23T12:28:53.184187+09:00",
+ "generated_label": "2026-12-23 18:29",
+ "generated_at": "2026-12-23T18:29:16.665811+09:00",
  "items": {
   "NVDA": {
    "as_of": "2026-12-23",
@@ -366,7 +366,7 @@
    "period": null,
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
-    "value": 15.43
+    "value": 14.96
    },
    "eps_status": null,
    "roe_tangible": 0.3627,
@@ -510,7 +510,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 1.86
+    "value": 1.85
    },
    "eps_status": null,
    "roe_tangible": 0.3005,
@@ -524,7 +524,12 @@
     "asof": "2026-09-30",
     "source": "yfinance 대차대조표·손익계산서"
    },
-   "owner_earnings": null,
+   "owner_earnings": {
+    "ai_view": {
+     "display": "C",
+     "reason": "유가 사이클 종속성과 현금흐름 위기가 실제 보유 소득 추정을 불확실하게 만듦"
+    }
+   },
    "conversion": null,
    "conversion_status": {
     "state": "foreign"
@@ -536,7 +541,31 @@
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "GAAP 미조정 (해외 공시 — 투자손익 조정 없음)",
    "source": "yfinance TTM 희석 EPS",
-   "confidence": "중"
+   "confidence": "하",
+   "franchise": {
+    "need": "○",
+    "no_substitute": "○",
+    "no_price_reg": "✕"
+   },
+   "risk5": {
+    "business_certainty": "✕",
+    "mgmt_ability": "△",
+    "price": "✕"
+   },
+   "capalloc": {
+    "cash_positive": 1,
+    "buyback": 1,
+    "debt_discipline": 1,
+    "score": 3,
+    "period": "2024H2"
+   },
+   "notes": "트릴리언달러 평가는 지정학적 프리미엄 반영; 구조적으로 에너지 전환 리스크 내재",
+   "_evidence": {
+    "franchise": "에너지는 대체불가능한 필수재이며 사우디 아람코는 초저비용 생산자",
+    "risk5": "유가 사이클이 쿠폰을 결정하고 높은 유가도 아람코의 가장 큰 문제를 해결하지 못함; 연간 이익 급락 보도; 현금흐름 위기 보도",
+    "capalloc": "첫 주식매입 발표; 사우디 예산 적자 급증으로 정부의 현금 인출 압박 증대",
+    "owner_earnings": "기록적 이익이 성장하는 현금흐름 위기를 은폐한다는 보도"
+   }
   },
   "META": {
    "as_of": "2026-12-23",
@@ -1078,7 +1107,7 @@
    "g_forward_source": null,
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − 비영업(us-gaap_NonoperatingIncomeExpense+us-gaap_InterestExpense)×0.79 / us-gaap_NetIncomeLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 / us-gaap_NetIncomeLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 (FY−Q1~Q3) ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 49건",
-   "confidence": "하",
+   "confidence": "중",
    "ttm_window": [
     {
      "period": "2026Q3",
@@ -1098,26 +1127,7 @@
     }
    ],
    "g_forward_status": "전망치 이상(106%) — 취재 필요",
-   "notes": "데이터센터 매출 97% 증가로 성장성 입증되었으나, NVDA와의 경쟁 심화 및 가격 책정력 약화가 10년 쿠폰 모델에 부합하지 않음",
-   "franchise": {
-    "need": "○",
-    "no_substitute": "△",
-    "no_price_reg": "△"
-   },
-   "risk5": {
-    "business_certainty": "△",
-    "mgmt_ability": "○",
-    "price": "✕"
-   },
-   "capalloc": {
-    "cash_positive": 1,
-    "score": 1
-   },
-   "_evidence": {
-    "franchise": "AMD's data center revenue nearly doubles in Q3 and CEO Su expects growth to accelerate",
-    "risk5": "AMD stock flat following strong Q3 earnings beat — 강한 실적에도 주가 반응 제한적으로 경쟁 심화 시사; Cathie Wood's ARK Has Been Adding AMD While Cutting NVIDIA — 대체재 관계 확인",
-    "capalloc": "AMD Earnings: Strong Data Center Outlook Points to Upside for Stock — 긍정적 현금흐름 전망"
-   }
+   "notes": "전망치 이상(106%) — 취재 필요"
   },
   "000660.KS": {
    "as_of": "2026-12-23",
@@ -1888,7 +1898,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 172.44
+    "value": 178.17
    },
    "eps_status": null,
    "roe_tangible": 0.3295,
@@ -2047,5 +2057,5 @@
    ]
   }
  ],
- "scout_label": "2026-12-23 12:30"
+ "scout_label": "2026-12-23 18:30"
 }
