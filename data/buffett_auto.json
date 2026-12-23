@@ -1,6 +1,6 @@
 {
- "generated_label": "2026-12-23 08:30",
- "generated_at": "2026-12-23T08:30:01.322541+09:00",
+ "generated_label": "2026-12-23 12:28",
+ "generated_at": "2026-12-23T12:28:53.184187+09:00",
  "items": {
   "NVDA": {
    "as_of": "2026-12-23",
@@ -321,11 +321,7 @@
     },
     "fcf_ttm": -46892000000.0,
     "display": "C",
-    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
-    "ai_view": {
-     "display": "C",
-     "reason": "$42.4B 음의 잉여현금흐름과 $220B 자본지출 가이드상향으로 순이익과 실질 주주이익의 괴리 심화"
-    }
+    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정"
    },
    "conversion": {
     "value": -0.7013,
@@ -345,7 +341,7 @@
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 / us-gaap_NetIncomeLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 (FY−Q1~Q3) ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 44건",
-   "confidence": "하",
+   "confidence": "중",
    "ttm_window": [
     {
      "period": "2026Q3",
@@ -363,30 +359,7 @@
      "period": "2025Q4",
      "end": "2025-12-31"
     }
-   ],
-   "franchise": {
-    "need": "○",
-    "no_substitute": "○",
-    "no_price_reg": "△"
-   },
-   "risk5": {
-    "business_certainty": "△",
-    "mgmt_ability": "○",
-    "price": "△"
-   },
-   "capalloc": {
-    "cash_positive": 0,
-    "debt_discipline": 0,
-    "score": 0,
-    "period": "2026H1"
-   },
-   "notes": "AWS 통행료 사업과 리테일 저마진 고자본의 혼합체로서 자본집약도 상승 중; 2026 capex 미변경 → 상향 수정은 인플레이션 압력 신호",
-   "_evidence": {
-    "franchise": "AWS accelerating growth, Amazon hikes 2026 capex to $220 billion due to higher memory costs",
-    "risk5": "Amazon posts negative free cash flow of $42.4 billion; Amazon slides after sales and capex guidance overshadow accelerating AWS growth",
-    "capalloc": "Amazon posts negative free cash flow of $42.4 billion, holds 2026 capex unchanged / Amazon hikes 2026 capex to $220 billion",
-    "owner_earnings": "negative free cash flow of $42.4 billion and capex guidance overshadow accelerating AWS growth"
-   }
+   ]
   },
   "TSM": {
    "as_of": "2026-12-23",
@@ -502,7 +475,7 @@
    "period": null,
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
-    "value": 0.23
+    "value": 0.24
    },
    "eps_status": null,
    "roe_tangible": -0.0238,
@@ -1105,7 +1078,7 @@
    "g_forward_source": null,
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − 비영업(us-gaap_NonoperatingIncomeExpense+us-gaap_InterestExpense)×0.79 / us-gaap_NetIncomeLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 / us-gaap_NetIncomeLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 (FY−Q1~Q3) ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 49건",
-   "confidence": "중",
+   "confidence": "하",
    "ttm_window": [
     {
      "period": "2026Q3",
@@ -1125,7 +1098,26 @@
     }
    ],
    "g_forward_status": "전망치 이상(106%) — 취재 필요",
-   "notes": "전망치 이상(106%) — 취재 필요"
+   "notes": "데이터센터 매출 97% 증가로 성장성 입증되었으나, NVDA와의 경쟁 심화 및 가격 책정력 약화가 10년 쿠폰 모델에 부합하지 않음",
+   "franchise": {
+    "need": "○",
+    "no_substitute": "△",
+    "no_price_reg": "△"
+   },
+   "risk5": {
+    "business_certainty": "△",
+    "mgmt_ability": "○",
+    "price": "✕"
+   },
+   "capalloc": {
+    "cash_positive": 1,
+    "score": 1
+   },
+   "_evidence": {
+    "franchise": "AMD's data center revenue nearly doubles in Q3 and CEO Su expects growth to accelerate",
+    "risk5": "AMD stock flat following strong Q3 earnings beat — 강한 실적에도 주가 반응 제한적으로 경쟁 심화 시사; Cathie Wood's ARK Has Been Adding AMD While Cutting NVIDIA — 대체재 관계 확인",
+    "capalloc": "AMD Earnings: Strong Data Center Outlook Points to Upside for Stock — 긍정적 현금흐름 전망"
+   }
   },
   "000660.KS": {
    "as_of": "2026-12-23",
@@ -1861,7 +1853,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 746.24
+    "value": 731.67
    },
    "eps_status": null,
    "roe_tangible": 1.0681,
@@ -1931,7 +1923,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 787.93
+    "value": 787.92
    },
    "eps_status": null,
    "roe_tangible": 0.5398,
@@ -1966,7 +1958,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 35.14
+    "value": 33.24
    },
    "eps_status": null,
    "roe_tangible": 0.3547,
@@ -2055,5 +2047,5 @@
    ]
   }
  ],
- "scout_label": "2026-12-23 08:31"
+ "scout_label": "2026-12-23 12:30"
 }

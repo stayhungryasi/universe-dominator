@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-23-event-s2",
+ "lang": "en",
+ "src_hash": "d79d30fc4117",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-23 12:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. Where it touches the judgment layer",
+  "md": "\n| Item | Handling | Source |\n|---|---|---|\n| Ship recovery definition | The requirement is a successful launch record plus an official summary or two Tier 1 reports. There is currently one Tier 1 report → determination pending | `state.definitions.ship_recovery.pending` |\n| B-2027-1 | One confirmed Ship recovery + one pending determination. It is already at one or more, so it stays 'in progress' | `state.milestones` |\n| T3 | The result confirmation was recorded. The checkpoint is 12/28 (KST) for supplementary evidence | `state.triggers_next_12m` |\n| Probability rules | R2 was exhausted in 2026-11-15 r3. No rule is conditioned on two-stage recovery | `state.probability_adjustment_rules` |\n\n- The requirement was set before seeing the result (2026-11-15). It is not lowered after seeing the result (source: `state.definitions.ship_recovery`).\n\n---\n"
+ }
+}

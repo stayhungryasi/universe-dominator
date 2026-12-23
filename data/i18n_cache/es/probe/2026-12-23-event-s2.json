@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-23-event-s2",
+ "lang": "es",
+ "src_hash": "d79d30fc4117",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-23 12:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. Dónde toca la capa de juicio",
+  "md": "\n| Objeto | Tratamiento | Fuente |\n|---|---|---|\n| Definición de recuperación de Ship | El requisito es un registro de lanzamiento exitoso más un resumen oficial o 2 fuentes de prensa de primer nivel. Ahora hay 1 de primer nivel → a la espera de decisión | `state.definitions.ship_recovery.pending` |\n| B-2027-1 | 1 recuperación de Ship confirmada + 1 decisión pendiente. Como ya hay 1 o más, sigue en «en curso» | `state.milestones` |\n| T3 | Se registró la confirmación del resultado. El punto de control es el 28/12 (KST), para reforzar la evidencia | `state.triggers_next_12m` |\n| Regla de probabilidad | R2 se agotó en 2026-11-15 r3. No hay ninguna regla que tome como condición la recuperación de dos etapas | `state.probability_adjustment_rules` |\n\n- El requisito se fijó antes de ver el resultado (2026-11-15). No se rebaja después de verlo (fuente: `state.definitions.ship_recovery`).\n\n---\n"
+ }
+}

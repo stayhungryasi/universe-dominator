@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-23-event-s1",
+ "lang": "en",
+ "src_hash": "52e8a1380e69",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-23 12:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "0. Events confirmed since the previous run",
+  "md": "\n| Date | Origin | Content | Touches | Source |\n|---|---|---|---|---|\n| 12/22 19:48 UTC | ④ Launch record | 'Ship 43 has landed.' · Status 'Launch Successful' · Ship landing attempt true · success true · 'Ship 43 has returned to its launch site at Starbase.' · Booster 23 success · Updated 19:51:54 UTC | T3 · B-2027-1 | [LL2 Flight 16](https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/) |\n| 12/22 14:49 EST | ⑤ Tier 1 report | Ship 43 settled onto the mechanical arms of the Starbase launch tower · about 22 hours of flight · one booster engine failed to relight, but the booster returned to the tower about 6 minutes after liftoff · 24 Starlink V3 satellites deployed | T3 | [CNBC 12/22](https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html) |\n| 12/22 | ② Company statement (quoted in press) | 'This flight marks the first time an orbital launch vehicle was fully recovered back on the launch pad' | T3 | [CNBC 12/22](https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html) |\n\n- The CEO said the two vehicles would be flown again. As this is a statement, it is listed only in the candidate table (source: [CNBC 12/22](https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html) · `state.musk_statements_as_milestone_candidates_only`).\n- Bloomberg's two 12/22 videos returned a 403 on the page. The company flight summary page also did not yield its body text (source: lookup results from this run).\n- In the measurement-layer event list, there is no company 8-K after 12/7 (source: `data/spacex_watch.json`).\n\n---\n"
+ }
+}

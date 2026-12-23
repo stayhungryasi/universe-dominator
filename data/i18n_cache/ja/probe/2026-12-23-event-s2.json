@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-23-event-s2",
+ "lang": "ja",
+ "src_hash": "d79d30fc4117",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-23 12:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. 判断層に関わる箇所",
+  "md": "\n| 対象 | 処理 | 出典 |\n|---|---|---|\n| Ship 回収の定義 | 要件は打ち上げ記録での成功に加え、公式サマリーまたは一級報道2件である。現在は一級1件である → 判定待ち | `state.definitions.ship_recovery.pending` |\n| B-2027-1 | Ship 回収1回確定 + 判定待ち1件。すでに1回以上のため「進行」のままである | `state.milestones` |\n| T3 | 結果確定を記録した。確認日は根拠補強用の12/28(KST)である | `state.triggers_next_12m` |\n| 確率ルール | R2 は 2026-11-15 r3 で消尽した。二段回収を条件とするルールはない | `state.probability_adjustment_rules` |\n\n- 要件は結果を見る前(2026-11-15)に定めた。結果を見た後に引き下げることはしない (出典: `state.definitions.ship_recovery`)。\n\n---\n"
+ }
+}
