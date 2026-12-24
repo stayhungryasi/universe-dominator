@@ -1,6 +1,6 @@
 {
- "generated_label": "2026-12-24 08:29",
- "generated_at": "2026-12-24T08:29:29.845279+09:00",
+ "generated_label": "2026-12-24 12:44",
+ "generated_at": "2026-12-24T12:44:04.125141+09:00",
  "items": {
   "NVDA": {
    "as_of": "2026-12-24",
@@ -54,7 +54,7 @@
    "g_forward_source": null,
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − (us-gaap_GainLossOnInvestments)×0.79 / us-gaap_NetIncomeLoss − (us-gaap_GainLossOnInvestments)×0.79 (FY−Q1~Q3) ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 50건",
-   "confidence": "중",
+   "confidence": "하",
    "ttm_window": [
     {
      "period": "2027Q3",
@@ -74,7 +74,28 @@
     }
    ],
    "g_forward_status": "전망치 이상(87%) — 취재 필요",
-   "notes": "전망치 이상(87%) — 취재 필요"
+   "notes": "현재 저평가 논쟁에도 불구하고 고객 종속성 심화와 대체 불가능성 상실이 본질적 위험",
+   "franchise": {
+    "need": "○",
+    "no_substitute": "✕",
+    "no_price_reg": "✕"
+   },
+   "risk5": {
+    "business_certainty": "✕",
+    "mgmt_ability": "○",
+    "price": "△"
+   },
+   "capalloc": {
+    "cash_positive": 1,
+    "buyback": 1,
+    "score": 2,
+    "period": "2026H1"
+   },
+   "_evidence": {
+    "franchise": "대형 세입자 전원이 자체칩으로 이탈 예고 — 10년 뒤 월세를 적을 수 없다",
+    "risk5": "Michael Burry의 NVDA 빠른 청산 후 AVGO 전환 — Nvidia Reign Fades",
+    "capalloc": "Nvidia Buybacks Could Be the Most Generous of All Time, Beating Apple"
+   }
   },
   "AAPL": {
    "as_of": "2026-12-24",
@@ -431,7 +452,7 @@
     "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
     "ai_view": {
      "display": "B",
-     "reason": "AI 칩 수요 급증(245% YoY)으로 실적 상향이나 커스텀 AI 칩 수요의 10년 지속성 불확실"
+     "reason": "AI 칩 수요 급성장(245%) 중이나 10년 추정범위 ±30% 초과로 가시성 제한"
     }
    },
    "conversion": {
@@ -472,7 +493,7 @@
     }
    ],
    "g_forward_status": "전망치 이상(62%) — 취재 필요",
-   "notes": "AI 인프라 사이클 수혜 명확하나 NVIDIA 종속성 및 고객 집중도 리스크 존재",
+   "notes": "AI 칩셋 주기 의존도 높음, 밸류에이션 정상화 시점 미정",
    "franchise": {
     "need": "○",
     "no_substitute": "○",
@@ -486,15 +507,14 @@
    "capalloc": {
     "cash_positive": 1,
     "buyback": 1,
-    "no_dilution": 1,
-    "score": 3,
-    "period": "2026H1"
+    "score": 2,
+    "period": "2026Q4"
    },
    "_evidence": {
-    "franchise": "AI chip sales soar 245%, custom AI chip demand drives revenue growth, natural winner positioning in post-NVIDIA era",
-    "risk5": "AI jitters pressure shares, valuation dependent on sustained AI demand trajectory, Michael Burry's quick NVDA exit vs AVGO long signals timing risk",
-    "capalloc": "$20 Billion buyback authorization, cash positive operations supporting capital allocation discipline",
-    "owner_earnings": "Q4 beats on earnings and strong guidance, AI chip revenue concentration creates earnings volatility beyond management control"
+    "franchise": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+    "risk5": "AI Jitters Pressure Shares; valuation multiple 불확실성 지적",
+    "capalloc": "Strong guidance issued, positive earnings beat suggests cash generation intact",
+    "owner_earnings": "AI chip sales soar 245% but custom AI chip coupon 10-year estimate range exceeds ±30% threshold"
    }
   },
   "SPCX": {
@@ -502,7 +522,7 @@
    "period": null,
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
-    "value": 0.23
+    "value": 0.24
    },
    "eps_status": null,
    "roe_tangible": -0.0238,
@@ -554,7 +574,7 @@
    "owner_earnings": {
     "ai_view": {
      "display": "C",
-     "reason": "유가 사이클 의존성이 높고 현금흐름 위기 신호가 나타나며 지정학적 리스크로 예측 불가능"
+     "reason": "유가 사이클 종속성으로 인한 순이익 예측 불가능성과 현금흐름 위기 신호 동시 발생"
     }
    },
    "conversion": null,
@@ -577,21 +597,22 @@
    "risk5": {
     "business_certainty": "✕",
     "mgmt_ability": "△",
-    "price": "✕"
+    "price": "✕",
+    "tax_inflation": "✕"
    },
    "capalloc": {
     "cash_positive": 1,
     "buyback": 1,
-    "debt_discipline": 1,
+    "no_dilution": 1,
     "score": 3,
-    "period": "2024H2"
+    "period": "2026H1"
    },
-   "notes": "트릴리언달러 평가는 유가와 지정학적 공급 제약에 완전 종속되어 있으며, 수익 증가가 현금흐름 개선으로 전환되지 않는 구조적 문제 존재",
+   "notes": "유가 변동성에 절대 종속된 구조로 버핏이 추구하는 예측가능한 프랜차이즈 가치에 불부합; 공급 중단·지정학적 리스크 고조.",
    "_evidence": {
-    "franchise": "에너지는 대체 불가능한 필수재이나 가격 규제 대상",
-    "risk5": "유가 사이클이 수익을 결정하고 Houthi 공격으로 공급 차질 발생 중; 'Aramco's Record Profits Hide a Growing Cash Flow Crisis'",
-    "capalloc": "첫 자사주 매입 발표 및 흑자 현금흐름 유지",
-    "owner_earnings": "'Why Higher Oil Prices Aren't Solving Saudi Aramco's Biggest Problems' + 'Aramco's Record Profits Hide a Growing Cash Flow Crisis'"
+    "franchise": "Crude Oil rises for a fifth day following attacks on Saudi energy sites; IMF warns attacks on Saudi Arabia could hurt global economy after strike on Aramco headquarters",
+    "risk5": "Aramco's Record Profits Hide a Growing Cash Flow Crisis; Why Higher Oil Prices Aren't Solving Saudi Aramco's Biggest Problems; Saudi budget deficit more than doubles on war, Aramco fees",
+    "capalloc": "Aramco posts drop in annual profit, announces first buyback",
+    "owner_earnings": "Higher oil prices boost Saudi Aramco profits despite disruption from attacks; Saudi Aramco profits jump 35% despite attacks on oil facilities"
    }
   },
   "META": {
@@ -1042,11 +1063,7 @@
     },
     "fcf_ttm": 12913000000.0,
     "display": "C",
-    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
-    "ai_view": {
-     "display": "B",
-     "reason": "예측 가능성은 최상급이나 저마진 리테일로 인한 수익성 제약"
-    }
+    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정"
    },
    "conversion": {
     "value": 0.3579,
@@ -1066,7 +1083,7 @@
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − (us-gaap_GainLossOnInvestments)×0.79 / us-gaap_NetIncomeLoss − (us-gaap_GainLossOnInvestments)×0.79 (FY−Q1~Q3) ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 51건",
-   "confidence": "하",
+   "confidence": "중",
    "ttm_window": [
     {
      "period": "2027Q3",
@@ -1084,30 +1101,7 @@
      "period": "2026Q4",
      "end": "2026-01-31"
     }
-   ],
-   "franchise": {
-    "need": "○",
-    "no_substitute": "○",
-    "no_price_reg": "△"
-   },
-   "risk5": {
-    "business_certainty": "○",
-    "mgmt_ability": "○",
-    "price": "△"
-   },
-   "capalloc": {
-    "cash_positive": 1,
-    "buyback": 1,
-    "debt_discipline": 1,
-    "score": 3
-   },
-   "notes": "통행료형 경계주로 Costco 멤버십 모델 대비 수익성 열위; 최근 아웃룩 조정으로 시장 반응 부정적(9% 하락)",
-   "_evidence": {
-    "franchise": "Walmart Expands Connect Into Sam's Club, Global Markets And Streaming TV - 에코시스템 확장으로 체계적 경제성 강화",
-    "risk5": "Walmart hikes outlook as CEO tells CNBC retailer aims to keep prices low despite soaring fuel costs - 관리진 능력 입증; 예측 가능한 저가 전략 기반 사업 확실성",
-    "capalloc": "Walmart Post-Earnings: Stock Helped By Market Turmoil - 현금 창출 및 주주 환원 역량 확인",
-    "owner_earnings": "Walmart stock tumbles 9% after outlook disappoints Wall Street - 아웃룩 하향으로 수익성 성장률 조정 필요"
-   }
+   ]
   },
   "AMD": {
    "as_of": "2026-12-24",
@@ -1141,11 +1135,7 @@
     },
     "fcf_ttm": 7056000000.0,
     "display": "C",
-    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
-    "ai_view": {
-     "display": "B",
-     "reason": "AI 칩 수요 순환성과 경쟁 심화로 10년 쿠폰 추정 범위 불확실"
-    }
+    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정"
    },
    "conversion": {
     "value": 0.8263,
@@ -1165,7 +1155,7 @@
    "g_forward_source": null,
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − 비영업(us-gaap_NonoperatingIncomeExpense+us-gaap_InterestExpense)×0.79 / us-gaap_NetIncomeLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 / us-gaap_NetIncomeLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 (FY−Q1~Q3) ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 49건",
-   "confidence": "하",
+   "confidence": "중",
    "ttm_window": [
     {
      "period": "2026Q3",
@@ -1185,28 +1175,7 @@
     }
    ],
    "g_forward_status": "전망치 이상(106%) — 취재 필요",
-   "notes": "데이터센터 97% 성장과 CEO 주식매도 신호의 불일치 주목 필요",
-   "franchise": {
-    "need": "○",
-    "no_substitute": "△",
-    "no_price_reg": "△"
-   },
-   "risk5": {
-    "business_certainty": "△",
-    "mgmt_ability": "○",
-    "price": "✕"
-   },
-   "capalloc": {
-    "cash_positive": 1,
-    "score": 1,
-    "period": "2026H1"
-   },
-   "_evidence": {
-    "franchise": "AMD's data center revenue nearly doubles in Q3 and CEO Su expects growth to accelerate",
-    "risk5": "Analyst Says OpenAI Hit Chip Stocks Harder Than Congress Did; AMD stock flat following strong Q3 earnings beat",
-    "capalloc": "AMD Earnings: Strong Data Center Outlook Points to Upside for Stock",
-    "owner_earnings": "NVDA와 동일 논리 — AI 칩 10년 쿠폰 추정 범위 초과; Mizuho Picks AMD Stock Over Nvidia, but Shares Trade 41% Above GF Value"
-   }
+   "notes": "전망치 이상(106%) — 취재 필요"
   },
   "000660.KS": {
    "as_of": "2026-12-24",
@@ -1227,12 +1196,7 @@
     "asof": "2026-09-30",
     "source": "yfinance 대차대조표·손익계산서"
    },
-   "owner_earnings": {
-    "ai_view": {
-     "display": "A",
-     "reason": "104.6T won revenue at 80% operating margin with disciplined capital return demonstrates genuine cash generation, though cyclical capex requirements (20조 won floor) must sustain moat"
-    }
-   },
+   "owner_earnings": null,
    "conversion": null,
    "conversion_status": {
     "state": "foreign"
@@ -1244,34 +1208,9 @@
    "g_forward_source": null,
    "method": "GAAP 미조정 (해외 공시 — 투자손익 조정 없음)",
    "source": "yfinance TTM 희석 EPS",
-   "confidence": "하",
+   "confidence": null,
    "g_forward_status": "전망치 이상(197%) — 취재 필요",
-   "notes": "Semiconductor cyclicality constrains franchise permanence; capex-to-pricing linkage resembles utility regulation more than pure tech moat",
-   "franchise": {
-    "need": "○",
-    "no_substitute": "○",
-    "no_price_reg": "✕"
-   },
-   "risk5": {
-    "business_certainty": "△",
-    "mgmt_ability": "○",
-    "mgmt_fidelity": "○",
-    "price": "△"
-   },
-   "capalloc": {
-    "cash_positive": 1,
-    "buyback": 1,
-    "no_dilution": 1,
-    "debt_discipline": 1,
-    "score": 4,
-    "period": "2026H1"
-   },
-   "_evidence": {
-    "franchise": "증축 공사(캐펙스 20조) 없이는 월세 인상 불가 (capex baseline requirement for pricing power)",
-    "risk5": "HBM4 mass production and 257% YoY growth offset by U.S. tech selloff on AI spending fears dragging stock 1% down",
-    "capalloc": "SK hynix completes 40 trillion won share buyback; Q3 2026 unveils 100 trillion won shareholder return plan",
-    "owner_earnings": "Q3 2026 posts record KRW 104.6 trillion revenue with 80% operating margin"
-   }
+   "notes": "전망치 이상(197%) — 취재 필요"
   },
   "ASML": {
    "as_of": "2026-12-24",
@@ -1972,7 +1911,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 746.24
+    "value": 731.67
    },
    "eps_status": null,
    "roe_tangible": 1.0681,
@@ -2042,7 +1981,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 787.93
+    "value": 787.92
    },
    "eps_status": null,
    "roe_tangible": 0.5398,
@@ -2077,7 +2016,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 35.14
+    "value": 31.04
    },
    "eps_status": null,
    "roe_tangible": 0.3547,
@@ -2166,5 +2105,5 @@
    ]
   }
  ],
- "scout_label": "2026-12-24 08:30"
+ "scout_label": "2026-12-24 12:45"
 }

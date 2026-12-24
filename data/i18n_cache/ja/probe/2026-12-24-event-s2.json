@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-24-event-s2",
+ "lang": "ja",
+ "src_hash": "1c2bee99252b",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-24 12:55",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. 判断層に関わる箇所",
+  "md": "\n| 対象 | 処理 | 出典 |\n|---|---|---|\n| 確率ルール R1~R6 · 提案 ①~⑤ | インサイダー取引を条件とするルールはない → 入力なし | `state.probability_adjustment_rules` |\n| 株式数 | 転換は総数を変えない。行使による新株123,970株は約0.001%である → 135.81億株を維持 | `state.valuation.share_count_basis` |\n| Trump Account 未決 | 「President・COO の贈与 Form 4 未提出」を修正した。財務省12/14の初回入金と同じ株式かどうかは、Form 4 からは分からない | `state.open_questions_for_next_run` |\n| T7 | 未掲載回の会社ブリーフィングを原文で再確認した(2節)。「部分確認」を維持 | `state.triggers_next_12m` |\n\n- 10b5-1 プランは6/23に採択された。プランで定められた取引であるため、経営陣の判断を示す新たなシグナルとしては読まない (出典: [Form 4](https://www.sec.gov/Archives/edgar/data/1181412/000110465926140710/xslF345X06/tm2632362-2_4seq1.xml) 脚注3)。\n\n---\n"
+ }
+}

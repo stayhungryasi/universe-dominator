@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-24-event-s2",
+ "lang": "es",
+ "src_hash": "1c2bee99252b",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-24 12:55",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. Dónde toca la capa de juicio",
+  "md": "\n| Elemento | Tratamiento | Fuente |\n|---|---|---|\n| Reglas de probabilidad R1~R6 · propuestas ①~⑤ | Ninguna regla tiene como condición las operaciones de insiders → sin entrada | `state.probability_adjustment_rules` |\n| Número de acciones | La conversión no cambia el total. Las 123.970 acciones nuevas por ejercicio son aproximadamente 0,001% → se mantienen 13.581 millones de acciones | `state.valuation.share_count_basis` |\n| Pendiente de la Trump Account | Se corrigió «Form 4 de donación del President·COO no presentado». El Form 4 no indica si son las mismas acciones que el primer depósito del Tesoro del 12/14 | `state.open_questions_for_next_run` |\n| T7 | Se volvió a comprobar en el original el briefing de la empresa de la edición no publicada (sección 2). Se mantiene «confirmación parcial» | `state.triggers_next_12m` |\n\n- El plan 10b5-1 se adoptó el 6/23. Como es una operación fijada por el plan, no se interpreta como una nueva señal del criterio de la dirección (fuente: [Form 4](https://www.sec.gov/Archives/edgar/data/1181412/000110465926140710/xslF345X06/tm2632362-2_4seq1.xml) nota 3).\n\n---\n"
+ }
+}

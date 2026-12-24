@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-24-event-s2",
+ "lang": "en",
+ "src_hash": "1c2bee99252b",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-24 12:55",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. Where it touches the judgment layer",
+  "md": "\n| Item | Handling | Source |\n|---|---|---|\n| Probability rules R1–R6 · proposals ①–⑤ | No rule is conditioned on insider trading → no input | `state.probability_adjustment_rules` |\n| Share count | The conversion does not change the total. The 123,970 new shares from the exercise are about 0.001% → 13.581 billion shares maintained | `state.valuation.share_count_basis` |\n| Trump Account open item | Corrected 'President·COO gift Form 4 not filed'. Whether these are the same shares as the Treasury's first deposit on 12/14 is not stated in the Form 4 | `state.open_questions_for_next_run` |\n| T7 | Re-checked the company briefing from the unpublished run against the original text (Section 2). 'Partially confirmed' maintained | `state.triggers_next_12m` |\n\n- The 10b5-1 plan was adopted on 6/23. Because the trades were set by the plan, they are not read as a new signal of management judgment (source: [Form 4](https://www.sec.gov/Archives/edgar/data/1181412/000110465926140710/xslF345X06/tm2632362-2_4seq1.xml) footnote 3).\n\n---\n"
+ }
+}
