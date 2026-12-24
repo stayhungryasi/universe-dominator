@@ -2,6 +2,7 @@
  "alerted": [
   "0001104659-26-136663",
   "0001104659-26-139807",
+  "0001104659-26-140710",
   "0001213900-26-120715",
   "0001426012-26-000007",
   "0001628280-26-071689",
@@ -29,11 +30,6 @@
  },
  "heartbeat_date": "2026-12-24",
  "dm_log": [
-  {
-   "at": "2026-12-12T08:01+09:00",
-   "ok": true,
-   "head": "🫀 SpaceX 관제 일일 점검 — 12/12(토)"
-  },
   {
    "at": "2026-12-12T11:45+09:00",
    "ok": true,
@@ -128,6 +124,11 @@
    "at": "2026-12-24T08:00+09:00",
    "ok": true,
    "head": "🫀 SpaceX 관제 일일 점검 — 12/24(목)"
+  },
+  {
+   "at": "2026-12-24T12:00+09:00",
+   "ok": true,
+   "head": "🛰 SpaceX 감시 — 엔진 깨움 1건(긴급 0 · 중요 1) · 기록 0건"
   }
  ],
  "due": [
@@ -388,6 +389,17 @@
    "url": "https://ll.thespacedevs.com/2.4.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/",
    "detected_at": "2026-12-23",
    "grade": "major"
+  },
+  {
+   "key": "major:0001104659-26-140710",
+   "trigger_id": null,
+   "name": "내부자 거래 보고 — Shotwell Gwynne(이사·President and COO): 매도 123,970주 · 약 $18.9M · 매도 외 처분 652,598주(코드 C·G·M) · 취득 776,568주 · 보유의 23.9% 처분 · 거래 후 보유 2,472,035주 · 10b5-1 계획",
+   "reason": "중요 사건",
+   "event": "내부자 거래 보고 — Shotwell Gwynne(이사·President and COO): 매도 123,970주 · 약 $18.9M · 매도 외 처분 652,598주(코드 C·G·M) · 취득 776,568주 · 보유의 23.9% 처분 · 거래 후 보유 2,472,035주 · 10b5-1 계획",
+   "event_date": "2026-12-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926140710/xslF345X06/tm2632362-2_4seq1.xml",
+   "detected_at": "2026-12-24",
+   "grade": "major"
   }
  ],
  "dispatches": [
@@ -600,9 +612,58 @@
     "https://ll.thespacedevs.com/2.4.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/"
    ],
    "http": 204
+  },
+  {
+   "key": "q:2026-12-24:1200:1",
+   "run_id": "51496428164",
+   "queued_at": "2026-12-24T12:00+09:00",
+   "state": "sent",
+   "trigger_id": "",
+   "name": "내부자 거래 보고 — Shotwell Gwynne(이사·President and COO): 매도 123,970주 · 약 $18.9M · 매도 외 처분 652,598주(코드 C·G·M) · 취득 776,568주 · 보유의 23.9% 처분 · 거래 후 보유 2,472,035주 · 10b5-1 계획",
+   "reason": "트리거·중요 사건 1건",
+   "urls": [
+    "https://www.sec.gov/Archives/edgar/data/1181412/000110465926140710/xslF345X06/tm2632362-2_4seq1.xml"
+   ],
+   "http": 204
   }
  ],
  "events": [
+  {
+   "date": "2026-12-23",
+   "form": "4",
+   "items": "",
+   "accn": "0001104659-26-140710",
+   "title": "내부자 거래 보고 — Shotwell Gwynne(이사·President and COO): 매도 123,970주 · 약 $18.9M · 매도 외 처분 652,598주(코드 C·G·M) · 취득 776,568주 · 보유의 23.9% 처분 · 거래 후 보유 2,472,035주 · 10b5-1 계획",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926140710/xslF345X06/tm2632362-2_4seq1.xml",
+   "source": "SEC EDGAR",
+   "kind": "insider",
+   "grade": "major",
+   "insider": {
+    "owners": [
+     {
+      "name": "Shotwell Gwynne",
+      "roles": [
+       "이사",
+       "President and COO"
+      ]
+     }
+    ],
+    "sold_shares": 123970.0,
+    "sold_usd": 18870732.259999998,
+    "disposed_shares": 776568.0,
+    "acquired_shares": 776568.0,
+    "codes": [
+     "C",
+     "G",
+     "M",
+     "S"
+    ],
+    "after": 2472035.0,
+    "pct_disposed": 0.23904675332750724,
+    "plan_10b5_1": true,
+    "n_tx": 11
+   }
+  },
   {
    "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
    "date": "2026-12-21",
