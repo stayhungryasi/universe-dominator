@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-26-event-s2",
+ "lang": "ja",
+ "src_hash": "0945efe36bf3",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-26 08:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. 判断層に関わる箇所",
+  "md": "\n| 対象 | 処理 | 出典 |\n|---|---|---|\n| T22 | 待機 → **部分確認**(① 異議の受理)。予想日12/26は的中した。新たな確認点は審理の決定である | `state.triggers_next_12m` T22 |\n| マイルストーン C-2027-1 | 入力は実績銘板のコンピュートGWのみである。6GWは会社が示した電力規模である → 入力なし | `state.milestones` |\n| 確率規則 R1~R6 · 提案 ①~⑤ | 地方の許認可への異議を条件とする規則がない → 入力なし | `state.probability_adjustment_rules` |\n| シナリオ価値 | キャンパスはAI CAPEX合算の仮定内の用地候補である(12/14の処理と同じ) → 入力なし | `state.valuation.event_run_note` |\n| T25 | 新設(待機) — 訴状・事件番号 · 会社の回答 · 労働当局の調査 · 10-Kの法的手続き注記 | `state.triggers_next_12m` T25 |\n\n- 予想方法の点検: T22の予想日(締切 + KST 2日)は的中した。新たな予想日2027-01-16は、監督委員1人の希望的発言に基づく推定である。確定期限は受理から60日後、つまり2027-02-21である (出典: [KVOA 12/24](https://www.kvoa.com/news/cochisecounty/spacex-data-center-approval-faces-appeal-from-environmental-groups/article_bb8f1226-8340-4b8c-85a9-f699d1ac29c8.html) · 算式 12/23 + 60日)。\n- 60日の期限は報道2件の記述である。郡規定の原文は確認できなかった (出典: 同記事 · [Arizona Express 12/25](https://arizona-express.com/business/cochise-county-az-spacex-ai-campus-faces-appeal-over-zoning))。\n\n---\n"
+ }
+}

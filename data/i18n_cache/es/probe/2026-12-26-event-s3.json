@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-26-event-s3",
+ "lang": "es",
+ "src_hash": "a8ef63ef05f8",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-26 08:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "2. Retomar ediciones no publicadas",
+  "md": "\n| Edición | Tratamiento | Fuente |\n|---|---|---|\n| 25/12 | Se reabrió la noticia de la demanda laboral por la muerte de un empleado. La demandante es la madre (en representación de la herencia). Alega que pidió 48 horas semanales y que fue presionado a trabajar hasta 80 horas semanales. La empresa no ha respondido → T25 | [TechTimes 24/12](https://www.techtimes.co.uk/spacex-disability-lawsuit-technician-work-hours-1811423) · [Newser 23/12](https://www.newser.com/story/402203/lawsuit-spacex-overworked-employee-before-his-death.html) |\n| 22/12 r2 · 21/12 r2 · 20/12 · 18/12 | Sin adopciones adicionales: su parte la publicaron las ediciones 52 a 57 | `state.run.unpublished_runs` |\n\n- Ambas noticias de la demanda son fuentes de nivel ⑥. No se encontró el texto original de NBC ni el expediente judicial. Por eso no se usan en el juicio y solo se fijan como disparador (fuente: `state.triggers_next_12m` T25).\n- No hay reglas ni hitos condicionados a la demanda laboral. Tampoco hay monto reclamado (fuente: [TechTimes 24/12](https://www.techtimes.co.uk/spacex-disability-lawsuit-technician-work-hours-1811423)).\n- La edición no publicada n.º 7 quedó bloqueada por el presupuesto de datos del Control de Misión. En esta edición se movieron al archivo las líneas anteriores a la edición mensual de diciembre del historial de dictámenes de hitos. Los valores no cambian (fuente: `state.milestones[].status_history_archive`).\n\n---\n"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-26-event-s2",
+ "lang": "es",
+ "src_hash": "0945efe36bf3",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-26 08:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. Puntos que tocan la capa de juicio",
+  "md": "\n| Elemento | Tratamiento | Fuente |\n|---|---|---|\n| T22 | En espera → **confirmación parcial** (① recepción de impugnaciones). La fecha prevista del 26/12 resultó correcta. El nuevo punto de verificación es la decisión de la audiencia | `state.triggers_next_12m` T22 |\n| Hito C-2027-1 | La única entrada son los GW de cómputo de la placa de rendimiento. Los 6 GW son la escala de potencia presentada por la empresa → sin entrada | `state.milestones` |\n| Reglas de probabilidad R1~R6 · propuestas ①~⑤ | No hay reglas condicionadas a la impugnación de permisos locales → sin entrada | `state.probability_adjustment_rules` |\n| Valor de escenario | El campus es un terreno candidato dentro del supuesto de CAPEX agregado de IA (igual que el tratamiento del 14/12) → sin entrada | `state.valuation.event_run_note` |\n| T25 | Nuevo (en espera): demanda y número de caso · respuesta de la empresa · investigación de la autoridad laboral · nota de procedimientos legales del 10-K | `state.triggers_next_12m` T25 |\n\n- Revisión del método de previsión: la fecha prevista de T22 (cierre + 2 días KST) fue correcta. La nueva fecha prevista, 2027-01-16, es una estimación basada en el deseo expresado por un supervisor. El plazo firme es de 60 días tras la recepción, es decir, el 2027-02-21 (fuente: [KVOA 24/12](https://www.kvoa.com/news/cochisecounty/spacex-data-center-approval-faces-appeal-from-environmental-groups/article_bb8f1226-8340-4b8c-85a9-f699d1ac29c8.html) · fórmula 23/12 + 60 días).\n- El plazo de 60 días es lo que describen dos noticias. No se pudo abrir el texto original de la normativa del condado (fuente: el mismo artículo · [Arizona Express 25/12](https://arizona-express.com/business/cochise-county-az-spacex-ai-campus-faces-appeal-over-zoning)).\n\n---\n"
+ }
+}

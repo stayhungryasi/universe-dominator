@@ -4,11 +4,11 @@
  "lang": "en",
  "src_hash": "3f1173476558",
  "model": "claude-sonnet-5-5",
- "at": "2026-12-18 08:47",
+ "at": "2026-12-26 08:43",
  "attempts": 2,
- "status": "failed",
- "fields": {},
- "reasons": [
-  "[1§md] 숫자: 원문에 없는 숫자 141B"
- ]
+ "status": "ok",
+ "fields": {
+  "title": "2. Where it reaches the judgment layer",
+  "md": "\n| Subject | Handling | Source |\n|---|---|---|\n| T13 | Stays 'pending'. The input for ④ NSSL allocation is 'SpaceX share maintained'. Rocket Lab entered only as a satellite manufacturer, so it is not an input for ①~③ (fostering competing launch providers). The news monitor's link to T13 points to the right slot (④). Recorded in `note_2026_12_10` | `state.triggers_next_12m[T13]` |\n| T2 | Recorded criterion ①. The first regular-session volume after release, on 12/9, was 118,888,170 shares. That is about 1.32 times the 20-day pre-release average of 90,196,860 shares (formula 118.89 ÷ 90.20), and lower than the 197 million shares on the 10/22 release day. The 30-day window verdict falls on 1/9, so it is 'pending' | `state.triggers_next_12m[T2]` · [stockanalysis](https://stockanalysis.com/stocks/spcx/history/) |\n| E-2027-1 | The measured value (69 launches per year under the environmental approval = Starbase 25 + LC-39A 44) has not changed. There is also no news of per-flight license issuance | [NSF 2026-01](https://www.nasaspaceflight.com/2026/01/faa-advances-approval-44-starship-launches-39a/) |\n| E-2027-4 | This is a 2027 annual milestone, so the 11/30 allocation is not a progress input. Kept as background only | `state.milestones` |\n| R1~R6 · Proposals ①~⑤ | Not triggered. No rule is conditioned on launch orders or CEO remarks about schedules | `state.probability_adjustment_rules` |\n| Scenarios · value | Unchanged. SDA-5 is a 2027-4Q launch, so it is outside the 3Q26 annualized baseline, and it is not large enough to change the Space segment assumption (US$141 (billions)) | `state.valuation` |\n\n---\n"
+ }
 }

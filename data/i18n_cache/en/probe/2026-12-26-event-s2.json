@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-26-event-s2",
+ "lang": "en",
+ "src_hash": "0945efe36bf3",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-26 08:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. Where it touches the judgment layer",
+  "md": "\n| Item | Handling | Source |\n|---|---|---|\n| T22 | Pending → **partially confirmed** (① appeal filed). The expected date of 12/26 was correct. The new checkpoint is the hearing decision | `state.triggers_next_12m` T22 |\n| Milestone C-2027-1 | The only input is actual nameplate compute GW. 6GW is the power scale presented by the company → no input | `state.milestones` |\n| Probability rules R1–R6 · proposals ①–⑤ | No rule is conditioned on the local permit appeal → no input | `state.probability_adjustment_rules` |\n| Scenario value | The campus is a site candidate within the aggregate AI CAPEX assumption (same as the 12/14 handling) → no input | `state.valuation.event_run_note` |\n| T25 | New (pending) — complaint and case number · company response · labor authority investigation · 10-K legal proceedings note | `state.triggers_next_12m` T25 |\n\n- Expectation method check: T22's expected date (deadline + 2 days KST) was correct. The new expected date of 2027-01-16 is an estimate drawn from a single supervisor's hopeful remark. The firm deadline is 60 days after filing, i.e. 2027-02-21 (source: [KVOA 12/24](https://www.kvoa.com/news/cochisecounty/spacex-data-center-approval-faces-appeal-from-environmental-groups/article_bb8f1226-8340-4b8c-85a9-f699d1ac29c8.html) · formula 12/23 + 60 days).\n- The 60-day deadline is as described in two reports. We could not open the original county regulation (source: same article · [Arizona Express 12/25](https://arizona-express.com/business/cochise-county-az-spacex-ai-campus-faces-appeal-over-zoning)).\n\n---\n"
+ }
+}

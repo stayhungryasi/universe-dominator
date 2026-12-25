@@ -4,11 +4,10 @@
  "lang": "en",
  "src_hash": "9412187c7748",
  "model": "claude-sonnet-5-5",
- "at": "2026-12-18 08:47",
+ "at": "2026-12-26 08:43",
  "attempts": 2,
- "status": "failed",
- "fields": {},
- "reasons": [
-  "[3§md] 숫자: 원문에 없는 숫자 1,835B"
- ]
+ "status": "ok",
+ "fields": {
+  "md": "\n- **Reference date**: 2026-12-09 (KST). Run id `2026-12-09-event` · mode **event** (incremental). The previous run was `2026-12-08-event` (run 39, T2 180-day lockup expiry checkpoint) (source: run information injected by the workflow)\n- **Reason**: The news monitor caught the NYT report on a copyright lawsuit against SpaceX's AI unit. In the same batch, the FCC reciprocity rule, the House Democrats' data center NDA inquiry, and the Blue Origin procurement report also fired. Reports are things to verify, not a basis for judgment (source: reason injected by the workflow)\n- **Reference price**: $135.13 — the 2026-12-08 (Tue) close. The page shows 'At close: Dec 8, 2026, 4:00 PM EST', confirming it is not an intraday value (source: [stockanalysis daily history](https://stockanalysis.com/stocks/spcx/history/), queried 2026-12-09 KST)\n- **Scope**: Verify the four reports against primary sources and top-tier reporting, and check the triggers and milestones they touch. This run picks up an unpublished run. Scenario numbers and the discount rate use the figures calculated in the monthly run `2026-12` as they are (source: `prompts/monthly_run.md`)\n\n> **Conclusion first**: On 12/7 the NYT sued SpaceX's AI unit (SpaceX Super Intelligence LLC) for copyright infringement in federal court in San Francisco. The claim is for 'billions of dollars', with **no specified amount**. The FCC put a satellite market access reciprocity **proposed rule (NPRM)** on its 12/17 meeting agenda. House Judiciary Committee ranking member Raskin sent a **letter** requesting NDA materials on the Memphis and Southaven data centers. All three are before any court order, final rule, or company disclosure, so there is no input for the probability rules or milestones. **T19 (NYT lawsuit) and T20 (FCC 12/17 vote) were newly added** as checkpoints. The probabilities 30/50/20, the probability-weighted value $36, the band $36~$121 and the center $68 are **all unchanged**, and the verdicts on the 29 milestones did not change either. Only the price-dependent values changed — market cap US$1,835 (billions), −50% versus the center (source: sections 0~4 below).\n\n---\n"
+ }
 }

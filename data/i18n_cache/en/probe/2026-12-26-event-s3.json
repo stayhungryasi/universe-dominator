@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-26-event-s3",
+ "lang": "en",
+ "src_hash": "a8ef63ef05f8",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-26 08:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "2. Carrying over unpublished runs",
+  "md": "\n| Run | Handling | Source |\n|---|---|---|\n| 12/25 | Reopened the report on the employee death employment lawsuit. The plaintiff is the mother (as estate representative). The claim is that he requested 48 hours a week and was pressured to work up to 80 hours a week. The company has not responded → T25 | [TechTimes 12/24](https://www.techtimes.co.uk/spacex-disability-lawsuit-technician-work-hours-1811423) · [Newser 12/23](https://www.newser.com/story/402203/lawsuit-spacex-overworked-employee-before-his-death.html) |\n| 12/22 r2 · 12/21 r2 · 12/20 · 12/18 | No further adoption — runs 52–57 published their share | `state.run.unpublished_runs` |\n\n- Both lawsuit reports are ⑥ sources. We could not find the original NBC report or the court records. So they are not used in judgments and are set only as a trigger (source: `state.triggers_next_12m` T25).\n- No rule or milestone is conditioned on the employment lawsuit. No claim amount is stated either (source: [TechTimes 12/24](https://www.techtimes.co.uk/spacex-disability-lawsuit-technician-work-hours-1811423)).\n- Unpublished run no. 7 was blocked by the Mission Control data budget. This run moved the milestone judgment history lines prior to the December monthly run into the archive field. Values are unchanged (source: `state.milestones[].status_history_archive`).\n\n---\n"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-26-event-s3",
+ "lang": "ja",
+ "src_hash": "a8ef63ef05f8",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-26 08:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "2. 未掲載回次の引き継ぎ",
+  "md": "\n| 回次 | 処理 | 出典 |\n|---|---|---|\n| 12/25 | 従業員死亡に関する雇用訴訟の報道を再度取り上げた。原告は母親(遺産の代理)である。週48時間を求めたが、週最大80時間を強いられたという主張である。会社は回答していない → T25 | [TechTimes 12/24](https://www.techtimes.co.uk/spacex-disability-lawsuit-technician-work-hours-1811423) · [Newser 12/23](https://www.newser.com/story/402203/lawsuit-spacex-overworked-employee-before-his-death.html) |\n| 12/22 r2 · 12/21 r2 · 12/20 · 12/18 | 追加採用なし — 該当分は52~57回次が掲載した | `state.run.unpublished_runs` |\n\n- 訴訟報道は両方とも⑥の原典である。NBCの原文と裁判所記録は見つからなかった。そのため判断には使わず、トリガーとしてのみ設定する (出典: `state.triggers_next_12m` T25)。\n- 雇用訴訟を条件とする規則・マイルストーンはない。請求金額もない (出典: [TechTimes 12/24](https://www.techtimes.co.uk/spacex-disability-lawsuit-technician-work-hours-1811423))。\n- 未掲載回次7件が管制室のデータ予算に阻まれた。今回の回次ではマイルストーン判定履歴の12月月次より前の行を保管欄へ移した。値はそのままである (出典: `state.milestones[].status_history_archive`)。\n\n---\n"
+ }
+}
