@@ -31,11 +31,6 @@
  "heartbeat_date": "2026-12-25",
  "dm_log": [
   {
-   "at": "2026-12-13T08:01+09:00",
-   "ok": true,
-   "head": "🫀 SpaceX 관제 일일 점검 — 12/13(일)"
-  },
-  {
    "at": "2026-12-14T08:03+09:00",
    "ok": true,
    "head": "🫀 SpaceX 관제 일일 점검 — 12/14(월)"
@@ -129,6 +124,11 @@
    "at": "2026-12-25T08:00+09:00",
    "ok": true,
    "head": "🫀 SpaceX 관제 일일 점검 — 12/25(금)"
+  },
+  {
+   "at": "2026-12-26T00:01+09:00",
+   "ok": true,
+   "head": "🛰 SpaceX 감시 — 엔진 깨움 1건(긴급 0 · 중요 1) · 기록 0건"
   }
  ],
  "due": [
@@ -400,6 +400,14 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926140710/xslF345X06/tm2632362-2_4seq1.xml",
    "detected_at": "2026-12-24",
    "grade": "major"
+  },
+  {
+   "key": "T22:date:2026-12-26",
+   "trigger_id": "T22",
+   "name": "Cochise County 데이터센터 캠퍼스(Colossus 3, 신청인 Tombstone Resources LLC) — ① 주민 이의·감독위원회 ② 전력 공급 계약 ③ 주 법무장관 조치 ④ SpaceX 공시 ⑤ 컴퓨트 규모",
+   "reason": "예상일 도래",
+   "expected": "2026-12-26(KST — 이의 마감 12/24 17시 MST + KST 2일) → 2027-02-초(추정: 4Q26 10-K)",
+   "detected_at": "2026-12-26"
   }
  ],
  "dispatches": [
@@ -624,6 +632,17 @@
    "urls": [
     "https://www.sec.gov/Archives/edgar/data/1181412/000110465926140710/xslF345X06/tm2632362-2_4seq1.xml"
    ],
+   "http": 204
+  },
+  {
+   "key": "q:2026-12-26:0001:1",
+   "run_id": "51803608827",
+   "queued_at": "2026-12-26T00:01+09:00",
+   "state": "sent",
+   "trigger_id": "T22",
+   "name": "Cochise County 데이터센터 캠퍼스(Colossus 3, 신청인 Tombstone Resources LLC) — ① 주민 이의·감독위원회 ② 전력 공급 계약 ③ 주 법무장관 조치 ④ SpaceX 공시 ⑤ 컴퓨트 규모",
+   "reason": "트리거·중요 사건 1건",
+   "urls": [],
    "http": 204
   }
  ],
