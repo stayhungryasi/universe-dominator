@@ -1,11 +1,11 @@
 # Changelog — 지난달 대비 변화만 누적
 
-1~57회차(2026-09 ~ 2026-12-24-event) 기록은 `reports/changelog_archive.md` 에 있다(1~11회차는 2026-12-09-event, 12~26회차는 2026-12-13-event, 27~39회차는 2026-12-16-event, 40~48회차는 2026-12-19-event, 49~52회차는 2026-12-21-event, 53회차는 2026-12-22-event, 54~55회차는 2026-12-23-event, 56회차는 2026-12-24-event, 57회차는 2026-12-26-event 가 옮김, 내용 불변).
+1~58회차(2026-09 ~ 2026-12-26-event) 기록은 `reports/changelog_archive.md` 에 있다(1~11회차는 2026-12-09-event, 12~26회차는 2026-12-13-event, 27~39회차는 2026-12-16-event, 40~48회차는 2026-12-19-event, 49~52회차는 2026-12-21-event, 53회차는 2026-12-22-event, 54~55회차는 2026-12-23-event, 56회차는 2026-12-24-event, 57회차는 2026-12-26-event, 58회차는 2026-12-26-event-r2 가 옮김, 내용 불변).
 
-## 2026-12-26-event (58회차, 사건·증분 · T22 Cochise County 이의 확인점 · 직원 사망 소송 이어받기 · CI 실행)
+## 2026-12-26-event-r2 (59회차, 사건·증분 · Tesla 합병 결렬 보도 재울림 · CI 실행)
 
-**사건**: Cochise County 데이터센터 승인에 이의가 들어왔다. 카운티 확인 4건이고, 환경 단체 4곳·주민의 이의는 12/23 접수다. 감독위원회는 접수 뒤 60일 안에 심리한다 (출처: [KVOA 12/24](https://www.kvoa.com/news/cochisecounty/spacex-data-center-in-cochise-co-faces-4-appeals/article_72c60368-43df-40c0-8b54-049374398cb5.html)).
+**사건**: 'Tesla·SpaceX 합병 협상 중단' 보도는 12/7 결렬 기사의 재울림이다 (출처: [Star-Advertiser 12/7](https://www.staradvertiser.com/2026/12/07/breaking-news/tesla-spacex-suddenly-end-mega-merger-talks-over-valuation/)). EDGAR 재조회(2026-12-26 KST)에서 12/7 뒤 양사의 합병 8-K·S-4 는 없다 (출처: [EDGAR SpaceX](https://data.sec.gov/submissions/CIK0001181412.json) · [EDGAR Tesla](https://data.sec.gov/submissions/CIK0001318605.json)).
 
-**판단층**: T22 대기 → 부분 확인. 미게시 12/25 회차의 직원 사망 고용 소송 보도를 T25(대기)로 이어받았다. 확률 30/50/20 · $36 · 밴드 $36~$121 · 중심 $68 · 이정표 판정 **변화 없음**. 기준가 $155.15(12/24 반일장 종가) → 시가총액 $2,107십억 · AI 내재가치 $1,565십억.
+**판단층**: T6 '확인(결렬)' 유지. 확률 30/50/20 · $36 · 밴드 $36~$121 · 중심 $68 · 이정표 판정 **변화 없음**. 기준가 $155.15(12/24 반일장 종가, 12/25 휴장) 그대로. 미게시 회차 5건은 추가 채택 없음.
 
-**보관**: 이정표 판정 이력의 2026-12 월간 이전 줄을 status_history_archive 칸으로 옮겼다(값 불변). 57회차 기록을 보관본으로 옮겼다.
+**보관**: 58회차 기록을 보관본으로 옮겼다.
