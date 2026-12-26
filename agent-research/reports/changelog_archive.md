@@ -1,10 +1,20 @@
-# Changelog 보관본 — 1~58회차(2026-09 ~ 2026-12-26-event)
+# Changelog 보관본 — 1~59회차(2026-09 ~ 2026-12-26-event-r2)
+
+59회차(2026-12-26-event-r2)는 2026-12-26-event-r3 회차가 `reports/changelog.md` 에서 옮겨 왔다. 내용은 한 글자도 바꾸지 않았다. 옮긴 이유: 관제실 데이터 예산(test_cockpit) — 변화 이력을 짧게 둔다. 60회차(2026-12-26-event-r3) 이후는 `changelog.md` 에 남아 있다.
 
 58회차(2026-12-26-event)는 2026-12-26-event-r2 회차가 `reports/changelog.md` 에서 옮겨 왔다. 내용은 한 글자도 바꾸지 않았다. 옮긴 이유: 관제실 데이터 예산(test_cockpit)에 미게시 회차가 거듭 막혔다 — 변화 이력을 짧게 둔다. 59회차(2026-12-26-event-r2) 이후는 `changelog.md` 에 남아 있다.
 
 57회차(2026-12-24-event)는 2026-12-26-event 회차가 `reports/changelog.md` 에서 옮겨 왔다. 내용은 한 글자도 바꾸지 않았다. 옮긴 이유: 미게시 12/25 회차가 저장소 selftest(test_cockpit)에 막혀 게시되지 못했다 — 관제실 데이터 예산 탓으로 추정한다. 58회차(2026-12-26-event) 이후는 `changelog.md` 에 남아 있다.
 
 56회차(2026-12-23-event)는 2026-12-24-event 회차가 `reports/changelog.md` 에서 옮겨 왔다. 내용은 한 글자도 바꾸지 않았다. 옮긴 이유: 같은 id 의 앞선 2026-12-24-event 가 저장소 selftest(test_cockpit)에 막혀 게시되지 못했다 — 관제실 데이터 예산 탓으로 추정한다.
+
+## 2026-12-26-event-r2 (59회차, 사건·증분 · Tesla 합병 결렬 보도 재울림 · CI 실행)
+
+**사건**: 'Tesla·SpaceX 합병 협상 중단' 보도는 12/7 결렬 기사의 재울림이다 (출처: [Star-Advertiser 12/7](https://www.staradvertiser.com/2026/12/07/breaking-news/tesla-spacex-suddenly-end-mega-merger-talks-over-valuation/)). EDGAR 재조회(2026-12-26 KST)에서 12/7 뒤 양사의 합병 8-K·S-4 는 없다 (출처: [EDGAR SpaceX](https://data.sec.gov/submissions/CIK0001181412.json) · [EDGAR Tesla](https://data.sec.gov/submissions/CIK0001318605.json)).
+
+**판단층**: T6 '확인(결렬)' 유지. 확률 30/50/20 · $36 · 밴드 $36~$121 · 중심 $68 · 이정표 판정 **변화 없음**. 기준가 $155.15(12/24 반일장 종가, 12/25 휴장) 그대로. 미게시 회차 5건은 추가 채택 없음.
+
+**보관**: 58회차 기록을 보관본으로 옮겼다.
 
 ## 2026-12-26-event (58회차, 사건·증분 · T22 Cochise County 이의 확인점 · 직원 사망 소송 이어받기 · CI 실행)
 
