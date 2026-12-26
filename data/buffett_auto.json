@@ -1,6 +1,6 @@
 {
- "generated_label": "2026-12-26 12:28",
- "generated_at": "2026-12-26T12:28:39.225183+09:00",
+ "generated_label": "2026-12-26 18:29",
+ "generated_at": "2026-12-26T18:29:55.616075+09:00",
  "items": {
   "NVDA": {
    "as_of": "2026-12-26",
@@ -431,7 +431,7 @@
     "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
     "ai_view": {
      "display": "B",
-     "reason": "AI칩 수요 급증(+245%)으로 성장 중이나 커스텀 칩 10년 추정의 ±30% 초과 불확실성으로 인해 보수적 평가 필요"
+     "reason": "AI 칩 수요 급증(245%) 반영되었으나 10년 추정범위 불확실성 존재"
     }
    },
    "conversion": {
@@ -472,7 +472,7 @@
     }
    ],
    "g_forward_status": "전망치 이상(62%) — 취재 필요",
-   "notes": "AI칩 판매 급증과 $20B 자사주 매입 승인으로 자본배분 우수하나, AI 수요 지속성 추정 불가로 밸류에이션 정당성에 대한 시장 의견 분분",
+   "notes": "커스텀 AI 칩 쿠폰의 10년 범위 ±30% 초과로 내재가치 추정 난제; 현재 주가는 낙관론 과다 반영 신호 다수",
    "franchise": {
     "need": "○",
     "no_substitute": "○",
@@ -486,15 +486,15 @@
    "capalloc": {
     "cash_positive": 1,
     "buyback": 1,
-    "no_dilution": 1,
+    "debt_discipline": 1,
     "score": 3,
     "period": "2026H1"
    },
    "_evidence": {
-    "franchise": "AI chip sales soar 245%, custom AI 칩이 주요 성장 동력으로 고객 의존도 높음",
-    "risk5": "AI 수요 지속성 미지수(What to Watch for in Broadcom Earnings as AI Jitters Pressure Shares), 커스텀 칩 10년 추정 범위 ±30% 초과",
-    "capalloc": "Broadcom Gets $20 Billion Buyback Authorization, beats on earnings and issues strong guidance",
-    "owner_earnings": "AI chip sales soar 245% but valuation uncertainty remains"
+    "franchise": "AI chip sales soar 245%, custom silicon for hyperscalers creates switching cost and architectural lock-in",
+    "risk5": "How much is already priced in 논쟁 지속, valuation multiple 불안정성, AI cycle 지속성 불명확",
+    "capalloc": "Earnings growth spectacular with strong guidance, cash generation capability demonstrated",
+    "owner_earnings": "AI chip growth embedded in guidance but long-term sustainability estimation range exceeds ±30%"
    }
   },
   "SPCX": {
@@ -502,7 +502,7 @@
    "period": null,
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
-    "value": 0.24
+    "value": 0.23
    },
    "eps_status": null,
    "roe_tangible": -0.0238,
@@ -551,7 +551,12 @@
     "asof": "2026-09-30",
     "source": "yfinance 대차대조표·손익계산서"
    },
-   "owner_earnings": null,
+   "owner_earnings": {
+    "ai_view": {
+     "display": "C",
+     "reason": "유가 사이클 종속으로 인한 이익 예측 불가능성과 현금흐름 위기 신호"
+    }
+   },
    "conversion": null,
    "conversion_status": {
     "state": "foreign"
@@ -563,7 +568,31 @@
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "GAAP 미조정 (해외 공시 — 투자손익 조정 없음)",
    "source": "yfinance TTM 희석 EPS",
-   "confidence": "중"
+   "confidence": "하",
+   "franchise": {
+    "need": "○",
+    "no_substitute": "○",
+    "no_price_reg": "✕"
+   },
+   "risk5": {
+    "business_certainty": "✕",
+    "mgmt_ability": "△",
+    "price": "✕"
+   },
+   "capalloc": {
+    "cash_positive": 1,
+    "buyback": 1,
+    "no_dilution": 1,
+    "score": 3,
+    "period": "2026H1"
+   },
+   "notes": "트릴리언 달러 클럽 멤버이나 구조적으로 유가 사이클에 종속되며 공급망 disruption 리스크 상존",
+   "_evidence": {
+    "franchise": "Oil prices soar / Higher oil prices boost profits — 대체불가능한 에너지 자원",
+    "risk5": "Aramco's Record Profits Hide a Growing Cash Flow Crisis — 이익과 현금흐름 괴리 / Houthi Attacks on Saudi Refineries — 지정학적 불확실성",
+    "capalloc": "announces first buyback — 자본 반환 개시",
+    "owner_earnings": "Profit Beats Expectations vs Aramco posts drop in annual profit — 수익 변동성 / Cash Flow Crisis — 소유자 이익 신뢰성 저하"
+   }
   },
   "META": {
    "as_of": "2026-12-26",
@@ -1033,7 +1062,7 @@
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − (us-gaap_GainLossOnInvestments)×0.79 / us-gaap_NetIncomeLoss − (us-gaap_GainLossOnInvestments)×0.79 (FY−Q1~Q3) ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 51건",
-   "confidence": "하",
+   "confidence": "중",
    "ttm_window": [
     {
      "period": "2027Q3",
@@ -1051,28 +1080,7 @@
      "period": "2026Q4",
      "end": "2026-01-31"
     }
-   ],
-   "franchise": {
-    "need": "○",
-    "no_substitute": "○",
-    "no_price_reg": "△"
-   },
-   "risk5": {
-    "business_certainty": "○",
-    "mgmt_ability": "○",
-    "price": "△"
-   },
-   "capalloc": {
-    "cash_positive": 1,
-    "buyback": 1,
-    "score": 2
-   },
-   "notes": "Q3 실적 상향 조정했으나 주가는 하락(전망 부족), 저마진 소매업 특성상 가격 규제 리스크 존재",
-   "_evidence": {
-    "franchise": "CEO가 'retailer aims to keep prices low despite soaring fuel costs' 언급 - 가격 인상 능력 제약",
-    "risk5": "171% 5년 상승 후 'Stock Looks Reasonable' 평가 - 현재 가격대에서 margin of safety 한계",
-    "capalloc": "Walmart Post-Earnings에서 주가 움직임 관찰, Q3 실적 초과 달성 시사"
-   }
+   ]
   },
   "AMD": {
    "as_of": "2026-12-26",
@@ -1169,8 +1177,8 @@
    },
    "owner_earnings": {
     "ai_view": {
-     "display": "A",
-     "reason": "초과이익 창출 중이나 캐펙스 제약으로 지속성 불확실"
+     "display": "B",
+     "reason": "사이클리컬 피크 국면의 비정상 고마진(80%)은 지속성 판단 불가, 보수적 평가 필요"
     }
    },
    "conversion": null,
@@ -1186,31 +1194,29 @@
    "source": "yfinance TTM 희석 EPS",
    "confidence": "하",
    "g_forward_status": "전망치 이상(197%) — 취재 필요",
-   "notes": "시클리컬 고점 국면으로 평가되며 하이엔드 메모리(HBM4) 수요 폭증이 단기 실적을 견인하나 대규모 설비투자 제약이 장기 경쟁우위 제한",
+   "notes": "HBM4 양산 진입 중 초과 수익 창출 중이나, 반도체 사이클 하강국면 진입 신호(중국 경쟁사 기술 진전, AI 투자 쇠퇴 우려)에 주의",
    "franchise": {
     "need": "○",
     "no_substitute": "○",
-    "no_price_reg": "✕"
+    "no_price_reg": "△"
    },
    "risk5": {
     "business_certainty": "△",
     "mgmt_ability": "○",
-    "mgmt_fidelity": "○",
-    "price": "△"
+    "price": "✕"
    },
    "capalloc": {
     "cash_positive": 1,
     "buyback": 1,
     "no_dilution": 1,
-    "debt_discipline": 1,
-    "score": 4,
-    "period": "2026H2"
+    "score": 3,
+    "period": "2026H1"
    },
    "_evidence": {
-    "franchise": "증축 공사(캐펙스 20조) 없이는 월세 인상 불가, 10년치 상한",
-    "risk5": "Chinese Memory Maker's Tech Claim Sinks Samsung, SK hynix Shares; Q3 2026 Record KRW 104.6 Trillion Revenue, 80% Operating Margin",
-    "capalloc": "SK Hynix plans $28.6 billion buyback; Unveils KRW 100 Trillion Shareholder return",
-    "owner_earnings": "SK hynix Q2 Revenue Jumps 257% YoY; Posts Record KRW 104.6 Trillion Revenue, 80% Operating Margin"
+    "franchise": "HBM4 enters mass production with 257% YoY revenue growth; irreplaceable high-bandwidth memory demand",
+    "risk5": "Chinese memory maker's tech claim sinks shares; U.S. tech selloff on AI spending fears; cyclical downturn signals emerging",
+    "capalloc": "KRW 100 trillion shareholder return plan unveiled Q3 2026; buyback program executed despite market headwinds",
+    "owner_earnings": "Q3 2026 record KRW 104.6 trillion revenue with 80% operating margin; 10-year capex constraint limits sustainable earnings level"
    }
   },
   "ASML": {
@@ -1218,7 +1224,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 40.52
+    "value": 40.64
    },
    "eps_status": null,
    "roe_tangible": 0.7976,
@@ -1912,7 +1918,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 731.67
+    "value": 746.24
    },
    "eps_status": null,
    "roe_tangible": 1.0681,
@@ -1947,7 +1953,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 175.05
+    "value": 178.17
    },
    "eps_status": null,
    "roe_tangible": 0.3295,
@@ -1982,7 +1988,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 787.92
+    "value": 787.93
    },
    "eps_status": null,
    "roe_tangible": 0.5398,
@@ -2017,7 +2023,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 31.04
+    "value": 33.24
    },
    "eps_status": null,
    "roe_tangible": 0.3547,
@@ -2106,5 +2112,5 @@
    ]
   }
  ],
- "scout_label": "2026-12-26 12:29"
+ "scout_label": "2026-12-26 18:31"
 }

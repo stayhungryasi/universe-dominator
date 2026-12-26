@@ -2,7 +2,7 @@
  "form4_30d": 3,
  "launches": {
   "ok": true,
-  "fetched_at": "2026-12-26T08:28+09:00",
+  "fetched_at": "2026-12-26T18:33+09:00",
   "year": 2026,
   "year_count": 140,
   "starship_last": {
@@ -48,7 +48,7 @@
   ]
  },
  "engine": {
-  "checked_at": "2026-12-26T12:31+09:00",
+  "checked_at": "2026-12-26T18:33+09:00",
   "last_run": {
    "conclusion": "success",
    "created_at": "2026-12-25T23:44:58Z",
@@ -1225,28 +1225,8 @@
   "ir:https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Post-Third-Quarter-2026-Results-and-Host-Webcast-on-October-20-2026-2026-QssQGye3im/default.aspx"
  ],
  "cik": "0001181412",
- "generated_at": "2026-12-26T12:31+09:00",
+ "generated_at": "2026-12-26T18:33+09:00",
  "due": [
-  {
-   "key": "T9:date:2026-12-01",
-   "trigger_id": "T9",
-   "name": "Starlink Mobile 지상망 — ⓐ Boost Mobile/EchoStar 거래(① SpaceX·EchoStar 8-K ② FCC 면허 이전·HSR ③ AT&T·T-Mobile MVNO 계약 동의 ④ 기존 스펙트럼 거래 최종 종결 ⑤ 10-K 약정 주석) + ⓑ 자체 구축(Qualcomm 장비·타워·CAPEX 공시) 확인점",
-   "reason": "예상일 도래",
-   "expected": "2026-12-01(KST, 다음 월간 회차 확인점 — 보도가 '예비 협의'라 거래일은 추정하지 않음 · 자체 구축은 2027 착공 발표라 공시 시점 미정) → 2027-02(4Q26 10-K 추정)",
-   "detected_at": "2026-12-01"
-  },
-  {
-   "key": "news:arizona-dc-ag-opposition:2026-12-15",
-   "trigger_id": "T22",
-   "name": "애리조나 법무장관이 SpaceX의 500억 달러 규모 데이터센터를 거부하라고 촉구했고 지역 반발에 직면했다.",
-   "reason": "보도 감지(billionaires.africa·international business times uk)",
-   "event": "Elon Musk's $50 Billion SpaceX Data Centre Faces Arizona Backlash as Attorney General Urges Rejection",
-   "event_date": "2026-12-14",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSnNwRTVNQVdqRnZ6Zm5rSjFvMmlhbjByckptU1pzUjBkRjNfWFZzcUdlT1JjUFJkNE1YTFpIdTk5Sk1mSHA2SEQ1VWZkSHBSQjItQV94QW43LVppOXh6eVZpaXByc1hOT1dXaGhqOGQtalUzaHd1bC1iSk5pazVPSlVlb1JweGQtSGx2TElwdnczbWtSd294UGtZTFJTTnlvWkZ1WVN1N3pXZFo3RVdyeXprc3RmWVBlVy0yakwyT25UWE5vZUNfNFFB?oc=5",
-   "detected_at": "2026-12-15",
-   "grade": "major",
-   "source": "news"
-  },
   {
    "key": "T10:date:2026-12-01",
    "trigger_id": "T10",
@@ -1843,6 +1823,26 @@
    "reason": "예상일 도래",
    "expected": "2026-12-01(KST, 월간 확인점 — 11/4 신디케이션 협의 보도 이후 가격 결정·체결 8-K 유무) → 2027-01-07(추정: 8-K 10/26 '연말 전 종결 예정' → 체결 8-K Item 1.01 4영업일 → KST 1일. 12/31 까지 체결 8-K 없으면 '종결 지연' 으로 기록하고 제안 ② 심의를 4Q26 10-K(2027-02 추정) 리스 주석으로 미룬다)",
    "detected_at": "2026-12-01"
+  },
+  {
+   "key": "T7:date:2026-12-01",
+   "trigger_id": "T7",
+   "name": "우크라이나 Starlink 제한 후속 — ① 미국 정부·의회 경로의 공식 응답(paths ⓐ~ⓘ) ② 해외 정부 Starlink 계약 이탈·대체 조달 공식 발표 ③ 분쟁 개입 재발(2건째)",
+   "reason": "예상일 도래",
+   "expected": "2026-12-01(KST — ⓕ 상원 외교위 → SpaceX 답변 기한 11/30 + KST 1일 · 월간 확인점) → 2027-01(ⓗ 하원 정보위 의장 교체 — 보도, 수권 심사 일정 미정) → 2027-1H(ⓑ 공군·우주군 검토 — 기한 없음). ⓒ 11/18·ⓓ 11/5·11/12·ⓓ2 11/5·11/12·ⓔ 11/6·ⓖ 10/31·ⓘ 11/2 는 공개 답변 없이 경과",
+   "detected_at": "2026-12-01"
+  },
+  {
+   "key": "news:panetta-starlink-ukraine:2026-12-26",
+   "trigger_id": null,
+   "name": "Panetta 의원이 머스크의 '반역자' 공격에 대응하며 Starlink 우크라이나 속도 제한에 대한 조사를 공언했다.",
+   "reason": "보도 감지(dronexl·mena fn)",
+   "event": "Jimmy Panetta Responds To Elon Musk's 'Traitor' Attack, Vows Investigation Into Starlink Ukraine Throttling - 'Why Did They Keep It Secret?'",
+   "event_date": "2026-12-26",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTGRJeERkWEpMZVBPRGlTM1NWUUZmOHU3YVd0bGRyb3g3cXdVX0NFVFNYR29RSFhDNmQ1TFQyS2lHblBZNkZlOGFveU1aNEhCaTVHMTBKRVhrTE1EenNQajVjaTVNUFZ6TkxJQTdsRW1oLVljb050eU5LSVQ1c0hpM2NKVFFMSmxMRGVrQThKQ1lid3hhcFVFR1BRYTJPMnVPVWRtS1ZiOWJCLVFGdk5mSUMzaU1fbG5zY1FPSTFSR3NMdk5TQlUySDAtQUdXMlF2XzZteEp1Tjc3bjE1TEtwM1FNQjFvRFVlY3Y2djV1QmFWR1E?oc=5",
+   "detected_at": "2026-12-26",
+   "grade": "major",
+   "source": "news"
   }
  ],
  "dispatch_queue": [
@@ -1858,12 +1858,25 @@
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTVJzemZqaWNzbmd4TE9kTXJRM3NKaUFIMThRS1hzSDd4ZmNVVnpoTXdzRzRmbVJUZjNKYzRNMlhvUEJFR0lYV3lzMEhHV09KWll4REJKVXVpVktueXByLUNhel9nNEhSOVdSRlhoaElrVFYzdVgzVXFvdlJDcVc0a1JSZDRzMlVJN3RVMC1GMU1wN3VfQ2l0Sw?oc=5",
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmJRS1UtSVUzU3MyVERSandxd2UzMlJmUTBvQzRXXzdZQ1ppWmN1U05WYzYzX0ItM3lxNGlIVUx2T1pmMTFTaW5tZG9GRGNtdjVXb1dFc1RieWlBdFRqVWl3cWpWMVpiNHhyV2JiRXFkMXlqVXItSTlmeHF2SEI2UlB3TUhvOE1jaW9BY2xSd3JvRk9sNnEwck40QzZMZk9temdZSV9XS19LN0trS0l4SlFHVHV2RWtZS2c?oc=5"
    ]
+  },
+  {
+   "key": "qn:2026-12-26:1833",
+   "run_id": "51927007332",
+   "queued_at": "2026-12-26T18:33+09:00",
+   "state": "queued",
+   "trigger_id": "",
+   "name": "Panetta 의원이 머스크의 '반역자' 공격에 대응하며 Starlink 우크라이나 속도 제한에 대한 조사를 공언했다.",
+   "reason": "보도 감지 1건(확인 대상 — 보도는 판단 근거가 아니다)",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTGRJeERkWEpMZVBPRGlTM1NWUUZmOHU3YVd0bGRyb3g3cXdVX0NFVFNYR29RSFhDNmQ1TFQyS2lHblBZNkZlOGFveU1aNEhCaTVHMTBKRVhrTE1EenNQajVjaTVNUFZ6TkxJQTdsRW1oLVljb050eU5LSVQ1c0hpM2NKVFFMSmxMRGVrQThKQ1lid3hhcFVFR1BRYTJPMnVPVWRtS1ZiOWJCLVFGdk5mSUMzaU1fbG5zY1FPSTFSR3NMdk5TQlUySDAtQUdXMlF2XzZteEp1Tjc3bjE1TEtwM1FNQjFvRFVlY3Y2djV1QmFWR1E?oc=5",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQWY1ZnFna0tYYmZKMk5LTGp5V1hMd2hWYXpqZktNc24wQkd5UmxLbnllXzJIYlk0OXlJYWhYRVpHN1FISGQ4YnVGdmVNZEVBZzZ0cHZUakZabUdQNEVLNnlrODBKbXRsazdHVnVpMG9BME5UU3JSandOb0JZeFdPWklDNlZfd3NxYzhqNVZMV05hdw?oc=5"
+   ]
   }
  ],
  "hourly": {
-  "checked_at": "2026-12-26T12:31+09:00",
-  "last_success_at": "2026-12-26T03:31:03Z",
-  "last_run_at": "2026-12-26T03:30:13Z",
+  "checked_at": "2026-12-26T18:33+09:00",
+  "last_success_at": "2026-12-26T09:30:57Z",
+  "last_run_at": "2026-12-26T09:30:12Z",
   "last_conclusion": "success",
   "runs_24h": 50,
   "ok_24h": 50
