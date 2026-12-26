@@ -1,6 +1,6 @@
 {
- "generated_label": "2026-12-26 08:25",
- "generated_at": "2026-12-26T08:25:57.882520+09:00",
+ "generated_label": "2026-12-26 12:28",
+ "generated_at": "2026-12-26T12:28:39.225183+09:00",
  "items": {
   "NVDA": {
    "as_of": "2026-12-26",
@@ -428,7 +428,11 @@
     },
     "fcf_ttm": 45281000000.0,
     "display": "C",
-    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정"
+    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
+    "ai_view": {
+     "display": "B",
+     "reason": "AI칩 수요 급증(+245%)으로 성장 중이나 커스텀 칩 10년 추정의 ±30% 초과 불확실성으로 인해 보수적 평가 필요"
+    }
    },
    "conversion": {
     "value": 0.9714,
@@ -448,7 +452,7 @@
    "g_forward_source": null,
    "method": "SEC XBRL 조정 · us-gaap_ProfitLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 (FY−Q1~Q3) / us-gaap_ProfitLoss − 비영업(us-gaap_OtherNonoperatingIncomeExpense)×0.79 ÷ us-gaap_EarningsPerShareDiluted 역산",
    "source": "Finnhub financials-reported · 분기 36건",
-   "confidence": "중",
+   "confidence": "하",
    "ttm_window": [
     {
      "period": "2026Q4",
@@ -468,14 +472,37 @@
     }
    ],
    "g_forward_status": "전망치 이상(62%) — 취재 필요",
-   "notes": "전망치 이상(62%) — 취재 필요"
+   "notes": "AI칩 판매 급증과 $20B 자사주 매입 승인으로 자본배분 우수하나, AI 수요 지속성 추정 불가로 밸류에이션 정당성에 대한 시장 의견 분분",
+   "franchise": {
+    "need": "○",
+    "no_substitute": "○",
+    "no_price_reg": "△"
+   },
+   "risk5": {
+    "business_certainty": "△",
+    "mgmt_ability": "○",
+    "price": "✕"
+   },
+   "capalloc": {
+    "cash_positive": 1,
+    "buyback": 1,
+    "no_dilution": 1,
+    "score": 3,
+    "period": "2026H1"
+   },
+   "_evidence": {
+    "franchise": "AI chip sales soar 245%, custom AI 칩이 주요 성장 동력으로 고객 의존도 높음",
+    "risk5": "AI 수요 지속성 미지수(What to Watch for in Broadcom Earnings as AI Jitters Pressure Shares), 커스텀 칩 10년 추정 범위 ±30% 초과",
+    "capalloc": "Broadcom Gets $20 Billion Buyback Authorization, beats on earnings and issues strong guidance",
+    "owner_earnings": "AI chip sales soar 245% but valuation uncertainty remains"
+   }
   },
   "SPCX": {
    "as_of": "2026-12-26",
    "period": null,
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
-    "value": 0.23
+    "value": 0.24
    },
    "eps_status": null,
    "roe_tangible": -0.0238,
@@ -1006,7 +1033,7 @@
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − (us-gaap_GainLossOnInvestments)×0.79 / us-gaap_NetIncomeLoss − (us-gaap_GainLossOnInvestments)×0.79 (FY−Q1~Q3) ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 51건",
-   "confidence": "중",
+   "confidence": "하",
    "ttm_window": [
     {
      "period": "2027Q3",
@@ -1024,7 +1051,28 @@
      "period": "2026Q4",
      "end": "2026-01-31"
     }
-   ]
+   ],
+   "franchise": {
+    "need": "○",
+    "no_substitute": "○",
+    "no_price_reg": "△"
+   },
+   "risk5": {
+    "business_certainty": "○",
+    "mgmt_ability": "○",
+    "price": "△"
+   },
+   "capalloc": {
+    "cash_positive": 1,
+    "buyback": 1,
+    "score": 2
+   },
+   "notes": "Q3 실적 상향 조정했으나 주가는 하락(전망 부족), 저마진 소매업 특성상 가격 규제 리스크 존재",
+   "_evidence": {
+    "franchise": "CEO가 'retailer aims to keep prices low despite soaring fuel costs' 언급 - 가격 인상 능력 제약",
+    "risk5": "171% 5년 상승 후 'Stock Looks Reasonable' 평가 - 현재 가격대에서 margin of safety 한계",
+    "capalloc": "Walmart Post-Earnings에서 주가 움직임 관찰, Q3 실적 초과 달성 시사"
+   }
   },
   "AMD": {
    "as_of": "2026-12-26",
@@ -1122,7 +1170,7 @@
    "owner_earnings": {
     "ai_view": {
      "display": "A",
-     "reason": "Q3 2026 record 104.6T won revenue, 80% operating margin, genuine cash conversion evident"
+     "reason": "초과이익 창출 중이나 캐펙스 제약으로 지속성 불확실"
     }
    },
    "conversion": null,
@@ -1138,18 +1186,17 @@
    "source": "yfinance TTM 희석 EPS",
    "confidence": "하",
    "g_forward_status": "전망치 이상(197%) — 취재 필요",
-   "notes": "AI 수요 급증으로 HBM4 대량 생산 진입했으나 사이클성 리스크와 캐펙스 의존도(20조 원 언급) 주의 필요",
+   "notes": "시클리컬 고점 국면으로 평가되며 하이엔드 메모리(HBM4) 수요 폭증이 단기 실적을 견인하나 대규모 설비투자 제약이 장기 경쟁우위 제한",
    "franchise": {
     "need": "○",
     "no_substitute": "○",
-    "no_price_reg": "△"
+    "no_price_reg": "✕"
    },
    "risk5": {
     "business_certainty": "△",
     "mgmt_ability": "○",
     "mgmt_fidelity": "○",
-    "price": "✕",
-    "tax_inflation": "△"
+    "price": "△"
    },
    "capalloc": {
     "cash_positive": 1,
@@ -1157,13 +1204,13 @@
     "no_dilution": 1,
     "debt_discipline": 1,
     "score": 4,
-    "period": "2026H1"
+    "period": "2026H2"
    },
    "_evidence": {
-    "franchise": "HBM4 enters mass production; Google/major tech clients evident from revenue surge and buyback sustainability",
-    "risk5": "Q3 operating margin 80% signals cyclical peak risk; U.S. tech selloff on AI spending fears drags stock; analyst says hold cash before earnings",
-    "capalloc": "SK hynix Q3 unveils 100T won shareholder return, completed 40T won buyback, 60T won new returns readied—disciplined execution without dilution",
-    "owner_earnings": "SK hynix Q2 revenue jumps 257% YoY to 79.3T won, Q3 record 104.6T won with 80% operating margin"
+    "franchise": "증축 공사(캐펙스 20조) 없이는 월세 인상 불가, 10년치 상한",
+    "risk5": "Chinese Memory Maker's Tech Claim Sinks Samsung, SK hynix Shares; Q3 2026 Record KRW 104.6 Trillion Revenue, 80% Operating Margin",
+    "capalloc": "SK Hynix plans $28.6 billion buyback; Unveils KRW 100 Trillion Shareholder return",
+    "owner_earnings": "SK hynix Q2 Revenue Jumps 257% YoY; Posts Record KRW 104.6 Trillion Revenue, 80% Operating Margin"
    }
   },
   "ASML": {
@@ -1171,7 +1218,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 40.64
+    "value": 40.52
    },
    "eps_status": null,
    "roe_tangible": 0.7976,
@@ -1865,7 +1912,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 746.24
+    "value": 731.67
    },
    "eps_status": null,
    "roe_tangible": 1.0681,
@@ -1935,7 +1982,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 787.93
+    "value": 787.92
    },
    "eps_status": null,
    "roe_tangible": 0.5398,
@@ -1970,7 +2017,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 33.24
+    "value": 31.04
    },
    "eps_status": null,
    "roe_tangible": 0.3547,
@@ -2059,5 +2106,5 @@
    ]
   }
  ],
- "scout_label": "2026-12-26 08:27"
+ "scout_label": "2026-12-26 12:29"
 }

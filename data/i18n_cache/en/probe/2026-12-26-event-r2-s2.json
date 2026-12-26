@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-26-event-r2-s2",
+ "lang": "en",
+ "src_hash": "cb46f7f14ad3",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-26 12:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. Where it touches the judgment layer",
+  "md": "\n| Item | Handling | Source |\n|---|---|---|\n| T6 | Keep 'Confirmed (talks ended)'. Resumption is judged only by a new 8-K or proxy statement | `state.triggers_next_12m` T6 |\n| Rule proposal ① | Keep 'dormant' — not adopted, so it has never entered the numbers | `state.rule_proposals_not_applied` |\n| Share count | 13.581 billion shares unchanged — merger dilution has never been included | `state.valuation.share_count_basis` |\n| R1–R6 · 29 milestones | Outside conditions → no input | `state.probability_adjustment_rules` · `state.milestones` |\n\n- Expected-method check: this alert is a republication of earlier reporting. T6 is a closing trigger, so it has no expected date (Source: `state.triggers_next_12m` T6).\n\n---\n"
+ }
+}

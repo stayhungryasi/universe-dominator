@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-26-event-r2-s2",
+ "lang": "ja",
+ "src_hash": "cb46f7f14ad3",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-26 12:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. 判断層に関わる箇所",
+  "md": "\n| 対象 | 処理 | 出典 |\n|---|---|---|\n| T6 | 「確認(決裂)」を維持。再開は新たな8-K・委任状でのみ判定する | `state.triggers_next_12m` T6 |\n| ルール新設提案 ① | 「休眠」を維持 — 未採用のため数値に入ったことはない | `state.rule_proposals_not_applied` |\n| 株式数 | 135.81億株のまま — 合併による希薄化を入れたことはない | `state.valuation.share_count_basis` |\n| R1~R6 · マイルストーン29件 | 条件外 → 入力なし | `state.probability_adjustment_rules` · `state.milestones` |\n\n- 予想方法の点検: 今回の反響は報道の再掲載である。T6は終結トリガーのため予想日がない (出典: `state.triggers_next_12m` T6)。\n\n---\n"
+ }
+}

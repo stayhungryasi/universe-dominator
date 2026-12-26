@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-26-event-r2-s2",
+ "lang": "es",
+ "src_hash": "cb46f7f14ad3",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-26 12:43",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. Puntos que llegan a la capa de juicio",
+  "md": "\n| Objeto | Tratamiento | Fuente |\n|---|---|---|\n| T6 | Se mantiene «confirmado (ruptura)». La reanudación solo se determinará con un nuevo 8-K o poder de representación | `state.triggers_next_12m` T6 |\n| Propuesta de nueva regla ① | Se mantiene «inactiva»: al no estar adoptada, nunca ha entrado en las cifras | `state.rule_proposals_not_applied` |\n| Número de acciones | Se mantiene en 13.581 millones de acciones: nunca se ha incluido la dilución por fusión | `state.valuation.share_count_basis` |\n| R1~R6 · 29 hitos | Fuera de condición → sin entrada | `state.probability_adjustment_rules` · `state.milestones` |\n\n- Revisión del método de previsión: esta señal es una republicación de prensa. T6 es un disparador de cierre, por lo que no tiene fecha prevista (fuente: `state.triggers_next_12m` T6).\n\n---\n"
+ }
+}
