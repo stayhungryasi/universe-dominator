@@ -4,11 +4,11 @@
  "lang": "es",
  "src_hash": "c3e618c4cc4a",
  "model": "claude-sonnet-5-5",
- "at": "2026-12-19 12:44",
+ "at": "2026-12-27 08:45",
  "attempts": 2,
- "status": "failed",
- "fields": {},
- "reasons": [
-  "[2§md] 숫자: 원문에 없는 숫자 141 billion"
- ]
+ "status": "ok",
+ "fields": {
+  "title": "2. Dónde toca la capa de juicio",
+  "md": "\n| Objeto | Tratamiento | Fuente |\n|---|---|---|\n| T4 | **Se mantiene 'en espera'**. T4 observa la publicación de tarifas al consumidor y regiones de lanzamiento del servicio. Este hecho es la reserva de capacidad de lanzamiento a partir de 2028. Se mantiene el segundo punto de control del 2027-01-04 (vencimiento de la declaración 31/12 + un día hábil en EE. UU. + 1 día KST) | `state.triggers_next_12m[T4]` |\n| R5 | Sin activación. La condición es 'Kuiper no lanza un plan comercial al consumidor en EE. UU. a finales de 2027' y se juzga solo por el lanzamiento | `state.probability_adjustment_rules` |\n| Escenarios · valor | Sin cambios. Las reservas de lanzamiento de un competidor no entran en las casillas de ingresos ni costes de SpaceX. Terran R aún no ha volado, así que tampoco es una entrada del supuesto del segmento Space (US$ 141, en miles de millones) | `state.valuation.event_run_note` |\n| T13 | No es entrada. Es un lanzamiento de satélites comerciales, no de defensa | `state.triggers_next_12m[T13]` |\n| Hitos | Sin cambios en el dictamen de los 29. Ningún hito tiene como condición un contrato de lanzamiento de un competidor | `state.milestones` |\n| T2 | Registro del dictamen. El volumen del 10/12, 93.230.855 acciones, es aproximadamente 1,03 veces el promedio de 20 días previo a la liberación, 90.196.860 acciones (fórmula 93,23 ÷ 90,20). El dictamen es 1/9 | [stockanalysis](https://stockanalysis.com/stocks/spcx/history/) · `state.triggers_next_12m[T2]` |\n\n---\n"
+ }
 }
