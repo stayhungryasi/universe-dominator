@@ -1,29 +1,24 @@
 {
- "run_id": "2026-12-26-event-r3",
- "report": "agent-research/reports/2026-12-26-event-r3.md",
- "checked": 17,
- "match": 17,
+ "run_id": "2026-12-28-event",
+ "checked": 20,
+ "match": 20,
  "rounding": 0,
  "mismatch": [],
  "unverifiable": [],
- "details": [
-  {"claim": "SPCX 12/24 종가", "value": 155.15, "result": "일치", "note": "stockanalysis 최신 행 Dec 24, 2026 종가 155.15(12/26 조회 · 그 뒤 행 없음). 보고서 머리말·3절 표 동일"},
-  {"claim": "SPCX 12/24 거래량", "value": 44272822, "result": "일치", "note": "stockanalysis 44,272,822 · 보고서 3절 동일"},
-  {"claim": "EDGAR 최신 공시일", "value": "2026-12-23", "result": "일치", "note": "submissions recent 첫 행 accn 0001104659-26-140710 · form 4 · filingDate 2026-12-23"},
-  {"claim": "Panetta 의원실 보도자료 최신 게재일", "value": "2026-12-23", "result": "일치", "note": "최신 2건 2026-12-23. 보이는 항목 중 우크라이나·Starlink·SpaceX 항목 없음(목록 발췌 기준)"},
-  {"claim": "Interfax-Ukraine 기사 게재 시각", "value": "2026-12-24", "result": "일치", "note": "2026-12-24 21:48 게재 · Panetta 언급 확인"},
-  {"claim": "Fortune Gallego 보도 게재일", "value": "2026-12-24", "result": "일치", "note": "2026-12-24 5:29 AM ET · Gallego 인용 문구 확인"},
-  {"claim": "경로 ⓔ 서한 발송일", "value": "2026-10-23", "result": "일치", "note": "발신 Liccardo·Panetta·Khanna, 수신 백악관 비서실장 · 발송일·기사 게재일 2026-10-23"},
-  {"claim": "발행주식수(억주)", "value": 135.81, "result": "일치", "note": "10-Q 표지(2026-10-15 기준) Class A 8,246,541,218 + Class B 5,334,522,491 = 13,581,063,709주 = 135.81억주. 시가총액 155.15×135.81=2,107.1 재현"},
-  {"claim": "미국 10년물(%)", "value": 5.02, "result": "일치", "note": "FRED DGS10 최신 관측 2026-12-22 5.02"},
-  {"claim": "4Q25 매출", "value": 4960, "result": "일치", "note": "FWP FY2025 18,674 − 3Q26 10-Q 9M2025 13,714 = 4,960 · state 칸 동일"},
-  {"claim": "4Q25 영업이익", "value": -1373, "result": "일치", "note": "FWP FY2025 −2,589 − 9M2025 −1,216 = −1,373 · state 칸 동일"},
-  {"claim": "4Q25 순이익", "value": -2347, "result": "일치", "note": "FWP FY2025 −4,937 − 9M2025 −2,590 = −2,347 · state 칸 동일"},
-  {"claim": "4Q25 영업현금흐름", "value": 2665, "result": "일치", "note": "FWP FY2025 6,785 − 9M2025 4,120 = 2,665 · state 칸 동일"},
-  {"claim": "1Q25 영업현금흐름", "value": 727, "result": "일치", "note": "FWP 3개월(2025-03-31) 727 · state 칸 동일"},
-  {"claim": "2Q25 영업현금흐름", "value": -376, "result": "일치", "note": "2Q26 10-Q(accn 0001628280-26-052535) 6M2025 351 − FWP 1Q25 727 = −376 · state 칸 동일"},
-  {"claim": "1Q26 영업현금흐름", "value": 1047, "result": "일치", "note": "FWP 3개월(2026-03-31) 1,047 · state 칸 동일"},
-  {"claim": "2Q26 영업현금흐름", "value": 2419, "result": "일치", "note": "2Q26 10-Q 6M2026 3,466 − FWP 1Q26 1,047 = 2,419 · state 칸 동일"}
+ "notes": [
+  "SPCX 12/24 종가 155.15 · 거래량 44,272,822 — stockanalysis 이력 최신 행(12/24)과 일치",
+  "Reuters(Spokesman-Review 게재본) 12/22 · '22-hour orbital voyage' · 발사대 로봇 팔 안착 — 원문과 일치",
+  "LL2 Flight 16 last_updated 2026-12-23T23:33:40Z · Ship 43 착륙 success — 일치",
+  "CNBC 12/22 게재(12/23 갱신) · Ship 43 발사탑 기계 팔 안착 — 일치",
+  "Starlink V3 24기 · 타일 'nearly 19,000'(Dan Huot 발언, Space.com 전언) — 일치",
+  "Ship 회수 누적 2: 지정 원천(Reuters 게재본)에는 횟수 숫자가 없고 '이전 비행에서 단독 캐치가 있었다'는 서술만 있다. 원천 ④ LL2 로 재확인 — Flight 15(Ship 42) 착륙 success=true(OLM-B), Flight 16(Ship 43) success=true → 2회 일치",
+  "EDGAR 최신 공시 2026-12-23 Form 4 accn 0001104659-26-140710 — 일치(12/07 이후 8-K 없음)",
+  "10-Q 표지(2026-10-15) Class A 8,246,541,218 + Class B 5,334,522,491 = 13,581,063,709주 = 135.81억주 — 일치",
+  "DGS10 2026-12-22 5.02% — 일치",
+  "4Q25 = FY2025(FWP: 매출 18,674 · 영업손익 −2,589 · 순손익 −4,937 · 영업현금 6,785) − 9M2025(3Q26 10-Q 비교 칸: 13,714 · −1,216 · −2,590 · 4,120) = 4,960 · −1,373 · −2,347 · 2,665 — state.kpi_history 값과 모두 일치. 9M2025 는 FWP 가 아니라 10-Q(spcx-20260930.htm)에 있다",
+  "1Q25 영업현금 727 · 1Q26 영업현금 1,047 — FWP 현금흐름표 원문 그대로 일치",
+  "2Q25 = 6M2025 351(2Q26 10-Q spcx-20260630.htm, accn 0001628280-26-052535) − 727 = −376 · 2Q26 = 6M2026 3,466 − 1,047 = 2,419 — 일치",
+  "보고서 본문 숫자(머리말·0절·3절)와 state 칸이 목록 값과 같음을 확인"
  ],
- "verified_at": "2026-12-26T18:58+09:00"
+ "verified_at": "2026-12-28T00:01+09:00"
 }
