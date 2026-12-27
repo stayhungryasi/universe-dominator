@@ -1,0 +1,33 @@
+{
+ "kind": "dissect",
+ "id": "2439b5d51133",
+ "lang": "en",
+ "src_hash": "490ca7ea9d36",
+ "model": "claude-haiku-4-5",
+ "at": "2026-12-28 08:46",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "sections.0.h": "EUV Technology Position and Nvidia's Rapid Share Shifts",
+  "sections.1.h": "Measurement Criteria and Data Collection Methods",
+  "sections.2.h": "Rapid EUV Usage Growth and Decelerating Growth Rate",
+  "sections.3.h": "Memory Share Surge and Supplier Selection Impact",
+  "sections.4.h": "Global EUV Capacity Estimation and Uncertainty Range",
+  "sections.5.h": "Concentrated Structure Centered on TSMC, SK Hynix, and Samsung",
+  "sections.6.h": "Comparison of Estimates with Other Research",
+  "sections.7.h": "Estimation Limitations Dependent on Incomplete Information",
+  "sections.8.h": "Basis and Assumptions for Forecasts Beyond 2027",
+  "sections.9.h": "Methodological Rigor and Forecast Reliability",
+  "sections.0.ko": "Extreme ultraviolet (EUV) lithography technology is manufactured solely by ASML of the Netherlands and is essential for mass-producing advanced semiconductors with microscopic circuits. Nvidia's share of global EUV production capacity surged from approximately 1% in 2023 to 6–9% in 2026. As this ratio rises, it means that AI chip production volumes become increasingly dependent on the pace of global EUV capacity growth.",
+  "sections.1.ko": "Researchers defined a single EUV exposure as one event in which a semiconductor wafer passes through an EUV machine. A table is presented tracking the quarterly EUV capacity share required for Nvidia AI chip logic dies and high-bandwidth memory (HBM) each from 2023 through the first half of 2027, based on the timing of wafer exposure rather than the timing of direct sales.",
+  "sections.2.ko": "EUV exposure usage for Nvidia AI chips increased from approximately 700,000 exposures in 2023 to 13 million in 2026. Approximately 60% of this increase is attributable to HBM growth, as the latest chips carry more memory and the HBM manufacturing process itself is raising EUV dependency. Notably, the growth rate is moderating: the more-than-4x increase rate in 2024 has slowed to 1.7x by 2026, though it still exceeds the global EUV capacity growth rate (1.25x).",
+  "sections.3.ko": "In early H100 chips, memory accounted for approximately 2% of EUV exposures, but in B300 and Rubin it reaches 54–59%. SK Hynix and Samsung's high-generation HBM (HBM3E, HBM4) use 4–7 EUV layers, while Micron's HBM is manufactured using only deep ultraviolet (DUV) processes. For the same B300, 0.63 EUV exposures are needed with Micron memory, but 2.21 are needed with Samsung memory, so memory supplier choice significantly affects the total EUV burden.",
+  "sections.4.ko": "Global EUV capacity was calculated by multiplying the number of active scanners (based on ASML shipments) by annual exposure counts. Researchers presented two scenarios: a conservative estimate (based on official ASML data) and an aggressive estimate (75 wafers per hour, 90% utilization), estimating 420,000 to 630,000 exposures per scanner in 2026. Between 2025 and 2026, Nvidia exposure volume increased 72% while global capacity increased only 24–25%, widening the gap.",
+  "sections.5.ko": "Nvidia's EUV exposures occur only on scanners owned by three companies: TSMC, SK Hynix, and Samsung. Therefore, Nvidia's dependency within the capacity held by these three companies is estimated to be significantly higher than its share (6–9%) of total global EUV capacity. Researchers did not calculate this separately, but it suggests that the actual supply bottleneck may be far more severe.",
+  "sections.6.ko": "AI 2040 estimated approximately 15 million EUV exposures for all AI chips in 2025, with two-thirds in memory. When compared in the same units (H100-equivalent performance), this research's logic estimate is approximately 20% lower than AI 2040, while its memory estimate is around 40%—far more conservative. This stems from AI 2040 assuming lower memory yields and more EUV layers. Technology Statecraft anticipates 0.5 exposures per U.S. AI chip by 2027, while this research forecasts 0.34 exposures.",
+  "sections.7.ko": "Since Nvidia and suppliers disclose extremely limited detail, many input values rely on indirect evidence. For example, each chip's HBM supplier share is not disclosed and was reverse-engineered by combining analyst estimates and corporate financial data. The estimate that SK Hynix supplies 72–90% of B200 memory contains inherent uncertainty. Individual chip yields are also not published, so a broad range was assumed. A 10 percentage-point shift in memory supplier composition can cause 6–7% variation in 2025–2026 estimates.",
+  "sections.8.ko": "2027 sales forecasts are based on guidance Nvidia provided for fiscal year 2028 of approximately 75% growth. Researchers set the uncertainty range at 70–100% and assumed that most 2027 calculated revenue comprises B300 and Rubin, with Rubin accounting for 50–82% of sales units. Price increases (4–17%) were also included in the model, but quarterly detailed sales forecasts lacked supporting data and were distributed linearly.",
+  "sections.9.ko": "Researchers set low and high values for various input parameters including logic dies, memory capacity, and manufacturing processes by chip, and performed Monte Carlo simulation (20,000 runs). Each input was derived from multiple sources including corporate announcements, die measurements, analyst estimates, and industry reports, with complete methodology and sources disclosed in a separate document. This detailed approach enhances estimation transparency, but the fundamental limitation of indirect inference from non-public information remains.",
+  "caveat": "This analysis estimates key information not disclosed by Nvidia and semiconductor suppliers—such as yields, memory supplier shares, and individual chip configurations—using indirect evidence and assumptions. Actual EUV share may fall outside the presented range (5–95th percentile)."
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-28-event-s2",
+ "lang": "ja",
+ "src_hash": "aa7c82a8006a",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-28 08:46",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. 判断層に及ぶ箇所",
+  "md": "\n| 対象 | 処理 | 出典 |\n|---|---|---|\n| Ship回収の定義 | Flight 16 Ship 43を**認定** — 根拠 LL2 + CNBC · Reuters | `state.definitions.ship_recovery` |\n| B-2027-1 | Ship回収 1 → **2回** · 軌道投入3回 · 「進行」は不変 | `state.milestones` B-2027-1 |\n| 4Q26四半期記録 | 軌道投入2 · Ship回収2に訂正(従来の記録はFlight 16の反映漏れ) | `progress.quarters_met` |\n| R2 · R1~R6 · 提案①~⑤ | R2は11/15 r3で消化済み。2回目の回収を条件とする規則はない → 入力なし | `state.probability_adjustment_rules` |\n| T3 | 残りの取り分(Ship 43の根拠)が閉じた。次の確認点は4Q26 10-K(2027-02-初旬と推定) | `state.triggers_next_12m` T3 |\n\n- 「進行」のままである理由: 判定年は2027である。判定年より前は、2四半期連続の充足があって初めて「達成(早期)」となる。充足したのは4Q26の1つだけである。2027年の最初の回に累計1回以上であれば「達成」となる (出典: `state.definitions.count_milestone_early`)。\n- 予想方法の点検: 確認点12/28は正しく鳴った。しかしReutersの記事は12/22当日に出ていた。12/23~26の回の「見つからず」は検索経路の問題だった。11/15の教訓を再び遅れて適用した。改めた方法: 一級報道は、最初の回で記事タイトルの完全一致検索と通信社加盟社の掲載版まで確認してから「なし」と記す (出典: `state.triggers_next_12m` T3 prev_2026_12_28)。\n- 残りのdue(T4·T5·T7·T9·T10·T11·T22、Tesla決裂·Panetta報道)は、52~60回目が扱った事件と確認点の再共鳴である。新たな原典はない (出典: [EDGAR SpaceX](https://data.sec.gov/submissions/CIK0001181412.json) 2026-12-28 KST閲覧)。\n\n---\n"
+ }
+}

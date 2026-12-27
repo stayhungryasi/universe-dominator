@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-28-event-s1",
+ "lang": "es",
+ "src_hash": "1d0bcbf985b8",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-28 08:46",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "0. Hechos confirmados desde la edición anterior",
+  "md": "\n| Fecha | Fuente | Contenido | Destino | Fuente citada |\n|---|---|---|---|---|\n| 22/12 | ⑤ Prensa de primer nivel (Reuters) | Artículo de Joey Roulette y Steve Gorman. La Ship completó un vuelo orbital de 22 horas, descendió lentamente con el empuje de sus motores y fue recogida por los brazos robóticos de la torre de lanzamiento. Versión publicada actualizada el 22/12 a las 16:29 | B-2027-1 · T3 | [Spokesman-Review(Reuters)](https://www.spokesman.com/stories/2026/dec/22/spacexs-starship-lands-in-texas-completing-first-f/) |\n| 22/12 | ⑤ Prensa de primer nivel (CNBC) | La Ship 43 quedó asentada en el brazo mecánico de la torre de lanzamiento de Starbase (ya adoptado en la edición 56) | B-2027-1 · T3 | [CNBC 12/22](https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html) |\n| Consulta 28/12 | ④ Registro de lanzamientos | LL2 actualizado 2026-12-23 23:33:40 UTC · estado 'Launch Successful' · aterrizaje de la Ship 43 success=true · Booster 23 success=true | B-2027-1 · T3 | [LL2 Flight 16](https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/) |\n| Consulta 28/12 | ① SEC EDGAR | La divulgación más reciente es un Form 4 del 23/12. No hay ningún 8-K nuevo | — | [EDGAR SpaceX](https://data.sec.gov/submissions/CIK0001181412.json) |\n\n- La herramienta no pudo abrir reuters.com. Por eso se contrastó el texto con la versión publicada en Spokesman-Review, que lleva la firma de Reuters. Es el mismo método con el que la edición r3 del 15/11 verificó Bloomberg (fuente: `state.definitions.ship_recovery.applied`).\n- El mismo titular también se publicó en Nikkei Asia y GV Wire. No se contrastó el texto (fuente: [Nikkei Asia](https://asia.nikkei.com/business/aerospace-defense-industries/spacex-s-starship-lands-in-texas-completing-1st-full-recovery-of-orbital-rocket)).\n- Verificación cruzada (⑥): la captura fue hacia las 14:45 ET. El comentarista de la transmisión dijo que parecía que solo se habían perdido 2 de unas 19.000 losetas del escudo térmico. Los satélites son 24 Starlink V3 (fuente: [StockAnalysis 12/22](https://stockanalysis.com/news/spacex-starship-first-full-rocket-recovery/)).\n- No se encontró ninguna noticia que informara de la pérdida total del vehículo tras la captura. Tampoco hay puntos en los que las fuentes se contradigan.\n- El CEO escribió en X que las dos etapas están 'in good shape and will be reflown'. Por ser una declaración, no se usa como base de juicio. Ya figura en la tabla de candidatos (fuente: `state.musk_statements_as_milestone_candidates_only`, línea del 22/12).\n\n---\n"
+ }
+}

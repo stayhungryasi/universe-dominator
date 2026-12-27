@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-28-event-s1",
+ "lang": "en",
+ "src_hash": "1d0bcbf985b8",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-28 08:46",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "0. Events confirmed since the previous issue",
+  "md": "\n| Date | Source | Content | Affects | Source link |\n|---|---|---|---|---|\n| 12/22 | ⑤ Tier-1 report (Reuters) | Article by Joey Roulette and Steve Gorman. Ship completed a 22-hour orbital flight, descended slowly on engine thrust, and was caught by the launch tower's robotic arm. Published version updated 12/22 16:29 | B-2027-1 · T3 | [Spokesman-Review(Reuters)](https://www.spokesman.com/stories/2026/dec/22/spacexs-starship-lands-in-texas-completing-first-f/) |\n| 12/22 | ⑤ Tier-1 report (CNBC) | Ship 43 settled onto the mechanical arm of the Starbase launch tower (already adopted in issue 56) | B-2027-1 · T3 | [CNBC 12/22](https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html) |\n| 12/28 queried | ④ Launch record | LL2 updated 2026-12-23 23:33:40 UTC · status 'Launch Successful' · Ship 43 landing success=true · Booster 23 success=true | B-2027-1 · T3 | [LL2 Flight 16](https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/) |\n| 12/28 queried | ① SEC EDGAR | The latest filing is a Form 4 dated 12/23. There is no new 8-K | — | [EDGAR SpaceX](https://data.sec.gov/submissions/CIK0001181412.json) |\n\n- The tool could not open reuters.com. So the text was cross-checked against the Spokesman-Review version carrying the Reuters byline. This is the same method used in 11/15 r3 to verify Bloomberg (source: `state.definitions.ship_recovery.applied`).\n- The same headline also ran on Nikkei Asia and GV Wire. Their text was not cross-checked (source: [Nikkei Asia](https://asia.nikkei.com/business/aerospace-defense-industries/spacex-s-starship-lands-in-texas-completing-1st-full-recovery-of-orbital-rocket)).\n- Cross-check (⑥): the catch was at about 14:45 ET. The broadcast commentator said it appeared only 2 of about 19,000 heat shield tiles were lost. The satellites were 24 Starlink V3 units (source: [StockAnalysis 12/22](https://stockanalysis.com/news/spacex-starship-first-full-rocket-recovery/)).\n- No report was found of the vehicle being a total loss after the catch. There is also no point where sources conflict.\n- The CEO wrote on X that both stages are 'in good shape and will be reflown'. Because it is a statement, it is not used as a basis for judgment. It is already in the candidate table (source: `state.musk_statements_as_milestone_candidates_only` 12/22 row).\n\n---\n"
+ }
+}

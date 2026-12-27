@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-28-event-s2",
+ "lang": "es",
+ "src_hash": "aa7c82a8006a",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-28 08:46",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. Dónde se toca la capa de juicio",
+  "md": "\n| Objeto | Tratamiento | Fuente |\n|---|---|---|\n| Definición de recuperación de Ship | Flight 16 Ship 43 **reconocida** — base: LL2 + CNBC · Reuters | `state.definitions.ship_recovery` |\n| B-2027-1 | Recuperaciones de Ship 1 → **2** · inserciones en órbita 3 · 'en curso' sin cambios | `state.milestones` B-2027-1 |\n| Registro trimestral 4T26 | Corregido a 2 inserciones en órbita y 2 recuperaciones de Ship (el registro anterior omitía Flight 16) | `progress.quarters_met` |\n| R2 · R1~R6 · propuestas ①~⑤ | R2 se agotó en 11/15 r3. No hay reglas condicionadas a una segunda recuperación → sin entrada | `state.probability_adjustment_rules` |\n| T3 | Se cerró la parte restante (base de Ship 43). Próximo punto de verificación: 10-K del 4T26 (estimado a principios de 2027-02) | `state.triggers_next_12m` T3 |\n\n- Por qué 'en curso' no cambia: el año de evaluación es 2027. Antes del año de evaluación, se necesitan dos trimestres consecutivos cumplidos para 'logrado (anticipado)'. Solo se cumplió el 4T26. Si en la primera edición de 2027 el acumulado es de 1 o más, pasa a 'logrado' (fuente: `state.definitions.count_milestone_early`).\n- Revisión del método de previsión: el punto de verificación del 12/28 sonó correctamente. Sin embargo, el artículo de Reuters salió el mismo 12/22. El 'no encontrado' de las ediciones del 12/23 al 26 fue un problema de la ruta de búsqueda. Se volvió a aplicar tarde la lección del 11/15. Método corregido: en la primera edición, ante un reportaje de primer nivel, se busca la coincidencia exacta del título y también las copias publicadas por miembros de la agencia, y solo entonces se anota 'ninguno' (fuente: `state.triggers_next_12m` T3 prev_2026_12_28).\n- Los demás due (T4·T5·T7·T9·T10·T11·T22, ruptura de Tesla · reportaje sobre Panetta) son hechos tratados por las ediciones 52 a 60 y ecos de los puntos de verificación. No hay fuentes nuevas (fuente: [EDGAR SpaceX](https://data.sec.gov/submissions/CIK0001181412.json), consultado el 2026-12-28 KST).\n\n---\n"
+ }
+}

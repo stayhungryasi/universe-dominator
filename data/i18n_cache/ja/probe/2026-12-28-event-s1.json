@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-28-event-s1",
+ "lang": "ja",
+ "src_hash": "1d0bcbf985b8",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-28 08:46",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "0. 前回以降に確認した出来事",
+  "md": "\n| 日付 | 原典 | 内容 | 関連先 | 出典 |\n|---|---|---|---|---|\n| 12/22 | ⑤ 一級報道(Reuters) | Joey Roulette・Steve Gorman 記者の記事。Ship は22時間の軌道飛行を終え、エンジン推力でゆっくり降下し、発射台のロボットアームに抱きとめられた。掲載版更新 12/22 16:29 | B-2027-1 · T3 | [Spokesman-Review(Reuters)](https://www.spokesman.com/stories/2026/dec/22/spacexs-starship-lands-in-texas-completing-first-f/) |\n| 12/22 | ⑤ 一級報道(CNBC) | Ship 43 が Starbase の発射タワーのメカニカルアームに着地した(56回目で既に採用) | B-2027-1 · T3 | [CNBC 12/22](https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html) |\n| 12/28 照会 | ④ 打ち上げ記録 | LL2 更新 2026-12-23 23:33:40 UTC · ステータス 'Launch Successful' · Ship 43 着陸 success=true · ブースター 23 success=true | B-2027-1 · T3 | [LL2 Flight 16](https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/) |\n| 12/28 照会 | ① SEC EDGAR | 最新の開示は 12/23 の Form 4 である。新たな 8-K はない | — | [EDGAR SpaceX](https://data.sec.gov/submissions/CIK0001181412.json) |\n\n- reuters.com はツールで開けなかった。そのため、Reuters のバイラインが付いた Spokesman-Review の掲載版で本文を照合した。11/15 r3 で Bloomberg を確認した方法と同じである (出典: `state.definitions.ship_recovery.applied`)。\n- 同じ見出しが Nikkei Asia・GV Wire にも掲載された。本文は照合していない (出典: [Nikkei Asia](https://asia.nikkei.com/business/aerospace-defense-industries/spacex-s-starship-lands-in-texas-completing-1st-full-recovery-of-orbital-rocket))。\n- クロスチェック(⑥): キャッチは約 14:45 ET だった。中継の解説者は、耐熱タイル約19,000枚のうち失ったのは2枚だけと見られると述べた。衛星は Starlink V3 の24基である (出典: [StockAnalysis 12/22](https://stockanalysis.com/news/spacex-starship-first-full-rocket-recovery/))。\n- キャッチ後に機体の全損を伝える報道は見つからなかった。出典間で食い違う点もない。\n- CEO は X に、両段が 'in good shape and will be reflown' と書いた。発言なので判断の根拠には使わない。既に候補表にある (出典: `state.musk_statements_as_milestone_candidates_only` 12/22 行)。\n\n---\n"
+ }
+}

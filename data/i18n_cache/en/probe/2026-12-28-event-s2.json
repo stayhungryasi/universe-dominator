@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-28-event-s2",
+ "lang": "en",
+ "src_hash": "aa7c82a8006a",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-28 08:46",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. Where it touches the judgment layer",
+  "md": "\n| Item | Handling | Source |\n|---|---|---|\n| Ship recovery definition | Flight 16 Ship 43 **accepted** — basis: LL2 + CNBC · Reuters | `state.definitions.ship_recovery` |\n| B-2027-1 | Ship recoveries 1 → **2** · orbital insertions 3 · 'In progress' unchanged | `state.milestones` B-2027-1 |\n| 4Q26 quarterly record | Corrected to orbital insertions 2 · Ship recoveries 2 (the earlier record omitted Flight 16) | `progress.quarters_met` |\n| R2 · R1–R6 · Proposals ①–⑤ | R2 was exhausted in the 11/15 r3 run. No rule is conditioned on a second recovery → no input | `state.probability_adjustment_rules` |\n| T3 | Remaining share (Ship 43 basis) closed. The next checkpoint is the 4Q26 10-K (estimated early 2027-02) | `state.triggers_next_12m` T3 |\n\n- Why 'In progress' stays: the judgment year is 2027. Before the judgment year, 'Achieved (early)' requires two consecutive quarters met. Only 4Q26 has been met. If the cumulative count is 1 or more in the first run of 2027, it becomes 'Achieved' (source: `state.definitions.count_milestone_early`).\n- Review of the expected method: the 12/28 checkpoint fired correctly. However, the Reuters article came out on 12/22 itself. The 'not found' in the 12/23–26 runs was a search-path problem. The lesson of 11/15 was applied late again. Revised method: for top-tier reporting, record 'none' only after an exact-match search on the article title and a check of wire-member republished copies in the first run (source: `state.triggers_next_12m` T3 prev_2026_12_28).\n- The remaining dues (T4·T5·T7·T9·T10·T11·T22, the Tesla breakdown, the Panetta report) are events covered by runs 52–60 and echoes of checkpoints. There is no new source (source: [EDGAR SpaceX](https://data.sec.gov/submissions/CIK0001181412.json), accessed 2026-12-28 KST).\n\n---\n"
+ }
+}
