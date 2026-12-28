@@ -4,11 +4,11 @@
  "lang": "es",
  "src_hash": "5a8249fb3f0f",
  "model": "claude-sonnet-5-5",
- "at": "2026-12-21 08:46",
+ "at": "2026-12-29 08:44",
  "attempts": 2,
- "status": "failed",
- "fields": {},
- "reasons": [
-  "[3§md] 숫자: 원문에 없는 숫자 100 million"
- ]
+ "status": "ok",
+ "fields": {
+  "title": "3. Puntos de contacto con la capa de juicio",
+  "md": "\n| Objeto | Relación | Tratamiento | Fuente |\n|---|---|---|---|\n| T5 | 8-K de cierre y tasa definitiva | **Confirmado** · queda la nota de arrendamiento del 10-K y el inicio del tramo | `state.triggers_next_12m[T5]` |\n| D-2027-1 | Financiación adicional (definición ②: importe del vehículo fuera de balance) | Avance 440 → **436** cientos de millones de dólares · margen 64 · 0 ampliaciones de capital · sigue sin dictamen | `state.milestones[D-2027-1]` · fórmula 500 − 436 |\n| Propuesta ② | Tasa de arrendamiento superior al 8% confirmada | **Condición cumplida** · al ser una propuesta no adoptada, no se incorpora a las cifras · la próxima entrega mensual la deliberará | `state.rule_proposals_not_applied` |\n| Propuesta ③ | Si se reconoce como deuda consolidada en lugar de fuera de balance | Sin datos — el 8-K no incluye tratamiento contable · primer 10-Q tras el inicio | ídem |\n| R3 | Ampliación de capital 2027 | Sin componente de acciones, convertibles ni warrants → no se activa | `state.probability_adjustment_rules[R3]` |\n| Resto de R1~R6 | Fuera de condición | No se activan | ídem |\n| 29 hitos | Solo cambia la cifra de avance de D-2027-1 | En curso 24 · sin dictamen 4 · incumplido 1, igual que antes | `state.milestones` |\n\n- **Por qué la propuesta ② no entra en las cifras**: el protocolo establece que los ajustes de probabilidad se hagan 'solo con las reglas escritas en `probability_adjustment_rules`'. La propuesta ② se registró el 10/23 y aún no ha sido adoptada. Si las cifras se movieran en cuanto se cumple la condición, sería un ajuste fuera de las reglas (fuente: `prompts/monthly_run.md` apartado 2).\n- **Cuestiones para deliberar sobre la propuesta ②**: primero, la condición decía originalmente 'emisión de bonos confirmada'. El 10/27 se cambió la lectura a 'tasa fija de arrendamiento financiero maestro'; fue un cambio anterior al evento, no un ajuste a posteriori. Segundo, el 8-K dice 'promedio ponderado', no 'fija'. Tercero, hay que examinar si la 'brecha entre tasa de descuento y coste de la deuda' de la frase de fundamento se sostiene como comparación entre la tasa de descuento del capital y la tasa de arrendamiento (fuente: historial de notas de `state.rule_proposals_not_applied`).\n- **Contexto del Item 2.03**: la empresa divulgó este evento como 'obligación financiera directa'. Es un indicio de que la empresa lo considera deuda propia, pero no es un dictamen contable (fuente: 8-K 12/4).\n\n---\n"
+ }
 }
