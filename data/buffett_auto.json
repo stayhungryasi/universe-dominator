@@ -1,6 +1,6 @@
 {
- "generated_label": "2026-12-28 12:54",
- "generated_at": "2026-12-28T12:54:17.231157+09:00",
+ "generated_label": "2026-12-28 18:29",
+ "generated_at": "2026-12-28T18:29:22.305464+09:00",
  "items": {
   "NVDA": {
    "as_of": "2026-12-28",
@@ -475,7 +475,7 @@
    "period": null,
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
-    "value": 0.24
+    "value": 0.23
    },
    "eps_status": null,
    "roe_tangible": -0.0238,
@@ -510,7 +510,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 1.86
+    "value": 1.87
    },
    "eps_status": null,
    "roe_tangible": 0.3005,
@@ -1140,7 +1140,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 40.52
+    "value": 40.64
    },
    "eps_status": null,
    "roe_tangible": 0.7976,
@@ -1348,7 +1348,11 @@
     },
     "fcf_ttm": 11531000000.0,
     "display": "C",
-    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정"
+    "display_reason": "자동 기본값 — 유지캐펙스를 캐펙스 전액으로 본 보수적 가정",
+    "ai_view": {
+     "display": "B",
+     "reason": "AI 서버 매출 폭발이 저마진 OEM 구조에서 주주 현금흐름으로 전환되지 못하는 구조적 한계"
+    }
    },
    "conversion": {
     "value": 0.947,
@@ -1368,7 +1372,7 @@
    "g_forward_source": null,
    "method": "SEC XBRL 조정 · us-gaap_NetIncomeLoss − 비영업(us-gaap_NonoperatingIncomeExpense)×0.79 / us-gaap_NetIncomeLoss − 비영업(us-gaap_NonoperatingIncomeExpense)×0.79 (FY−Q1~Q3) ÷ us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
    "source": "Finnhub financials-reported · 분기 35건",
-   "confidence": "중",
+   "confidence": "하",
    "ttm_window": [
     {
      "period": "2027Q3",
@@ -1388,7 +1392,30 @@
     }
    ],
    "g_forward_status": "전망치 이상(72%) — 취재 필요",
-   "notes": "전망치 이상(72%) — 취재 필요"
+   "notes": "AI 사이클 리스크 속 가격 급등에도 월스트릿이 매도하는 이유는 수익성 의문과 주기성 우려",
+   "franchise": {
+    "need": "○",
+    "no_substitute": "△",
+    "no_price_reg": "✕"
+   },
+   "risk5": {
+    "business_certainty": "△",
+    "mgmt_ability": "○",
+    "price": "✕"
+   },
+   "capalloc": {
+    "cash_positive": 1,
+    "buyback": 1,
+    "no_dilution": 1,
+    "score": 3,
+    "period": "2026Q3"
+   },
+   "_evidence": {
+    "franchise": "AI 서버 수요 필수적 공급자이나 HP, Cisco 등 대체재 존재",
+    "risk5": "Death Cross 신호, 40% 추락 가능성 언급, AI 사이클 리스크로 인한 공정가치 하향 조정",
+    "capalloc": "25억 달러 자사주 매입 승인, 레코드 쿼터 실적으로 현금 창출 증명",
+    "owner_earnings": "매출 폭발(186% YTD) 대비 실적 발표 후 주가 급락, 저마진 OEM 특성상 현금 창출력 의문"
+   }
   },
   "PANW": {
    "as_of": "2026-12-28",
@@ -1751,9 +1778,10 @@
    "g_forward_source": null,
    "method": "GAAP 미조정 (해외 공시 — 투자손익 조정 없음)",
    "source": "yfinance TTM 희석 EPS",
-   "confidence": "중",
+   "confidence": "하",
    "g_forward_status": "전망치 이상(53%) — 취재 필요",
-   "notes": "전망치 이상(53%) — 취재 필요"
+   "notes": "팹리스 우량사이나 모바일 사이클 종속과 AI 수요 변동성 양립; Nvidia 전략적 투자(NT$3.5B ECB)는 사업 검증이나 순환적 성격 완화 미흡",
+   "_evidence": {}
   },
   "MRVL": {
    "as_of": "2026-12-28",
@@ -1904,7 +1932,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 787.94
+    "value": 787.93
    },
    "eps_status": null,
    "roe_tangible": 0.5398,
@@ -1939,7 +1967,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 31.04
+    "value": 33.24
    },
    "eps_status": null,
    "roe_tangible": 0.3547,
@@ -2028,5 +2056,5 @@
    ]
   }
  ],
- "scout_label": "2026-12-28 12:55"
+ "scout_label": "2026-12-28 18:30"
 }
