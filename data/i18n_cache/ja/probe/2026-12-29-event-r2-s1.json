@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-29-event-r2-s1",
+ "lang": "ja",
+ "src_hash": "88baedd89ecb",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-29 18:44",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "0. 62回目の後に確認したこと",
+  "md": "\n| 日付 | 情報源 | 内容 | 及ぶ箇所 | 出典 |\n|---|---|---|---|---|\n| 12/29 検知 | ⑥ 報道見出し(digg·hindustan times·investify) | 「2週間分ずつ、できるだけ早く」 — 原文記事は検索で見つからなかった。新しい数字・日程は採用しない | 候補表 12/26行 | ワークフロー注入 · `state.musk_statements_as_milestone_candidates_only` |\n| 12/21 | ② 会社IR(62回目の再閲覧分) | 920万口座ごとに会社Class A 1株 + CEO 1株 · 請求が増えれば追加拠出 · 日程なし | 「2週間分」の意味 | [SpaceX IR 12/21](https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/default.aspx) |\n| 12/29 照会 | ① SEC EDGAR | 最新の開示は12/23のForm 4である。その前は12/21 Form 4 · 12/21 Form 144 · 12/11 Form 4 · 12/7 8-Kである。発行開示(8-K·S-8·登録書類)はない | 株式数欄 | [EDGAR SpaceX](https://data.sec.gov/submissions/CIK0001181412.json) |\n| 12/29 照会 | ③ 米財務省プレスリリース一覧 | 12/22以降の項目は12/23のGENIUS Act最終規則のみである。Trump Account 2回目の配分発表はない | 株式数欄 | [財務省プレスリリース](https://home.treasury.gov/news/press-releases) |\n\n- SpaceX IR一覧ページは、ツールが本文を取得できなかった('Loading…')。測定層のIR最新項目は12/21のままである (出典: data/spacex_watch.json 事件一覧)。\n\n---\n"
+ }
+}

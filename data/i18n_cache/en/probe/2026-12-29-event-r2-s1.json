@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-29-event-r2-s1",
+ "lang": "en",
+ "src_hash": "88baedd89ecb",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-29 18:44",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "0. What was checked after Run 62",
+  "md": "\n| Date | Origin | Content | Where it touches | Source |\n|---|---|---|---|---|\n| 12/29 detected | ⑥ News headlines (digg · hindustan times · investify) | 'Two weeks each, as soon as possible' — the original article could not be found in search. No new numbers or schedule are adopted | Candidate table, 12/26 row | Workflow injection · `state.musk_statements_as_milestone_candidates_only` |\n| 12/21 | ② Company IR (re-read from Run 62) | For each of 9.2 million accounts, 1 company Class A share + 1 CEO share · additional contributions if claims increase · no schedule | Meaning of 'two weeks' | [SpaceX IR 12/21](https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/default.aspx) |\n| 12/29 queried | ① SEC EDGAR | The latest filing is a 12/23 Form 4. Before that: a 12/21 Form 4, a 12/21 Form 144, a 12/11 Form 4 and a 12/7 8-K. There is no issuance filing (8-K, S-8, registration documents) | Share count cell | [EDGAR SpaceX](https://data.sec.gov/submissions/CIK0001181412.json) |\n| 12/29 queried | ③ US Treasury press release list | The only item after 12/22 is the 12/23 GENIUS Act final rule. There is no announcement of a second Trump Account allocation | Share count cell | [Treasury press releases](https://home.treasury.gov/news/press-releases) |\n\n- The tool could not retrieve the body of the SpaceX IR list page ('Loading…'). The latest IR item in the measurement layer remains 12/21 (source: data/spacex_watch.json event list).\n\n---\n"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-29-event-r2-s2",
+ "lang": "en",
+ "src_hash": "5742e1455a97",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-29 18:44",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. Where it touches the judgment layer",
+  "md": "\n| Item | Treatment | Source |\n|---|---|---|\n| Share count | 13.581 billion shares unchanged — no issuance filing | `state.valuation.share_count_basis` · [EDGAR SpaceX](https://data.sec.gov/submissions/CIK0001181412.json) |\n| Dilution cap (if new shares) | Run 62 formula unchanged — based on the Treasury's 12/22 figure of 10 million accounts, at least about 800,000 shares (about 0.006%) | [Treasury 12/22](https://content.govdelivery.com/accounts/USTREAS/bulletins/4376590) · Run 62 section 1 |\n| R1–R6 · Proposals ①–⑤ | No rule is conditioned on Trump Account contributions → no input | `state.probability_adjustment_rules` |\n| 5 unpublished runs | No additional adoption — the share was published in runs 52–62 | `state.run.unpublished_runs` |\n\n---\n"
+ }
+}

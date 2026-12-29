@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-29-event-r2-s2",
+ "lang": "ja",
+ "src_hash": "5742e1455a97",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-29 18:44",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. 判断層に及ぶ箇所",
+  "md": "\n| 対象 | 処理 | 出典 |\n|---|---|---|\n| 株式数 | 135.81億株のまま — 発行開示なし | `state.valuation.share_count_basis` · [EDGAR SpaceX](https://data.sec.gov/submissions/CIK0001181412.json) |\n| 希薄化上限(新株の場合) | 62回目の算式のまま — 財務省12/22の1,000万口座基準で最小約80万株(約0.006%) | [財務省 12/22](https://content.govdelivery.com/accounts/USTREAS/bulletins/4376590) · 62回目 第1節 |\n| R1~R6 · 提案①~⑤ | Trump Accountへの拠出を条件とする規則なし → 入力なし | `state.probability_adjustment_rules` |\n| 未掲載5件 | 追加採用なし — 分は52~62回目が掲載した | `state.run.unpublished_runs` |\n\n---\n"
+ }
+}
