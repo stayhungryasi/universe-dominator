@@ -4,11 +4,26 @@
  "lang": "en",
  "src_hash": "3407f01c7f92",
  "model": "claude-haiku-4-5",
- "at": "2026-12-22 08:46",
- "attempts": 2,
- "status": "failed",
- "fields": {},
- "reasons": [
-  "[sections.4.ko] 준법: 원문에 없는 권고 표현(매매·비중·목표가) — Chinese telecoms include tokens in mobile plans and sell them at extremely low prices (80 million tokens per month for $"
- ]
+ "at": "2026-12-30 08:46",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "sections.0.h": "Core Arguments and Measurement Targets of the Paper",
+  "sections.1.h": "Scientifically Validating Elon Musk's Claims",
+  "sections.2.h": "Defining Four Categories as the Basis of Measurement",
+  "sections.3.h": "Three Estimation Methods for 2026 LLM Token Production",
+  "sections.4.h": "China's Surging Token Processing Changes the Estimates",
+  "sections.5.h": "Is China's Token Processing Technically Feasible?",
+  "sections.6.h": "Convergence of Three Estimates and Final Conclusions",
+  "sections.7.h": "The Fate of AI-Generated Text and Web Growth Stagnation",
+  "sections.0.ko": "This research estimates that by 2026, large language models (LLMs) will generate 1.7 times more tokens than all the text humanity has left on the digital record. More specifically, it means LLMs are generating content equivalent to the size of the public web every 15 days in 2026. This paper explains the methodology behind these estimates and discusses their implications.",
+  "sections.1.ko": "In March 2026, Musk's post on X—'AI content will overwhelm human content'—recorded 23 million views but was presented without sources or evidence. The authors of this paper decided to systematically measure whether this claim is actually true. To do so, they first needed to clarify terminology.",
+  "sections.2.ko": "The research team distinguished four categories for comparison: LLM output tokens (processed tokens excluding inputs and cache), indexed text on the public web, private digital text such as encrypted messages and emails, and human-generated digital text combining the latter two. Interestingly, they did not remove AI-generated text already existing on the web, which makes their estimate of the intersection point (when AI exceeds humanity) more conservative.",
+  "sections.3.ko": "The research team estimated global LLM processing in 2026 at 200–230 trillion tokens, of which approximately 6.5% are output tokens (around 15 trillion). First, they reverse-calculated global token spending at $90 trillion from Anthropic's public financial disclosures and divided by average prices to obtain 226 trillion tokens. Second, they compiled public reports from the top 10 AI providers to derive a minimum of 206 trillion tokens. Third, they reviewed external estimates from Goldman Sachs, TokensPerDay, and others, most of which converged around 220 trillion tokens.",
+  "sections.4.ko": "The largest uncertainty is China. According to Chinese government disclosures, there was a 500-fold increase from 1 trillion tokens per day in January 2025 to 500 trillion tokens in June 2026. This represents approximately two-thirds of global token processing volume. This surge appears possible because Chinese telecom operators are selling tokens at rock-bottom prices bundled in mobile plans (80 million tokens for $6.90 per month).",
+  "sections.5.ko": "China's daily 500 trillion tokens equals 5.8 billion tokens per second, or 400 million output tokens per second. Achieving this would require approximately 70,000 state-of-the-art GPUs. However, because U.S. export controls prevent China from purchasing the latest chips, substituting domestic chips with one-tenth the performance would require 700,000 GPUs. This represents less than 25% of China's estimated GPU holdings, so China's disclosed figures are technically feasible but nearly impossible to verify.",
+  "sections.6.ko": "Adjusting the TokensPerDay estimate to reflect China's official announcement, global LLM token production in 2026 becomes 225 trillion, nearly matching the other two estimates (226 trillion, 206 trillion). This broad convergence increases confidence in the direction of the estimates. According to the research team's calculations, LLM output tokens exceeded the public web in early 2026, surpassed all private digital text by mid-summer, and are generating internet-scale content every 15 days.",
+  "sections.7.ko": "An interesting finding is that most LLM output tokens do not accumulate in the public web or private text repositories. Rather, the apparent growth rate of the public web in recent years has fallen to its lowest level in a decade. This suggests that AI-generated text remains in places that are difficult to track—closed platforms, proprietary databases, and enterprise systems. Simultaneously, it raises the possibility that AI-generated text may be offsetting the growth.",
+  "caveat": "Since the authenticity of China's token production disclosures and the reliability of their measurement have not been verified, the final estimate is heavily influenced by the accuracy of Chinese data."
+ }
 }
