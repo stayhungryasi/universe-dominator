@@ -2,7 +2,7 @@
  "form4_30d": 3,
  "launches": {
   "ok": true,
-  "fetched_at": "2026-12-30T18:31+09:00",
+  "fetched_at": "2026-12-31T08:33+09:00",
   "year": 2026,
   "year_count": 141,
   "starship_last": {
@@ -28,13 +28,13 @@
   "source": "Launch Library 2 (2.4.0)",
   "competitor_next": [
    {
-    "name": "Falcon 9 Block 5 | Amazon Leo (LF-06)",
-    "date": "2027-01-31",
-    "status": "To Be Determined",
-    "precision": "Month"
+    "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
+    "date": "2027-01-07",
+    "status": "To Be Confirmed",
+    "precision": "Minute"
    },
    {
-    "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
+    "name": "Falcon 9 Block 5 | Amazon Leo (LF-06)",
     "date": "2027-01-31",
     "status": "To Be Determined",
     "precision": "Month"
@@ -48,7 +48,7 @@
   ]
  },
  "engine": {
-  "checked_at": "2026-12-30T18:31+09:00",
+  "checked_at": "2026-12-31T08:33+09:00",
   "last_run": {
    "conclusion": "success",
    "created_at": "2026-12-29T23:48:23Z",
@@ -1225,32 +1225,8 @@
   "ir:https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Post-Third-Quarter-2026-Results-and-Host-Webcast-on-October-20-2026-2026-QssQGye3im/default.aspx"
  ],
  "cik": "0001181412",
- "generated_at": "2026-12-30T18:30+09:00",
+ "generated_at": "2026-12-31T08:33+09:00",
  "due": [
-  {
-   "key": "news:syria-starlink:2026-12-17",
-   "trigger_id": null,
-   "name": "시리아가 2025년 단말기 금지 이후 Starlink에 문을 열었다.",
-   "reason": "보도 감지(asharq al-awsat english·enab baladi·forbes middle east)",
-   "event": "Syria Opens Door to Starlink After Ban on Devices in 2025",
-   "event_date": "2026-12-16",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jSGtMRnU5dldBc1hEd01mUG9oOWVqbm5NdG5HdjlmNktVbUNHVEh5MjgxQlp6azJha2oxV1psTEZIY2NmbmNGYXVoUWxMeU5EX0Nxc01R?oc=5",
-   "detected_at": "2026-12-17",
-   "grade": "major",
-   "source": "news"
-  },
-  {
-   "key": "news:trump-accounts-shares:2026-12-17",
-   "trigger_id": null,
-   "name": "머스크가 Trump Accounts용 SpaceX 주식에 대한 최신 상황을 밝혔다.",
-   "reason": "보도 감지(fox business·international business times uk·pluang)",
-   "event": "Musk gives update on SpaceX shares for Trump Accounts",
-   "event_date": "2026-12-17",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaTJsWFQ3bDBEdGhmUUVOSTVTNng2b0FTeXFPZl9lVUNxMTZ4YUktbFRKNGY1SnkySG1pUklzSjBEOE01R2VfRmQ2Nk5CVlYzZ2FFR2t6TUxrUGFObmZmRWtZd0ROeXVsR0gzUXdJbVJkUUxqZGZESnZOZ0EwcnZEZTNzSzViU1BPU0HSAY8BQVVfeXFMUDd2WHdvUXR6ODJQdW9ja280NUt3WnFKS2c1Q3d6VjN0dy1mcDE2VF92VmNYeUVsREROM0NXbV9YLUZMY2k5aWdKaGcyV2pZLWdZcUdDOHhHVDB2RHp0X1hMTmwzdUJCQS1WVDlyZzNoQWExSC12QVVKQk92eVF5dkRjT1NQZHVET0lJZ3RkWWc?oc=5",
-   "detected_at": "2026-12-17",
-   "grade": "major",
-   "source": "news"
-  },
   {
    "key": "major:0f867f0c-5422-4d44-93b8-d7faaae7019b",
    "trigger_id": null,
@@ -1835,27 +1811,53 @@
    "reason": "예상일 도래",
    "expected": "2026-11-15(KST — Ship 귀환 예정 11/14 21:20 UTC 전후 = 11/15 06:20 KST, KST 당일 회차가 결과를 보는 첫날) → 확인점 2026-12-01(KST). 비행 결과는 측정층 LL2 결과 확정이 1차, 이 날짜는 보조",
    "detected_at": "2026-11-15"
+  },
+  {
+   "key": "news:grok-claude-training:2026-12-31",
+   "trigger_id": "T14,T19",
+   "name": "SpaceX가 Claude로 Grok을 학습시킨 뒤 Tesla가 Claude 접근 권한을 잃었다는 보도다.",
+   "reason": "보도 감지(24/7 wall st.·aol.com·arageek)",
+   "event": "Tesla lost access to Claude after SpaceX used it to train Grok: report",
+   "event_date": "2026-12-31",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9fc0xQTFVhZ2c1M2FWQ3FNVFBVV3NObS1MazJyUW9VenlEM09wbGpBbmlWbVBMTVN4ZUpoSWRVaF8zZEdvR2R3a0dRTkw1bzV2MHRCMXA4Rm9Oa244YWlnUllYTnR3Si1fMExSLWJPcWR3VmphNjNYUXpadjc?oc=5",
+   "detected_at": "2026-12-31",
+   "grade": "major",
+   "source": "news"
+  },
+  {
+   "key": "news:anthropic-grok-dispute:2026-12-31",
+   "trigger_id": "T14",
+   "name": "NYT가 SpaceX가 Anthropic의 AI를 베껴 Grok 학습에 썼다가 적발됐다고 보도했다.",
+   "reason": "보도 감지(bloomberg·eletric-vehicles.com·forbes)",
+   "event": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+   "event_date": "2026-12-31",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5",
+   "detected_at": "2026-12-31",
+   "grade": "major",
+   "source": "news"
   }
  ],
  "dispatch_queue": [
   {
-   "key": "qn:2026-12-30:0832",
-   "run_id": "52634975418",
-   "queued_at": "2026-12-30T08:32+09:00",
+   "key": "qn:2026-12-31:0833",
+   "run_id": "52860270208",
+   "queued_at": "2026-12-31T08:33+09:00",
    "state": "queued",
-   "trigger_id": "T1",
-   "name": "2,500억 달러 규모 Nvidia 칩 구매 보도 이후 머스크가 SpaceX가 비밀 할인을 받는다는 주장을 부인했다.",
-   "reason": "보도 감지 1건(확인 대상 — 보도는 판단 근거가 아니다)",
+   "trigger_id": "T14,T19",
+   "name": "SpaceX가 Claude로 Grok을 학습시킨 뒤 Tesla가 Claude 접근 권한을 잃었다는 보도다. · NYT가 SpaceX가 Anthropic의 AI를 베껴 Grok 학습에 썼다가 적발됐다고 보도했다.",
+   "reason": "보도 감지 2건(확인 대상 — 보도는 판단 근거가 아니다)",
    "urls": [
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ3U3Ym1MNjJIYWRGUG8yazBsbXFxa09EODhLTnUyRE14eHBoTnJBQmZ6cHlXU3JXTmQ4dUxpaGxCaUhyaXVUaFJqQkdHeEZSazNhOFlUT2I2N1U5eFpqVzFESnFFUlhnTTUzcnNHcjBmRndNOVhIdmpzNEtxOGE3Vg?oc=5",
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSTBSNU96eVF2ZjdqbzEwU2tNN0pBcktRRmdfTW9reFJQbEZwUHB3bHQwcWZIaU5wX3JVVHdYT0h5UW9YZUlYYUhBRFhvY2g3RjlXZlk0VlNkWVFpakllU25ac3d3dmlnMW1IR3dZenRTV1NQNTVRbVlKM3p3U2xGSEFTWlVZTDlubWV2YW9XRV9jSWpGSEVWUHMzSlhMOEozYzZPR00xS1BsMGxPWFU2dA?oc=5"
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTE9fc0xQTFVhZ2c1M2FWQ3FNVFBVV3NObS1MazJyUW9VenlEM09wbGpBbmlWbVBMTVN4ZUpoSWRVaF8zZEdvR2R3a0dRTkw1bzV2MHRCMXA4Rm9Oa244YWlnUllYTnR3Si1fMExSLWJPcWR3VmphNjNYUXpadjc?oc=5",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUkdTM1NWRXVCcFlQOS1rb0w3Z1BRNG5MV0lRaDBUUmpFTXIydVZTcVFwNVJjcHZ2QldkdVVyU3Noekk3aWdDSFpLXzFoMkNvdDRCVXRDd3dKZml1bnNmd0xTbWVYUklkcmZQdEYwRVAtaTZCUkp3RXJkTERFcFh5OXVPZVgzT25DdGI0djhaODlBWUt2WWVwQUpiZTJEdkU?oc=5",
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5",
+    "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaUhzZXhoTWYtb3ZRSG5NdnV6WGJQZS1iVFNVcjZwd2w2SDFmbGlfN0tLVW4wcC1QS0VOc2RKTUk0OHRuZU5tUlJ3bW1qSXNRRHZVQ2J0OVE1REJDeTdSS3VSY1NsdnZ2UkNxVkxqdUpWZDcxYUc5YXlJczFCbHc2Ynpjc2NmUjFMUWQ3LVBhYTgwTnMtVUNjTDRhYU9jYnVNeDMyUl9kQzVmVHdFM0IwbzYtTHRiODBqajhCbFhmbnhDdlNzR1B5WnNFazZldFFEcjF3ZHAwRWxJandQMEhxZk04cnVlUmljbzc1QnFVamRPVVhQcEE?oc=5"
    ]
   }
  ],
  "hourly": {
-  "checked_at": "2026-12-30T18:31+09:00",
-  "last_success_at": "2026-12-30T09:30:48Z",
-  "last_run_at": "2026-12-30T09:30:13Z",
+  "checked_at": "2026-12-31T08:33+09:00",
+  "last_success_at": "2026-12-30T23:30:52Z",
+  "last_run_at": "2026-12-30T23:30:12Z",
   "last_conclusion": "success",
   "runs_24h": 50,
   "ok_24h": 50
