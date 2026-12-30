@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-30-event-s2",
+ "lang": "es",
+ "src_hash": "f0e7f2603fc5",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-30 12:44",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. Dónde toca la capa de juicio",
+  "md": "\n| Objeto | Tratamiento | Fuente |\n|---|---|---|\n| T1 (resultados del 4T26) | La conexión con el vigilante es correcta como punto de verificación: los compromisos de compra y el CAPEX se comprueban en la nota del 10-K del 4T26. Solo se deja un memo y se mantiene 'en espera' | `state.triggers_next_12m` T1 |\n| Escenario CAPEX de IA | Sin entrada: los $250 mil millones son una cifra periodística de una sola fuente anónima. Mismo tratamiento que los '$19 mil millones anuales en chips' de TechCrunch del 03/12 | `state.valuation.event_run_note` |\n| T5 Arrendamiento de GPU | La noticia no dice si el precio de compra de hasta unos $51,3 mil millones está incluido en los $250 mil millones: sin entrada | `state.triggers_next_12m` T5 |\n| R1~R6 · propuestas ①~⑤ | No hay reglas condicionadas a la compra de chips ni a descuentos. Tampoco hay divulgación de financiación, por lo que no hay entrada para R3 (ampliación de capital) ni para la propuesta ② (tipo de financiación) | `state.probability_adjustment_rules` |\n| 5 sin publicar | Sin adopción adicional: su parte la publicaron las ediciones 52~63 | `state.run.unpublished_runs` |\n\n---\n"
+ }
+}

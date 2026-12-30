@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-30-event-s2",
+ "lang": "ja",
+ "src_hash": "f0e7f2603fc5",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-30 12:44",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. 判断層に及ぶ箇所",
+  "md": "\n| 対象 | 処理 | 出典 |\n|---|---|---|\n| T1(4Q26 決算) | 監視官との連結は確認点として妥当 — 購入約定・CAPEX は 4Q26 10-K の注記で確認。メモのみ残し「待機」を維持 | `state.triggers_next_12m` T1 |\n| シナリオ AI CAPEX | 入力なし — $2,500億は匿名1人の情報源による報道値である。12/03 TechCrunch「年 $190億のチップ」と同じ扱い | `state.valuation.event_run_note` |\n| T5 GPU リース | 買取価格最大約 $513億が $2,500億に含まれるのか、報道は述べていない — 入力なし | `state.triggers_next_12m` T5 |\n| R1~R6 · 提案 ①~⑤ | チップ購入・割引を条件とする規則はない。調達開示もないため R3(増資)・提案 ②(調達金利)への入力なし | `state.probability_adjustment_rules` |\n| 未掲載5件 | 追加採用なし — 該当分は52~63回目が掲載した | `state.run.unpublished_runs` |\n\n---\n"
+ }
+}

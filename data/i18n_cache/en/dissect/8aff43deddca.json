@@ -1,0 +1,29 @@
+{
+ "kind": "dissect",
+ "id": "8aff43deddca",
+ "lang": "en",
+ "src_hash": "a0795716457e",
+ "model": "claude-haiku-4-5",
+ "at": "2026-12-30 12:44",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "sections.0.h": "Beginning of Vulnerability Discovery",
+  "sections.1.h": "Role of LANGUAGE and OUTPUT_CHARSET Environment Variables",
+  "sections.2.h": "Root Cause of Format String Vulnerability",
+  "sections.3.h": "Historical Background of Design Flaw",
+  "sections.4.h": "2020 Parser Rewrite Activated the Vulnerability",
+  "sections.5.h": "Selection and Deployment of Fix Options",
+  "sections.6.h": "Related Cases and Repeated Design Mistakes",
+  "sections.7.h": "Broad Impact Range and Success Rate",
+  "sections.0.ko": "Research team discovered a 26-year-old security flaw embedded in glibc, the core library of Linux systems, through environment variable manipulation. Attackers could arbitrarily select the character set used by the su command when displaying error messages, and leveraged this to obtain a root shell before reaching the password input stage. This vulnerability was reproduced across major Linux distributions including Debian, Ubuntu, RHEL, Fedora, Amazon Linux, and Arch, with most systems currently remaining in a vulnerable state.",
+  "sections.1.ko": "In Linux, the LANGUAGE environment variable controls the language of error messages output by programs, and OUTPUT_CHARSET selects the character set used when encoding those messages. When the research team manipulated these two variables on Debian 12 and passed an invalid option to the su command, patterns included in OUTPUT_CHARSET were output exactly as-is in the error message. Data that should not have appeared was mixed into the message, meaning that an input value controllable by attackers was used as the second parameter of fprintf in glibc's internal encoding process.",
+  "sections.2.ko": "glibc's gettext module retrieves a translated message and converts it to the terminal's character set. The problem is that the UTF-7 encoder does not pass null-terminating bytes as-is but converts them to Base64, causing the message to exceed its intended length. When a null byte is encoded as +AA, printf does not recognize message termination and continues printing the subsequent memory. The overflowed portion contained OUTPUT_CHARSET markers controllable by the user, and ultimately that data functioned as a format string.",
+  "sections.3.ko": "The root cause dates back to 1999. At that time, glibc developers wrote code to read OUTPUT_CHARSET directly via getenv() even in setuid programs (programs that elevate privileges during execution). In September 2000, a list of environment variables to be removed before setuid program startup was added, but OUTPUT_CHARSET was omitted from this list. When the UTF-7 converter was first added to glibc 2.2 in November of the same year, this variable was not added to the protection list either.",
+  "sections.4.ko": "What made the vulnerability actually exploitable was two commits 21 years later in 2020. In July, during an iconv bug fix, the character set name parser was rewritten to create a copy in heap temporary memory, and two months later gettext was changed to apply this parser to OUTPUT_CHARSET processing as well. Each of these two changes was independently reasonable, but when combined, the translated message was positioned immediately after the memory used by the parser, creating a condition where user-controllable markers could be included in the error message overflow.",
+  "sections.5.ko": "The research team proposed two fix approaches to the glibc security team. First, adding OUTPUT_CHARSET to the list of environment variables to be removed before setuid program startup. Second, having gettext ignore OUTPUT_CHARSET in secure mode. This approach was a minimally invasive solution that strengthened the boundary of setuid programs without modifying the UTF-7 converter itself. After patch review, the glibc team released the fix in coordination with distributions on December 8.",
+  "sections.6.ko": "Before this vulnerability, repeated attacks on setuid programs through environment variables had occurred. In 1998, protection was added to filter cases where LANGUAGE contained pathnames, and there were the 2023 Qualys Looney Tunables vulnerability and the 2024 Charles Fol ISO-2022-CN-EXT overflow incident. Nevertheless, the same logic was not applied to OUTPUT_CHARSET and was left unaddressed for over 25 years, revealing a lack of consistency in security patching and a design philosophy that overlooked the dangers of environment variable handling.",
+  "sections.7.ko": "According to the research team's testing, attacks were successful across all major Linux distributions. Any environment with glibc version 2.32 or later and translation files installed was vulnerable. On Debian 12, su succeeded in obtaining root access in approximately 1 out of 2 attempts; on Ubuntu 24.04, 1 out of 170–260 attempts; on Amazon Linux 2023, approximately 1 out of 2 attempts in containers and 1 out of 150–500 in actual VMs. The probability of success varies depending on memory layout and program, but with sufficient repetition, root privileges can be obtained without a password, which represents a critical threat.",
+  "caveat": "This analysis is based on the research team's report and glibc patches, and the vulnerability has likely been fixed in corrected glibc versions released after December 2024."
+ }
+}
