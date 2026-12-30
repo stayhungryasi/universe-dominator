@@ -1,6 +1,6 @@
 {
- "generated_label": "2026-12-30 12:28",
- "generated_at": "2026-12-30T12:28:59.019938+09:00",
+ "generated_label": "2026-12-30 18:27",
+ "generated_at": "2026-12-30T18:27:58.016739+09:00",
  "items": {
   "NVDA": {
    "as_of": "2026-12-30",
@@ -366,7 +366,7 @@
    "period": null,
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
-    "value": 15.19
+    "value": 15.43
    },
    "eps_status": null,
    "roe_tangible": 0.3627,
@@ -510,7 +510,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 1.86
+    "value": 1.85
    },
    "eps_status": null,
    "roe_tangible": 0.3005,
@@ -524,7 +524,12 @@
     "asof": "2026-09-30",
     "source": "yfinance 대차대조표·손익계산서"
    },
-   "owner_earnings": null,
+   "owner_earnings": {
+    "ai_view": {
+     "display": "B",
+     "reason": "유가 사이클 의존으로 인한 수익성 변동성이 높고 예측 가능성 구조적 한계"
+    }
+   },
    "conversion": null,
    "conversion_status": {
     "state": "foreign"
@@ -536,7 +541,32 @@
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "GAAP 미조정 (해외 공시 — 투자손익 조정 없음)",
    "source": "yfinance TTM 희석 EPS",
-   "confidence": "중"
+   "confidence": "하",
+   "franchise": {
+    "need": "○",
+    "no_substitute": "○",
+    "no_price_reg": "✕"
+   },
+   "risk5": {
+    "business_certainty": "✕",
+    "mgmt_ability": "○",
+    "price": "✕",
+    "tax_inflation": "✕"
+   },
+   "capalloc": {
+    "cash_positive": 1,
+    "buyback": 1,
+    "debt_discipline": 1,
+    "score": 3,
+    "period": "2026H1"
+   },
+   "notes": "지정학적 위험(후티 공격)과 유가 변동성이 핵심 위험요소; 강한 현금 흐름과 자본배분 규율 확인",
+   "_evidence": {
+    "franchise": "에너지 필수재로서 대체 불가능한 수요; 다만 가격 규제 가능성(OPEC+ 감산 정책)",
+    "risk5": "유가 사이클이 수익을 결정하는 구조적 한계로 사업 확실성 낮음; 후티 공격 등 지정학적 위험; 관리진의 대응 능력은 계약 확대(SLB, KBR, NESR 협력)로 입증",
+    "capalloc": "첫 자사주 매입 발표, 강한 현금 흐름 유지, 채권 발행으로 자본 규율 입증",
+    "owner_earnings": "이익이 35% 급증한 헤드라인 반면 연간 이익 감소 발표로 수익 변동성 확인; 유가 변동성에 따른 쿠폰 불확실성"
+   }
   },
   "META": {
    "as_of": "2026-12-30",
@@ -1869,7 +1899,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 183.36
+    "value": 178.17
    },
    "eps_status": null,
    "roe_tangible": 0.3295,
@@ -2028,5 +2058,5 @@
    ]
   }
  ],
- "scout_label": "2026-12-30 12:30"
+ "scout_label": "2026-12-30 18:29"
 }
