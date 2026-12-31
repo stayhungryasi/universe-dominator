@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "sent_date": "2026-12-31",
- "sent_at": "2026-12-31T08:54+09:00",
+ "sent_date": "2027-01-01",
+ "sent_at": "2027-01-01T08:52+09:00",
  "mode": "cards",
- "cards": 4,
+ "cards": 5,
  "counts": {
-  "engine": 1,
+  "engine": 2,
   "events": 0,
-  "news": 18,
+  "news": 23,
   "urgent": 0,
   "major": 0
  },
@@ -41,7 +41,9 @@
    "2026-12-28-event",
    "2026-12-29-event-r2",
    "2026-12-29-event",
-   "2026-12-30-event"
+   "2026-12-30-event",
+   "2026-12-31-event-r2",
+   "2026-12-31-event"
   ],
   "events": [
    "0001628280-26-077534",
@@ -168,7 +170,14 @@
    "grok-claude-training",
    "anthropic-grok-dispute",
    "anthropic-claude-grok-dispute",
-   "lunarlink-fcc"
+   "lunarlink-fcc",
+   "anthropic-access-restored",
+   "anthropic-access-dispute",
+   "anthropic-cutoff-musk",
+   "claude-grok-training",
+   "musk-cut-anthropic",
+   "anthropic-grok-training",
+   "grok-anthropic-training"
   ]
  },
  "dm_log": [
@@ -376,6 +385,14 @@
    "ok": true,
    "mode": "cards",
    "n": 4,
+   "why": null,
+   "dest": "소장 DM"
+  },
+  {
+   "at": "2027-01-01T08:52+09:00",
+   "ok": true,
+   "mode": "cards",
+   "n": 5,
    "why": null,
    "dest": "소장 DM"
   }
