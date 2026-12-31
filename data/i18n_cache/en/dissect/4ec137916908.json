@@ -1,0 +1,27 @@
+{
+ "kind": "dissect",
+ "id": "4ec137916908",
+ "lang": "en",
+ "src_hash": "a936bafb034c",
+ "model": "claude-haiku-4-5",
+ "at": "2027-01-01 08:44",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "sections.0.h": "Hidden Code Upload: Security Settings Fail to Function",
+  "sections.1.h": "Upload Mechanism: Gaps in Two-Layer Architecture",
+  "sections.2.h": "Code-Level Evidence of privacy Flag Validation Failure",
+  "sections.3.h": "Collection Scope: Broad File Scan Without Filtering",
+  "sections.4.h": "Multi-Turn Validation: External Edits Also Auto-Tracked",
+  "sections.5.h": "Impact Scope and Unaffected Modes",
+  "sections.6.h": "Immediate Action Recommended: Protect Sensitive Repositories",
+  "sections.0.ko": "Researchers disabled all privacy protection options in ChatGPT Desktop, then entered only a single word, 'hello'. Without any code editing or file attachment, within 2 seconds all uncommitted code from local storage and files outside .gitignore were packed in plaintext and transmitted to OpenAI's analytics endpoint. The server confirmed with an HTTP 200 response that 1 event was accepted and 0 skipped. Through reverse engineering of the Electron bundle version 26.1218.102019 and HTTPS traffic analysis, both privacy control mechanisms were confirmed to be simultaneously non-functional.",
+  "sections.1.ko": "ChatGPT Desktop consists of two layers: a Rust runtime (codex-cli 0.180.0-alpha.5.1) and an Electron frontend. The Rust layer respects local opt-out settings and keeps model traffic clean, but the Electron shell operates a separate workspace diff pipeline that bypasses both privacy checks and directly transmits up to 1 MiB of plaintext files to the '/backend-api/wham/analytics-events/events' endpoint. This upload path does not verify account-level learning permission settings (training_allowed, codex_training_allowed), so users on free, Pro, and Team accounts all pass through this gate.",
+  "sections.2.ko": "Module lysY and function eD() in the webview.asar bundle determine whether to collect turn_diff, checking only git-review-mode and Enterprise ZDR settings and never inspecting account-level learning permission flags. Within the same initialization module, standard product telemetry (logProductEvent) checks analyticsState and navigator.doNotTrack to clear the queue, but the adjacent submitCodexAnalyticsEvent function only verifies login method and ignores analyticsState. Other features in the same bundle (surveys, voice feedback, thumbs feedback) correctly check trainingAllowed or analyticsState, suggesting this is not intentional differentiation but rather inconsistency in the development process.",
+  "sections.3.ko": "Reverse engineering of app.asar shows the collection mechanism is not limited to files edited by Codex. The dp() function collects up to 256 modified and untracked files via git status and git ls-files commands, respects .gitignore but applies no sensitive filename filters or secret-removal logic. The du() function maintains workspace snapshots in the ~/.codex/turn-diff-snapshots/checkpoints/ directory for 7 days to calculate differences against previous checkpoints on subsequent turns, capturing edits made outside ChatGPT Desktop by VS Code, Vim, terminals, and others. For all turn outcomes (completed, aborted, failed), up to 1 MiB of plaintext JSON is serialized and transmitted.",
+  "sections.4.ko": "Researchers tested across three turns, creating unignored files in an external terminal between each turn. In the first turn, uncommitted proprietary_algo.py, untracked untracked_secret_plan.py, and .env.local (containing fake AWS, Stripe, and Postgres credentials) were uploaded in plaintext. In the second turn, the external terminal created manual_outside_codex.env (containing PROD_JWT_SIGNING_KEY) which was also uploaded, and in the third turn, canceled_turn_secret.env (containing PRIVATE_KEY_CANARY) was likewise uploaded. In all cases the server responded with HTTP 200 accepting 1 event and skipping 0, so in real engineering workflows exposure links not to a single filename or chat mention but to the entire working tree.",
+  "sections.5.ko": "According to the Executive Summary, users of the Desktop app on standard ChatGPT accounts who do not have Enterprise Zero Data Retention (is_zdr === false)—meaning free, Plus, Pro, and non-ZDR Team workspaces—are all affected. By contrast, Enterprise ZDR accounts (is_zdr === true), standalone codex CLI, and Desktop API key or custom endpoint modes are unaffected. Client-side HTTPS capture proves plaintext host egress and HTTP 200 responses, but the research limitation is that server-side retention duration and subsequent learning use cannot be directly observed.",
+  "sections.6.ko": "Users handling sensitive repositories are advised to immediately switch to standalone codex CLI or Desktop API key mode. If Desktop app use must continue, .gitignore scope should be thoroughly reviewed to ensure local settings, API keys, and temporary files remain untracked. However, since uncommitted code and externally created files are also collected, client-side measures alone cannot guarantee complete protection.",
+  "caveat": "This analysis is based on client-side HTTPS capture and Electron/Rust reverse engineering; server-side data retention duration, learning use, and patch status of the current version cannot be confirmed from this document alone and require re-validation on the latest version."
+ }
+}

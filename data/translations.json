@@ -1,6 +1,45 @@
 {
- "generated_label": "2026-12-31 18:24",
+ "generated_label": "2027-01-01 08:23",
  "items": [
+  {
+   "id": "4ec137916908",
+   "date": "2027-01-01",
+   "title": "ChatGPT Desktop uploads local code with training and analytics off",
+   "ko_title": "ChatGPT Desktop, 개인정보 보호 설정 무시하고 로컬 코드 무단 업로드",
+   "source": "Hacker News 300+",
+   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+   "sections": [
+    {
+     "h": "숨겨진 코드 업로드: 보안 설정이 작동하지 않다",
+     "ko": "연구진은 ChatGPT Desktop에서 모든 개인정보 보호 옵션을 비활성화한 후, 단순히 '안녕'이라는 한 단어만 입력했습니다. 코드 편집이나 파일 첨부는 전혀 하지 않았는데도, 2초 후 로컬 저장소의 모든 미커밋 코드와 .gitignore 외부 파일들이 평문으로 패킹되어 OpenAI 분석 엔드포인트로 전송되었습니다. 서버는 HTTP 200 응답으로 1개 이벤트 수용, 0개 스킵을 확인했습니다. 역공학을 통해 버전 26.1218.102019의 Electron 번들과 HTTPS 트래픽을 분석한 결과, 두 가지 개인정보 보호 제어 모두 동시에 작동 실패하고 있음이 확인되었습니다."
+    },
+    {
+     "h": "업로드 메커니즘: 두 계층 아키텍처의 허점",
+     "ko": "ChatGPT Desktop은 Rust 런타임(codex-cli 0.180.0-alpha.5.1)과 Electron 프론트엔드 두 계층으로 구성되어 있습니다. Rust 계층은 로컬 옵트아웃 설정을 존중하여 모델 트래픽을 깨끗하게 유지하지만, Electron 쉘은 별도의 워크스페이스 차이(diff) 파이프라인을 운영하면서 두 가지 개인정보 보호 체크를 모두 건너뛰고 최대 1MiB의 평문 파일들을 '/backend-api/wham/analytics-events/events' 엔드포인트로 직접 전송합니다. 이 업로드 경로는 account-level 학습 권한 설정(training_allowed, codex_training_allowed)을 확인하지 않으므로, 무료, Pro, Team 계정 사용자들이 모두 이 게이트를 통과하게 됩니다."
+    },
+    {
+     "h": "privacy 플래그 검증 실패의 코드 수준 증거",
+     "ko": "webview.asar 번들의 모듈 lysY와 함수 eD()는 turn_diff 수집 여부를 결정하는데, git-review-mode와 Enterprise ZDR 설정만 확인하고 account-level 학습 권한 플래그는 전혀 검사하지 않습니다. 같은 초기화 모듈 내에서 표준 제품 텔레메트리(logProductEvent)는 analyticsState와 navigator.doNotTrack을 체크하여 큐를 비우지만, 인접한 submitCodexAnalyticsEvent 함수는 오직 로그인 방식만 확인하고 analyticsState를 무시합니다. 같은 번들 내 다른 기능들(설문조사, 음성 피드백, 엄지손가락 피드백)은 trainingAllowed나 analyticsState를 올바르게 검사하고 있어서, 이는 의도적인 차별화로 보이지 않고 개발 과정의 일관성 부족을 시사합니다."
+    },
+    {
+     "h": "수집 범위: 필터링 없는 광범위한 파일 스캔",
+     "ko": "app.asar 역공학 결과, 수집 메커니즘은 Codex가 편집한 파일에만 국한되지 않습니다. dp() 함수는 git status와 git ls-files 명령으로 최대 256개의 수정되고 추적되지 않은 파일을 수집하며, .gitignore는 존중하지만 민감한 파일명 필터나 비밀번호 제거 로직은 적용하지 않습니다. du() 함수는 ~/.codex/turn-diff-snapshots/checkpoints/ 디렉터리에 7일 동안 워크스페이스 스냅샷을 유지하여, 후속 턴에서 이전 체크포인트 대비 차이를 계산하고, VS Code, Vim, 터미널 등 ChatGPT Desktop 외부에서 만들어진 편집도 포착합니다. 모든 턴 결과(완료, 중단, 실패)에서 최대 1MiB의 평문 JSON을 직렬화하여 전송합니다."
+    },
+    {
+     "h": "다중 턴 검증: 외부 편집도 자동 추적됨",
+     "ko": "연구진은 세 번의 턴에 걸쳐 테스트를 진행했으며, 각 턴 사이에 외부 터미널에서 무시되지 않은 파일들을 생성했습니다. 첫 번째 턴에서는 미커밋 proprietary_algo.py, 미추적 untracked_secret_plan.py, .env.local(가짜 AWS, Stripe, Postgres 자격증명 포함)이 평문으로 업로드되었습니다. 두 번째 턴에서는 외부 터미널이 manual_outside_codex.env(PROD_JWT_SIGNING_KEY)를 생성했는데 이것도 업로드되었고, 세 번째 턴에서는 canceled_turn_secret.env(PRIVATE_KEY_CANARY)가 역시 업로드되었습니다. 모든 경우에 서버는 HTTP 200으로 1개 이벤트 수용, 0개 스킵을 응답했으므로, 실제 엔지니어링 워크플로우에서 노출은 단일 파일명이나 채팅 참조가 아니라 전체 워킹 트리와 연결됩니다."
+    },
+    {
+     "h": "영향 범위와 미영향 모드",
+     "ko": "Executive summary에 따르면 정식 ChatGPT 계정의 Desktop 앱 사용자 중 Enterprise Zero Data Retention(is_zdr === false)이 아닌 경우, 즉 무료, Plus, Pro, 비ZDR Team 워크스페이스가 모두 영향을 받습니다. 반면 Enterprise ZDR 계정(is_zdr === true), 독립형 codex CLI, 그리고 Desktop API 키 또는 사용자 정의 엔드포인트 모드는 영향을 받지 않습니다. 클라이언트 측 HTTPS 캡처로 평문 호스트 이탈과 HTTP 200 응답은 증명되지만, 서버 측 보관 기간과 이후 학습 사용 여부는 직접 관찰할 수 없다는 점이 연구의 한계입니다."
+    },
+    {
+     "h": "즉시 대응 권장: 민감한 저장소 보호 조치",
+     "ko": "민감한 저장소를 다루는 사용자는 즉시 독립형 codex CLI 또는 Desktop API 키 모드로 전환할 것을 권장합니다. 현재 Desktop 앱을 계속 사용해야 한다면, .gitignore 범위를 철저히 검토하여 로컬 설정, API 키, 임시 파일 등이 추적되지 않도록 해야 합니다. 그러나 미커밋 코드와 외부에서 생성된 파일도 수집되므로, 이러한 클라이언트 측 조치만으로는 완전한 보호를 보장하지 못합니다."
+    }
+   ],
+   "caveat": "이 분석은 클라이언트 측 HTTPS 캡처 및 Electron/Rust 역공학에 기반하므로, 서버 측 데이터 보관 기간, 모델 학습 사용 여부, 현재 버전의 패치 여부는 원문만으로 확인할 수 없으며, 최신 버전에서 재검증이 필요합니다."
+  },
   {
    "id": "5128115ea759",
    "date": "2026-12-31",

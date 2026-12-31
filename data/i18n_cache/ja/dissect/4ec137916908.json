@@ -1,0 +1,28 @@
+{
+ "kind": "dissect",
+ "id": "4ec137916908",
+ "lang": "ja",
+ "src_hash": "dbb99640db34",
+ "model": "claude-haiku-4-5",
+ "at": "2027-01-01 08:44",
+ "attempts": 2,
+ "status": "ok",
+ "fields": {
+  "sections.0.h": "隠されたコードアップロード: セキュリティ設定が機能していない",
+  "sections.1.h": "アップロードメカニズム: 二層アーキテクチャの脆弱性",
+  "sections.2.h": "privacyフラグ検証失敗のコードレベルの証拠",
+  "sections.3.h": "収集範囲: フィルタリングなしの広範なファイルスキャン",
+  "sections.4.h": "マルチターン検証: 外部編集も自動追跡される",
+  "sections.5.h": "影響範囲と非影響モード",
+  "sections.6.h": "即座の対応が必要: 機密リポジトリの保護措置",
+  "sections.0.ko": "研究チームはChatGPT Desktopですべての個人情報保護オプションを無効化した後、単に「こんにちは」という1語だけを入力しました。コード編集やファイル添付は一切行わなかったにもかかわらず、2秒後にローカルストレージのすべてのコミット前コードと.gitignore外部ファイルが平文でパックされ、OpenAI分析エンドポイントに送信されました。サーバーはHTTP 200レスポンスで1イベント受け入れ、0イベントスキップを確認しました。逆工学によってバージョン26.1218.102019のElectronバンドルとHTTPSトラフィックを分析した結果、2つの個人情報保護制御の両方が同時に動作不能であることが確認されました。",
+  "sections.1.ko": "ChatGPT Desktopはrust ランタイム(codex-cli 0.180.0-alpha.5.1)とElectronフロントエンドの2層で構成されています。Rust層はローカルオプトアウト設定を尊重してモデルトラフィックをクリーンに保ちますが、Electronシェルは別個のワークスペース差分(diff)パイプラインを運用しながら2つの個人情報保護チェックをスキップし、最大1MiBの平文ファイルを'/backend-api/wham/analytics-events/events'エンドポイントに直接送信します。このアップロードパスはアカウントレベルの学習権限設定(training_allowed、codex_training_allowed)を確認しないため、無料、Pro、Teamアカウントユーザーすべてがこのゲートを通過します。",
+  "sections.2.ko": "webview.asarバンドルのモジュール lysYと関数 eD()はturn_diff収集の可否を判定しますが、git-review-modeとEnterprise ZDR設定のみを確認し、アカウントレベルの学習権限フラグは一切検査しません。同じ初期化モジュール内で標準製品テレメトリ(logProductEvent)はanalyticsStateとnavigator.doNotTrackをチェックしてキューをフラッシュしますが、隣接するsubmitCodexAnalyticsEvent関数はログイン方式のみを確認してanalyticsStateを無視します。同じバンドル内の他機能(調査、音声フィードバック、親指フィードバック)はtrainingAllowedやanalyticsStateを正しく検査しているため、これは意図的な差別化ではなく開発プロセスの一貫性不足を示唆しています。",
+  "sections.3.ko": "app.asarの逆工学結果、収集メカニズムはCodexが編集したファイルに限定されません。dp()関数はgit statusとgit ls-filesコマンドで最大256個の変更され追跡されていないファイルを収集し、.gitignoreは尊重しますが機密ファイル名フィルタやパスワード削除ロジックは適用しません。du()関数は~/.codex/turn-diff-snapshots/checkpoints/ディレクトリに7日間ワークスペーススナップショットを維持して、後続ターンで前のチェックポイント比較差分を計算し、VS Code、Vim、ターミナルなどChatGPT Desktop外部で作成された編集も捕捉します。すべてのターン結果(完了、中止、失敗)で最大1MiBの平文JSONをシリアライズして送信します。",
+  "sections.4.ko": "研究チームは3ターンにわたってテストを実施し、各ターン間に外部ターミナルで無視されていないファイルを作成しました。第1ターンではコミット前のproprietary_algo.py、追跡されていないuntracked_secret_plan.py、.env.local(偽のAWS、Stripe、Postgres認証情報を含む)が平文でアップロードされました。第2ターンでは外部ターミナルがmanual_outside_codex.env(PROD_JWT_SIGNING_KEY)を生成しましたがこれもアップロードされ、第3ターンではcanceled_turn_secret.env(PRIVATE_KEY_CANARY)もやはりアップロードされました。すべてのケースでサーバーはHTTP 200で1イベント受け入れ、0イベントスキップで応答したため、実際のエンジニアリングワークフローでは露出は単一ファイル名やチャット参照ではなく全ワーキングツリーに関連します。",
+  "sections.5.ko": "Executive summaryによると、正規ChatGPTアカウントのDesktopアプリユーザーでEnterprise Zero Data Retention(is_zdr === false)でない場合、つまり無料、Plus、Pro、非ZDR Teamワークスペースすべてが影響を受けます。一方、Enterprise ZDRアカウント(is_zdr === true)、スタンドアロンcodex CLI、およびDesktop APIキーまたはカスタムエンドポイントモードは影響を受けません。クライアント側HTTPSキャプチャにより平文ホスト離脱とHTTP 200レスポンスは証明されていますが、サーバー側の保持期間とその後の学習使用の可否は直接観察できないという点が研究の制限です。",
+  "sections.6.ko": "機密リポジトリを扱うユーザーは、直ちにスタンドアロンcodex CLIまたはDesktop APIキーモードに切り替えることをお勧めします。現在Desktopアプリを継続使用する場合は、.gitignore範囲を徹底的に見直して、ローカル設定、APIキー、一時ファイルなどが追跡されないようにしてください。ただし、コミット前コードと外部で生成されたファイルも収集されるため、このようなクライアント側対策のみでは完全な保護を保証できません。",
+  "caveat": "本分析はクライアント側HTTPSキャプチャおよびElectron/rust逆工学に基づいているため、サーバー側のデータ保持期間、モデル学習使用の可否、現在のバージョンのパッチ適用状況は原文のみからは確認できず、最新バージョンでの再検証が必要です。",
+  "title": "ChatGPT Desktopは学習と分析オフでローカルコードをアップロード"
+ }
+}

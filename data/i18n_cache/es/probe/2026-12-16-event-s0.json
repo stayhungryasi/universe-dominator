@@ -4,11 +4,10 @@
  "lang": "es",
  "src_hash": "f9b86927018f",
  "model": "claude-sonnet-5-5",
- "at": "2026-12-24 08:47",
- "attempts": 2,
- "status": "failed",
- "fields": {},
- "reasons": [
-  "[1§md] 숫자: 원문에 없는 숫자 3 m"
- ]
+ "at": "2027-01-01 08:44",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "md": "\n- **Fecha de referencia de redacción**: 2026-12-16 (KST). Id de ronda `2026-12-16-event` · modo **event** (incremental). La ronda anterior es `2026-12-15-event-r2` (ronda 48) (fuente: información de ronda inyectada por el flujo de trabajo)\n- **Motivo**: el vigilante de noticias detectó 2 informes. ① Siria concedió a SpaceX una licencia de servicio Starlink en todo el país ② Starship Flight 16 apunta a una captura de las dos etapas el 20/12, tras la renovación de la licencia de la FAA. Los informes son objeto de verificación y no base de juicio. En el mismo due también apareció el punto de control T12 (16/12) (fuente: motivo inyectado por el flujo de trabajo)\n- **Precio de referencia**: $149,25 — cierre del martes 2026-12-15 (fuente: [historial diario de stockanalysis](https://stockanalysis.com/stocks/spcx/history/), consultado el 2026-12-16 KST, 'At close: Dec 15, 2026, 4:00 PM EST')\n- **Alcance**: solo se verifican los hechos nuevos posteriores a la ronda 48. Las cifras de escenarios y la tasa de descuento usan tal cual los valores calculados en la ronda mensual `2026-12` (fuente: `prompts/monthly_run.md`)\n\n> **Conclusión primero**: la licencia de Siria se verificó con el texto original de la agencia estatal SANA. El alcance es territorio, aguas territoriales y espacio aéreo; no figuran fecha de inicio, plazo de la licencia ni tarifas. Este mercado queda fuera de la lista de mercados extranjeros que observa el hito, por lo que no es insumo de la capa de juicio. El Flight 16 figura en el registro de lanzamientos (LL2) el 20/12 a las 21:00 UTC como 'Go for Launch', y tanto el propulsor como la Ship intentan la captura en la torre de lanzamiento. No se pudo abrir el texto original de la licencia de la FAA (solo informes). Como aún no hay resultado, no hay insumo para el eje B. Las probabilidades 30/50/20 · el valor ponderado por probabilidad $36 · la banda $36~$121 · el centro $68 · y los veredictos de los 29 hitos se mantienen **todos sin cambios** (fuente: secciones 0~3 abajo).\n\n---\n"
+ }
 }
