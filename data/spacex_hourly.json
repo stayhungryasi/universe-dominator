@@ -3,6 +3,7 @@
   "0001104659-26-136663",
   "0001104659-26-139807",
   "0001104659-26-140710",
+  "0001104659-26-141783",
   "0001213900-26-120715",
   "0001426012-26-000007",
   "0001628280-26-071689",
@@ -30,11 +31,6 @@
  },
  "heartbeat_date": "2026-12-31",
  "dm_log": [
-  {
-   "at": "2026-12-19T08:00+09:00",
-   "ok": true,
-   "head": "🫀 SpaceX 관제 일일 점검 — 12/19(토)"
-  },
   {
    "at": "2026-12-20T08:01+09:00",
    "ok": true,
@@ -129,6 +125,11 @@
    "at": "2026-12-31T08:00+09:00",
    "ok": true,
    "head": "🫀 SpaceX 관제 일일 점검 — 12/31(목)"
+  },
+  {
+   "at": "2026-12-31T12:00+09:00",
+   "ok": true,
+   "head": "🛰 SpaceX 감시 — 엔진 깨움 1건(긴급 0 · 중요 1) · 기록 0건"
   }
  ],
  "due": [
@@ -416,22 +417,20 @@
    "reason": "예상일 도래",
    "expected": "2026-12-28(KST — Ship 43 회수 근거 보강) → 2027-02-초(추정: 4Q26 10-K)",
    "detected_at": "2026-12-28"
+  },
+  {
+   "key": "major:0001104659-26-141783",
+   "trigger_id": null,
+   "name": "내부자 거래 보고 — Musk Elon(이사·CEO, CTO & Chairman·10% 주주): 매도 외 처분 4,112,128주(코드 G) · 보유의 0.5% 처분 · 거래 후 보유 827,979,542주",
+   "reason": "중요 사건",
+   "event": "내부자 거래 보고 — Musk Elon(이사·CEO, CTO & Chairman·10% 주주): 매도 외 처분 4,112,128주(코드 G) · 보유의 0.5% 처분 · 거래 후 보유 827,979,542주",
+   "event_date": "2026-12-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926141783/xslF345X06/tm2632913-1_4seq1.xml",
+   "detected_at": "2026-12-31",
+   "grade": "major"
   }
  ],
  "dispatches": [
-  {
-   "key": "q:2026-11-07:0630:1",
-   "run_id": "42297260365",
-   "queued_at": "2026-11-07T06:30+09:00",
-   "state": "sent",
-   "trigger_id": "",
-   "name": "수시공시 — 임원·이사 변동",
-   "reason": "트리거·중요 사건 1건",
-   "urls": [
-    "https://www.sec.gov/Archives/edgar/data/1181412/000162828026071689/spcx-20261104.htm"
-   ],
-   "http": 204
-  },
   {
    "key": "q:2026-11-08:0000:1",
    "run_id": "42384244701",
@@ -652,9 +651,56 @@
    "reason": "트리거·중요 사건 1건",
    "urls": [],
    "http": 204
+  },
+  {
+   "key": "q:2026-12-31:1200:1",
+   "run_id": "52890485898",
+   "queued_at": "2026-12-31T12:00+09:00",
+   "state": "sent",
+   "trigger_id": "",
+   "name": "내부자 거래 보고 — Musk Elon(이사·CEO, CTO & Chairman·10% 주주): 매도 외 처분 4,112,128주(코드 G) · 보유의 0.5% 처분 · 거래 후 보유 827,979,542주",
+   "reason": "트리거·중요 사건 1건",
+   "urls": [
+    "https://www.sec.gov/Archives/edgar/data/1181412/000110465926141783/xslF345X06/tm2632913-1_4seq1.xml"
+   ],
+   "http": 204
   }
  ],
  "events": [
+  {
+   "date": "2026-12-30",
+   "form": "4",
+   "items": "",
+   "accn": "0001104659-26-141783",
+   "title": "내부자 거래 보고 — Musk Elon(이사·CEO, CTO & Chairman·10% 주주): 매도 외 처분 4,112,128주(코드 G) · 보유의 0.5% 처분 · 거래 후 보유 827,979,542주",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926141783/xslF345X06/tm2632913-1_4seq1.xml",
+   "source": "SEC EDGAR",
+   "kind": "insider",
+   "grade": "major",
+   "insider": {
+    "owners": [
+     {
+      "name": "Musk Elon",
+      "roles": [
+       "이사",
+       "CEO, CTO & Chairman",
+       "10% 주주"
+      ]
+     }
+    ],
+    "sold_shares": 0,
+    "sold_usd": 0,
+    "disposed_shares": 4112128.0,
+    "acquired_shares": 0,
+    "codes": [
+     "G"
+    ],
+    "after": 827979542.0,
+    "pct_disposed": 0.004941917036616891,
+    "plan_10b5_1": false,
+    "n_tx": 1
+   }
+  },
   {
    "date": "2026-12-23",
    "form": "4",
