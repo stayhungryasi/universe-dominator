@@ -1,0 +1,29 @@
+{
+ "kind": "dissect",
+ "id": "067a916093b3",
+ "lang": "en",
+ "src_hash": "2b3b8c391b49",
+ "model": "claude-haiku-4-5",
+ "at": "2026-12-31 18:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "sections.0.h": "Fundamental Operating Principles and Objectives of LLMs",
+  "sections.1.h": "Bigram Model: Probability-Based Prediction at the Minimal Unit",
+  "sections.2.h": "Autoregressive Text Generation and the Context Limitation Problem",
+  "sections.3.h": "Dynamic Probability Generation in Transformer-Based LLMs",
+  "sections.4.h": "Tokenization and Embedding: Conversion to Numbers",
+  "sections.5.h": "Transformer Layer Architecture and Residual Connections",
+  "sections.6.h": "Attention Mechanism: Flow of Contextual Information",
+  "sections.7.h": "Automatic Learning of Attention Weights",
+  "sections.0.ko": "Large language models operate by predicting the next word in response to text input by a user. For example, when given the input 'The capital of France is', they use learned weights to answer 'Paris'. This article begins with simpler models and progresses toward complex LLMs. Through this approach, one can understand the fundamental principles of text generation.",
+  "sections.1.ko": "A bigram language model arranges the probability of the next word given the current word in a table. For example, looking at the 'is' row, 'Paris' might appear with 50% probability and 'Berlin' with 30% probability. This table is created by counting the frequency of consecutive word pairs in large-scale text data and converting them to probabilities. The model presents each token (word, punctuation, end signal, etc.) as a row showing the probability of each possible next token.",
+  "sections.2.ko": "The bigram model generates one token at a time and uses the result as input again to complete a sentence. This method is called autoregressive generation. However, because all sentences ending in 'is' refer to the same probability table, even if the input is changed from 'The capital of France' to 'The capital of Germany', the model is likely to answer 'Paris' in the same way. To consider more context, one must examine two or more tokens together, which increases the table size exponentially. At the same time, longer token sequences are less likely to appear in training data, making it impossible to predict unknown combinations.",
+  "sections.3.ko": "Transformer-based LLMs do not use fixed tables like bigram models. Instead, they dynamically generate a new probability distribution for each input sequence. Each row calculates the probability of the next token by considering all tokens up to that position. Therefore, if France and Germany are swapped, the model can adjust the probabilities in the 'is' row. This is a method of deriving customized probabilities tailored to the input by applying learned weights through matrix multiplication and other operations during the training process.",
+  "sections.4.ko": "Because LLMs only understand numbers, each token is first converted to an ID based on its position in the vocabulary. However, the ID itself does not carry the semantic relationships of words, so an embedding, which is a lookup table, is created. An embedding represents each token as multiple numbers; for example, in a 3-dimensional embedding, each token becomes a point in 3D space. The numbers learned during training carry semantic information such as geography, meaning, and sentiment, and points close together represent more related tokens.",
+  "sections.5.ko": "An LLM passes sequentially through multiple transformer layers. Each layer consists of two main components: attention and a multi-layer perceptron. It receives and processes an input embedding matrix, then returns a matrix of the same size. Importantly, each layer uses residual connections, adding the output of each layer to the existing values. The accumulated values are called the residual stream, allowing all layers to read and write to this stream so that information computed in earlier layers can be utilized in later layers.",
+  "sections.6.ko": "Attention regulates how one token gathers information from previous tokens. For example, instead of the 'is' token receiving information equally from all tokens, it receives differentially—60% from 'France', 5% from 'The', and so on. To accomplish this, each token is assigned query and key vectors. The query represents the information a token is seeking, and the key represents the information a token possesses. Computing the dot product of the two vectors yields a score indicating how much attention one token should pay to another. Computing this for all token pairs completes the attention matrix.",
+  "sections.7.ko": "Query and key vectors must be determined automatically by the model. The question the model must answer is which tokens to pay more attention to and to what degree. Multiplying the query matrix by the transpose of the key matrix computes scores for all token pairs at once. This matrix operation method enables efficient operation at large-scale models. During training, the model learns by adjusting these weights to predict the correct next token.",
+  "caveat": "This article is a simplified conceptual explanation of the complex transformer architecture, so it does not cover additional optimization techniques or implementation details of current state-of-the-art LLMs (e.g., GPT-4, Claude)."
+ }
+}

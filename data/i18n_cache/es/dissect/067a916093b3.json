@@ -1,0 +1,30 @@
+{
+ "kind": "dissect",
+ "id": "067a916093b3",
+ "lang": "es",
+ "src_hash": "eb014c8945b3",
+ "model": "claude-haiku-4-5",
+ "at": "2026-12-31 18:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "sections.0.h": "Principios básicos de funcionamiento y objetivos de los LLM",
+  "sections.1.h": "Modelo de bigramas: predicción probabilística de la unidad mínima",
+  "sections.2.h": "Generación de texto autorregresivo y el problema de la falta de contexto",
+  "sections.3.h": "Generación de probabilidades dinámicas en LLM basados en transformadores",
+  "sections.4.h": "Tokenización e incrustación: conversión a números",
+  "sections.5.h": "Estructura de capas de transformadores y conexiones residuales",
+  "sections.6.h": "Mecanismo de atención: flujo de información contextual",
+  "sections.7.h": "Aprendizaje automático de pesos de atención",
+  "sections.0.ko": "Los modelos de lenguaje de gran escala funcionan prediciendo la siguiente palabra en relación al texto introducido por el usuario. Por ejemplo, cuando se ingresa «La capital de Francia es», utiliza pesos aprendidos para responder «París». Este artículo comienza con modelos más simples y progresa hacia LLM más complejos. De esta manera, es posible entender los principios fundamentales de la generación de texto.",
+  "sections.1.ko": "Un modelo de lenguaje de bigramas es un enfoque que organiza en una tabla la probabilidad de la siguiente palabra dado el palabra actual. Por ejemplo, en la fila de «is» pueden aparecer «Paris» con un 50% de probabilidad y «Berlin» con un 30%. Esta tabla se crea contando la frecuencia de pares de palabras consecutivas en grandes conjuntos de datos de texto y convirtiéndolas en probabilidades. El modelo presenta cada token (palabra, puntuación, señal de fin, etc.) como una fila que muestra la probabilidad del siguiente token.",
+  "sections.2.ko": "El modelo de bigramas genera un token a la vez y utiliza el resultado como entrada nuevamente para completar la oración. Este enfoque se denomina generación autorregresiva. Sin embargo, como todas las oraciones que terminan en «is» hacen referencia a la misma tabla de probabilidades, si se ingresa «La capital de Alemania es» en lugar de «La capital de Francia es», es probable que igualmente responda «París». Para considerar más contexto, es necesario examinar dos o más tokens conjuntamente, lo que aumenta exponencialmente el tamaño de la tabla. Simultáneamente, secuencias más largas de tokens tienen menor probabilidad de aparecer en los datos de entrenamiento, por lo que no es posible predecir combinaciones desconocidas.",
+  "sections.3.ko": "Los LLM basados en transformadores no utilizan tablas fijas como los modelos de bigramas. En cambio, generan dinámicamente una nueva distribución de probabilidades para cada secuencia de entrada. Cada fila calcula la probabilidad del siguiente token considerando todos los tokens hasta esa posición. Por lo tanto, si se intercambian Francia y Alemania, el modelo puede ajustar las probabilidades de la fila «is». Esto funciona utilizando los pesos aprendidos durante el entrenamiento en operaciones como multiplicación de matrices para derivar probabilidades personalizadas adaptadas a la entrada.",
+  "sections.4.ko": "Como los LLM solo entienden números, primero convierten cada token en una ID según su posición en el vocabulario. Sin embargo, el ID en sí no captura las relaciones de significado de las palabras, por lo que se crea una tabla de búsqueda llamada incrustación. La incrustación representa cada token con múltiples números; por ejemplo, en una incrustación tridimensional, cada token se convierte en un punto en el espacio 3D. Estos números, aprendidos durante el entrenamiento, contienen información semántica como geografía, significado y sentimiento, donde los puntos más cercanos representan tokens más relacionados.",
+  "sections.5.ko": "Un LLM pasa secuencialmente a través de múltiples capas de transformadores. Cada capa consta de dos componentes principales: atención y un perceptrón multicapa. Recibe una matriz de incrustación de entrada, la procesa y devuelve una matriz del mismo tamaño. Lo importante es que utiliza conexiones residuales que suman la salida de cada capa al valor existente. Este valor acumulado se denomina flujo residual, y todas las capas pueden leer y escribir en este flujo, permitiendo que las capas posteriores utilicen la información calculada por las capas anteriores.",
+  "sections.6.ko": "La atención regula cómo un token obtiene información de tokens anteriores. Por ejemplo, en lugar de que el token «is» reciba información equitativamente de todos los tokens, puede recibirla diferencialmente, como un 60% de «France» y un 5% de «The». Para esto, se asigna a cada token un vector de consulta y una clave. La consulta representa la información que busca el token, y la clave representa la información que posee. El producto escalar de ambos vectores produce una puntuación que indica cuánto debe prestar atención un token a otro. Al calcular esto para todos los pares de tokens, se completa la matriz de atención.",
+  "sections.7.ko": "El modelo debe determinar automáticamente los vectores de consulta y clave. La pregunta que el modelo debe responder es a cuál token prestar más atención y en qué medida. Al multiplicar la matriz de consulta por la transpuesta de la matriz de clave, se pueden calcular puntuaciones para todos los pares de tokens simultáneamente. Esta operación de matrices permite que funcione eficientemente en modelos a gran escala. Durante el entrenamiento, el modelo ajusta estos pesos para aprender a predecir correctamente el siguiente token.",
+  "caveat": "Este artículo es una explicación conceptual simplificada de la compleja arquitectura de transformadores, por lo que no aborda técnicas de optimización adicionales ni detalles de implementación de los LLM más recientes (como GPT-4 o Claude).",
+  "title": "Cómo funcionan los LLM, una guía intuitiva y visual"
+ }
+}
