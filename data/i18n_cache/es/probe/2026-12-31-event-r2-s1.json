@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-31-event-r2-s1",
+ "lang": "es",
+ "src_hash": "976dfe17f527",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-31 12:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "0. Lo que se confirmó tras 65 sesiones",
+  "md": "\n| Fecha | Fuente | Contenido | A qué afecta | Origen |\n|---|---|---|---|---|\n| Operación 29/12 · firma 30/12 | ① SEC Form 4 | Declarante CEO (director · accionista del 10 % · CEO, CTO & Chairman) · 4.112.128 acciones Clase A · código G · disposición · precio $0,00 · tras la operación 827.979.542 acciones (indirectas — Elon Musk Revocable Trust) · otras 7.402.770 acciones indirectas (EM 2024 GRAT-A) · sin tabla de derivados | Número de acciones · T2 | [Form 4](https://www.sec.gov/Archives/edgar/data/1181412/000110465926141783/xslF345X06/tm2632913-1_4seq1.xml) |\n| Consulta 31/12 | ① SEC EDGAR | El más reciente es este Form 4 (30/12, accn 0001104659-26-141783) · antes, Form 4 del 23/12 · Form 4 del 21/12 · Form 144 del 21/12 · Form 4 del 11/12 · 8-K del 7/12 · 8-K del 4/12 — sin documentos de emisión (8-K · S-8 · documentos de registro) | Número de acciones | [EDGAR SpaceX](https://data.sec.gov/submissions/CIK0001181412.json) |\n| Consulta 31/12 | ③ Tesoro de EE. UU. | En la lista de comunicados, los elementos posteriores al 22/12 son 3: 23/12 · 29/12 · 30/12 — sin anuncio de asignación de Trump Account (del elemento del 30/12 solo se vio el título) | Número de acciones | [Comunicados del Tesoro](https://home.treasury.gov/news/press-releases) |\n\n- La nota al pie (1) tiene el mismo sentido que el Form 4 presentado el 21/12. Indica que es una donación benéfica para el anuncio de entregar acciones a Trump Account (participación en Invest America) (fuente: [Form 4](https://www.sec.gov/Archives/edgar/data/1181412/000110465926141783/xslF345X06/tm2632913-1_4seq1.xml)).\n- La cantidad tras la operación concuerda con la aritmética. 832.091.670 − 4.112.128 = 827.979.542. Después de la donación del 18/12, no hubo otras operaciones en esta línea del fideicomiso (fuente: [Form 4 del 21/12](https://www.sec.gov/Archives/edgar/data/1181412/000110465926139807/xslF345X06/tm2632362-1_4seq1.xml)).\n- El «0,5 % de la participación» de la capa de medición se basa en una sola línea del fideicomiso (fórmula 4.112.128 ÷ 832.091.670 = 0,494 %). Sumadas las dos donaciones, son 14.112.128 acciones (fórmula 10.000.000 + 4.112.128).\n- El texto original no indica a cuántas cuentas corresponden las 4.112.128 acciones. El Tesoro y la empresa aún no han anunciado la segunda asignación. Por eso no se estima el número de cuentas (fuente: [Comunicados del Tesoro](https://home.treasury.gov/news/press-releases)). En la lista de SpaceX IR, la herramienta no pudo obtener el contenido. Lo más reciente de IR en la capa de medición sigue siendo el 21/12 (fuente: `data/spacex_watch.json`).\n\n---\n"
+ }
+}

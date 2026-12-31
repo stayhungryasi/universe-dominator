@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-31-event-s2",
+ "lang": "es",
+ "src_hash": "6116dc49f315",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-31 12:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. Dónde toca la capa de juicio",
+  "md": "\n| Elemento | Tratamiento | Fuente |\n|---|---|---|\n| T14 (prórroga o rescisión del cliente B de IA) | La vinculación con el vigilante es correcta. Sin embargo, el reportaje trata de SpaceX como usuaria de Claude. Ninguna versión menciona rescisión, reducción o cambio de precio del compromiso de suministro de cómputo. Tampoco hay un 8-K de aviso de rescisión → se mantiene 'en espera', solo nota | `state.triggers_next_12m` T14 · [EDGAR SpaceX](https://data.sec.gov/submissions/CIK0001181412.json) |\n| T19 (demanda por derechos de autor de Grok) | La vinculación con el vigilante es errónea. T19 es la demanda por derechos de autor de NYT y Skyhorse, y este caso es un asunto de términos de uso de Anthropic. No hay reportajes de una demanda de Anthropic | `state.triggers_next_12m` T19 |\n| Supuesto de ingresos de IA del escenario | Sin entrada: no hay fuente que indique que los ingresos del cliente B hayan cambiado | `state.valuation.event_run_note` |\n| R1~R6 · propuestas ①~⑤ | La propuesta ⑤ (aviso de rescisión) exige una divulgación del aviso, por lo que no se activa. Las demás reglas también quedan fuera de condición | `state.probability_adjustment_rules` |\n| 5 sin publicar | Sin adopciones adicionales: la parte correspondiente la publicaron las ediciones 52~64 | `state.run.unpublished_runs` |\n\n- El peso del cliente B, 34,5 %, es el valor de la nota de concentración de clientes del 10-Q del 3T26. Si la relación se deteriora, estos ingresos quedarían en riesgo. Por eso este reportaje se registra como contexto, pero no se usa como base para cambiar cifras (fuente: [SpaceX 10-Q 2026-09-30](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm)).\n\n---\n"
+ }
+}

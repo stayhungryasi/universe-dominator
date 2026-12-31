@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-31-event-r2-s2",
+ "lang": "en",
+ "src_hash": "0d2a8221e03c",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-31 12:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. Where it reaches the judgment layer",
+  "md": "\n| Item | Treatment | Source |\n|---|---|---|\n| Share count | 13.581 billion shares unchanged. The CEO's gift is a transfer of existing shares. There is still no issuance disclosure for the company's portion (new shares) → the combined total of the two gifts is noted in open_questions 'Trump Account new shares' | `state.valuation.share_count_basis` · [EDGAR SpaceX](https://data.sec.gov/submissions/CIK0001181412.json) |\n| T2 (30 days after the 12/8 release) | The gift falls within the scope allowed by the partial lock-up waiver in the 12/16 press release (effective 12/18). It is not the subject of the judgment (the volume released on 12/8) — 'Pending' maintained (judgment date 1/9) | `state.triggers_next_12m` T2 |\n| Probability rules R1~R6 · proposals ①~⑤ | No rule is conditioned on insider gifts. Same treatment as the 10 million shares in the 12/22 run | `state.probability_adjustment_rules` |\n| Scenarios · milestones | No input. The judgments on the 29 milestones stand as they are | `state.valuation.event_run_note` |\n| 5 unpublished runs | No additional adoption — the portion was published by runs 52~65 | `state.run.unpublished_runs` |\n\n- The rest of the due list (T1 · T3 · T7 · T14 · T19 · Trump Account 2-week coverage · executive change 8-K) is a re-echo of the events and checkpoints covered by runs 52~65. No new source was found (source: [EDGAR SpaceX](https://data.sec.gov/submissions/CIK0001181412.json) 2026-12-31 KST).\n\n---\n"
+ }
+}

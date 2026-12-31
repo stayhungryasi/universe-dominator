@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-31-event-r2-s2",
+ "lang": "ja",
+ "src_hash": "0d2a8221e03c",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-31 12:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. 判断層に届くところ",
+  "md": "\n| 対象 | 処理 | 出典 |\n|---|---|---|\n| 株式数 | 135.81億株のまま。CEOの贈与は既存株式の移転である。会社分(新株)は依然として発行の開示がない → open_questions 'Trump Account 新株'に二つの贈与の合計を記した | `state.valuation.share_count_basis` · [EDGAR SpaceX](https://data.sec.gov/submissions/CIK0001181412.json) |\n| T2(12/8解除後30日) | 贈与は12/16のプレスリリースにあるロックアップ一部免除(効力12/18)が認めた範囲である。判定対象(12/8解除分)ではない — 「待機」を維持(判定日1/9) | `state.triggers_next_12m` T2 |\n| 確率ルール R1~R6 · 提案 ①~⑤ | 内部者の贈与を条件とするルールはない。12/22回の1,000万株と同じ扱いである | `state.probability_adjustment_rules` |\n| シナリオ · マイルストーン | 入力なし。マイルストーン29件の判定はそのまま | `state.valuation.event_run_note` |\n| 未掲載5件 | 追加採用なし — 該当分は52~65回が掲載した | `state.run.unpublished_runs` |\n\n- dueリストの残り(T1 · T3 · T7 · T14 · T19 · Trump Account 2週報道 · 役員異動8-K)は、52~65回が扱った出来事と確認点の再共鳴である。新しい原典は見つからなかった (出典: [EDGAR SpaceX](https://data.sec.gov/submissions/CIK0001181412.json) 2026-12-31 KST)。\n\n---\n"
+ }
+}

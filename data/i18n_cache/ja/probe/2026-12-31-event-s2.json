@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-31-event-s2",
+ "lang": "ja",
+ "src_hash": "6116dc49f315",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-31 12:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. 判断層に関わる箇所",
+  "md": "\n| 対象 | 処理 | 出典 |\n|---|---|---|\n| T14(AI顧客Bの延長・解約) | 監視官との紐付けは正しい。ただし報道はSpaceXがClaudeの利用者である側の話である。コンピュート供給契約の解約・縮小・価格変更は、どの伝聞にもない。解約通知の8-Kもない → 「待機」を維持、メモのみ | `state.triggers_next_12m` T14 · [EDGAR SpaceX](https://data.sec.gov/submissions/CIK0001181412.json) |\n| T19(Grok著作権訴訟) | 監視官との紐付けが誤っている。T19はNYT・Skyhorseの著作権訴訟であり、今回の件はAnthropicの利用規約の問題である。Anthropicの訴訟報道はない | `state.triggers_next_12m` T19 |\n| シナリオのAI売上仮定 | 入力なし — 顧客Bの売上が変わったという根拠がない | `state.valuation.event_run_note` |\n| R1~R6 · 提案①~⑤ | 提案⑤(解約通知)は通知の開示が条件のため発動しない。その他のルールも条件外 | `state.probability_adjustment_rules` |\n| 未掲載5件 | 追加採用なし — 該当分は52~64回が掲載した | `state.run.unpublished_runs` |\n\n- 顧客B比率34.5%は3Q26 10-Qの顧客集中注記の値である。関係が悪化すればこの売上が危険にさらされる。そのため今回の報道は状況として記録するが、数値を変える根拠としては使わない(出典: [SpaceX 10-Q 2026-09-30](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm))。\n\n---\n"
+ }
+}

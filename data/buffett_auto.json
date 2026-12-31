@@ -1,6 +1,6 @@
 {
- "generated_label": "2026-12-31 08:30",
- "generated_at": "2026-12-31T08:30:05.703805+09:00",
+ "generated_label": "2026-12-31 12:29",
+ "generated_at": "2026-12-31T12:29:08.509505+09:00",
  "items": {
   "NVDA": {
    "as_of": "2026-12-31",
@@ -366,7 +366,7 @@
    "period": null,
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
-    "value": 15.43
+    "value": 15.38
    },
    "eps_status": null,
    "roe_tangible": 0.3627,
@@ -475,7 +475,7 @@
    "period": null,
    "cyclical_peak_guard": false,
    "eps_adj_ttm": {
-    "value": 0.23
+    "value": 0.24
    },
    "eps_status": null,
    "roe_tangible": -0.0238,
@@ -536,7 +536,30 @@
    "g_forward_source": "yfinance 연간 EPS 추정 CAGR",
    "method": "GAAP 미조정 (해외 공시 — 투자손익 조정 없음)",
    "source": "yfinance TTM 희석 EPS",
-   "confidence": "중"
+   "confidence": "하",
+   "franchise": {
+    "need": "○",
+    "no_substitute": "○",
+    "no_price_reg": "✕"
+   },
+   "risk5": {
+    "business_certainty": "✕",
+    "mgmt_ability": "○",
+    "price": "✕",
+    "tax_inflation": "△"
+   },
+   "capalloc": {
+    "cash_positive": 1,
+    "buyback": 1,
+    "debt_discipline": 1,
+    "score": 3
+   },
+   "notes": "지정학적 위험(후티 공격)과 유가 변동성이 근본적 수익 불확실성을 야기",
+   "_evidence": {
+    "franchise": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh; Why Higher Oil Prices Aren't Solving Saudi Aramco's Biggest Problems",
+    "risk5": "IMF warns attacks on Saudi Arabia could hurt global economy after strike on Aramco headquarters; Aramco posts drop in annual profit despite higher oil prices",
+    "capalloc": "Aramco announces first buyback; Saudi Aramco profits jump 35%"
+   }
   },
   "META": {
    "as_of": "2026-12-31",
@@ -804,12 +827,7 @@
     "kind": "xbrl",
     "status": "income_missing"
    },
-   "owner_earnings": {
-    "ai_view": {
-     "display": "B",
-     "reason": "플로트 복리 창출 능력은 유지되나 순이익 기준으로는 전년 대비 감소"
-    }
-   },
+   "owner_earnings": null,
    "conversion": null,
    "conversion_status": {
     "state": "float_skip"
@@ -821,34 +839,7 @@
    "g_forward_source": null,
    "method": "플로트형 — 투자평가손익 지배, 자동 조정 생략(사람 취재 전용)",
    "source": null,
-   "confidence": "하",
-   "franchise": {
-    "need": "○",
-    "no_substitute": "○",
-    "no_price_reg": "○"
-   },
-   "risk5": {
-    "business_certainty": "○",
-    "mgmt_ability": "○",
-    "mgmt_fidelity": "△",
-    "price": "△",
-    "tax_inflation": "○"
-   },
-   "capalloc": {
-    "cash_positive": 0,
-    "buyback": 1,
-    "no_dilution": 1,
-    "debt_discipline": 1,
-    "score": 3,
-    "period": "2026Q3"
-   },
-   "notes": "Wall Street의 가치평가 의문에도 불구하고 적극적 자사주 매입과 현금 운용 강화로 플로트 활용도 개선 중",
-   "_evidence": {
-    "franchise": "유형 플로트 비즈니스 모델로 보험 사업 기반의 지속적 자금 흐름 보유",
-    "risk5": "경영진 교체 시기 도래로 경영능력 평가에 불확실성 존재; 주가 52주 최고가 근처에서 밸류에이션 논쟁 가열",
-    "capalloc": "Berkshire Hathaway more than doubles buybacks in third quarter as earnings decline; cash levels retreat again as acquisitions and share buybacks pick up",
-    "owner_earnings": "BRK.B Q3 Earnings Decline Year Over Year, Revenues Top Estimates; 플로트 기반 소유자 수익은 순이익 감소와 무관하게 평가 필요"
-   }
+   "confidence": null
   },
   "LLY": {
    "as_of": "2026-12-31",
@@ -1771,12 +1762,7 @@
     "asof": "2026-09-30",
     "source": "yfinance 대차대조표·손익계산서"
    },
-   "owner_earnings": {
-    "ai_view": {
-     "display": "B",
-     "reason": "AI ASIC 사이클 초기 고성장이나 모바일 수요 변동성 미결정"
-    }
-   },
+   "owner_earnings": null,
    "conversion": null,
    "conversion_status": {
     "state": "foreign"
@@ -1788,30 +1774,9 @@
    "g_forward_source": null,
    "method": "GAAP 미조정 (해외 공시 — 투자손익 조정 없음)",
    "source": "yfinance TTM 희석 EPS",
-   "confidence": "하",
+   "confidence": "중",
    "g_forward_status": "전망치 이상(53%) — 취재 필요",
-   "notes": "Nvidia의 $3.5B 투자로 전략적 위치 강화되나, 모바일 사이클 종속성과 AI 수익화 불확실성이 프랜차이즈 질을 제한",
-   "franchise": {
-    "need": "○",
-    "no_substitute": "△",
-    "no_price_reg": "△"
-   },
-   "risk5": {
-    "business_certainty": "△",
-    "mgmt_ability": "○",
-    "price": "✕"
-   },
-   "capalloc": {
-    "cash_positive": 1,
-    "score": 1,
-    "period": "2025H2"
-   },
-   "_evidence": {
-    "franchise": "팹리스 우량사이나 모바일 사이클 종속적 특성; Goldman Sachs 목표주가 인상(NT$5,000~5,800)은 AI ASIC 성장성 인정",
-    "risk5": "November revenue record high 및 AI ASIC 50% 이상 연간 성장으로 경영능력 입증; 다만 'SemiAnalysis Cuts Google TPU Shipment Forecast'와 'AI Earnings Spark Monetization Doubts'로 사업 확실성 불안정",
-    "capalloc": "November revenue NT$71.5B 사상 최고치로 현금 창출 양호",
-    "owner_earnings": "AI ASIC 수익 2배 성장·Q4 대량 생산 진입·데이터센터 수익 $2B 초과 목표 제시하나, 모바일 사이클 약세 시 순이익 급락 위험"
-   }
+   "notes": "전망치 이상(53%) — 취재 필요"
   },
   "MRVL": {
    "as_of": "2026-12-31",
@@ -1962,7 +1927,7 @@
    "period": null,
    "cyclical_peak_guard": true,
    "eps_adj_ttm": {
-    "value": 787.93
+    "value": 787.94
    },
    "eps_status": null,
    "roe_tangible": 0.5398,
@@ -2086,5 +2051,5 @@
    ]
   }
  ],
- "scout_label": "2026-12-31 08:31"
+ "scout_label": "2026-12-31 12:30"
 }

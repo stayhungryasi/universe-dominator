@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2026-12-31-event-s2",
+ "lang": "en",
+ "src_hash": "6116dc49f315",
+ "model": "claude-sonnet-5-5",
+ "at": "2026-12-31 12:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. Where it touches the judgment layer",
+  "md": "\n| Item | Handling | Source |\n|---|---|---|\n| T14 (AI customer B extension/termination) | The watcher link is correct. However, the report concerns SpaceX being a Claude user. No account mentions termination, reduction or repricing of the compute supply commitment. There is no termination-notice 8-K either → keep 'Pending', memo only | `state.triggers_next_12m` T14 · [EDGAR SpaceX](https://data.sec.gov/submissions/CIK0001181412.json) |\n| T19 (Grok copyright lawsuit) | The watcher link is wrong. T19 is the NYT·Skyhorse copyright lawsuit, while this matter concerns Anthropic's terms of use. There is no report of an Anthropic lawsuit | `state.triggers_next_12m` T19 |\n| Scenario AI revenue assumption | No input — there is no source showing customer B revenue changed | `state.valuation.event_run_note` |\n| R1~R6 · Proposals ①~⑤ | Proposal ⑤ (termination notice) is conditioned on a notice filing, so it is not triggered. The other rules are also outside their conditions | `state.probability_adjustment_rules` |\n| 5 unpublished runs | No additional adoption — the share was published in runs 52~64 | `state.run.unpublished_runs` |\n\n- The customer B share of 34.5% is the value in the customer concentration note of the 3Q26 10-Q. If the relationship sours, this revenue is at risk. So this report is recorded as context, but not used as grounds for changing any number (source: [SpaceX 10-Q 2026-09-30](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm)).\n\n---\n"
+ }
+}
