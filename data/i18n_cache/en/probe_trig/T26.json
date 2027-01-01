@@ -1,0 +1,17 @@
+{
+ "kind": "probe_trig",
+ "id": "T26",
+ "lang": "en",
+ "src_hash": "d74bb25d3601",
+ "model": "claude-haiku-4-5",
+ "at": "2027-01-01 18:41",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "name": "CEO Ownership Lockup Release (424B4 — 2027-06-12) — ① Early waiver·extension disclosure before release ② Form 144·Form 4 after release (sale·gift·pledge) ③ Trading volume·closing price 30 days before and after release",
+  "expected": "2027-06-13 (KST — 2027-06-12 (US) + 1 day)",
+  "check": "① Waiver·extension in EDGAR 8-K · press release ② Form 144·4 ③ Average trading volume 20 days before release and closing price (same as T2). Recorded as supply/demand event — no probability rule",
+  "note": "Monthly new setup in 2027-01 (12-month rewrite): CEO lockup dates within 12-month window through December issue (1-5 clause sentences) were not in trigger table. Partial waiver in 12/16 (Trump Account appearance, effective 12/18) is prior precedent that exception clause of this lockup already moved — if additional waiver appears, count in ①",
+  "prev": "T26 — not in expected table (only in 1-5 clause sentences) → all lockup dates in 12-month window elevated to trigger"
+ }
+}

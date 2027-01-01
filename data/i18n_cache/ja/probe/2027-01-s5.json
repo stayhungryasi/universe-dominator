@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2027-01-s5",
+ "lang": "ja",
+ "src_hash": "63533bc53f56",
+ "model": "claude-sonnet-5-5",
+ "at": "2027-01-01 18:41",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "PHASE 5 — 再実行ルール(毎月)— 今回の適用記録",
+  "md": "\n1. 状態ファイルを先に読み、デルタ(0節)から書いた。12月の38件の事案を扱った回での確率変化は0件である。今回の再算定は割引率(12.69% → 12.81%)のみで、$36 → $35 だ(出典: 0-3・4-1節)。\n2. マイルストーン29件すべてに2027-01の判定行を加えた。B-2027-1 を「達成」に変更した — マイルストーン採点表で初の達成である(達成 1 · 進行 23 · 未判定 4 · 未達 1)(出典: `state.milestones` · `state.scorecard`)。\n3. ルール新設提案の審議: ① 廃棄(交渉決裂の開示) · ② 不採用(条件観測後の採用禁止 · 相殺欄なし)→ 今後の調達のみを数える ②' の新設(不採用)(出典: 0-3節 · `state.rule_proposals_not_applied`)。\n4. **未掲載回の引き継ぎ**: 5件(12/18 · 12/20 · 12/21 r2 · 12/22 r2 · 12/25)の分は、52~58回目が一次情報源で再確認のうえ、すでに掲載した。今回は EDGAR submissions(2027-01-01 KST — 最新は12/30の Form 4、訴訟・発行に関する8-Kなし)と stockanalysis(12/18の出来高 383,913,200 · 12/24の終値 $155.15 いずれも同一)で、その結論が今も正しいかどうかのみを再確認した。新たに採用した事実はない(出典: `state.run.unpublished_runs` · [EDGAR](https://data.sec.gov/submissions/CIK0001181412.json) · [stockanalysis](https://stockanalysis.com/stocks/spcx/history/))。\n5. 経営陣の発言(CEOの Trump Account への追加拠出 · Nvidia への割引の否定 · Anthropic との紛争解決の投稿、社内文書にある SDN の2027年第1四半期見通し)は、候補表に載せたか、記録するにとどめた。判定には用いていない(出典: `state.musk_statements_as_milestone_candidates_only`)。\n6. データ記録: stockanalysis が12/31の出来高を 56,213,723 → 55,718,320 に、12/7の出来高を 84,815,413 → 83,900,731 に事後修正した(終値は不変)([stockanalysis](https://stockanalysis.com/stocks/spcx/history/), 2027-01-01 KST)。\n\n---\n"
+ }
+}

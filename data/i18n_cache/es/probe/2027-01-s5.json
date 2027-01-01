@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2027-01-s5",
+ "lang": "es",
+ "src_hash": "63533bc53f56",
+ "model": "claude-sonnet-5-5",
+ "at": "2027-01-01 18:41",
+ "attempts": 2,
+ "status": "ok",
+ "fields": {
+  "title": "FASE 5 — Reglas de reejecución (mensual) — Registro de aplicación en esta ronda",
+  "md": "\n1. Primero se leyó el archivo de estado y se empezó a escribir por el delta (sección 0). Los cambios de probabilidad en la ronda de 38 eventos de diciembre son 0. El único recálculo de esta ronda es la tasa de descuento (12,69% → 12,81%) y $36 → $35 (fuente: secciones 0-3 y 4-1).\n2. Se añadió a los 29 hitos una línea de veredicto de 2027-01. B-2027-1 se cambió a 'logrado': es el primer logro del cuadro de puntuación de hitos (logrado 1 · en curso 23 · sin veredicto 4 · incumplido 1) (fuente: `state.milestones` · `state.scorecard`).\n3. Deliberación sobre la propuesta de nueva regla: ① descartada (divulgación de ruptura) · ② no adoptada (prohibido adoptar tras observar la condición · sin casilla de compensación) → creación de ②' que cuenta solo la financiación futura (no adoptada) (fuente: sección 0-3 · `state.rule_proposals_not_applied`).\n4. **Continuación de rondas sin publicar**: la parte de las 5 entradas (12/18 · 12/20 · 12/21 r2 · 12/22 r2 · 12/25) ya fue verificada de nuevo en la fuente primaria y publicada por las rondas 52 a 58. Esta ronda solo revisó de nuevo si esa conclusión sigue siendo correcta, con EDGAR submissions (2027-01-01 KST — último Form 4 del 12/30, sin 8-K de litigios ni de emisión) y stockanalysis (volumen del 12/18 383.913.200 · cierre del 12/24 $155,15 idénticos). No se adoptó ningún hecho nuevo (fuente: `state.run.unpublished_runs` · [EDGAR](https://data.sec.gov/submissions/CIK0001181412.json) · [stockanalysis](https://stockanalysis.com/stocks/spcx/history/)).\n5. Las declaraciones de la directiva (aportación adicional del CEO a la Trump Account · desmentido de un descuento a Nvidia · publicación sobre la resolución de la disputa con Anthropic, y la previsión de SDN 2027-1Q en un documento de la empresa) solo se incluyeron en la tabla de candidatos o solo se registraron. No se usaron en el veredicto (fuente: `state.musk_statements_as_milestone_candidates_only`).\n6. Registro de datos: stockanalysis corrigió a posteriori el volumen del 12/31 de 56.213.723 a 55.718.320 y el del 12/7 de 84.815.413 a 83.900.731 (cierre sin cambios) ([stockanalysis](https://stockanalysis.com/stocks/spcx/history/), 2027-01-01 KST).\n\n---\n"
+ }
+}
