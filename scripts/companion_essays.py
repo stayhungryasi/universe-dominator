@@ -36,6 +36,7 @@ import sys
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 import api_meter  # noqa: F401 — API 비용 계량(관찰만 · ㉗)
+import claude_models
 
 import requests
 
@@ -52,7 +53,7 @@ PROMPT_PATH = Path(__file__).parent / "prompts" / "companion_essayist.txt"
 
 KST = timezone(timedelta(hours=9))
 UA = {"User-Agent": "Mozilla/5.0 (UNIVERTRIX companion-observatory; univertrix.com)"}
-MODEL = "claude-haiku-4-5"            # 기본 집필 모델 — COMPANION_MODEL 로 덮어쓴다
+MODEL = claude_models.HAIKU         # 기본 집필 모델 — COMPANION_MODEL 로 덮어쓴다
 MODEL_FACT = "claude-sonnet-5-5"      # 숫자 중심 사건(실적·계약·조달) — COMPANION_MODEL_FACT 로 덮어쓴다
 MATERIALS = "materials"
 VERDICTS = ("강화", "불변", "약화", "판단 보류")
@@ -883,7 +884,7 @@ def ask_claude(api_key, constitution, company, thesis, items, recent_titles, mem
             "messages": [{"role": "user", "content": prompt}]}
     if fact:
         body["output_config"] = {"effort": "medium"}
-    r = requests.post(
+    r = claude_models.post(
         "https://api.anthropic.com/v1/messages",
         headers={"x-api-key": api_key, "anthropic-version": "2023-06-01",
                  "content-type": "application/json"},

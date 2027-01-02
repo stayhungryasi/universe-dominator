@@ -28,6 +28,7 @@ import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 import api_meter  # noqa: F401 — API 비용 계량(관찰만 · ㉗)
+import claude_models
 
 sys.path.insert(0, str(Path(__file__).parent))
 
@@ -36,7 +37,7 @@ import i18n_content as IC      # noqa: E402
 import i18n_gates as Q         # noqa: E402
 
 KST = timezone(timedelta(hours=9))
-MODEL = "claude-haiku-4-5"          # I18N_MODEL 로 덮어쓴다
+MODEL = claude_models.HAIKU         # I18N_MODEL 로 덮어쓴다
 MODEL_FACT = "claude-sonnet-5-5"    # I18N_MODEL_FACT 로 덮어쓴다
 CAP = 40                            # I18N_CAP — 회당 요청 묶음 상한(재생성 제외)
 BUDGET_S = 900                      # I18N_BUDGET_S — 새 묶음을 시작하지 않는 경과 시간(초). 스텝 제한(25분) 안에서
@@ -113,7 +114,7 @@ def call_model(prompt, model, api_key):
             "messages": [{"role": "user", "content": prompt}]}
     if fact:
         body["output_config"] = {"effort": "low"}
-    r = requests.post("https://api.anthropic.com/v1/messages",
+    r = claude_models.post("https://api.anthropic.com/v1/messages",
                       headers={"x-api-key": api_key, "anthropic-version": "2023-06-01",
                                "content-type": "application/json"},
                       json=body, timeout=300 if fact else 180)

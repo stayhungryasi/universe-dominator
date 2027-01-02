@@ -19,6 +19,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 from datetime import datetime, timedelta, timezone
 import api_meter  # noqa: F401 — API 비용 계량(관찰만 · ㉗)
+import claude_models
 
 import requests
 from bs4 import BeautifulSoup
@@ -208,11 +209,11 @@ def summarize_articles_ko(stocks_out):
             + json.dumps(payload, ensure_ascii=False)
         )
         try:
-            r = requests.post(
+            r = claude_models.post(
                 "https://api.anthropic.com/v1/messages",
                 headers={"x-api-key": api_key, "anthropic-version": "2023-06-01",
                          "content-type": "application/json"},
-                json={"model": "claude-haiku-4-5", "max_tokens": 8000,
+                json={"model": claude_models.HAIKU, "max_tokens": 8000,
                       "messages": [{"role": "user", "content": prompt}]},
                 timeout=180,
             )
@@ -259,11 +260,11 @@ def translate_titles_ko(stocks_out):
         + json.dumps(titles, ensure_ascii=False)
     )
     try:
-        r = requests.post(
+        r = claude_models.post(
             "https://api.anthropic.com/v1/messages",
             headers={"x-api-key": api_key, "anthropic-version": "2023-06-01",
                      "content-type": "application/json"},
-            json={"model": "claude-haiku-4-5", "max_tokens": 8000,
+            json={"model": claude_models.HAIKU, "max_tokens": 8000,
                   "messages": [{"role": "user", "content": prompt}]},
             timeout=120,
         )
