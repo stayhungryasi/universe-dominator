@@ -1,0 +1,17 @@
+{
+ "kind": "dissect",
+ "id": "a6a0e07060c5",
+ "lang": "en",
+ "src_hash": "62fb9fd3b56d",
+ "model": "claude-haiku-4-5",
+ "at": "2027-01-02 12:40",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "sections.0.h": "Existence and how localhost subdomains work",
+  "sections.1.h": "Practical benefits in development environments",
+  "sections.0.ko": "A fact the author recently learned: localhost automatically generates subdomains, and all of them resolve to 127.0.0.1. Not only simple forms like anything.localhost, but also deeply nested hierarchies like many.nested.subdomains.localhost work identically. This functions automatically without any special DNS configuration or additional installation.",
+  "sections.1.ko": "This feature is particularly useful when developing complex web applications, websites, and services that involve multiple domains. The key advantage is avoiding the hassle of modifying and managing the /etc/hosts file. Additionally, browsers treat these localhost subdomains as secure even without HTTPS. Therefore, developers can experience all functionality working normally, identical to operating in an actual HTTPS environment.",
+  "caveat": "This is a technical tip regarding developer convenience for local work, and is unrelated to production environments or actual network security."
+ }
+}

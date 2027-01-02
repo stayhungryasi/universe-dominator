@@ -1,0 +1,27 @@
+{
+ "kind": "dissect",
+ "id": "2d6c79949b34",
+ "lang": "en",
+ "src_hash": "45491f69bb28",
+ "model": "claude-haiku-4-5",
+ "at": "2027-01-02 12:40",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "sections.0.h": "A New Paradigm in 3D Generation: Region-Based Operations",
+  "sections.1.h": "Three Elements of Conditional Generation: Location, Content, Context",
+  "sections.2.h": "Surface Displacement Field: Inside-Outside Label-Free Geometric Representation",
+  "sections.3.h": "Sparse Transformer Architecture: Parallel Processing of Semantic and Spatial Conditions",
+  "sections.4.h": "Inference-Time Workflow Composition: Iterative Refinement and Parallel Operations",
+  "sections.5.h": "Extensive Validation: 210 Single-Image Generations and Benchmark Comparisons",
+  "sections.6.h": "Research Disclosure and Responsible AI Principles",
+  "sections.0.ko": "Microsoft's released TRELLIS.3 is a model that fundamentally redesigns 3D geometry generation. Unlike conventional approaches, this model can select specific regions within a 3D grid and generate or modify geometry in those areas. Users or agents can review each result and then select the next working location, breaking free from the constraint of having to create an entire object at once. By separating model training from workflow design, the same model weights can perform multiple tasks (full-shape generation, local editing, detail refinement, part generation).",
+  "sections.1.ko": "The core of TRELLIS.3 lies in controlling geometry within 3D regions through three optional conditions. First, target blocks marked in bright green define the area where the model can write, which can cover the entire volume, follow the surface, or isolate specific edits. Second, text and image views combined with part crops explicitly specify what to generate. Third, 3D anchor features and point clouds are leveraged to control the position and scale of generated geometry, while reading adjacent dark green context blocks ensures connectivity with existing surfaces.",
+  "sections.2.ko": "TRELLIS.3 uses explicit surface displacement fields for each voxel in the 3D grid. By storing the distance from a voxel center to the nearest surface, inside-outside labels are eliminated, allowing representation of open surfaces and non-manifold geometry. By encoding each displacement as a 4-dimensional vector and applying flow matching on the unit sphere, efficiency is gained such that only target blocks are updated while other field values remain unchanged and can be reused.",
+  "sections.3.ko": "TRELLIS.3 employs a sparse transformer with 3.8B parameters, processing noisy target blocks alongside clean geometric context. Semantic conditions are extracted from a frozen vision-language model (Qwen3-VL) and a vision transformer (DINOv3), while spatial conditions are supplied via tokens containing 3D position information and a PointNet-based encoder. Hierarchical packing reduces token count in the backbone while local skip connections preserve details, and internal guidance heads in the first four layers strengthen sharp details through velocity prediction.",
+  "sections.4.ko": "TRELLIS.3 constructs flexible workflows by taking each step's results as input for the next task. After drafting full shapes at coarse resolution, finer blocks along the surface can be iteratively refined, specific regions (e.g., leaf-shaped reliefs on a teacup) can be sculpted from enlarged images, damaged parts can be regenerated and inspected from multiple angles. Additionally, masks can separate different parts for simultaneous generation then assembled in place, or roofs and walls can be extended from existing boundaries. The same model cooperates with agents to perform diverse geometric tasks through a single interface.",
+  "sections.5.ko": "Microsoft generated 210 geometries at 2048 resolution from single images across 14 regions, presenting RGB references and 4-directional clay renderings for each. Additionally, silhouette-alignment-based clay comparisons with TRELLIS.2, Pixal3D, Hi3D 1.0, and UltraShape were performed across all 210 cases. This goes beyond simply showcasing examples to demonstrate the model's superiority through consistent evaluation standards.",
+  "sections.6.ko": "TRELLIS.3 is released as a pure research project with responsible AI considerations embedded at all stages. The datasets used are from public sources and have been verified to contain no personally identifiable information or harmful content; however, since they originate from the internet, potential biases may exist. Materials on this page are provided solely for academic and research purposes in exploring 3D generation technology, and commercialization or commercial use is not permitted.",
+  "caveat": "This technical report is an official announcement from Microsoft, so there is an incentive to emphasize the superiority of its own products, and independent third-party validation or industry adoption cases have not yet been presented."
+ }
+}

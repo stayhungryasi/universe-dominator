@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2027-01-02-event-s2",
+ "lang": "ja",
+ "src_hash": "f0c7b8a8be4b",
+ "model": "claude-sonnet-5-5",
+ "at": "2027-01-02 12:40",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. 判断層に触れる箇所",
+  "md": "\n| 対象 | 処理 | 出典 |\n|---|---|---|\n| T3(Starship) | 監視役はトリガーに連結しなかった。適切な先はT3である。ライセンスは打ち上げ前の事象であり、結果はすでに判定に入っている → メモのみ(`note_2027_01_02`) | `state.triggers_next_12m` T3 |\n| R2(Ship回収) | 2026-11-15 r3で消化された。ライセンスを条件とする規則はR1~R6・提案①~⑤・②'にない | `state.probability_adjustment_rules` · `state.scenarios.event_run_note` |\n| B軸マイルストーン | B-2027-1は「達成」のままだ(68回目)。B-2027-2(年12回)はFlight 17から数える | `state.milestones` |\n| シナリオ・バリュエーション | 入力なし。68回目の月次算定値をそのまま使う | `state.valuation.event_run_note` |\n| 未掲載5件 | 追加採用なし — 分は52~68回目が掲載した。12/21 r2コピーの分(Flight 16)は、LL2の再照会で記録がそのままであることだけを確認した | `state.run.unpublished_runs` |\n\n- dueリストの残り(T1 · T3 Flight 15確認点 · T14・T19報道 · CEO 12/29贈与 · Flight 15 · 12/4 8-K)は、52~68回目が扱った事象と確認点の反響である。新たな情報源は見つからなかった (出典: [EDGAR submissions](https://data.sec.gov/submissions/CIK0001181412.json) 2027-01-02 KST)。\n\n---\n"
+ }
+}

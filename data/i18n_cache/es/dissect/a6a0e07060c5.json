@@ -1,0 +1,18 @@
+{
+ "kind": "dissect",
+ "id": "a6a0e07060c5",
+ "lang": "es",
+ "src_hash": "8f4dfaa1b5fa",
+ "model": "claude-haiku-4-5",
+ "at": "2027-01-02 12:40",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "sections.0.h": "Existencia y funcionamiento de subdominios en localhost",
+  "sections.1.h": "Ventajas prácticas en entorno de desarrollo",
+  "sections.0.ko": "Como hecho que el autor descubrió recientemente, localhost genera automáticamente subdominios y todos se resuelven a 127.0.0.1. No solo funciona con la forma simple anything.localhost, sino también con estructuras jerárquicas profundas de múltiples niveles como many.nested.subdomains.localhost de manera idéntica. Esto significa que la funcionalidad opera automáticamente sin configuración especial a nivel DNS ni instalaciones adicionales.",
+  "sections.1.ko": "Esta funcionalidad es especialmente útil al desarrollar aplicaciones web complejas, sitios web y servicios que incluyen diversos dominios. El aspecto clave es evitar la molestia de modificar y gestionar el archivo /etc/hosts tradicional. Un punto adicional digno de mención es que los navegadores consideran estos subdominios de localhost seguros incluso sin usar HTTPS. Por lo tanto, los desarrolladores experimentan que todas las funciones operan normalmente de la misma manera que en un entorno HTTPS real.",
+  "caveat": "Este es un consejo técnico sobre la conveniencia del trabajo local de desarrolladores, por lo que el contenido no está relacionado con entornos de producción ni con seguridad real de redes.",
+  "title": "localhost tiene subdominios automáticos"
+ }
+}

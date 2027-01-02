@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2027-01-02-event-s2",
+ "lang": "es",
+ "src_hash": "f0c7b8a8be4b",
+ "model": "claude-sonnet-5-5",
+ "at": "2027-01-02 12:40",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. Dónde toca la capa de juicio",
+  "md": "\n| Objeto | Tratamiento | Fuente |\n|---|---|---|\n| T3(Starship) | El vigilante no lo vinculó al disparador. El lugar correcto es T3. La licencia es un hecho previo al lanzamiento y su resultado ya entró en el veredicto → solo nota (`note_2027_01_02`) | `state.triggers_next_12m` T3 |\n| R2(recuperación de Ship) | Se agotó en 2026-11-15 r3. Ninguna regla que condicione a la licencia figura en R1~R6, las propuestas ①~⑤ ni ②' | `state.probability_adjustment_rules` · `state.scenarios.event_run_note` |\n| Hito del eje B | B-2027-1 sigue como 'logrado' (edición 68). B-2027-2 (12 al año) se cuenta desde el Flight 17 | `state.milestones` |\n| Escenarios · valoración | Sin entradas. Se usa tal cual el cálculo mensual de la edición 68 | `state.valuation.event_run_note` |\n| 5 no publicadas | Sin adopciones adicionales: la parte la publicaron las ediciones 52~68. De la copia r2 del 12/21, la parte (Flight 16) solo se confirmó con una nueva consulta a LL2 que el registro sigue igual | `state.run.unpublished_runs` |\n\n- El resto de la lista due (T1 · punto de verificación del Flight 15 en T3 · informes de T14 y T19 · donación del CEO del 12/29 · Flight 15 · 8-K del 12/4) es eco de hechos y puntos de verificación que ya trataron las ediciones 52~68. No se encontró ninguna fuente nueva (fuente: [EDGAR submissions](https://data.sec.gov/submissions/CIK0001181412.json) 2027-01-02 KST).\n\n---\n"
+ }
+}

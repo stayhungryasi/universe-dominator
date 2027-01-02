@@ -1,0 +1,28 @@
+{
+ "kind": "dissect",
+ "id": "2d6c79949b34",
+ "lang": "es",
+ "src_hash": "8e67a25f508a",
+ "model": "claude-haiku-4-5",
+ "at": "2027-01-02 12:40",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "sections.0.h": "Un nuevo paradigma en la generación 3D: trabajo basado en regiones",
+  "sections.1.h": "Tres elementos de la generación condicional: ubicación, contenido y contexto",
+  "sections.2.h": "Campo de desplazamiento de superficie: representación geométrica sin etiquetas interior-exterior",
+  "sections.3.h": "Arquitectura de transformador disperso: procesamiento paralelo de condiciones semánticas y espaciales",
+  "sections.4.h": "Composición del flujo de trabajo en tiempo de inferencia: refinamiento iterativo y trabajo paralelo",
+  "sections.5.h": "Validación exhaustiva: 210 generaciones de imagen única y comparación con referencias",
+  "sections.6.h": "Divulgación de investigación y principios de IA responsable",
+  "sections.0.ko": "TRELLIS.3, divulgado por Microsoft, es un modelo que rediseña fundamentalmente la generación de geometría 3D. A diferencia de los enfoques convencionales, este modelo puede seleccionar solo regiones específicas dentro de una malla 3D para generar o modificar geometría en esas ubicaciones. Los usuarios o agentes pueden revisar cada resultado y seleccionar la siguiente ubicación de trabajo, liberándose de la restricción de crear el objeto completo de una sola vez. Al separar el aprendizaje del modelo del diseño del flujo de trabajo, el mismo conjunto de pesos del modelo puede realizar múltiples tareas (generación de forma completa, edición local, refinamiento de detalles, generación de componentes).",
+  "sections.1.ko": "El núcleo de TRELLIS.3 es controlar la geometría dentro de regiones 3D mediante tres condiciones opcionales. Primero, el bloque objetivo marcado en verde claro define el área donde el modelo puede escribir, pudiendo cubrir todo el volumen, seguir la superficie o aislar solo ediciones específicas. Segundo, combina vistas de texto e imágenes junto con recortes de componentes para especificar qué generar. Tercero, aprovecha características de anclaje 3D y nubes de puntos para controlar la ubicación y tamaño de la geometría generada, y lee bloques de contexto verde oscuro adyacentes para garantizar conectividad con superficies existentes.",
+  "sections.2.ko": "TRELLIS.3 utiliza un campo de desplazamiento de superficie explícito en cada vóxel de la malla 3D. Al almacenar la distancia desde el centro del vóxel hasta la superficie más cercana, no requiere etiquetas interior-exterior, permitiendo representar superficies abiertas y geometría no variedad. Al codificar cada desplazamiento como un vector de cuatro dimensiones y aplicar coincidencia de flujo en la esfera unitaria, se logra eficiencia al actualizar solo el bloque objetivo y reutilizar los valores del campo sin cambios en otras regiones.",
+  "sections.3.ko": "TRELLIS.3 utiliza un transformador disperso con 3.800 millones de parámetros, procesando bloques objetivo ruidosos junto con contexto geométrico limpio. Las condiciones semánticas se extraen de un modelo de visión-lenguaje fijo (Qwen3-VL) y un transformador de visión (DINOv3), mientras que las condiciones espaciales se proporcionan mediante tokens con información de posición 3D y un codificador basado en PointNet. El empaquetamiento jerárquico reduce el número de tokens en la columna vertebral mientras preserva detalles mediante conexiones de salto local, y los encabezados de orientación interna refuerzan detalles nítidos con predicción de velocidad en los primeros cuatro niveles.",
+  "sections.4.ko": "TRELLIS.3 compone un flujo de trabajo flexible donde el resultado de cada paso se convierte en entrada para la siguiente tarea. Después de elaborar la forma completa en resolución basta, se puede refinar iterativamente seleccionando bloques más finos siguiendo la superficie, o tallar partes específicas (como relieves de hojas en una taza de té) con imágenes ampliadas, regenerar componentes dañados e inspeccionar desde múltiples ángulos. También se pueden separar componentes diferentes con máscaras para generarlos simultáneamente y ensamblarlos en su lugar, o expandir techos y paredes partiendo de límites existentes. El mismo modelo colabora con agentes para realizar diversas tareas geométricas a través de una única interfaz.",
+  "sections.5.ko": "Microsoft generó 210 geometrías de resolución 2048 a partir de imágenes únicas distribuidas en 14 regiones, presentando para cada una una referencia RGB y cuatro renders de arcilla direccionales. También realizó comparaciones de alineación de silueta en arcilla con TRELLIS.2, Pixal3D, Hi3D 1.0 y UltraShape en los 210 casos. Esto va más allá de una simple presentación de casos, con la intención de demostrar la superioridad del modelo mediante criterios de evaluación consistentes.",
+  "sections.6.ko": "TRELLIS.3 se divulga como un proyecto de investigación pura, con consideraciones de IA responsable reflejadas en todas las etapas. Los conjuntos de datos utilizados provienen de fuentes públicas y se ha verificado la ausencia de información de identificación personal y contenido dañino, aunque se señala que podrían existir sesgos potenciales debido a su origen en internet. Los materiales en esta página se proporcionan únicamente para propósitos académicos y de investigación en la exploración de tecnología de generación 3D, no se permite comercialización ni uso comercial.",
+  "caveat": "Este informe técnico es un anuncio oficial de Microsoft, por lo que existe un incentivo para enfatizar la superioridad de sus productos, y no se han presentado aún validaciones independientes de terceros ni casos de adopción en la industria.",
+  "title": "TRELLIS.3"
+ }
+}

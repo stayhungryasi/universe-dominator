@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2027-01-02-event-s2",
+ "lang": "en",
+ "src_hash": "f0c7b8a8be4b",
+ "model": "claude-sonnet-5-5",
+ "at": "2027-01-02 12:40",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. Where it touches the judgment layer",
+  "md": "\n| Item | Handling | Source |\n|---|---|---|\n| T3 (Starship) | The monitor did not link it to a trigger. The right place is T3. The license is a pre-launch event, and the outcome has already entered the verdict → note only (`note_2027_01_02`) | `state.triggers_next_12m` T3 |\n| R2 (Ship recovery) | Exhausted at r3 on 2026-11-15. No rule conditions on the license in R1~R6, proposals ①~⑤, or ②' | `state.probability_adjustment_rules` · `state.scenarios.event_run_note` |\n| B-axis milestones | B-2027-1 remains 'achieved' (Run 68). B-2027-2 (12 per year) counts from Flight 17 | `state.milestones` |\n| Scenarios · valuation | No input. The Run 68 monthly estimate is used as is | `state.valuation.event_run_note` |\n| 5 unpublished items | No additional adoption — the share was published by Runs 52~68. For the share (Flight 16) in the 12/21 r2 copy, an LL2 re-query only confirmed the record is unchanged | `state.run.unpublished_runs` |\n\n- The rest of the due list (T1 · T3 Flight 15 checkpoint · T14·T19 reports · CEO 12/29 gift · Flight 15 · 12/4 8-K) is an echo of events and checkpoints already covered by Runs 52~68. No new source was found (source: [EDGAR submissions](https://data.sec.gov/submissions/CIK0001181412.json) 2027-01-02 KST).\n\n---\n"
+ }
+}

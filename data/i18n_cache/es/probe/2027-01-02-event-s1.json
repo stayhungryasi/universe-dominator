@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2027-01-02-event-s1",
+ "lang": "es",
+ "src_hash": "44bcc2f915e7",
+ "model": "claude-sonnet-5-5",
+ "at": "2027-01-02 12:40",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "0. Lo confirmado tras la ronda 68",
+  "md": "\n| Fecha | Fuente | Contenido | Dónde incide | Origen |\n|---|---|---|---|---|\n| 2026-12-15 17:56 EST | ⑥ Prensa | La FAA autorizó el Flight 16. El objetivo de lanzamiento era el 20/12 (domingo) a las 16:00 ET, con una ventana de 75 minutos y días de reserva el 21/12 y el 22/12. SPCX cerró ese día con un +1,6 % (unos $149). Dentro del artículo, la fecha de la licencia no coincide: lunes (14/12) y martes (15/12) | T3 (resonancia) | [StockTwits 12/15](https://stocktwits.com/news-articles/markets/equity/spcx-stock-edges-higher-as-faa-clears-starship-flight-16-dual-catch-attempt-later-this-month/cN5y0x1Rabz) |\n| Consulta 2027-01-02 KST | ④ Registro de lanzamientos | Flight 16: NET 2026-12-21 21:13:57 UTC · 'Launch Successful' · aterrizaje del propulsor 23 y de la Ship 43 success=true · última actualización 2026-12-23 23:33:40 UTC — igual que el registro de la ronda 61 | T3 · B-2027-1 | [LL2 Flight 16](https://ll.thespacedevs.com/2.4.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/) |\n| Consulta 2027-01-02 KST | ④ Registro de lanzamientos | Próximo Starship: Flight 17 (Starlink Group 30-1) NET 2027-01 con fecha mensual TBD (actualizado 2026-12-11) · HLS LEO Demo 2027-06 · Superbird-9 2028 — igual que el registro de la ronda 68 | T3 · B-2027-2 | [LL2 Próximos Starship](https://ll.thespacedevs.com/2.3.0/launches/upcoming/?search=Starship&limit=3&mode=list) |\n| Consulta 2027-01-02 KST | ① SEC EDGAR | El más reciente es el Form 4 del 30/12 (accn 0001104659-26-141783). Tras la ronda 68 no hay nuevas presentaciones | Número de acciones · reglas | [EDGAR submissions](https://data.sec.gov/submissions/CIK0001181412.json) |\n\n- Tampoco esta vez pudimos abrir el texto original de la licencia de la FAA. El artículo de Drive Tesla, que cita una copia de la licencia, devolvió un 403. Por eso no corregimos el registro de la ronda 49 (Rev 11.0 · noticia de emisión el 14/12) (fuente: [Drive Tesla](https://driveteslacanada.ca/news/faa-starship-licence-flight-16-double-catch/) · `state.triggers_next_12m` T3.note_2026_12_16).\n- No encontramos en la búsqueda noticias sobre la licencia de la FAA para el Flight 17. Para estimar el próximo vuelo se observan conjuntamente la lista de LL2, los comunicados de la empresa y las actualizaciones de la licencia de la FAA, según el método corregido en la ronda 68 (fuente: `state.triggers_next_12m` T3.note_2027_01).\n\n---\n"
+ }
+}
