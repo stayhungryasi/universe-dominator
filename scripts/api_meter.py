@@ -30,9 +30,11 @@ MESSAGES_URL = "api.anthropic.com/v1/messages"
 PRICES = {
     "claude-haiku-4-5": (1.0, 5.0, 1.25, 0.10),
     "claude-haiku-5-5": (0.10, 0.50, 0.125, 0.01),
+    "claude-sonnet-5-6": (2.0, 10.0, 2.50, 0.10),
     "claude-sonnet-5-5": (2.0, 10.0, 2.50, 0.10),
     "claude-sonnet-5": (2.0, 10.0, 2.50, 0.20),
     "claude-sonnet-4-6": (3.0, 15.0, 3.75, 0.30),
+    "claude-opus-5-6": (4.0, 20.0, 5.0, 0.20),
     "claude-opus-5-5": (4.0, 20.0, 5.0, 0.20),
     "claude-fable-5-2": (8.0, 40.0, 10.0, 0.20),
 }

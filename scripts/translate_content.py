@@ -38,7 +38,7 @@ import i18n_gates as Q         # noqa: E402
 
 KST = timezone(timedelta(hours=9))
 MODEL = claude_models.HAIKU         # I18N_MODEL 로 덮어쓴다
-MODEL_FACT = "claude-sonnet-5-5"    # I18N_MODEL_FACT 로 덮어쓴다
+MODEL_FACT = claude_models.SONNET    # I18N_MODEL_FACT 로 덮어쓴다
 CAP = 40                            # I18N_CAP — 회당 요청 묶음 상한(재생성 제외)
 BUDGET_S = 900                      # I18N_BUDGET_S — 새 묶음을 시작하지 않는 경과 시간(초). 스텝 제한(25분) 안에서
                                     # 원장을 반드시 쓰고 끝나게(원장 없이 죽으면 관제탑이 '못 나간 회차'로 센다)

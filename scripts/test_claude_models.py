@@ -77,6 +77,54 @@ class PostTest(unittest.TestCase):
         self.assertEqual(sent, [body])
 
 
+class SonnetTest(unittest.TestCase):
+    """2027-01: 사실 모델·뉴스 판정 Sonnet 5.5 → 5.6 (같은 단가 · 같은 토크나이저 · 사고 늘 켜짐)."""
+
+    def test_headroom_is_thinking_only(self):
+        body = {"model": cm.SONNET, "max_tokens": 16000, "output_config": {"effort": "medium"}}
+        r, sent = run([200], body)
+        self.assertEqual(sent[0]["model"], "claude-sonnet-5-6")
+        self.assertEqual(sent[0]["max_tokens"], 16000 + cm.THINK_HEADROOM)   # 토크나이저 배수 없음
+        self.assertEqual(sent[0]["output_config"], {"effort": "medium"})     # 노력은 호출자가 준 그대로
+
+    def test_rejected_falls_back_to_55_with_same_effort(self):
+        for code in (400, 403, 404):
+            body = {"model": cm.SONNET, "max_tokens": 6000, "output_config": {"effort": "low"}}
+            r, sent = run([code, 200], body)
+            self.assertEqual(r.status_code, 200)
+            self.assertEqual(len(sent), 2)
+            self.assertEqual(sent[1]["model"], "claude-sonnet-5-5")
+            self.assertEqual(sent[1]["max_tokens"], 6000)                    # 옛 모델은 옛 상한
+            self.assertEqual(sent[1]["output_config"], {"effort": "low"})    # 옛 모델이 돌던 설정 그대로
+
+    def test_caller_can_keep_400(self):
+        body = {"model": cm.SONNET, "max_tokens": 6000, "tools": []}
+        sent = []
+
+        def fake(url, headers=None, json=None, timeout=None):
+            sent.append(dict(json))
+            return Resp([400, 200][len(sent) - 1])
+        with mock.patch("requests.post", fake):
+            r = cm.post(URL, headers={}, json=body, timeout=5, rejected=(403, 404))
+        self.assertEqual(r.status_code, 400)                                 # 400 은 호출자에게 그대로
+        self.assertEqual(len(sent), 1)
+
+    def test_wiring(self):
+        for name in ("companion_essays", "translate_content", "spacex_news"):
+            src = (S / (name + ".py")).read_text(encoding="utf-8")
+            self.assertIn("claude_models.SONNET", src, name)
+            self.assertNotIn('"claude-sonnet-5-5"', src, name)
+        # 사실 모델·판정 호출이 requests.post 로 직접 나가면 물러남 경로가 없다
+        news = (S / "spacex_news.py").read_text(encoding="utf-8")
+        self.assertNotIn('requests.post("https://api.anthropic.com', news)
+        essays = (S / "companion_essays.py").read_text(encoding="utf-8")
+        self.assertNotIn('requests.post("https://api.anthropic.com', essays)
+
+    def test_priced_same_as_55(self):
+        self.assertEqual(am.price_of(cm.SONNET), am.price_of(cm.SONNET_PREV))
+        self.assertEqual(am.price_of("claude-opus-5-6"), am.price_of("claude-opus-5-5"))
+
+
 class WiringTest(unittest.TestCase):
     def test_no_hardcoded_old_model(self):
         left = [p.name for p in sorted(S.glob("*.py"))
