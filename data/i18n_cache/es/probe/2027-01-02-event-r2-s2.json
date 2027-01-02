@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2027-01-02-event-r2-s2",
+ "lang": "es",
+ "src_hash": "bbe7e44869bd",
+ "model": "claude-sonnet-5-5",
+ "at": "2027-01-02 18:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. Dónde toca la capa de juicio",
+  "md": "\nSe colocaron las dos autorizaciones lado a lado.\n\n| Concepto | SpaceX (DA 26-1273) | Starcloud (12/31) | Fuente |\n|---|---|---|---|\n| Fecha de autorización | 2026-11-25 | 2026-12-31 | [DA 26-1273](https://docs.fcc.gov/public/attachments/DA-26-1273A1.txt) · [FCC 12/31](https://docs.fcc.gov/public/attachments/DOC-428724A1.txt) |\n| Máximo de satélites | 1.000.000 | 88.000 | Igual |\n| Altitud | 500~1.002 km | 600~850 km (solicitud) | Igual · [aviso de la FCC](https://docs.fcc.gov/public/attachments/DOC-419509A1.txt) |\n| Plazo para completar el despliegue | 2040-11-25 | 2040-12-30 | Igual |\n\n| Objeto | Tratamiento | Fuente |\n|---|---|---|\n| C-2030-1 (ingresos de centros de datos orbitales) | Solo cuentan los ingresos propios de SpaceX. La autorización de un competidor no es un dato de entrada → progress $0 sin cambios · solo se añadió `event_note_2027_01_02` | `state.milestones` C-2030-1 |\n| Reglas de probabilidad | Ninguna regla condicionada a autorizaciones de competidores figura en R1~R6, propuestas ①~⑤ ni ②' → 30/50/20 sin cambios | `state.scenarios.event_run_note` |\n| Escenarios · valoración | Sin datos de entrada. Se usa tal cual el valor mensual de la edición 68 | `state.valuation.event_run_note` |\n| 5 no publicadas | Sin adopción adicional: su parte la publicaron las ediciones 52~68 | `state.run.unpublished_runs` |\n\n- Starcloud es competidor y, según la prensa, también cliente de lanzamiento de SpaceX. Al ser una noticia sin importes, no es un dato de entrada para el segmento Space (fuente: [SiliconANGLE 12/31](https://siliconangle.com/2026/12/31/the-fcc-just-approved-starclouds-plan-to-put-88000-ai-data-center-satellites-into-orbit/)).\n- El resto de la lista due (punto de control T3 Flight 15 · noticias T14·T19 · donación del CEO el 12/29 · Flight 15 · 8-K del 12/4 · noticia de la licencia de Flight 16) es eco de hechos tratados en las ediciones 52~69 (fuente: [EDGAR submissions](https://data.sec.gov/submissions/CIK0001181412.json) 2027-01-02 KST).\n\n---\n"
+ }
+}

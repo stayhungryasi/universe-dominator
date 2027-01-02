@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2027-01-02-event-r2-s2",
+ "lang": "en",
+ "src_hash": "bbe7e44869bd",
+ "model": "claude-sonnet-5-5",
+ "at": "2027-01-02 18:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. Where it touches the judgment layer",
+  "md": "\nThe two authorizations are placed side by side.\n\n| Item | SpaceX (DA 26-1273) | Starcloud (12/31) | Source |\n|---|---|---|---|\n| Authorization date | 2026-11-25 | 2026-12-31 | [DA 26-1273](https://docs.fcc.gov/public/attachments/DA-26-1273A1.txt) · [FCC 12/31](https://docs.fcc.gov/public/attachments/DOC-428724A1.txt) |\n| Max satellites | 1,000,000 | 88,000 | Same |\n| Altitude | 500~1,002km | 600~850km (application) | Same · [FCC notice](https://docs.fcc.gov/public/attachments/DOC-419509A1.txt) |\n| Deployment completion deadline | 2040-11-25 | 2040-12-30 | Same |\n\n| Subject | Treatment | Source |\n|---|---|---|\n| C-2030-1 (orbital data center revenue) | Counts only SpaceX's own revenue. A competitor's authorization is not an input → progress stays at $0 · only `event_note_2027_01_02` was added | `state.milestones` C-2030-1 |\n| Probability rules | No rule conditioned on a competitor's authorization exists among R1~R6, proposals ①~⑤, or ②' → 30/50/20 unchanged | `state.scenarios.event_run_note` |\n| Scenario · valuation | No input. The run 68 monthly calculation is used as is | `state.valuation.event_run_note` |\n| 5 unpublished runs | No additional adoption — their share was published by runs 52~68 | `state.run.unpublished_runs` |\n\n- Starcloud is a competitor and, according to reports, also a SpaceX launch customer. The report gives no amount, so it is not an input for the Space segment (source: [SiliconANGLE 12/31](https://siliconangle.com/2026/12/31/the-fcc-just-approved-starclouds-plan-to-put-88000-ai-data-center-satellites-into-orbit/)).\n- The rest of the due list (T3 Flight 15 checkpoint · T14·T19 reports · CEO 12/29 gift · Flight 15 · 12/4 8-K · Flight 16 license report) are echoes of events covered in runs 52~69 (source: [EDGAR submissions](https://data.sec.gov/submissions/CIK0001181412.json) 2027-01-02 KST).\n\n---\n"
+ }
+}

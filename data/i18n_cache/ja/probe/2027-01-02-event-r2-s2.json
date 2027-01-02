@@ -1,0 +1,14 @@
+{
+ "kind": "probe",
+ "id": "2027-01-02-event-r2-s2",
+ "lang": "ja",
+ "src_hash": "bbe7e44869bd",
+ "model": "claude-sonnet-5-5",
+ "at": "2027-01-02 18:42",
+ "attempts": 1,
+ "status": "ok",
+ "fields": {
+  "title": "1. 判断層に関わる点",
+  "md": "\n二つの許可を並べた。\n\n| 項目 | SpaceX(DA 26-1273) | Starcloud(12/31) | 出典 |\n|---|---|---|---|\n| 許可日 | 2026-11-25 | 2026-12-31 | [DA 26-1273](https://docs.fcc.gov/public/attachments/DA-26-1273A1.txt) · [FCC 12/31](https://docs.fcc.gov/public/attachments/DOC-428724A1.txt) |\n| 最大機数 | 1,000,000 | 88,000 | 同上 |\n| 高度 | 500~1,002km | 600~850km(申請) | 同上 · [FCC 公告](https://docs.fcc.gov/public/attachments/DOC-419509A1.txt) |\n| 配備完了期限 | 2040-11-25 | 2040-12-30 | 同上 |\n\n| 対象 | 処理 | 出典 |\n|---|---|---|\n| C-2030-1(軌道データセンター売上) | SpaceX自身の売上のみを数える。競合の許可は入力ではない → progress $0 のまま · `event_note_2027_01_02` のみ付した | `state.milestones` C-2030-1 |\n| 確率ルール | 競合の許可を条件とするルールは R1~R6・提案①~⑤・②' にない → 30/50/20 のまま | `state.scenarios.event_run_note` |\n| シナリオ・バリュエーション | 入力なし。68回目の月次算定値をそのまま使う | `state.valuation.event_run_note` |\n| 未掲載5件 | 追加採用なし — 持ち分は52~68回目が掲載した | `state.run.unpublished_runs` |\n\n- Starcloudは競合であると同時に、報道上はSpaceXの打ち上げ顧客である。金額のない報道のため、Space部門の入力ではない (出典: [SiliconANGLE 12/31](https://siliconangle.com/2026/12/31/the-fcc-just-approved-starclouds-plan-to-put-88000-ai-data-center-satellites-into-orbit/))。\n- dueリストの残り(T3 Flight 15確認点 · T14・T19報道 · CEO 12/29贈与 · Flight 15 · 12/4 8-K · Flight 16免許報道)は、52~69回目が扱った事件の余韻である (出典: [EDGAR submissions](https://data.sec.gov/submissions/CIK0001181412.json) 2027-01-02 KST)。\n\n---\n"
+ }
+}
