@@ -1,6 +1,16 @@
-# Changelog 보관본 — 1~68회차(2026-09 ~ 2027-01)
+# Changelog 보관본 — 1~69회차(2026-09 ~ 2027-01)
 
-68회차(2027-01)는 2027-01-02-event 회차가 `reports/changelog.md` 에서 옮겨 왔다(내용 불변). 67회차(2027-01-01-event)는 2027-01 월간 회차가 `reports/changelog.md` 에서 옮겨 왔다. 66회차(2026-12-31-event-r2)는 2027-01-01-event 회차가 `reports/changelog.md` 에서 옮겨 왔다. 65회차(2026-12-31-event)는 2026-12-31-event-r2 회차가 옮겼다. 64회차(2026-12-30-event)는 2026-12-31-event 회차가 옮겼다. 63회차(2026-12-29-event-r2)는 2026-12-30-event 회차가, 62회차(2026-12-29-event)는 2026-12-29-event-r2 회차가, 61회차(2026-12-28-event)는 2026-12-29-event 회차가, 60회차(2026-12-26-event-r3)는 2026-12-28-event 회차가 옮겼다. 내용은 한 글자도 바꾸지 않았다. 옮긴 이유: 관제실 데이터 예산(test_cockpit) — 변화 이력을 짧게 둔다. 68회차(2027-01) 이후는 `changelog.md` 에 남아 있다.
+69회차(2027-01-02-event)는 2027-01-02-event-r2 회차가 `reports/changelog.md` 에서 옮겨 왔다(내용 불변). 68회차(2027-01)는 2027-01-02-event 회차가 `reports/changelog.md` 에서 옮겨 왔다(내용 불변). 67회차(2027-01-01-event)는 2027-01 월간 회차가 `reports/changelog.md` 에서 옮겨 왔다. 66회차(2026-12-31-event-r2)는 2027-01-01-event 회차가 `reports/changelog.md` 에서 옮겨 왔다. 65회차(2026-12-31-event)는 2026-12-31-event-r2 회차가 옮겼다. 64회차(2026-12-30-event)는 2026-12-31-event 회차가 옮겼다. 63회차(2026-12-29-event-r2)는 2026-12-30-event 회차가, 62회차(2026-12-29-event)는 2026-12-29-event-r2 회차가, 61회차(2026-12-28-event)는 2026-12-29-event 회차가, 60회차(2026-12-26-event-r3)는 2026-12-28-event 회차가 옮겼다. 내용은 한 글자도 바꾸지 않았다. 옮긴 이유: 관제실 데이터 예산(test_cockpit) — 변화 이력을 짧게 둔다. 69회차(2027-01-02-event) 이후는 `changelog.md` 에 남아 있었고, 지금 `changelog.md` 에는 70회차부터 남아 있다.
+
+## 2027-01-02-event (69회차, 사건·증분 · 'FAA, Flight 16 두 단 캐치 허가' 보도 재울림 · CI 실행)
+
+**사건**: 감시관이 잡은 보도는 2026-12-15 StockTwits 기사다. 49회차(12/16)가 기록한 FAA 면허 갱신의 재울림이다. Flight 16 은 12/21 에 비행을 마쳤다. LL2 재조회(갱신 12/23)로 두 단 회수 기록이 그대로임을 확인했다 (출처: [StockTwits 12/15](https://stocktwits.com/news-articles/markets/equity/spcx-stock-edges-higher-as-faa-clears-starship-flight-16-dual-catch-attempt-later-this-month/cN5y0x1Rabz) · [LL2 Flight 16](https://ll.thespacedevs.com/2.4.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/)).
+
+**판단층**: 변화 없음 — 확률 30/50/20 · 확률가중 $35 · 밴드 $35~$121 · 중심 $68 · 이정표 판정 그대로(달성 1 · 진행 23 · 미판정 4 · 미달 1). T3 에 메모 1줄만 달았다. Flight 17 은 LL2 NET 2027-01(월 단위) 그대로다 (출처: `state.triggers_next_12m` T3).
+
+**가격**: $152.34(12/31) 그대로 — 1/1 휴장. EDGAR 최신은 12/30 Form 4 다 (출처: [stockanalysis](https://stockanalysis.com/stocks/spcx/history/) · [EDGAR](https://data.sec.gov/submissions/CIK0001181412.json)).
+
+**미게시 회차**: 5건 모두 추가 채택 없음. **보관**: 68회차 기록을 보관본으로 옮겼다.
 
 ## 2027-01 (68회차, 월간 정기 · PHASE 1~5 전체 · CI 실행)
 
