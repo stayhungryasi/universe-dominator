@@ -31,6 +31,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import quote_plus
 import api_meter  # noqa: F401 — API 비용 계량(관찰만 · ㉗)
+import claude_models
 
 try:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -47,7 +48,7 @@ WATCH_PATH = DATA_DIR / "spacex_watch.json"
 STATE_PATH = HERE / "agent-research" / "state" / "spacex_state.json"   # 읽기 전용
 KST = timezone(timedelta(hours=9))
 
-MODEL = os.environ.get("SPACEX_NEWS_MODEL", "").strip() or "claude-sonnet-5-5"
+MODEL = os.environ.get("SPACEX_NEWS_MODEL", "").strip() or claude_models.SONNET
 MAX_HEADLINES = 240         # 회당 판정 상한 — 2026-10-27 첫 실전: 2일 창에 441건(하루 약 220건). 60 이면 이월이 쌓여
                             # 옛 헤드라인이 2일 창 밖으로 판정 없이 빠져나간다(조용한 누락)
 CHUNK = 40                  # 판정 호출 1회당 헤드라인 수 — 2026-10-27 18시 첫 판정 회차가 60건 묶음에서 실패
@@ -311,12 +312,14 @@ def judge(api_key, headlines, triggers, known):
          # for this model". auto + 지시문으로 도구를 쓰게 하고, 본문 JSON 은 폴백으로 남긴다
          "tool_choice": {"type": "auto"},
          "messages": [{"role": "user", "content": JUDGE_PROMPT + "\n(제출은 report 도구로.)\n\n" + text_in}]}
-    r = requests.post("https://api.anthropic.com/v1/messages", headers=hdr, json=body, timeout=240)
+    # 도구 요청의 400 은 아래 폴백(도구 없는 형식)이 먼저 다룬다 — 모델 물러남은 403·404 와 도구 없는 요청의 400 에서
+    r = claude_models.post("https://api.anthropic.com/v1/messages", headers=hdr, json=body, timeout=240,
+                           rejected=claude_models.REJECTED if body is plain else (403, 404))
     if r.status_code == 400 and body is not plain:
         # 2026-11-03 첫 실전: 도구 강제 요청이 400 으로 거절됐다(226건 판정 0). 거절 사유를 남기고 도구 없는 예전 형식으로
         # 한 번 더 — 형식 개선이 판정 자체를 세우지 않게(침묵은 통과가 아니다: 사유는 원장 tool_error 에 남는다)
         TOOL_ERRORS.append(f"400 {(r.text or '')[:300]}")     # 같은 회차의 다음 묶음부터는 도구 없이
-        r = requests.post("https://api.anthropic.com/v1/messages", headers=hdr, json=plain, timeout=240)
+        r = claude_models.post("https://api.anthropic.com/v1/messages", headers=hdr, json=plain, timeout=240)
     if r.status_code >= 400:
         raise RuntimeError(f"HTTP {r.status_code} — {(r.text or '')[:300]}")
     data = r.json()

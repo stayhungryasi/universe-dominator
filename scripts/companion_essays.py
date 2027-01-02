@@ -36,6 +36,7 @@ import sys
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 import api_meter  # noqa: F401 — API 비용 계량(관찰만 · ㉗)
+import claude_models
 
 import requests
 
@@ -52,8 +53,8 @@ PROMPT_PATH = Path(__file__).parent / "prompts" / "companion_essayist.txt"
 
 KST = timezone(timedelta(hours=9))
 UA = {"User-Agent": "Mozilla/5.0 (UNIVERTRIX companion-observatory; univertrix.com)"}
-MODEL = "claude-haiku-4-5"            # 기본 집필 모델 — COMPANION_MODEL 로 덮어쓴다
-MODEL_FACT = "claude-sonnet-5-5"      # 숫자 중심 사건(실적·계약·조달) — COMPANION_MODEL_FACT 로 덮어쓴다
+MODEL = claude_models.HAIKU         # 기본 집필 모델 — COMPANION_MODEL 로 덮어쓴다
+MODEL_FACT = claude_models.SONNET      # 숫자 중심 사건(실적·계약·조달) — COMPANION_MODEL_FACT 로 덮어쓴다
 MATERIALS = "materials"
 VERDICTS = ("강화", "불변", "약화", "판단 보류")
 DISCLAIMER = ("본 동행 관측은 정보 제공 목적의 기록이며 특정 종목의 매수·매도 "
@@ -877,13 +878,13 @@ def ask_claude(api_key, constitution, company, thesis, items, recent_titles, mem
  "charts": [{{"title": "차트 제목", "subtitle": "부제·단위 설명", "unit": "단위(%·B·건 등, 없으면 빈 문자열)", "series": [{{"label": "항목", "value": 숫자}}]}}]}}""")
     model = model or models()[0]
     fact = model != models()[0]
-    # 사실 모델(Sonnet 5.5)은 사고가 기본으로 켜진다 — 사고가 응답 몫을 먹지 않게 상한을 넉넉히,
+    # 사실 모델(Sonnet 5.6)은 사고가 늘 켜진다 — 사고가 응답 몫을 먹지 않게 상한을 넉넉히,
     # 노력은 medium(실적 표 대조에는 충분하고 비용이 반쯤)
     body = {"model": model, "max_tokens": 16000 if fact else 4000,
             "messages": [{"role": "user", "content": prompt}]}
     if fact:
         body["output_config"] = {"effort": "medium"}
-    r = requests.post(
+    r = claude_models.post(
         "https://api.anthropic.com/v1/messages",
         headers={"x-api-key": api_key, "anthropic-version": "2023-06-01",
                  "content-type": "application/json"},
@@ -1240,10 +1241,10 @@ def verify_facts(api_key, body_html, items, event_date="", model=None):
     payload = {"사건일": event_date or "", "원고": plain, "자료": fact_sources(items)}
     body = {"model": model or models()[1], "max_tokens": 16000, "output_config": {"effort": "medium"},
             "messages": [{"role": "user", "content": FACT_PROMPT + "\n" + json.dumps(payload, ensure_ascii=False)}]}
-    r = requests.post("https://api.anthropic.com/v1/messages",
-                      headers={"x-api-key": api_key, "anthropic-version": "2023-06-01",
-                               "content-type": "application/json"},
-                      json=body, timeout=300)
+    r = claude_models.post("https://api.anthropic.com/v1/messages",
+                           headers={"x-api-key": api_key, "anthropic-version": "2023-06-01",
+                                    "content-type": "application/json"},
+                           json=body, timeout=300)
     r.raise_for_status()
     data = r.json()
     use = data.get("usage") or {}

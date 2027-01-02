@@ -19,6 +19,7 @@ import time
 from pathlib import Path
 from datetime import datetime, timedelta, timezone, date
 import api_meter  # noqa: F401 — API 비용 계량(관찰만 · ㉗)
+import claude_models
 
 import requests
 import html as html_mod
@@ -264,11 +265,11 @@ def fetch_earnings_via_news():
         + json.dumps(corpus, ensure_ascii=False)
     )
     try:
-        r = requests.post(
+        r = claude_models.post(
             "https://api.anthropic.com/v1/messages",
             headers={"x-api-key": api_key, "anthropic-version": "2023-06-01",
                      "content-type": "application/json"},
-            json={"model": "claude-haiku-4-5", "max_tokens": 2500,
+            json={"model": claude_models.HAIKU, "max_tokens": 2500,
                   "messages": [{"role": "user", "content": prompt}]},
             timeout=120,
         )
@@ -324,11 +325,11 @@ def extract_news_events():
         + json.dumps(arts[:80], ensure_ascii=False)
     )
     try:
-        r = requests.post(
+        r = claude_models.post(
             "https://api.anthropic.com/v1/messages",
             headers={"x-api-key": api_key, "anthropic-version": "2023-06-01",
                      "content-type": "application/json"},
-            json={"model": "claude-haiku-4-5", "max_tokens": 3000,
+            json={"model": claude_models.HAIKU, "max_tokens": 3000,
                   "messages": [{"role": "user", "content": prompt}]},
             timeout=120,
         )

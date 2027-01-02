@@ -32,6 +32,7 @@ import sys
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 import api_meter  # noqa: F401 — API 비용 계량(관찰만 · ㉗)
+import claude_models
 
 import requests
 
@@ -44,7 +45,7 @@ AUTO_PATH = DATA_DIR / "buffett_auto.json"
 STATE_PATH = DATA_DIR / "buffett_scout_state.json"
 KST = timezone(timedelta(hours=9))
 
-MODEL = "claude-haiku-4-5"
+MODEL = claude_models.HAIKU
 MAX_PER_RUN = 6          # 한 회차 취재 상한 — 토큰·시간 폭주 방지
 
 # 사양서 §6 이벤트 키워드 — 하나라도 잡히면 분기 중이라도 재취재
@@ -251,7 +252,7 @@ def ask(api_key, c, headlines):
         "evidence 에 실제 근거 문장을 쓸 수 없는 항목은 추측해서 채우지 말고 생략하라. "
         "모르면 비우는 것이 이 관측소의 규율이다.\n"
         f"스키마: {schema}")
-    r = requests.post(
+    r = claude_models.post(
         "https://api.anthropic.com/v1/messages",
         headers={"x-api-key": api_key, "anthropic-version": "2023-06-01",
                  "content-type": "application/json"},
