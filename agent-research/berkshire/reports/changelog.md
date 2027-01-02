@@ -1,5 +1,14 @@
 # 버크셔 탐사선 변화 기록
 
+## 2027-01 (12회차 · 월간 — 2027-01-02 KST)
+- 직전 회차 이후 버크셔 SEC 공시 0건 · 보도자료 0건(EDGAR 최신 2026-12-21, 보도자료 최신 2026-12-01) — https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001067983&type=&dateb=&owner=include&count=20 · 기준선(3Q26) 불변
+- E-2027-1 진척 +7.5%p → +10.6%p: B주 2026년 +16.8%(502.65 → 12-31 종가 587.01, 산식) vs S&P 500 +6.14%(Reuters 2026-12-31) — https://www.newsbreak.com/reuters-555486/5101633135350-factbox-s-p-500-advances-for-2026-despite-losses-in-final-four-months · https://stockanalysis.com/stocks/brk.b/history/
+- 할인율 9.18% → 9.31%(10년물 4.93% → 5.06%, FRED 2026-12-30) · 밴드 $265.4~$685.7 → $262.3~$677.7 · 확률가중 $470.4 → $464.9(−1.2%, 산식) — 12-08·12-22 회차 예고분 반영
+- B주 P/B 1.64배 · 영업 사업 배수 14.6배 · 반영 BPS 복리 10.7% · 기본 현재가치 대비 +27.7%(산식)
+- D1: Progressive 11월 합산비율 90.8%(전년 87.1%) · 계약 +6% — 업계 동반 악화 두 달째 — https://markets.financialcontent.com/woonsocketcall/article/gnwcq-2026-12-16-progressive-reports-november-2026-results
+- D3: James 판결 없음 · 심리 범위 확대 보도(Law360 2026-11-23) · D5: S&P 4Q −5.04%, R6 미충족
+- R1~R6 미충족 → 확률 25/50/25 유지 · P1 기준 크기 재측정(블록 약 $1,601.9억, 연 약 $200억 — 가정)
+
 ## 2026-12-22-event-r2 (11회차 · 사건 — 트리거 T11 오발화)
 - 측정층이 'T11 예상일 2026-12-08'로 깨움 — 직전 회차가 예상일 칸 설명에 '예상 방법을 고친 날'을 적었고, `trigger_due` 는 예상일 칸의 첫 ISO 날짜를 예상일로 읽는다(scripts/brk_watch.py). 표기 실수 인정
 - 수정: 날짜 없는 트리거(수시·일정 미정)의 예상일 칸에는 ISO 날짜를 쓰지 않는다 — T11 예상일 칸에서 날짜 삭제 · 측정층 쪽 방지선은 운영자 검토 질문으로 등재
